@@ -344,6 +344,25 @@
           }
         ]
       }
+    },
+    "leenalchi": {
+      "artistId": "leenalchi",
+      "batch": "batch-5",
+      "addedAt": "2026-12-01",
+      "candidate": {
+        "score": 16.3,
+        "rank": 55,
+        "approved": {
+          "date": "2026-11-30",
+          "by": "user"
+        },
+        "signals": [
+          {
+            "type": "recognition",
+            "url": "https://koreanmusicawards.com/project/이날치-범-내려온다/"
+          }
+        ]
+      }
     }
   },
   "tracks": {
@@ -3686,6 +3705,181 @@
             "missing": []
           }
         ]
+      }
+    },
+    "leenalchi-bird": {
+      "trackId": "leenalchi-bird",
+      "artistId": "leenalchi",
+      "batch": "batch-5",
+      "grade": "A",
+      "role": "primary",
+      "addedAt": "2026-12-01",
+      "contentHash": "b71e29cf04a2754df2fe0c40ad0ceaf94dc9a36cd35787603f2d688d9984db36",
+      "skillRevision": "14f9ba6bf06f79a25012969b0e734b5dbc841a74d46243008a5fe6977cd022d4",
+      "reviewedAt": "2026-11-30T22:52:58.786Z",
+      "sources": [
+        "https://earth-agency.com/artist/leenalchi/",
+        "https://www.genie.co.kr/detail/albumInfo?axnm=85672704",
+        "https://www.genie.co.kr/detail/albumInfo?axnm=87502846",
+        "https://music.bugs.co.kr/track/33321169"
+      ],
+      "release": {
+        "appleMusic": "https://music.apple.com/us/album/jeongnyeon-the-star-is-born-pt-1-bird-original-soundtrack-single/1773420867",
+        "trackName": "Bird",
+        "releaseDate": "2024-10-13",
+        "checkedAt": "2026-11-30T22:50:10.689Z"
+      },
+      "playback": {
+        "videoId": "T_pUpFrCfJc",
+        "state": "playing",
+        "checkedAt": "2026-11-30T22:50:17.366Z",
+        "advancedSeconds": 3.5,
+        "method": "headless Chrome, youtube-nocookie embed with the site player parameters, muted autoplay",
+        "channel": "STONE MUSIC",
+        "official": "label channel on the official-channel list (Hand-reviewed official upload in the catalogue (sondia-grown-ups))",
+        "tried": [
+          {
+            "videoId": "T_pUpFrCfJc",
+            "channel": "STONE MUSIC",
+            "state": "playing"
+          }
+        ],
+        "recheckedAt": "2026-11-30T23:57:42.266Z"
+      },
+      "facts": {
+        "approved": true,
+        "reason": "The exact LEENALCHI artist entry and Grade A entry for “Bird” pass fact review. The fetched source texts support the artist profile, release history, soundtrack context, credit roles and lyric commentary. The pipeline verified the Apple Music release and the official STONE MUSIC live video. The catalogue duration of 03:52 matches that video.",
+        "checkedURLs": [
+          "https://earth-agency.com/artist/leenalchi/",
+          "https://www.genie.co.kr/detail/albumInfo?axnm=85672704",
+          "https://www.genie.co.kr/detail/albumInfo?axnm=87502846",
+          "https://music.bugs.co.kr/track/33321169",
+          "https://music.apple.com/us/album/jeongnyeon-the-star-is-born-pt-1-bird-original-soundtrack-single/1773420867",
+          "https://www.youtube.com/watch?v=T_pUpFrCfJc"
+        ],
+        "supportedClaims": [
+          {
+            "claim": "LEENALCHI is based in Seoul and draws on pansori, a storytelling tradition.",
+            "sourceURL": "https://earth-agency.com/artist/leenalchi/",
+            "evidence": "a seven-piece band from Seoul that draws on the folk storytelling tradition of pansori"
+          },
+          {
+            "claim": "The band has four singers, two bassists and a drummer.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=87502846",
+            "evidence": "두 명의 베이스, 한 명의 드러머, 그리고 네 명의 보컬"
+          },
+          {
+            "claim": "The singers are grounded in pansori.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=87502846",
+            "evidence": "판소리에 기반한 네 명의 보컬"
+          },
+          {
+            "claim": "The band presented dance music built around old stories on its first full-length album, SUGUNGGA.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=87502846",
+            "evidence": "이날치는 정규 1집 [수궁가]를 통해 재미난 옛 이야기를 바탕으로 특별한 현재의 댄스 뮤직을 선보였다."
+          },
+          {
+            "claim": "LEENALCHI (이날치) formed in 2019.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=87502846",
+            "evidence": "얼터너티브 팝 밴드 이날치는 2019년 결성하여"
+          },
+          {
+            "claim": "SUGUNGGA was released in 2020.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=87502846",
+            "evidence": "수궁가 정규(2020)"
+          },
+          {
+            "claim": "The soundtrack single was released on October 13, 2024, with STONE MUSIC credited.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=85672704",
+            "evidence": "STONE MUSIC 2024.10.13"
+          },
+          {
+            "claim": "LEENALCHI performed the first soundtrack release for tvN’s Jeongnyeon: The Star is Born.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=85672704",
+            "evidence": "밴드 이날치가 tvN 새 드라마 ‘정년이’의 첫 번째 OST 가창자로 나선다."
+          },
+          {
+            "claim": "The soundtrack recording “Bird” (새타령) is based on the Korean folk song Saetaryeong.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=85672704",
+            "evidence": "민요 ‘새타령’을 주제로 만든 곡이다."
+          },
+          {
+            "claim": "The release notes describe Jeongnyeon’s wish to escape prejudice and use the image of taking flight on her dream stage.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=85672704",
+            "evidence": "비뚤어진 세상의 편견과 속박으로부터 자유롭길 원했던 정년이가 꿈꾸던 무대에서 힘차게 비상하는 모습"
+          },
+          {
+            "claim": "The lyric credit names Ahn Yi Ho and an unidentified traditional author.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=85672704",
+            "evidence": "Lyrics by 작자미상(민요), 안이호"
+          },
+          {
+            "claim": "The composition credit names Jang Young Gyu and an unidentified traditional composer.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=85672704",
+            "evidence": "Composed by 작자미상(민요), 장영규"
+          },
+          {
+            "claim": "Jang Young Gyu arranged the song.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=85672704",
+            "evidence": "Arranged by 장영규"
+          },
+          {
+            "claim": "HIKE’s English credits confirm the spellings Jang Young Gyu and Ahn Yi Ho.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=87502846",
+            "evidence": "장영규 Jang Young Gyu, 안이호 Ahn Yi Ho"
+          },
+          {
+            "claim": "The lyric begins with syllables that can be heard as a cuckoo-like call.",
+            "sourceURL": "https://music.bugs.co.kr/track/33321169",
+            "evidence": "가사 쑥국 쑥국 쑥쑥국"
+          },
+          {
+            "claim": "The spring scene includes arriving swallows, butterflies in flight and new leaves.",
+            "sourceURL": "https://music.bugs.co.kr/track/33321169",
+            "evidence": "삼월 삼짇날 연자 날아들고 호접은 편편 나무나무 속잎 나"
+          },
+          {
+            "claim": "Streams from separate gullies come together, with words imitating their rush.",
+            "sourceURL": "https://music.bugs.co.kr/track/33321169",
+            "evidence": "이골 물이 주루루루루 저 골물이 콸콸 열의 열두 골물이 한데로 합수쳐"
+          },
+          {
+            "claim": "The lyric uses an impact sound as the water strikes the rock face.",
+            "sourceURL": "https://music.bugs.co.kr/track/33321169",
+            "evidence": "병풍석에다 마주 꽝꽝 마주 때려"
+          },
+          {
+            "claim": "The bird list includes magpies.",
+            "sourceURL": "https://music.bugs.co.kr/track/33321169",
+            "evidence": "까막 까치 참수리 꾀꼬리"
+          },
+          {
+            "claim": "The bird list includes owls and gives way to the returning spring scene.",
+            "sourceURL": "https://music.bugs.co.kr/track/33321169",
+            "evidence": "가면올빼미 날아든다 삼월 삼짇날 연자 날아들고"
+          },
+          {
+            "claim": "The rushing water returns after the bird list and before the closing call.",
+            "sourceURL": "https://music.bugs.co.kr/track/33321169",
+            "evidence": "아마도 네로구나 요런 경치가 또 있나 쑥국 쑥국 쑥쑥국"
+          }
+        ]
+      },
+      "editorial": {
+        "approved": true,
+        "reason": "The exact entry meets grade A. The short artist introduction explains pansori and gives LEENALCHI’s lineup. The song description leads with swallows and rushing water, and the background attributes the drama connection to STONE MUSIC. The lyric notes explain how the bird calls and returning spring scene shape the lyric, with no claims about how the recording sounds. Compared with the supplied recent entries, the opening and commentary are specific to “Bird.” The recording check relies on the supplied pipeline verification, and factual verification belongs to the separate fact review.",
+        "gradeChecks": [
+          {
+            "key": "t1",
+            "grade": "A",
+            "meets": true,
+            "missing": []
+          }
+        ]
+      },
+      "humanSample": true,
+      "humanReview": {
+        "status": "pending"
       }
     }
   }

@@ -686,6 +686,23 @@
         "updated": "2026-11-23",
         "published": "2026-11-23"
       }
+    },
+    {
+      "id": "leenalchi",
+      "primaryTrackId": "leenalchi-bird",
+      "artist": "LEENALCHI",
+      "korean": "이날치",
+      "aliases": "이날치 LEENALCHI Leenalchi Lee Nalchi Lee Nal Chi",
+      "category": "bands",
+      "artistIntro": "LEENALCHI makes dance music from pansori, a Korean tradition of sung storytelling. The Seoul band brings together four pansori singers, two bassists and a drummer.",
+      "artistSource": "https://earth-agency.com/artist/leenalchi/",
+      "artistSourceName": "Earth Agency — LEENALCHI artist profile",
+      "artistSourceLanguage": "English",
+      "biography": "LEENALCHI formed in 2019 and released its first full-length album, SUGUNGGA, in 2020.",
+      "editorial": {
+        "author": "indiek",
+        "updated": "2026-12-01"
+      }
     }
   ],
   "tracks": [
@@ -3216,6 +3233,71 @@
       ],
       "listeningNote": "Released on July 8, 2026, “Birth…” was written and arranged by Huiwon. The POCLANOS release note pairs the wish to stir into life again with the image of a crawling insect.",
       "credits": "Lyrics by Huiwon; music by Huiwon; arranged by Huiwon."
+    },
+    {
+      "id": "leenalchi-bird",
+      "artistId": "leenalchi",
+      "slug": "bird",
+      "album": "Jeongnyeon: The Star is Born, Pt. 1 : Bird (Original Soundtrack)",
+      "release": "Jeongnyeon: The Star is Born, Pt. 1 : Bird (Original Soundtrack) - Single",
+      "year": "2024",
+      "releaseDate": "2024-10-13",
+      "genre": "SOUNDTRACK",
+      "image": "leenalchi-jeongnyeon-the-star-is-born-pt-1-bird-original-soundtrack.jpg",
+      "track": "Bird",
+      "koreanTitle": "새타령",
+      "duration": "03:52",
+      "provider": "youtube",
+      "videoId": "T_pUpFrCfJc",
+      "channel": "STONE MUSIC",
+      "url": "https://www.youtube.com/watch?v=T_pUpFrCfJc",
+      "videoType": "live",
+      "note": "The lyric opens with a cuckoo-like call.",
+      "description": "The lyrics of “Bird” picture swallows arriving and spring streams crashing against rock. LEENALCHI’s song draws on the Korean folk song “Saetaryeong” (새타령).",
+      "source": "https://music.apple.com/us/album/jeongnyeon-the-star-is-born-pt-1-bird-original-soundtrack-single/1773420867",
+      "sourceName": "LEENALCHI — Jeongnyeon: The Star is Born, Pt. 1 : Bird (Original Soundtrack) - Single on Apple Music",
+      "sourceLanguage": "English",
+      "extraSources": [
+        {
+          "url": "https://www.genie.co.kr/detail/albumInfo?axnm=85672704",
+          "label": "Genie — STONE MUSIC soundtrack notes and credits",
+          "language": "Korean"
+        },
+        {
+          "url": "https://www.genie.co.kr/detail/albumInfo?axnm=87502846",
+          "label": "Genie — HIKE band history and English credit spellings",
+          "language": "Korean and English"
+        }
+      ],
+      "guideTags": [
+        "distinct-voices"
+      ],
+      "listeningNote": "“Bird” opened the soundtrack series for tvN’s Jeongnyeon: The Star is Born in October 2024. STONE MUSIC’s release notes link the image of taking flight to Jeongnyeon’s hope of overcoming prejudice and performing on the stage she dreams of.",
+      "credits": "Lyrics by Ahn Yi Ho and an unknown folk songwriter; music by Jang Young Gyu and an unknown folk composer; arranged by Jang Young Gyu.",
+      "lyricNotes": {
+        "heading": "A valley full of birds",
+        "themes": [
+          "Spring",
+          "Bird calls",
+          "Rushing water"
+        ],
+        "paragraphs": [
+          "After the opening cuckoo-like call, the lyrics picture spring in small details, with butterflies in flight and new leaves on the trees. The view widens as streams from separate gullies meet. The Korean words imitate water rushing and then striking the rock face, giving the valley a sound of its own.",
+          "A long list of birds, from magpies to owls, briefly takes over the lyric. The spring scene and the rushing water then return before the final cuckoo-like call. Coming back to the same valley gives all those birds a place to gather."
+        ],
+        "source": {
+          "url": "https://music.bugs.co.kr/track/33321169",
+          "label": "Bugs — Korean lyrics for the 2024 soundtrack recording",
+          "language": "Korean"
+        },
+        "backgroundSources": [
+          {
+            "url": "https://www.genie.co.kr/detail/albumInfo?axnm=85672704",
+            "label": "Genie — STONE MUSIC notes on the folk song and drama",
+            "language": "Korean"
+          }
+        ]
+      }
     }
   ],
   "featuredArtists": [

@@ -4657,7 +4657,7 @@
         }
       ],
       "officialURL": "",
-      "status": "approved",
+      "status": "added",
       "deezer": {
         "id": 81087052,
         "name": "LEENALCHI",
@@ -4696,6 +4696,12 @@
       "approved": {
         "date": "2026-11-30",
         "by": "user"
+      },
+      "added": {
+        "date": "2026-12-01",
+        "trackIds": [
+          "leenalchi-bird"
+        ]
       }
     },
     {
