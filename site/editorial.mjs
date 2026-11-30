@@ -12,7 +12,7 @@ export function publishedEntries(entries, now = new Date()) {
   return entries.filter(entry => entry.published && /^\d{4}-\d{2}-\d{2}$/.test(entry.published) && Date.parse(entry.published + 'T00:00:00+09:00') <= now.getTime())
     .sort((a,b) => b.published.localeCompare(a.published) || a.path.localeCompare(b.path));
 }
-const updateLabels = {artist:'New artist',song:'New song',lyrics:'Lyric notes',live:'Live session',story:'New story',guide:'New guide',update:'Updated'};
+const updateLabels = {artist:'New artist',song:'New song',lyrics:'Lyric notes',live:'Live session',story:'New story',guide:'New guide',poll:'Listener poll',update:'Updated'};
 const validDate = value => typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value) && Number.isFinite(Date.parse(value)) && new Date(value).toISOString().slice(0,10) === value;
 export function homeUpdates(entries, updates, {now = new Date(), preview = false, limit = 4, excludePaths = []} = {}) {
   const pagePath = value => value.split('#')[0];

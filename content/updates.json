@@ -1,5 +1,14 @@
 [
   {
+    "id": "listeners-picks-2026",
+    "status": "published",
+    "kind": "poll",
+    "path": "/polls/listeners-picks-2026/",
+    "title": "indiek Listeners' Picks 2026",
+    "description": "Pick up to three songs from indiek that you kept going back to this year. Voting opens December 10, and the results go up after it closes.",
+    "published": "2026-11-30"
+  },
+  {
     "id": "sondia-introduction",
     "status": "published",
     "kind": "artist",

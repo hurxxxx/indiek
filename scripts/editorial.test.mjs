@@ -52,6 +52,14 @@ test('home previews can announce ready additions without inventing publication d
   assert.ok(!preview[0].date&&!preview[0].published);
   assert.deepEqual(publishedEntries(entries,now),[]);
 });
+test('a published poll appears only through an explicit announcement',()=>{
+  const entries=[{id:'picks',path:'/polls/picks/',type:'Poll',title:'Picks',description:'Vote.'}];
+  const now=new Date('2026-11-30T12:00:00+09:00');
+  assert.deepEqual(homeUpdates(entries,[],{now}),[]);
+  const updates=[{id:'picks-open',status:'published',kind:'poll',path:'/polls/picks/',title:'Picks',description:'Voting opens soon.',published:'2026-11-30'}];
+  const result=homeUpdates(entries,updates,{now});
+  assert.deepEqual(result.map(item=>[item.id,item.label]),[['picks-open','Listener poll']]);
+});
 test('a meaningful update replaces its original listing; ordinary edits do not change home order',()=>{
   const entries=[
     {id:'a',path:'/artists/a/',title:'A',description:'Artist',type:'Artist',published:'2026-10-19',updated:'2026-10-23'},

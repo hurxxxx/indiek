@@ -93,7 +93,7 @@ test('API calls time out, read error codes and never throw', async () => {
 
 test('poll definitions keep the approved settings and are checked before a page is built', () => {
   const [poll] = authoredPolls().polls;
-  assert.deepEqual({status:poll.status, opensAt:poll.opensAt, closesAt:poll.closesAt, maxChoices:poll.maxChoices, resultsVisibility:poll.resultsVisibility}, {status:'draft', opensAt:'2026-12-10T12:00:00+09:00', closesAt:'2027-01-01T00:00:00+09:00', maxChoices:3, resultsVisibility:'after-close'});
+  assert.deepEqual({status:poll.status, opensAt:poll.opensAt, closesAt:poll.closesAt, maxChoices:poll.maxChoices, resultsVisibility:poll.resultsVisibility}, {status:'published', opensAt:'2026-12-10T12:00:00+09:00', closesAt:'2027-01-01T00:00:00+09:00', maxChoices:3, resultsVisibility:'after-close'});
   const base = {...poll, status:'published'};
   assert.deepEqual(validatePolls({schemaVersion:1, polls:[base]}, tracks)[0].choiceIds, ['a', 'b', 'c', 'd']);
   assert.equal(pollPath(base), '/polls/listeners-picks-2026/');
@@ -114,6 +114,12 @@ test('a published poll gets a page, sitemap entry and passing checks; a draft st
     mkdirSync(path.join(dir, 'dist'));
     for (const item of ['assets', 'favicon.svg', 'sitemap.xml']) cpSync(path.join(root, 'dist', item), path.join(dir, 'dist', item), {recursive:true});
     const file = authoredPolls();
+    // Start from a draft copy; its home announcement would point at a page a draft does not build.
+    file.polls[0].status = 'draft';
+    writeFileSync(path.join(dir, 'content/polls.json'), JSON.stringify(file));
+    const updatesFile = path.join(dir, 'content/updates.json');
+    const updates = JSON.parse(readFileSync(updatesFile, 'utf8'));
+    writeFileSync(updatesFile, JSON.stringify(updates.filter(update => update.kind !== 'poll')));
     // Preview output of a draft must not survive a publication build.
     execFileSync(process.execPath, ['scripts/build.mjs', '--preview'], {cwd:dir, stdio:'pipe'});
     const preview = readFileSync(path.join(dir, 'dist/polls/listeners-picks-2026/index.html'), 'utf8');
@@ -127,6 +133,7 @@ test('a published poll gets a page, sitemap entry and passing checks; a draft st
     assert.ok(!existsSync(path.join(dir, 'dist/assets/social/polls-listeners-picks-2026.jpg')));
     file.polls[0].status = 'published';
     writeFileSync(path.join(dir, 'content/polls.json'), JSON.stringify(file));
+    writeFileSync(updatesFile, JSON.stringify(updates));
     execFileSync(process.execPath, ['scripts/build.mjs'], {cwd:dir, stdio:'pipe'});
     execFileSync('python3', ['scripts/check.py'], {cwd:dir, stdio:'pipe'});
     const page = readFileSync(path.join(dir, 'dist/polls/listeners-picks-2026/index.html'), 'utf8');

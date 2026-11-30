@@ -52,6 +52,8 @@ rmSync(path.join(root,'dist/polls'),{recursive:true,force:true});
 if(!preview)for(const poll of polls.filter(p=>p.status==='draft'))rmSync(path.join(root,'dist',shareImagePath(pollPath(poll))),{force:true});
 const entries = editorialEntries(catalogue, guides);
 entries.push(...stories.map(s=>({id:s.id,path:storyPath(s),title:s.title,description:s.description,type:'Story',published:s.published,updated:s.updated})));
+// Published polls can be announced in content/updates.json; they carry no publication date, so they never enter New on indiek on their own.
+entries.push(...polls.filter(p=>p.status==='published').map(p=>({id:p.id,path:pollPath(p),title:p.title,description:p.description,type:'Poll'})));
 const socialImages = [];
 const promotionItems = [];
 const pages = [];
