@@ -1,6 +1,6 @@
 # 홍보 기록
 
-날짜 기준: Asia/Seoul. 마지막 갱신: 2026-11-10.
+날짜 기준: Asia/Seoul. 마지막 갱신: 2026-11-23.
 
 대상: [indiek.com](https://indiek.com). 한국 뮤지션을 해외에 소개하는 음악 큐레이션 사이트이며, 인디에만 한정하지 않는다. 공개 홍보에서는 팬사이트·비영리를 강조하거나 비상업 운영을 계속 약속하지 않는다. 음악·K-pop 등 직접 관련된 커뮤니티에만 공유한다. 사이드 프로젝트·창업·메이커 커뮤니티는 제외한다.
 
@@ -30,6 +30,22 @@
 | I008 | 2026-10-22 | Instagram · @indiekdotcom | 게시 생략 | 해당 소식의 이용 허가가 확인된 이미지가 없어 자동 생략. 공식 API에서도 당일 게시 없음. G009 참조. |
 | T009 | 2026-10-22 | Threads · @indiekdotcom | 브라우저·API 게시 확인 | [백아 Amor 소개](https://www.threads.com/@indiekdotcom/post/DezFB3kE4G7). 수동 게시·원격 SNS 스케줄러 중단. G010 참조. |
 | I009 | 2026-10-22 | Instagram · @indiekdotcom | 브라우저·API 게시 확인 | [백아 Amor 소개](https://www.instagram.com/p/DezFUZugU5L/). 자체 제작 글자 카드, 수동 게시. G010 참조. |
+| E001 | 2026-11-13 | 이메일 · Korean Indie (submit@koreanindie.com) | 보류 | 사용자 요청(11/16)으로 발송 보류. Links 페이지 `Korean Music (English)` 등재 요청. 문안은 E001–E002 항목. 사용자 승인 후 사용자 메일로 발송. |
+| E002 | 2026-11-13 | 이메일 · Muzip (hellomuzip@gmail.com) | 보류 | 사용자 요청(11/16)으로 발송 보류. 상호 링크 제안. 사용자 결정(11/13): 문단 유지, Muzip이 동의하면 indiek 공연 가이드에 링크 추가. 문안은 E001–E002 항목. |
+| E003 | 2026-11-13 | 이메일 · CAM WITH US (cam@camwus.kr) | 보류 | 사용자 요청(11/16)으로 발송 보류. 실리카겔 · 카더가든 · 선우정아 영어 페이지 안내·사실 확인·보도 사진 요청. 1차 묶음. 문안은 E003–E016 항목. |
+| E004 | 2026-11-13 | 이메일 · MPMG Music (music@mpmg.co.kr) | 보류 | 사용자 요청(11/16)으로 발송 보류. 유다빈밴드 · 라쿠나 영어 페이지 안내·사실 확인·보도 사진 요청. 1차 묶음. 문안은 E003–E016 항목. |
+| E005 | 2026-11-13 | 이메일 · Damnably (george@damnably.com) | 보류 | 사용자 요청(11/16)으로 발송 보류. Say Sue Me (영문) 영어 페이지 안내·사실 확인·보도 사진 요청. 1차 묶음. 문안은 E003–E016 항목. |
+| E006 | 2026-11-13 | 이메일 · ACT Music (ACT Music 문의 양식 또는 info@actmusic.com) | 보류 | 사용자 요청(11/16)으로 발송 보류. Black String (영문) 영어 페이지 안내·사실 확인·보도 사진 요청. 1차 묶음. 문안은 E003–E016 항목. |
+| E007 | 2026-11-13 | 이메일 · 네이브 (contact@navywave.kr) | 보류 | 사용자 요청(11/16)으로 발송 보류. 최유리 영어 페이지 안내·사실 확인·보도 사진 요청. 2차 묶음. 문안은 E003–E016 항목. |
+| E008 | 2026-11-13 | 이메일 · 켄버스 (contact@kanverse.co.kr) | 보류 | 사용자 요청(11/16)으로 발송 보류. 볼빨간사춘기 영어 페이지 안내·사실 확인·보도 사진 요청. 2차 묶음. 문안은 E003–E016 항목. |
+| E009 | 2026-11-13 | 이메일 · peoplelikepeople (contact@peoplelikepeople.kr) | 보류 | 사용자 요청(11/16)으로 발송 보류. 백예린 영어 페이지 안내·사실 확인·보도 사진 요청. 2차 묶음. 문안은 E003–E016 항목. |
+| E010 | 2026-11-13 | 이메일 · 매직스트로베리사운드 (msbsound@magicstrawberry.co.kr) | 보류 | 사용자 요청(11/16)으로 발송 보류. 예빛 영어 페이지 안내·사실 확인·보도 사진 요청. 2차 묶음. 문안은 E003–E016 항목. |
+| E011 | 2026-11-13 | 이메일 · 아카이브아침 (archive.achim@gmail.com) | 보류 | 사용자 요청(11/16)으로 발송 보류. 공원 영어 페이지 안내·사실 확인·보도 사진 요청. 2차 묶음. 문안은 E003–E016 항목. |
+| E012 | 2026-11-13 | 이메일 · 와우산레코드 (wowsanrecord@gmail.com) | 보류 | 사용자 요청(11/16)으로 발송 보류. 강아솔 영어 페이지 안내·사실 확인·보도 사진 요청. 2차 묶음. 문안은 E003–E016 항목. |
+| E013 | 2026-11-13 | 이메일 · 금반지레코드 (geumbanjirecords@naver.com) | 보류 | 사용자 요청(11/16)으로 발송 보류. 정밀아 영어 페이지 안내·사실 확인·보도 사진 요청. 2차 묶음. 문안은 E003–E016 항목. |
+| E014 | 2026-11-13 | 이메일 · 김사월(자체 운영) (aprilsour@gmail.com) | 보류 | 사용자 요청(11/16)으로 발송 보류. 김사월 영어 페이지 안내·사실 확인·보도 사진 요청. 2차 묶음. 문안은 E003–E016 항목. |
+| E015 | 2026-11-13 | 이메일 · 오칠(밴드) (rockduo57@gmail.com) | 보류 | 사용자 요청(11/16)으로 발송 보류. 오칠 영어 페이지 안내·사실 확인·보도 사진 요청. 2차 묶음. 문안은 E003–E016 항목. |
+| E016 | 2026-11-13 | 이메일 · 오소리웍스 (단편선 Bandcamp 문의 양식) | 보류 | 사용자 요청(11/16)으로 발송 보류. 단편선 순간들 영어 페이지 안내·사실 확인·보도 사진 요청. 2차 묶음. 문안은 E003–E016 항목. |
 
 
 ## R001 · r/kindie
@@ -306,10 +322,53 @@ https://indiek.com/artists/sunwoojunga/?from=instagram
 - 방향 수정(같은 날): 사용자가 형식적인 뉴스보다 흥미로운 주제를 요청했다. `Stories` 중심으로 취향을 이어주는 추천, 곡·제목의 맥락, 스튜디오/라이브 비교, 한국 음악 공간, 선정한 신곡을 다루는 방향을 제안한다. 뉴스 피드 구축안은 확정안이 아니며 발행 자동화 방식도 아직 결정되지 않았다. 등록 아티스트 밖의 음악도 후보에 포함하고, 구체적 곡 비교·해석은 원문과 실제 청취를 확인한 뒤 작성한다.
 - 주제 근거: [2026년 한국 인디 AMA](https://www.reddit.com/r/indieheads/comments/1qzabu9/ask_me_anything_about_korean_indie_music/)의 유사 아티스트·장르·공연장·음반점 질문, [부산에서 들은 밴드 찾기](https://www.reddit.com/r/kindie/comments/1uouyc6/help_identifying_a_korean_indie_rock_band_from/), [인디 취향에 맞는 음악 질문](https://www.reddit.com/r/kpophelp/comments/1vp9yzw/do_you_guys_know_any_kpop_groups_that_make_indie/)을 읽었다. 관찰한 사례이며 전체 수요·유입 예측으로 해석하지 않는다. 추천 주제는 아직 미작성·미게시이며 새 웹 메뉴도 구현하지 않았다.
 
+## 2026-11-23 · 천희원 특집 SNS 공유
+
+- 최초 요청: 보류 · Threads 및 Instagram 미게시. @indiekdotcom 두 계정의 공식 API 연결과 최근 게시물 조회를 확인했다. 공통 게시기가 해당 기사 중복 검사를 통과한 뒤 검수했으며, 두 차례 검수에서 발행 승인이 나오지 않아 전송 작업이 생성되지 않았다.
+- 이미지: [《反骨商會》 공식 EP 재킷](https://music.apple.com/us/album/ep/1814078888). Apple Music의 1200×1200 원본 JPEG, 변형 없음. SNS 재사용 허락은 미확인으로 기록했다. 저작권자 허락과 운영자의 게시 요청은 별도다.
+- 준비 문안:
+
+> In Huiwon’s “2008,” someone’s smile comes back with the slightly dirty wallpaper behind it. Huiwon wrote all four songs on 反骨商會, arranged three, and played keys, bass, drums and guitar across the EP.
+>
+> Huiwon — 反骨商會. Official EP cover via Apple Music.
+>
+> https://indiek.com/stories/huiwon-light-and-birth/
+
+- 1차 검수: Bugs 가사 원문 페이지 열람이 검수 환경에서 실패했다. Instagram 검수는 재킷의 SNS 이용 허락이 미확인이라는 점도 지적했다.
+- 2차 검수: 직접 HTTPS로 확인한 Bugs 원문 근거를 추가해 같은 요청을 이어갔다. 두 플랫폼의 자동 검수에서 남은 사유는 공식 재킷의 SNS 재사용 허락 미확인이었다.
+- 최종 검수 문안은 위 준비 문안과 같았고 링크 뒤에 각 플랫폼별 유입 구분을 붙였다.
+- 확인: 2026-11-23 09:05 KST. 발행기 결과 `story-held`. 전송 작업 0건, 게시 링크 없음. 정기 예약과 타이머는 유지했다.
+- 최초 요청 감사 기록: `promotion/state/stories/on-demand/history/huiwon-light-and-birth-2026-11-23T00-00-58-203Z.json`. 새 권한 정보가 들어온 뒤 기존 감사 기록을 보존했다.
+
+- 추가 요청 · API 게시 확인: 운영자가 공식 재킷의 SNS 사용 허락을 구두로 확인했다고 알렸으며, 같은 재킷으로 게시를 승인했다. 이번 Threads·Instagram 공유에 한해 허락을 기록했다. 각 플랫폼의 최종 검수를 통과했고, 같은 공식 재킷 원본과 출처 표기로 게시했다.
+- 확인: 2026-11-23 [Threads 게시물](https://www.threads.com/@indiekdotcom/post/DgEEDHqgZ8X) 09:12:14 KST, [Instagram 게시물](https://www.instagram.com/p/DgEEIXIAcTE/) 09:12:26 KST. 공식 API로 게시 ID, 정확한 문안과 고유 주소를 확인했다. 비로그인 열람은 도구에서 확인되지 않았다.
+- 새 요청 감사 기록: `promotion/state/stories/on-demand/huiwon-light-and-birth.json`. 정확한 플랫폼별 문안과 작업 ID는 아래 자동 기록에 있다. 정기 예약과 타이머는 유지했다.
+
 <!-- automatic-promotion:start -->
 ## 자동 게시 기록
 
 서버 실행 기록. API 조회는 로그인 권한으로 확인한 결과이며 비로그인 노출이나 유입을 증명하지 않는다.
+
+### 대화 기록 · Threads 답글 (W8)
+
+- 상태: 운영 중
+- 최근 7일: 자동 답글 0, 승인 답글 0, 운영자 거절 0, 승인률 –%, 승인 대기 0, 민감 주제 보류 0, 중단 0
+- 댓글 원문은 서버 상태에만 두고 이 기록에는 indiek 답글만 남긴다.
+
+- 2026-11-10 15:53 KST · 재개 · not-started → go-live
+- 2026-11-10 17:30 KST · 대화 탐색 불가 · Needs threads_basic, threads_keyword_search with advanced access, and threads_manage_replies.
+- 2026-11-11 09:30 KST · 대화 탐색 불가 · Needs threads_basic, threads_keyword_search with advanced access, and threads_manage_replies.
+- 2026-11-12 09:30 KST · 대화 탐색 불가 · Needs threads_basic, threads_keyword_search with advanced access, and threads_manage_replies.
+- 2026-11-13 09:30 KST · 대화 탐색 불가 · Needs threads_basic, threads_keyword_search with advanced access, and threads_manage_replies.
+- 2026-11-14 09:30 KST · 대화 탐색 불가 · Needs threads_basic, threads_keyword_search with advanced access, and threads_manage_replies.
+- 2026-11-15 09:30 KST · 대화 탐색 불가 · Needs threads_basic, threads_keyword_search with advanced access, and threads_manage_replies.
+- 2026-11-16 09:30 KST · 대화 탐색 불가 · Needs threads_basic, threads_keyword_search with advanced access, and threads_manage_replies.
+- 2026-11-17 09:30 KST · 대화 탐색 불가 · Needs threads_basic, threads_keyword_search with advanced access, and threads_manage_replies.
+- 2026-11-18 09:30 KST · 대화 탐색 불가 · Needs threads_basic, threads_keyword_search with advanced access, and threads_manage_replies.
+- 2026-11-19 09:30 KST · 대화 탐색 불가 · Needs threads_basic, threads_keyword_search with advanced access, and threads_manage_replies.
+- 2026-11-20 09:30 KST · 대화 탐색 불가 · Needs threads_basic, threads_keyword_search with advanced access, and threads_manage_replies.
+- 2026-11-21 09:30 KST · 대화 탐색 불가 · Needs threads_basic, threads_keyword_search with advanced access, and threads_manage_replies.
+- 2026-11-22 09:30 KST · 대화 탐색 불가 · Needs threads_basic, threads_keyword_search with advanced access, and threads_manage_replies.
 
 ### 일일 SNS 선정 · 2026-10-20 · prepared
 
@@ -450,6 +509,102 @@ https://indiek.com/artists/sunwoojunga/?from=instagram
 - Instagram: Original indiek typography card
 - 검토 원문: https://indiek.com/artists/whiteusedsocks/
 - 감사 기록: promotion/state/pages/2026-11-08.json
+
+### 일일 SNS 선정 · 2026-11-10 · page-prepared
+
+- 확인: 2026-11-09T23:00:55.714Z
+- 결과: Kim Sawol — Someone: reviewed lyric, song-background or listening-route detail; direct indiek link.
+- Instagram: Not in the daily slot; Fri/Sun commentary carousel
+- 검토 원문: https://indiek.com/artists/kim-sawol/
+- 감사 기록: promotion/state/pages/2026-11-10.json
+
+### 일일 SNS 선정 · 2026-11-11 · page-prepared
+
+- 확인: 2026-11-10T23:00:43.762Z
+- 결과: Yerin Baek — 0310: reviewed lyric, song-background or listening-route detail; direct indiek link.
+- Instagram: Not in the daily slot; Fri/Sun commentary carousel
+- 검토 원문: https://indiek.com/artists/yerin-baek/
+- 감사 기록: promotion/state/pages/2026-11-11.json
+
+### 일일 SNS 선정 · 2026-11-12 · page-prepared
+
+- 확인: 2026-11-11T23:00:46.150Z
+- 결과: youra — MIMI: reviewed lyric, song-background or listening-route detail; direct indiek link.
+- Instagram: Not in the daily slot; Fri/Sun commentary carousel
+- 검토 원문: https://indiek.com/artists/youra/
+- 감사 기록: promotion/state/pages/2026-11-12.json
+
+### 일일 SNS 선정 · 2026-11-13 · carousel-prepared
+
+- 확인: 2026-11-12T23:02:19.093Z
+- 결과: The Black Skirts — EVERYTHING: Instagram commentary carousel (4 slides).
+- Instagram: Carousel I-2026-11-13-1700-carousel
+- 검토 원문: https://indiek.com/artists/black-skirts/everything/
+- 감사 기록: promotion/state/carousels/2026-11-13.json
+
+### 일일 SNS 선정 · 2026-11-14 · page-prepared
+
+- 확인: 2026-11-13T23:04:23.117Z
+- 결과: MRCH — Surrender: reviewed lyric, song-background or listening-route detail; direct indiek link.
+- Instagram: Not in the daily slot; Fri/Sun commentary carousel
+- 검토 원문: https://indiek.com/artists/mrch/
+- 감사 기록: promotion/state/pages/2026-11-14-artist-mrch.json
+
+### 일일 SNS 선정 · 2026-11-15 · carousel-prepared
+
+- 확인: 2026-11-14T23:00:59.078Z
+- 결과: sunwoojunga — Run with Me: Instagram commentary carousel (4 slides).
+- Instagram: Carousel I-2026-11-15-1700-carousel
+- 검토 원문: https://indiek.com/artists/sunwoojunga/run-with-me/
+- 감사 기록: promotion/state/carousels/2026-11-15.json
+
+### 일일 SNS 선정 · 2026-11-16 · page-prepared
+
+- 확인: 2026-11-15T23:02:26.605Z
+- 결과: moneto — She (Feat. MRCH): reviewed lyric, song-background or listening-route detail; direct indiek link.
+- Instagram: Not in the daily slot; Fri/Sun commentary carousel
+- 검토 원문: https://indiek.com/artists/moneto/
+- 감사 기록: promotion/state/pages/2026-11-16.json
+
+### 일일 SNS 선정 · 2026-11-17 · page-prepared
+
+- 확인: 2026-11-16T23:00:56.005Z
+- 결과: Say Sue Me — Old Town: reviewed lyric, song-background or listening-route detail; direct indiek link.
+- Instagram: Not in the daily slot; Fri/Sun commentary carousel
+- 검토 원문: https://indiek.com/artists/say-sue-me/
+- 감사 기록: promotion/state/pages/2026-11-17.json
+
+### 일일 SNS 선정 · 2026-11-18 · page-prepared
+
+- 확인: 2026-11-17T23:00:56.431Z
+- 결과: Silica Gel — NO PAIN: reviewed lyric, song-background or listening-route detail; direct indiek link.
+- Instagram: Not in the daily slot; Fri/Sun commentary carousel
+- 검토 원문: https://indiek.com/artists/silica-gel/
+- 감사 기록: promotion/state/pages/2026-11-18.json
+
+### 일일 SNS 선정 · 2026-11-19 · page-prepared
+
+- 확인: 2026-11-18T23:03:00.358Z
+- 결과: gongwon — Flower: reviewed lyric, song-background or listening-route detail; direct indiek link.
+- Instagram: Not in the daily slot; Fri/Sun commentary carousel
+- 검토 원문: https://indiek.com/artists/gongwon/
+- 감사 기록: promotion/state/pages/2026-11-19.json
+
+### 일일 SNS 선정 · 2026-11-20 · carousel-prepared
+
+- 확인: 2026-11-19T23:02:34.675Z
+- 결과: Car, the garden — Tree: Instagram commentary carousel (4 slides).
+- Instagram: Carousel I-2026-11-20-1700-carousel
+- 검토 원문: https://indiek.com/artists/car-the-garden/tree/
+- 감사 기록: promotion/state/carousels/2026-11-20.json
+
+### 일일 SNS 선정 · 2026-11-21 · page-prepared
+
+- 확인: 2026-11-20T23:01:08.732Z
+- 결과: HANRORO — Even if you leave: reviewed lyric, song-background or listening-route detail; direct indiek link.
+- Instagram: Not in the daily slot; Fri/Sun commentary carousel
+- 검토 원문: https://indiek.com/artists/hanroro/
+- 감사 기록: promotion/state/pages/2026-11-21.json
 
 ### T-2026-10-20-1000 · threads · 미전송 예약 대체
 
@@ -1454,6 +1609,316 @@ https://indiek.com/artists/sunwoojunga/?from=instagram
 > https://indiek.com/stories/black-skirts-everything/?from=instagram
 
 이력: 2026-11-08T23:00:53.961Z 공개 기사와 최종 문안 검수 · 자체 제작 글자 이미지로 예약 / 2026-11-09T01:15:01.948Z 정확한 문안 기록 후 컨테이너 생성 요청 / 2026-11-09T01:15:07.103Z 컨테이너 생성 확인 / 2026-11-09T01:16:07.924Z 게시 요청 전 상태 저장 / 2026-11-09T01:16:10.605Z 게시 ID 수신 / 2026-11-09T01:16:10.858Z 원격 조회로 게시 확인
+
+### T-2026-11-10-1600-page · threads · API 게시 확인
+
+- 예약: 2026-11-10T07:00:00.000Z · 확인: 2026-11-10T07:00:48.951Z
+- 콘텐츠: https://indiek.com/artists/kim-sawol/?from=threads
+- 이미지: https://indiek.com/assets/social/artists-kim-sawol.jpg
+- 대체 텍스트: indiek listening notes: Kim Sawol — Someone. Typographic card.
+- 결과: https://www.threads.com/@indiekdotcom/post/DfjUdisgT34 · 게시물 ID 17964195867251595
+- 후속 조치: 예약 시 공개 콘텐츠·인증 상태를 다시 확인
+
+문안:
+
+> What connects love and self-knowledge on Kim Sawol’s Romance? In her album note, she describes love as a way to understand yourself even when it may end—a tension that “Someone” carries through affection and doubt.
+>
+> https://indiek.com/artists/kim-sawol/?from=threads
+
+이력: 2026-11-09T23:00:55.683Z Scheduled editorial discovery; exact caption reviewed; original sharing card / 2026-11-10T07:00:05.355Z 정확한 문안 기록 후 컨테이너 생성 요청 / 2026-11-10T07:00:11.340Z 컨테이너 생성 확인 / 2026-11-10T07:00:42.449Z 게시 요청 전 상태 저장 / 2026-11-10T07:00:47.927Z 게시 ID 수신 / 2026-11-10T07:00:48.951Z 원격 조회로 게시 확인
+
+### T-2026-11-11-1600-page · threads · API 게시 확인
+
+- 예약: 2026-11-11T07:00:00.000Z · 확인: 2026-11-11T07:00:14.252Z
+- 콘텐츠: https://indiek.com/artists/yerin-baek/?from=threads
+- 이미지: https://indiek.com/assets/social/artists-yerin-baek.jpg
+- 대체 텍스트: indiek listening notes: Yerin Baek — 0310. Typographic card.
+- 결과: https://www.threads.com/@indiekdotcom/post/Dfl5QPAgcV8 · 게시물 ID 18203931259377440
+- 후속 조치: 예약 시 공개 콘텐츠·인증 상태를 다시 확인
+
+문안:
+
+> Yerin Baek wrote and composed “0310” and arranged it with Cloud, according to POCLANOS’ credits. It shares a home with “Square (2017)” on her 2019 album Every letter I sent you.
+>
+> https://indiek.com/artists/yerin-baek/?from=threads
+
+이력: 2026-11-10T23:00:43.746Z Scheduled editorial discovery; exact caption reviewed; original sharing card / 2026-11-11T07:00:03.940Z 정확한 문안 기록 후 컨테이너 생성 요청 / 2026-11-11T07:00:09.072Z 컨테이너 생성 확인 / 2026-11-11T07:00:10.483Z 게시 요청 전 상태 저장 / 2026-11-11T07:00:13.751Z 게시 ID 수신 / 2026-11-11T07:00:14.252Z 원격 조회로 게시 확인
+
+### T-2026-11-12-1600-page · threads · API 게시 확인
+
+- 예약: 2026-11-12T07:00:00.000Z · 확인: 2026-11-12T07:00:15.036Z
+- 콘텐츠: https://indiek.com/artists/youra/?from=threads
+- 이미지: https://indiek.com/assets/social/artists-youra.jpg
+- 대체 텍스트: indiek listening notes: youra — MIMI. Typographic card.
+- 결과: https://www.threads.com/@indiekdotcom/post/DfoeDGogajp · 게시물 ID 18102086915433000
+- 후속 조치: 예약 시 공개 콘텐츠·인증 상태를 다시 확인
+
+문안:
+
+> In youra’s “MIMI,” the speaker calls for someone who has disappeared, then asks a friend to find them. indiek’s lyric note follows that shift from missing someone to wanting to be found, while leaving Mimi’s identity open.
+>
+> https://indiek.com/artists/youra/?from=threads
+
+이력: 2026-11-11T23:00:46.134Z Scheduled editorial discovery; exact caption reviewed; original sharing card / 2026-11-12T07:00:03.892Z 정확한 문안 기록 후 컨테이너 생성 요청 / 2026-11-12T07:00:09.499Z 컨테이너 생성 확인 / 2026-11-12T07:00:09.875Z 게시 요청 전 상태 저장 / 2026-11-12T07:00:14.485Z 게시 ID 수신 / 2026-11-12T07:00:15.036Z 원격 조회로 게시 확인
+
+### T-2026-11-13-1600-page · threads · API 게시 확인
+
+- 예약: 2026-11-13T07:00:00.000Z · 확인: 2026-11-13T07:00:45.773Z
+- 콘텐츠: https://indiek.com/artists/sondia/?from=threads
+- 이미지: https://indiek.com/assets/social/artists-sondia.jpg
+- 대체 텍스트: indiek listening notes: Sondia — Grown Ups. Typographic card.
+- 결과: https://www.threads.com/@indiekdotcom/post/DfrC188AZGs · 게시물 ID 18572647999078890
+- 후속 조치: 예약 시 공개 콘텐츠·인증 상태를 다시 확인
+
+문안:
+
+> Which drama was Sondia’s “Grown Ups” recorded for? The song belongs to My Mister’s 2018 soundtrack.
+>
+> https://indiek.com/artists/sondia/?from=threads
+
+이력: 2026-11-12T23:01:54.761Z Scheduled editorial discovery; exact caption reviewed; original sharing card / 2026-11-13T07:00:03.152Z 정확한 문안 기록 후 컨테이너 생성 요청 / 2026-11-13T07:00:09.180Z 컨테이너 생성 확인 / 2026-11-13T07:00:39.823Z 게시 요청 전 상태 저장 / 2026-11-13T07:00:45.189Z 게시 ID 수신 / 2026-11-13T07:00:45.773Z 원격 조회로 게시 확인
+
+### I-2026-11-13-1700-carousel · instagram · API 게시 확인
+
+- 예약: 2026-11-13T08:00:00.000Z · 확인: 2026-11-13T08:00:38.026Z
+- 콘텐츠: https://indiek.com/artists/black-skirts/everything/?from=instagram
+- 이미지: 자체 해설 캐러셀 4장 · https://indiek.com/assets/social/carousel/artists-black-skirts-1.jpg
+- 대체 텍스트: Slide 1 of 4. indiek lyric notes: The Black Skirts — “EVERYTHING”. A whole world in a room.
+- 결과: https://www.instagram.com/p/DfrJwYRAcw2/ · 게시물 ID 18079655393769533
+- 후속 조치: 예약 시 공개 콘텐츠·인증 상태를 다시 확인
+
+문안:
+
+> Two people share a room on a rainy day without needing to talk. In The Black Skirts’ “EVERYTHING,” indiek’s notes explore how that ordinary closeness fills the speaker’s attention.
+>
+> https://indiek.com/artists/black-skirts/everything/?from=instagram
+
+이력: 2026-11-12T23:02:19.080Z Instagram commentary carousel · exact caption reviewed · own slides / 2026-11-13T08:00:04.493Z 정확한 문안 기록 후 컨테이너 생성 요청 / 2026-11-13T08:00:33.261Z 컨테이너 생성 확인 / 2026-11-13T08:00:33.605Z 게시 요청 전 상태 저장 / 2026-11-13T08:00:37.760Z 게시 ID 수신 / 2026-11-13T08:00:38.026Z 원격 조회로 게시 확인
+
+### T-2026-11-14-1600-page · threads · API 게시 확인
+
+- 예약: 2026-11-14T07:00:00.000Z · 확인: 2026-11-14T07:00:47.445Z
+- 콘텐츠: https://indiek.com/artists/mrch/?from=threads
+- 이미지: https://indiek.com/assets/social/artists-mrch.jpg
+- 대체 텍스트: indiek listening notes: MRCH — Surrender. Typographic card.
+- 결과: https://www.threads.com/@indiekdotcom/post/Dftno5zgeW_ · 게시물 ID 18159617266519487
+- 후속 조치: 예약 시 공개 콘텐츠·인증 상태를 다시 확인
+
+문안:
+
+> A friend’s criticism helped MRCH simplify the chorus of “Surrender,” she told Newsis in a 2024 interview.
+>
+> https://indiek.com/artists/mrch/?from=threads
+
+이력: 2026-11-13T23:04:23.085Z Scheduled editorial discovery; exact caption reviewed; original sharing card / 2026-11-14T07:00:04.244Z 정확한 문안 기록 후 컨테이너 생성 요청 / 2026-11-14T07:00:10.407Z 컨테이너 생성 확인 / 2026-11-14T07:00:41.768Z 게시 요청 전 상태 저장 / 2026-11-14T07:00:46.077Z 게시 ID 수신 / 2026-11-14T07:00:47.445Z 원격 조회로 게시 확인
+
+### T-2026-11-15-1600-story · threads · API 게시 확인
+
+- 예약: 2026-11-15T07:00:00.000Z · 확인: 2026-11-15T07:00:45.420Z
+- 콘텐츠: https://indiek.com/stories/choi-yuree-forest/?from=threads
+- 이미지: https://indiek.com/assets/social/stories-choi-yuree-forest.jpg
+- 대체 텍스트: Why Choi Yu Ree turns to nature in “Forest” — indiek. Original typographic article card.
+- 결과: https://www.threads.com/@indiekdotcom/post/DfwMbiYgW7M · 게시물 ID 18162415783506674
+- 후속 조치: 예약 시 공개 콘텐츠·인증 상태를 다시 확인
+
+문안:
+
+> A small tree stands among taller ones, wishing it could grow and live alongside them. In the release note for Choi Yu Ree’s “Forest,” that image holds both feeling inadequate around others and wanting their company.
+>
+> https://indiek.com/stories/choi-yuree-forest/?from=threads
+
+이력: 2026-11-14T23:00:32.492Z 공개 기사와 최종 문안 검수 · 자체 제작 글자 이미지로 예약 / 2026-11-15T07:00:02.743Z 정확한 문안 기록 후 컨테이너 생성 요청 / 2026-11-15T07:00:08.398Z 컨테이너 생성 확인 / 2026-11-15T07:00:39.407Z 게시 요청 전 상태 저장 / 2026-11-15T07:00:44.574Z 게시 ID 수신 / 2026-11-15T07:00:45.420Z 원격 조회로 게시 확인
+
+### I-2026-11-15-1700-carousel · instagram · API 게시 확인
+
+- 예약: 2026-11-15T08:00:00.000Z · 확인: 2026-11-15T08:00:41.183Z
+- 콘텐츠: https://indiek.com/artists/sunwoojunga/run-with-me/?from=instagram
+- 이미지: 자체 해설 캐러셀 4장 · https://indiek.com/assets/social/carousel/artists-sunwoojunga-1.jpg
+- 대체 텍스트: Slide 1 of 4. indiek lyric notes: sunwoojunga — “Run with Me”. Someone who will go with you.
+- 결과: https://www.instagram.com/p/DfwTWN8AcBZ/ · 게시물 ID 18649148866018858
+- 후속 조치: 예약 시 공개 콘텐츠·인증 상태를 다시 확인
+
+문안:
+
+> Why does the escape in sunwoojunga’s “Run with Me” leave room for a return? indiek’s notes read the journey as a temporary pause, with a companion who stays close before anything is fixed.
+>
+> https://indiek.com/artists/sunwoojunga/run-with-me/?from=instagram
+
+이력: 2026-11-14T23:00:59.065Z Instagram commentary carousel · exact caption reviewed · own slides / 2026-11-15T08:00:04.263Z 정확한 문안 기록 후 컨테이너 생성 요청 / 2026-11-15T08:00:35.908Z 컨테이너 생성 확인 / 2026-11-15T08:00:36.232Z 게시 요청 전 상태 저장 / 2026-11-15T08:00:40.848Z 게시 ID 수신 / 2026-11-15T08:00:41.183Z 원격 조회로 게시 확인
+
+### T-2026-11-16-1600-page · threads · API 게시 확인
+
+- 예약: 2026-11-16T07:00:00.000Z · 확인: 2026-11-16T07:00:14.645Z
+- 콘텐츠: https://indiek.com/artists/moneto/?from=threads
+- 이미지: https://indiek.com/assets/social/artists-moneto.jpg
+- 대체 텍스트: indiek listening notes: moneto — She (Feat. MRCH). Typographic card.
+- 결과: https://www.threads.com/@indiekdotcom/post/DfyxOd9ATcd · 게시물 ID 18156068839533268
+- 후속 조치: 예약 시 공개 콘텐츠·인증 상태를 다시 확인
+
+문안:
+
+> MRCH shares the composition credit on moneto’s “She (Feat. MRCH),” according to Qobuz’s recording credits. moneto wrote the lyrics, with MRCH joining as the featured singer.
+>
+> https://indiek.com/artists/moneto/?from=threads
+
+이력: 2026-11-15T23:02:26.582Z Scheduled editorial discovery; exact caption reviewed; original sharing card / 2026-11-16T07:00:02.903Z 정확한 문안 기록 후 컨테이너 생성 요청 / 2026-11-16T07:00:08.650Z 컨테이너 생성 확인 / 2026-11-16T07:00:09.546Z 게시 요청 전 상태 저장 / 2026-11-16T07:00:14.393Z 게시 ID 수신 / 2026-11-16T07:00:14.645Z 원격 조회로 게시 확인
+
+### T-2026-11-17-1600-page · threads · API 게시 확인
+
+- 예약: 2026-11-17T07:00:00.000Z · 확인: 2026-11-17T07:01:22.990Z
+- 콘텐츠: https://indiek.com/artists/say-sue-me/?from=threads
+- 이미지: https://indiek.com/assets/social/artists-say-sue-me.jpg
+- 대체 텍스트: indiek listening notes: Say Sue Me — Old Town. Typographic card.
+- 결과: https://www.threads.com/@indiekdotcom/post/Df1WFobgdhN · 게시물 ID 18126666161514802
+- 후속 조치: 예약 시 공개 콘텐츠·인증 상태를 다시 확인
+
+문안:
+
+> Friends have moved away, leaving the speaker in Say Sue Me’s “Old Town” among familiar places. indiek’s lyric note follows the wavering wish to leave or stay.
+>
+> https://indiek.com/artists/say-sue-me/?from=threads
+
+이력: 2026-11-16T23:00:55.982Z Scheduled editorial discovery; exact caption reviewed; original sharing card / 2026-11-17T07:00:30.537Z 정확한 문안 기록 후 컨테이너 생성 요청 / 2026-11-17T07:00:47.182Z 컨테이너 생성 확인 / 2026-11-17T07:01:17.801Z 게시 요청 전 상태 저장 / 2026-11-17T07:01:22.636Z 게시 ID 수신 / 2026-11-17T07:01:22.990Z 원격 조회로 게시 확인
+
+### T-2026-11-18-1600-page · threads · API 게시 확인
+
+- 예약: 2026-11-18T07:00:00.000Z · 확인: 2026-11-18T07:00:43.264Z
+- 콘텐츠: https://indiek.com/artists/silica-gel/?from=threads
+- 이미지: https://indiek.com/assets/social/artists-silica-gel.jpg
+- 대체 텍스트: indiek listening notes: Silica Gel — NO PAIN. Typographic card.
+- 결과: https://www.threads.com/@indiekdotcom/post/Df363p5gTP5 · 게시물 ID 18081791960753971
+- 후속 조치: 예약 시 공개 콘텐츠·인증 상태를 다시 확인
+
+문안:
+
+> A house welcomes people who’ve felt excluded to sing together in Silica Gel’s “NO PAIN.” In indiek’s reading, the speaker’s admission of having considered leaving keeps that welcome uncertain.
+>
+> https://indiek.com/artists/silica-gel/?from=threads
+
+이력: 2026-11-17T23:00:56.360Z Scheduled editorial discovery; exact caption reviewed; original sharing card / 2026-11-18T07:00:30.990Z 정확한 문안 기록 후 컨테이너 생성 요청 / 2026-11-18T07:00:36.874Z 컨테이너 생성 확인 / 2026-11-18T07:00:37.510Z 게시 요청 전 상태 저장 / 2026-11-18T07:00:42.762Z 게시 ID 수신 / 2026-11-18T07:00:43.264Z 원격 조회로 게시 확인
+
+### T-2026-11-19-1600-page · threads · API 게시 확인
+
+- 예약: 2026-11-19T07:00:00.000Z · 확인: 2026-11-19T07:00:46.750Z
+- 콘텐츠: https://indiek.com/artists/gongwon/?from=threads
+- 이미지: https://indiek.com/assets/social/artists-gongwon.jpg
+- 대체 텍스트: indiek listening notes: gongwon — Flower. Typographic card.
+- 결과: https://www.threads.com/@indiekdotcom/post/Df6fqnsgfIb · 게시물 ID 18349211131284464
+- 후속 조치: 예약 시 공개 콘텐츠·인증 상태를 다시 확인
+
+문안:
+
+> Did gongwon’s “Flower” arrive before the EP 0? Apple Music dates the single to January 30, 2026, and the EP to February 24—less than a month apart.
+>
+> https://indiek.com/artists/gongwon/?from=threads
+
+이력: 2026-11-18T23:03:00.221Z Scheduled editorial discovery; exact caption reviewed; original sharing card / 2026-11-19T07:00:30.309Z 정확한 문안 기록 후 컨테이너 생성 요청 / 2026-11-19T07:00:37.609Z 컨테이너 생성 확인 / 2026-11-19T07:00:40.553Z 게시 요청 전 상태 저장 / 2026-11-19T07:00:45.895Z 게시 ID 수신 / 2026-11-19T07:00:46.750Z 원격 조회로 게시 확인
+
+### T-2026-11-20-1600-page · threads · API 게시 확인
+
+- 예약: 2026-11-20T07:00:00.000Z · 확인: 2026-11-20T07:00:47.040Z
+- 콘텐츠: https://indiek.com/artists/yebit/?from=threads
+- 이미지: https://indiek.com/assets/social/artists-yebit.jpg
+- 대체 텍스트: indiek listening notes: Yebit — Only You. Typographic card.
+- 결과: https://www.threads.com/@indiekdotcom/post/Df9Edw6gbpT · 게시물 ID 17878517544587982
+- 후속 조치: 예약 시 공개 콘텐츠·인증 상태를 다시 확인
+
+문안:
+
+> A walk through Seoul Forest brings a changed relationship into view in Yebit’s “Only You.” indiek’s reading follows the speaker’s difficult wish: to find comfort in the person they struggle to face.
+>
+> https://indiek.com/artists/yebit/?from=threads
+
+이력: 2026-11-19T23:02:16.802Z Scheduled editorial discovery; exact caption reviewed; original sharing card / 2026-11-20T07:00:31.524Z 정확한 문안 기록 후 컨테이너 생성 요청 / 2026-11-20T07:00:39.899Z 컨테이너 생성 확인 / 2026-11-20T07:00:41.362Z 게시 요청 전 상태 저장 / 2026-11-20T07:00:46.059Z 게시 ID 수신 / 2026-11-20T07:00:47.040Z 원격 조회로 게시 확인
+
+### I-2026-11-20-1700-carousel · instagram · API 게시 확인
+
+- 예약: 2026-11-20T08:00:00.000Z · 확인: 2026-11-22T08:00:29.600Z
+- 콘텐츠: https://indiek.com/artists/car-the-garden/tree/?from=instagram
+- 이미지: 자체 해설 캐러셀 4장 · https://indiek.com/assets/social/carousel/artists-car-the-garden-1.jpg
+- 대체 텍스트: Slide 1 of 4. indiek lyric notes: Car, the garden — “Tree”. Finding room for awkwardness.
+- 결과: https://www.instagram.com/p/Df9LX4rAa5X/ · 게시물 ID 18171995629485544
+- 후속 조치: 예약 시 공개 콘텐츠·인증 상태를 다시 확인
+
+문안:
+
+> The speaker asks a loved one for a smile. In Car, the garden’s “Tree,” indiek’s notes read that small request as a hope that awkwardness and timid fears can be met with affection.
+>
+> https://indiek.com/artists/car-the-garden/tree/?from=instagram
+
+이력: 2026-11-19T23:02:34.663Z Instagram commentary carousel · exact caption reviewed · own slides / 2026-11-20T08:00:31.261Z 정확한 문안 기록 후 컨테이너 생성 요청 / 2026-11-20T08:01:01.902Z 컨테이너 생성 확인 / 2026-11-20T08:01:02.207Z 게시 요청 전 상태 저장 / 2026-11-20T08:01:06.960Z 게시 ID 수신 / 2026-11-20T08:01:07.265Z 오류 · 중복 재전송 중단 / 2026-11-22T08:00:29.600Z 원격 조회로 게시 확인
+
+### T-2026-11-21-1600-page · threads · API 게시 확인
+
+- 예약: 2026-11-21T07:00:00.000Z · 확인: 2026-11-21T07:00:43.688Z
+- 콘텐츠: https://indiek.com/artists/hanroro/?from=threads
+- 이미지: https://indiek.com/assets/social/artists-hanroro.jpg
+- 대체 텍스트: indiek listening notes: HANRORO — Even if you leave. Typographic card.
+- 결과: https://www.threads.com/@indiekdotcom/post/Df_pQdqAezQ · 게시물 ID 18396308584228028
+- 후속 조치: 예약 시 공개 콘텐츠·인증 상태를 다시 확인
+
+문안:
+
+> What lingers after loss in HANRORO’s “Even if you leave”? indiek’s introduction focuses on the habit of blaming yourself and the difficulty of letting go.
+>
+> https://indiek.com/artists/hanroro/?from=threads
+
+이력: 2026-11-20T23:01:08.633Z Scheduled editorial discovery; exact caption reviewed; original sharing card / 2026-11-21T07:00:32.721Z 정확한 문안 기록 후 컨테이너 생성 요청 / 2026-11-21T07:00:38.730Z 컨테이너 생성 확인 / 2026-11-21T07:00:38.932Z 게시 요청 전 상태 저장 / 2026-11-21T07:00:43.128Z 게시 ID 수신 / 2026-11-21T07:00:43.688Z 원격 조회로 게시 확인
+
+### T-2026-11-23-1600-story · threads · 준비
+
+- 예약: 2026-11-23T07:00:00.000Z · 확인: 2026-11-22T23:01:08.252Z
+- 콘텐츠: https://indiek.com/stories/ydbb-band-writing/?from=threads
+- 이미지: https://indiek.com/assets/social/stories-ydbb-band-writing.jpg
+- 대체 텍스트: How YdBB’s members shape a song together — indiek. Original typographic article card.
+- 결과: 게시 링크 없음
+- 후속 조치: 예약 시 공개 콘텐츠·인증 상태를 다시 확인
+
+문안:
+
+> During the “Voyage” sessions, YdBB’s members traded feedback on parts beyond their own, according to Genie’s session report. Their roles also crossed instruments: keyboardist You Myeongjong directed vocals, while bassist Cho Youngyun edited them.
+>
+> https://indiek.com/stories/ydbb-band-writing/?from=threads
+
+이력: 2026-11-22T23:01:08.252Z 공개 기사와 최종 문안 검수 · 자체 제작 글자 이미지로 예약
+
+### T-2026-11-23-0910-story · threads · API 게시 확인
+
+- 예약: 2026-11-23T00:10:12.447Z · 확인: 2026-11-23T00:12:19.397Z
+- 콘텐츠: https://indiek.com/stories/huiwon-light-and-birth/?from=threads
+- 이미지: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/ab/83/50ab8374-68fa-2b8c-02cf-c5ef935884ab/8800283957471.jpg/1200x1200bb.jpg
+- 대체 텍스트: Official cover of Huiwon’s 反骨商會 EP. A person with long dark hair, a red floral top and a dark track jacket stands in a narrow alley.
+- 결과: https://www.threads.com/@indiekdotcom/post/DgEEDHqgZ8X · 게시물 ID 17973293028195848
+- 후속 조치: 예약 시 공개 콘텐츠·인증 상태를 다시 확인
+
+문안:
+
+> In Huiwon’s “2008,” someone’s smile comes back with the slightly dirty wallpaper behind it. Huiwon wrote all four songs on 反骨商會, arranged three, and played keys, bass, drums and guitar across the EP.
+>
+> Huiwon — 反骨商會. Official EP cover via Apple Music.
+>
+> https://indiek.com/stories/huiwon-light-and-birth/?from=threads
+
+이력: 2026-11-23T00:11:36.502Z 사용자 요청 비정기 발행 · 원격 작성과 최종 검수 완료 / 2026-11-23T00:11:37.839Z 정확한 문안 기록 후 컨테이너 생성 요청 / 2026-11-23T00:11:43.295Z 컨테이너 생성 확인 / 2026-11-23T00:12:13.948Z 게시 요청 전 상태 저장 / 2026-11-23T00:12:18.922Z 게시 ID 수신 / 2026-11-23T00:12:19.397Z 원격 조회로 게시 확인
+
+### I-2026-11-23-0910-story · instagram · API 게시 확인
+
+- 예약: 2026-11-23T00:10:12.447Z · 확인: 2026-11-23T00:12:30.096Z
+- 콘텐츠: https://indiek.com/stories/huiwon-light-and-birth/?from=instagram
+- 이미지: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/ab/83/50ab8374-68fa-2b8c-02cf-c5ef935884ab/8800283957471.jpg/1200x1200bb.jpg
+- 대체 텍스트: Official cover of Huiwon’s 反骨商會 EP. A person with long dark hair, a red floral top and a dark track jacket stands in a narrow alley.
+- 결과: https://www.instagram.com/p/DgEEIXIAcTE/ · 게시물 ID 17915823798512597
+- 후속 조치: 예약 시 공개 콘텐츠·인증 상태를 다시 확인
+
+문안:
+
+> In Huiwon’s “2008,” someone’s smile comes back with the slightly dirty wallpaper behind it. Huiwon wrote all four songs on 反骨商會, arranged three, and played keys, bass, drums and guitar across the EP.
+>
+> Huiwon — 反骨商會. Official EP cover via Apple Music.
+>
+> https://indiek.com/stories/huiwon-light-and-birth/?from=instagram
+
+이력: 2026-11-23T00:11:36.518Z 사용자 요청 비정기 발행 · 원격 작성과 최종 검수 완료 / 2026-11-23T00:12:20.887Z 정확한 문안 기록 후 컨테이너 생성 요청 / 2026-11-23T00:12:26.163Z 컨테이너 생성 확인 / 2026-11-23T00:12:26.516Z 게시 요청 전 상태 저장 / 2026-11-23T00:12:29.859Z 게시 ID 수신 / 2026-11-23T00:12:30.096Z 원격 조회로 게시 확인
 <!-- automatic-promotion:end -->
 
 ## G004 · 매거진과 편집 자동화 구현
@@ -1669,3 +2134,200 @@ https://indiek.com/artists/sunwoojunga/?from=instagram
 - 시작: 사용자 요청("지금 시작해")으로 같은 날 `engage resume go-live`를 실행해 상태가 `running`이 됐다. 첫 자동 점검은 17:30 KST이며 이후 매일 09:30·13:30·17:30·21:30 KST다. 자기 글 댓글에만 답하고 외부 답글은 권한이 없어 대기열도 비어 있다.
 - 후속:
   - 언급·검색 권한은 리디렉션 URL을 등록한 직접 OAuth 승인으로 받아야 한다. 앱 심사 전에는 테스터와 indiek 글만 돌려주므로 심사 준비와 함께 진행한다.
+
+## G020 · 유입 부족 재점검
+
+- 확인일: 2026-11-13 KST. 사용자 질문("여러 가지를 했는데도 유입이 너무 없다")에 따라 검색·Matomo·자체 SNS·대화 에이전트를 조회했다. 상태: 진단 완료. 게시·계정·예약·사이트 변경 없음.
+- Search Console(API, `https://indiek.com/` 속성, 10/1 이후 제공 데이터): 클릭 3·노출 363·평균 순위 16.2. 주별 노출 74(10/19 주)·110·112·66(11/9 주, 집계 지연 포함), 클릭은 주 0~1. `korean indie music` 노출 48·순위 39.9, `indiek` 24(클릭 1). 곡·아티스트 검색어는 각각 노출 1~6에 순위 5~12다. 색인 37/85(11/13 04:20 점검). 곡 페이지 대부분과 1·2차 배치 아티스트는 `Discovered - currently not indexed` 또는 `URL is unknown to Google`이다.
+- Matomo(동의한 방문): 10/26~11/13 하루 0~4(11/9는 8, 운영 확인 포함). 11/9~11/13 방문 13·재방문 2. 이벤트는 Acquisition threads 5뿐이고 재생·저장은 0이다. 유입 분류는 Facebook(G016의 Meta 링크 점검으로 추정)과 직접 입력이다.
+- access log: 이 컴퓨터에서 웹 서버 SSH(22번)가 시간 초과로 막혀 이번 주 집계를 갱신하지 못했다(HTTPS는 정상). 마지막 집계는 11/2~11/8 사람 페이지 로드 39(운영자 포함)다.
+- Threads(공식 API 인사이트, 최근 30일): 조회 526·좋아요 19·답글 0·리포스트 0·링크 클릭 0·팔로워 2. 10/30~11/12 게시물별 조회 3~31. 11/10부터 매일 16:00 한 건씩 게시한다(누적 API 확인 53건).
+- Instagram: 팔로워 0·팔로우 0·게시물 25. 인사이트는 현재 권한으로 조회되지 않는다(G016 화면 기준 30일 조회 0). 11/9 이후 게시가 없고 첫 해설 캐러셀은 11/13 17:00 예약이다.
+- 대화 에이전트: 답할 댓글·언급 0건. 외부 대화 탐색은 11/11~13 매일 권한 부족(`threads_keyword_search` 고급 접근 등)으로 실행되지 않았다.
+- 판단: 콘텐츠의 양·품질보다 도달 경로가 병목이다. 지금의 경로는 모두 청중이 없는 곳이다. 팔로워 2명 계정의 자체 게시이고, 외부 링크가 거의 없는 새 도메인의 검색이다. 청중이 있는 경로(커뮤니티, 레이블·아티스트, 다른 영어 한국 음악 사이트)는 10/19 Reddit 중단 이후 시도하지 않았다. 검색은 곡 단위 수요 자체가 작고(검색어당 노출 1~6) 새 페이지 대부분이 아직 크롤링되지 않아 당분간 주된 유입원이 되기 어렵다. `lyrics english` 검색은 번역을 찾는 의도라 해설 페이지와 맞지 않는다.
+- 제안(미실행, 사용자 결정 필요):
+  - Korean Indie 링크 목록·MUZIP·소속 레이블에 영어 페이지를 알리는 개별 연락. 초안을 만든 뒤 매번 사용자 승인 후 보낸다.
+  - Instagram 앱에서 계정 상태(추천 가능 여부)를 확인하고, Threads에서 관련 계정을 팔로우하고 직접 대화한다(사용자).
+  - 색인이 따라올 때까지 카탈로그 확장보다 유입 작업에 시간을 쓴다.
+  - 12월 리스너 투표를 커뮤니티에 소개하는 계기로 쓴다(공개는 사용자 승인).
+
+## E001–E002 · 영어 한국 음악 사이트 연락 (보류)
+
+- 2026-11-16: 사용자가 발송을 보류했다("메일은 보내는건 보류"). 문안은 `준비` 때 그대로 두며, 다시 진행할 때 연락처와 링크를 재확인한다. 발송용 로컬 페이지는 `qa/outreach/send-sheet.html`.
+
+- 준비일: 2026-11-13. G020의 제안에 따라 사용자가 연락 초안을 요청했다("Draft outreach"). 상태: `준비`. 발송은 건마다 사용자 승인 후 사용자 메일로 하며, 이 기록에는 발송자 주소를 남기지 않는다.
+- 확인:
+  - Korean Indie: [Links](https://www.koreanindie.com/links/)의 `Korean Music (English)`에 Init_Music·Korea Gig Guide 2곳이 있다. [About](https://www.koreanindie.com/about-us/)은 연락처로 `submit[@]koreanindie[dot]com`만 밝히고 현 스태프에 공동 창립자 Chris Park을 적는다. 홈에 2026년 11월 발매 소식이 올라와 활동 중이다. 등재 신청 절차나 규칙은 따로 밝히지 않는다.
+  - Muzip: [About](https://muzip.kr/about)은 한국인 운영자(Sy)가 만들었다고 하며 "그 밖의 문의"를 `hellomuzip@gmail.com`으로 받는다. [Artists](https://muzip.kr/artists)는 87팀이며 indiek과 겹치는 아티스트는 단편선 1팀이다. 확인 시점에 홈의 공연 목록이 "The scraper is warming up"으로 비어 있었다.
+- 사실 근거: 사이트 소개·AI 활용 안내는 [About](https://indiek.com/about/)(“AI-assisted research, drafting and automated factual and editorial checks”), 아티스트 수는 2026-11-13 운영 카탈로그(31팀·40곡, 색인 곡 페이지 37), 예시 링크는 모두 HTTP 200·색인 대상이다.
+
+### E001 · Korean Indie
+
+받는 곳: submit@koreanindie.com
+
+제목: indiek.com for your Korean Music (English) links
+
+```
+Hi Korean Indie team,
+
+I run indiek.com, an English-language site that introduces Korean musicians one song at a time. Most song pages carry the credits, a sourced background (label notes, interviews) and a short commentary on the lyrics, or on the arrangement for instrumentals. Research and drafting are AI-assisted, and every page links the sources it relies on.
+
+It began with better-known indie names and has been widening toward the scene and experimental side: Lang Lee, Silica Gel, Danpyunsun and the Moments Ensemble, Black String. 31 artists so far.
+
+Would you consider adding it to the Korean Music (English) section of your Links page? A few pages that show what it does:
+
+Lang Lee, "The Generation of Tribulation": https://indiek.com/artists/lang-lee/the-generation-of-tribulation/
+Black String, "Mask Dance": https://indiek.com/artists/black-string/mask-dance/
+Where to start: https://indiek.com/notes/korean-indie-where-to-start/
+
+If anything on the site looks wrong to you, I'd be glad to hear it.
+
+Thanks,
+[이름]
+indiek.com
+```
+
+### E002 · Muzip
+
+받는 곳: hellomuzip@gmail.com
+
+제목: indiek.com — Muzip과 서로 이어지면 좋을 것 같아 연락드립니다
+
+```
+Sy님, 안녕하세요.
+
+해외 청취자에게 한국 음악을 영어로 소개하는 indiek.com을 운영하고 있습니다. 곡마다 크레딧, 출처를 밝힌 곡 배경, 가사(연주곡은 편성) 해설을 한 페이지에 모으고 있습니다. 자료 조사와 초안 작성에는 AI를 활용하고, 모든 페이지에 근거 출처를 연결합니다. 지금은 31팀을 다룹니다.
+
+Muzip은 공연과 공간을, indiek은 곡 이야기를 다루고 있어서 서로 이어지는 부분이 많다고 생각했습니다. 예를 들어 Muzip 아티스트 페이지에서 그 아티스트의 indiek 곡 해설로, indiek의 공연 가이드(https://indiek.com/notes/on-stage/)에서 Muzip 공연 정보로 연결하면 두 사이트 독자 모두에게 도움이 될 것 같습니다. 지금 두 곳에 모두 있는 아티스트는 단편선입니다(indiek에서는 단편선 순간들: https://indiek.com/artists/danpyunsun-and-the-moments-ensemble/).
+
+편하게 생각해 보시고 관심 있으시면 답장 주세요. 다른 방식의 아이디어도 좋습니다.
+
+[이름]
+indiek.com
+```
+
+- 결정(2026-11-13): 사용자가 공연 가이드 링크 제안 문단을 유지하기로 했다("Keep it"). Muzip이 동의하면 [공연 가이드](https://indiek.com/notes/on-stage/)에 Muzip 링크를 추가한다. 추가는 사이트 변경이므로 그때 빌드·검사·배포를 따로 진행한다.
+- 같은 날 다시 확인: 홈 공연 목록은 여전히 "The scraper is warming up"이다. [Calendar](https://muzip.kr/calendar)는 열리지만 11/8–11/14 주에 표시된 공연이 없다. Artists·Venues는 내용이 있다. 링크를 넣기 전에 공연 목록이 채워졌는지 확인하고, 비어 있으면 Venues 등 내용이 있는 페이지로 연결한다.
+
+## E003–E016 · 레이블·아티스트 연락 (보류)
+
+- 2026-11-16: E001–E002와 함께 발송 보류.
+
+- 준비일: 2026-11-13. 사용자 요청("Draft outreach")에 따른 초안이다. 상태: `준비`. 발송은 건마다 사용자 승인 후 사용자 메일(양식은 사용자 제출)로 한다.
+- 연락처 근거: 2026-11-13 조사 에이전트가 각 회사·아티스트의 공식 사이트, 공식 Bandcamp·SNS 소개란에서 확인한 공개 주소만 썼다(추정 주소 없음). 레이블 표기는 Bugs 앨범 정보의 기획사 항목을 기준으로 했다. 같은 날 직접 다시 열어 확인한 곳: [CAM WITH US](https://camwus.com/)(`OFFICIAL`, 소속 3팀), [Say Sue Me Contact](https://www.saysueme.com/contact/)(`UK/USA Radio & PR`), [MPMG](https://mpmgmusic.com/)(하단 `아티스트 섭외`, 다른 일반 주소 없음), [peoplelikepeople](https://peoplelikepeople.kr/). 나머지는 에이전트가 열어 본 출처이며 발송 전 해당 페이지를 한 번 더 연다.
+  - 네이브 [contact](https://navywave.kr/contact) · 켄버스 [홈](https://www.kanverse.co.kr/) · 매직스트로베리사운드 [홈](https://msbsound.com/)(대표 메일) · 아카이브아침 [홈](http://www.archiveachim.co.kr/) · 와우산레코드 [홈](https://wowsanrecord.com/) · 금반지레코드 Instagram @geumbanji_records 소개란(정밀아 소개란이 이 계정으로 안내) · 김사월 Instagram @april_sour·2026-05 EPK · 오칠 Instagram @ohchill_kr(공식 Bandcamp에서 연결) · 단편선 [Bandcamp](https://danpyunsun.bandcamp.com/) · ACT [문의](https://www.actmusic.com/weitere-informationen/kontakt/).
+  - POCLANOS는 이 아티스트들의 유통사이며 홍보 연락처가 아니다.
+- 우선순위: 1차(E003–E006)는 여러 팀을 맡은 회사와 해외 홍보 담당이다. 반응을 본 뒤 2차를 보낸다.
+- 사진 요청은 [성장 계획 D7](growth-phase-1.md#결정-사항)(레이블에 요청해 확보한 사진만 SNS·카드에 사용)에 따른다. 받은 사진은 사용 범위·크레딧을 `content/image-rights.json` 기준으로 기록한 뒤에만 쓴다.
+- 링크는 모두 색인 대상 곡 페이지와 아티스트 페이지다. 단편선 순간들의 「음악만세」는 아직 `noindex`라 넣지 않았다.
+
+### 공통 한국어 본문 (E003–E004, E007–E016)
+
+받는 곳·제목·`[인사]`·`[아티스트]`·`[링크]`는 아래 표의 해당 행으로 채운다.
+
+```
+안녕하세요, [인사].
+
+해외 청취자에게 한국 음악을 영어로 소개하는 indiek.com을 운영하고 있습니다. [아티스트]의 영어 소개 페이지를 공개하고 있어 알려드리고 싶어 연락드렸습니다.
+
+[링크]
+
+곡 페이지에는 크레딧, 출처를 밝힌 곡 배경(앨범 소개·인터뷰 등), 가사 해설을 담았습니다. 자료 조사와 초안 작성에는 AI를 활용하고, 검수를 거쳐 근거 출처를 모두 페이지에 연결합니다.
+
+두 가지 부탁을 드려도 될까요.
+1. 사실과 다르거나 고쳐야 할 내용(크레딧, 표기, 배경)이 있으면 알려주세요. 확인한 뒤 고치겠습니다.
+2. 사이트와 indiek SNS(Threads, Instagram)에 쓸 수 있는 보도용 사진이 있다면 사용 범위와 크레딧 표기 방식을 함께 알려주세요. 그대로 지키겠습니다.
+
+해외 팬에게 영어로 소개할 일이 있을 때 이 페이지들을 편하게 쓰셔도 좋습니다.
+
+감사합니다.
+[이름]
+indiek.com
+```
+
+| ID | 받는 곳 | 제목 | [인사] | [아티스트] | [링크] |
+| --- | --- | --- | --- | --- | --- |
+| E003 | cam@camwus.kr | 실리카겔·카더가든·선우정아 영어 소개 페이지 안내 (indiek.com) | 씨에이엠위더스 담당자님 | 실리카겔, 카더가든, 선우정아 | 실리카겔 https://indiek.com/artists/silica-gel/ · NO PAIN https://indiek.com/artists/silica-gel/no-pain/ · Tik Tak Tok https://indiek.com/artists/silica-gel/tik-tak-tok/ · 카더가든 https://indiek.com/artists/car-the-garden/ · 나무 https://indiek.com/artists/car-the-garden/tree/ · 선우정아 https://indiek.com/artists/sunwoojunga/ · 도망가자 https://indiek.com/artists/sunwoojunga/run-with-me/ |
+| E004 | music@mpmg.co.kr | 유다빈밴드·라쿠나 영어 소개 페이지 안내 (indiek.com) | 엠피엠지뮤직 담당자님 | 유다빈밴드와 라쿠나 | 유다빈밴드 https://indiek.com/artists/ydbb/ · ONCE https://indiek.com/artists/ydbb/once/ · 라쿠나 https://indiek.com/artists/lacuna/ · 춤을 춰요 https://indiek.com/artists/lacuna/dancing-in-the-rain/ · Far Away https://indiek.com/artists/lacuna/far-away/ |
+| E007 | contact@navywave.kr | 최유리 영어 소개 페이지 안내 (indiek.com) | 네이브 담당자님 | 최유리 | 최유리 https://indiek.com/artists/choi-yu-ree/ · 숲 https://indiek.com/artists/choi-yu-ree/forest/ |
+| E008 | contact@kanverse.co.kr | 볼빨간사춘기 영어 소개 페이지 안내 (indiek.com) | 켄버스 담당자님 | 볼빨간사춘기 | 볼빨간사춘기 https://indiek.com/artists/bol4/ · 사랑할 수밖에 https://indiek.com/artists/bol4/eternal-love/ |
+| E009 | contact@peoplelikepeople.kr | 백예린 영어 소개 페이지 안내 (indiek.com) | peoplelikepeople 담당자님 | 백예린 | 백예린 https://indiek.com/artists/yerin-baek/ · 0310 https://indiek.com/artists/yerin-baek/0310/ |
+| E010 | msbsound@magicstrawberry.co.kr | 예빛 영어 소개 페이지 안내 (indiek.com) | 매직스트로베리사운드 담당자님 | 예빛 | 예빛 https://indiek.com/artists/yebit/ · 불안한 내 맘 달랠 곳은 너밖에 없어 https://indiek.com/artists/yebit/only-you/ |
+| E011 | archive.achim@gmail.com | 공원 영어 소개 페이지 안내 (indiek.com) | 아카이브아침 담당자님 | 공원 | 공원 https://indiek.com/artists/gongwon/ · 곰팡이 https://indiek.com/artists/gongwon/flower/ |
+| E012 | wowsanrecord@gmail.com | 강아솔 영어 소개 페이지 안내 (indiek.com) | 와우산레코드 담당자님 | 강아솔 | 강아솔 https://indiek.com/artists/kang-asol/ · 섬 https://indiek.com/artists/kang-asol/island/ · 누구도 미워하지 않는 https://indiek.com/artists/kang-asol/anyone-but-me/ |
+| E013 | geumbanjirecords@naver.com | 정밀아 영어 소개 페이지 안내 (indiek.com) | 금반지레코드 담당자님 | 정밀아 | 정밀아 https://indiek.com/artists/jeongmilla/ · 서울역에서 출발 https://indiek.com/artists/jeongmilla/departing-from-seoul-station/ · 꽃 https://indiek.com/artists/jeongmilla/flower/ |
+| E014 | aprilsour@gmail.com | 김사월 영어 소개 페이지 안내 (indiek.com) | 김사월님 | 김사월 | 김사월 https://indiek.com/artists/kim-sawol/ · 누군가에게 https://indiek.com/artists/kim-sawol/someone/ |
+| E015 | rockduo57@gmail.com | 오칠 영어 소개 페이지 안내 (indiek.com) | 오칠 여러분 | 오칠 | 오칠 https://indiek.com/artists/ohchill/ · Something's Wrong https://indiek.com/artists/ohchill/somethings-wrong/ |
+| E016 | [단편선 Bandcamp](https://danpyunsun.bandcamp.com/) 문의 양식 | 단편선 순간들 영어 소개 페이지 안내 (indiek.com) | 오소리웍스 담당자님 | 단편선 순간들 | 단편선 순간들 https://indiek.com/artists/danpyunsun-and-the-moments-ensemble/ · 당신과 나 남양주에서 https://indiek.com/artists/danpyunsun-and-the-moments-ensemble/you-me-and-namyangju/ |
+
+`[링크]`는 표의 `·`마다 줄을 바꿔 `이름: 주소` 형식으로 넣는다.
+
+### E005 · Damnably (Say Sue Me)
+
+받는 곳: george@damnably.com (Say Sue Me 공식 Contact의 `UK/USA Radio & PR`)
+
+제목: Say Sue Me on indiek.com
+
+```
+Hi George,
+
+I run indiek.com, an English-language site that introduces Korean musicians one song at a time. Say Sue Me has a page there, with a song page for "Old Town" that covers the credits, the background from published sources and a short commentary on the lyrics:
+
+https://indiek.com/artists/say-sue-me/
+https://indiek.com/artists/say-sue-me/old-town/
+
+Research and drafting are AI-assisted and then checked, and every page links its sources.
+
+Two small requests. If anything there is wrong, I'd like to fix it. And if you have press photos we may use on the site and on indiek's Threads and Instagram, let me know the terms and credit line and I'll follow them.
+
+Feel free to use the pages whenever an English introduction to the band is handy.
+
+Thanks,
+[이름]
+indiek.com
+```
+
+### E006 · ACT Music (Black String)
+
+받는 곳: [ACT 문의 양식](https://www.actmusic.com/weitere-informationen/kontakt/) 우선, 없으면 info@actmusic.com(공개 안내상 제품·주문 문의용). 한국 쪽 대안은 엔플러그 [문의 양식](https://www.nplug.kr/contact)(보류).
+
+제목: Black String's "Mask Dance" on indiek.com
+
+```
+Hello ACT team,
+
+I run indiek.com, an English-language site that introduces Korean musicians one song at a time. Black String has a page there, and "Mask Dance" has its own song page with the credits and notes on the arrangement, drawn from the album page on actmusic.com and other published descriptions:
+
+https://indiek.com/artists/black-string/
+https://indiek.com/artists/black-string/mask-dance/
+
+Research and drafting are AI-assisted and then checked, and every page links its sources.
+
+If anything there is wrong, I'd like to fix it. And if there are press photos of Black String we may use on the site and on indiek's Threads and Instagram, let me know the terms and credit line and I'll follow them.
+
+Thanks,
+[이름]
+indiek.com
+```
+
+### 보류·연락처 없음
+
+- 김뜻돌: 공개 주소가 Instagram의 `Booking`용(RAFTERS)과 용도 표시 없는 개인 메일뿐이라 보류.
+- 공식 연락처를 찾지 못함: 검정치마, 새소년, 한로로, 윤미래, 화이트유즈드삭스, 백아, 모네토, MRCH, 유라, 모트, 이세계, 이랑(Bandcamp 양식은 일본 레이블 계정 아래), 손디아.
+
+## G021 · 주말 유입 확인
+
+- 확인일: 2026-11-16 12:10 KST. 사용자가 주말 유입이 거의 없다며 문제를 물었다. 상태: 확인 완료. 게시·계정·예약·사이트 변경 없음.
+- 사이트: 주요 페이지·`app.js`·`catalogue.js`·사이트맵·`/api/health`(31팀·40곡) 모두 200, HTTP·www 리다이렉트 정상, 인증서 만료 2027-01-16. 운영 브라우저에서 홈 콘솔 오류 없음. 기술적 장애는 관찰되지 않았다.
+- 예약 작업: Threads 11/13·14·15 게시(Sondia, MRCH, 최유리 기사), Instagram 해설 캐러셀 11/13(검정치마 EVERYTHING)·11/15(선우정아 도망가자) 게시. 매거진은 11/14 `exhausted`, 11/15 03:39 KST 최유리 「Forest」 기사 발행(`0f784a0`).
+- access log(`traffic-report.py`): 11/13 페이지 로드 12·환경 7, 11/14 27·15, 11/15 109·11. 11/15의 97건은 06시대에 한 환경이 아티스트 페이지를 차례로 연 것이라 사람 방문으로 보지 않는다. 앱별로 Threads 앱 1건, 나머지는 브라우저다(운영자 포함). 주말 수치는 이전 주들과 같은 수준이다.
+- Matomo(동의한 방문): 11/13 5·11/14 3·11/15 4. 이벤트는 instagram 5·threads 2로 캐러셀·게시 페이지에 몰려 있어 G016의 Meta 링크 점검과 같은 형태다. 재생·저장 0.
+- Threads 인사이트: 최근 7일 조회 122·좋아요 3·답글 0·링크 클릭 0·팔로워 2. 주말 게시물 조회 5·20·9. Instagram 캐러셀 2건 좋아요·댓글 0, 팔로워 0.
+- Search Console: 일별 노출이 11/6–8 16~20에서 11/10–13 32~39로 늘었고 클릭은 이틀에 1 정도다(데이터는 11/13까지). 색인 59/86(11/16 04:20, 11/13의 37/85에서 증가).
+- 판단: 장애가 아니라 G020에서 확인한 낮은 기본 수준 그대로다. 늘고 있는 것은 검색 노출과 색인뿐이다. Bing 소유권 확인 태그와 IndexNow 키가 없어 Bing 계열 검색에는 사이트맵 제출이 되어 있지 않다(봇 기록상 3일간 bingbot 4건).
+
+## 2026-11-24 · 검색 유입과 제작 안내 점검
+
+- Search Console 웹 검색 확정치로 11월 8~14일 노출 244회·클릭 5회, 15~21일 노출 439회·클릭 5회였다. 24일 04:20 KST 검사에서 사이트맵 90개 중 59개가 색인됐다.
+- 11월 17~23일 Matomo 동의 방문은 12회, 재생 시작은 1회였다. Threads 5회·Instagram 4회는 출처가 표시된 링크의 이벤트다. G016에서 관찰한 자동 링크 점검이 섞일 수 있어 실제 독자 클릭 수는 알 수 없다.
+- 11월 24일 운영 홈에서 AI 언급은 23일 공개한 휘원 기사 표지 삽화의 캡션에 있었다. 기사 하단과 About에도 제작 안내가 있다. 방문자가 이 문구를 읽었는지 또는 이 때문에 이탈했는지는 측정하지 않는다.
