@@ -1,6 +1,6 @@
 # 홍보 기록
 
-날짜 기준: Asia/Seoul. 마지막 갱신: 2026-11-23.
+날짜 기준: Asia/Seoul. 마지막 갱신: 2026-11-30.
 
 대상: [indiek.com](https://indiek.com). 한국 뮤지션을 해외에 소개하는 음악 큐레이션 사이트이며, 인디에만 한정하지 않는다. 공개 홍보에서는 팬사이트·비영리를 강조하거나 비상업 운영을 계속 약속하지 않는다. 음악·K-pop 등 직접 관련된 커뮤니티에만 공유한다. 사이드 프로젝트·창업·메이커 커뮤니티는 제외한다.
 
@@ -30,21 +30,21 @@
 | I008 | 2026-10-22 | Instagram · @indiekdotcom | 게시 생략 | 해당 소식의 이용 허가가 확인된 이미지가 없어 자동 생략. 공식 API에서도 당일 게시 없음. G009 참조. |
 | T009 | 2026-10-22 | Threads · @indiekdotcom | 브라우저·API 게시 확인 | [백아 Amor 소개](https://www.threads.com/@indiekdotcom/post/DezFB3kE4G7). 수동 게시·원격 SNS 스케줄러 중단. G010 참조. |
 | I009 | 2026-10-22 | Instagram · @indiekdotcom | 브라우저·API 게시 확인 | [백아 Amor 소개](https://www.instagram.com/p/DezFUZugU5L/). 자체 제작 글자 카드, 수동 게시. G010 참조. |
-| E001 | 2026-11-13 | 이메일 · Korean Indie (submit@koreanindie.com) | 보류 | 사용자 요청(11/16)으로 발송 보류. Links 페이지 `Korean Music (English)` 등재 요청. 문안은 E001–E002 항목. 사용자 승인 후 사용자 메일로 발송. |
-| E002 | 2026-11-13 | 이메일 · Muzip (hellomuzip@gmail.com) | 보류 | 사용자 요청(11/16)으로 발송 보류. 상호 링크 제안. 사용자 결정(11/13): 문단 유지, Muzip이 동의하면 indiek 공연 가이드에 링크 추가. 문안은 E001–E002 항목. |
-| E003 | 2026-11-13 | 이메일 · CAM WITH US (cam@camwus.kr) | 보류 | 사용자 요청(11/16)으로 발송 보류. 실리카겔 · 카더가든 · 선우정아 영어 페이지 안내·사실 확인·보도 사진 요청. 1차 묶음. 문안은 E003–E016 항목. |
-| E004 | 2026-11-13 | 이메일 · MPMG Music (music@mpmg.co.kr) | 보류 | 사용자 요청(11/16)으로 발송 보류. 유다빈밴드 · 라쿠나 영어 페이지 안내·사실 확인·보도 사진 요청. 1차 묶음. 문안은 E003–E016 항목. |
-| E005 | 2026-11-13 | 이메일 · Damnably (george@damnably.com) | 보류 | 사용자 요청(11/16)으로 발송 보류. Say Sue Me (영문) 영어 페이지 안내·사실 확인·보도 사진 요청. 1차 묶음. 문안은 E003–E016 항목. |
+| E001 | 2026-11-13 | 이메일 · Korean Indie (submit@koreanindie.com) | 발송 | 2026-11-30 hello@indiek.com 발송(서명 indiek 편집팀). 답장 대기. Links 페이지 `Korean Music (English)` 등재 요청. 문안은 E001–E002 항목. |
+| E002 | 2026-11-13 | 이메일 · Muzip (hellomuzip@gmail.com) | 발송 | 2026-11-30 hello@indiek.com 발송(서명 indiek 편집팀). 답장 대기. 상호 링크 제안. 사용자 결정(11/13): 문단 유지, Muzip이 동의하면 indiek 공연 가이드에 링크 추가. 문안은 E001–E002 항목. |
+| E003 | 2026-11-13 | 이메일 · CAM WITH US (cam@camwus.kr) | 발송 | 2026-11-30 hello@indiek.com 발송(서명 indiek 편집팀). 답장 대기. 실리카겔 · 카더가든 · 선우정아 영어 페이지 안내·사실 확인·보도 사진 요청. 1차 묶음. 문안은 E003–E016 항목. |
+| E004 | 2026-11-13 | 이메일 · MPMG Music (music@mpmg.co.kr) | 반송 | 2026-11-30 hello@indiek.com 발송, 상대 메일함 용량 초과로 반송(NDR). 재발송 필요. 유다빈밴드 · 라쿠나 영어 페이지 안내·사실 확인·보도 사진 요청. 1차 묶음. 문안은 E003–E016 항목. |
+| E005 | 2026-11-13 | 이메일 · Damnably (george@damnably.com) | 발송 | 2026-11-30 hello@indiek.com 발송(서명 indiek 편집팀). 답장 대기. Say Sue Me (영문) 영어 페이지 안내·사실 확인·보도 사진 요청. 1차 묶음. 문안은 E003–E016 항목. |
 | E006 | 2026-11-13 | 이메일 · ACT Music (ACT Music 문의 양식 또는 info@actmusic.com) | 보류 | 사용자 요청(11/16)으로 발송 보류. Black String (영문) 영어 페이지 안내·사실 확인·보도 사진 요청. 1차 묶음. 문안은 E003–E016 항목. |
-| E007 | 2026-11-13 | 이메일 · 네이브 (contact@navywave.kr) | 보류 | 사용자 요청(11/16)으로 발송 보류. 최유리 영어 페이지 안내·사실 확인·보도 사진 요청. 2차 묶음. 문안은 E003–E016 항목. |
-| E008 | 2026-11-13 | 이메일 · 켄버스 (contact@kanverse.co.kr) | 보류 | 사용자 요청(11/16)으로 발송 보류. 볼빨간사춘기 영어 페이지 안내·사실 확인·보도 사진 요청. 2차 묶음. 문안은 E003–E016 항목. |
-| E009 | 2026-11-13 | 이메일 · peoplelikepeople (contact@peoplelikepeople.kr) | 보류 | 사용자 요청(11/16)으로 발송 보류. 백예린 영어 페이지 안내·사실 확인·보도 사진 요청. 2차 묶음. 문안은 E003–E016 항목. |
-| E010 | 2026-11-13 | 이메일 · 매직스트로베리사운드 (msbsound@magicstrawberry.co.kr) | 보류 | 사용자 요청(11/16)으로 발송 보류. 예빛 영어 페이지 안내·사실 확인·보도 사진 요청. 2차 묶음. 문안은 E003–E016 항목. |
-| E011 | 2026-11-13 | 이메일 · 아카이브아침 (archive.achim@gmail.com) | 보류 | 사용자 요청(11/16)으로 발송 보류. 공원 영어 페이지 안내·사실 확인·보도 사진 요청. 2차 묶음. 문안은 E003–E016 항목. |
-| E012 | 2026-11-13 | 이메일 · 와우산레코드 (wowsanrecord@gmail.com) | 보류 | 사용자 요청(11/16)으로 발송 보류. 강아솔 영어 페이지 안내·사실 확인·보도 사진 요청. 2차 묶음. 문안은 E003–E016 항목. |
-| E013 | 2026-11-13 | 이메일 · 금반지레코드 (geumbanjirecords@naver.com) | 보류 | 사용자 요청(11/16)으로 발송 보류. 정밀아 영어 페이지 안내·사실 확인·보도 사진 요청. 2차 묶음. 문안은 E003–E016 항목. |
-| E014 | 2026-11-13 | 이메일 · 김사월(자체 운영) (aprilsour@gmail.com) | 보류 | 사용자 요청(11/16)으로 발송 보류. 김사월 영어 페이지 안내·사실 확인·보도 사진 요청. 2차 묶음. 문안은 E003–E016 항목. |
-| E015 | 2026-11-13 | 이메일 · 오칠(밴드) (rockduo57@gmail.com) | 보류 | 사용자 요청(11/16)으로 발송 보류. 오칠 영어 페이지 안내·사실 확인·보도 사진 요청. 2차 묶음. 문안은 E003–E016 항목. |
+| E007 | 2026-11-13 | 이메일 · 네이브 (contact@navywave.kr) | 발송 | 2026-11-30 hello@indiek.com 발송(서명 indiek 편집팀). 답장 대기. 최유리 영어 페이지 안내·사실 확인·보도 사진 요청. 2차 묶음. 문안은 E003–E016 항목. |
+| E008 | 2026-11-13 | 이메일 · 켄버스 (contact@kanverse.co.kr) | 발송 | 2026-11-30 hello@indiek.com 발송(서명 indiek 편집팀). 답장 대기. 볼빨간사춘기 영어 페이지 안내·사실 확인·보도 사진 요청. 2차 묶음. 문안은 E003–E016 항목. |
+| E009 | 2026-11-13 | 이메일 · peoplelikepeople (contact@peoplelikepeople.kr) | 발송 | 2026-11-30 hello@indiek.com 발송(서명 indiek 편집팀). 답장 대기. 백예린 영어 페이지 안내·사실 확인·보도 사진 요청. 2차 묶음. 문안은 E003–E016 항목. |
+| E010 | 2026-11-13 | 이메일 · 매직스트로베리사운드 (msbsound@magicstrawberry.co.kr) | 발송 | 2026-11-30 hello@indiek.com 발송(서명 indiek 편집팀). 답장 대기. 예빛 영어 페이지 안내·사실 확인·보도 사진 요청. 2차 묶음. 문안은 E003–E016 항목. |
+| E011 | 2026-11-13 | 이메일 · 아카이브아침 (archive.achim@gmail.com) | 발송 | 2026-11-30 hello@indiek.com 발송(서명 indiek 편집팀). 답장 대기. 공원 영어 페이지 안내·사실 확인·보도 사진 요청. 2차 묶음. 문안은 E003–E016 항목. |
+| E012 | 2026-11-13 | 이메일 · 와우산레코드 (wowsanrecord@gmail.com) | 발송 | 2026-11-30 hello@indiek.com 발송(서명 indiek 편집팀). 답장 대기. 강아솔 영어 페이지 안내·사실 확인·보도 사진 요청. 2차 묶음. 문안은 E003–E016 항목. |
+| E013 | 2026-11-13 | 이메일 · 금반지레코드 (geumbanjirecords@naver.com) | 발송 | 2026-11-30 hello@indiek.com 발송(서명 indiek 편집팀). 답장 대기. 정밀아 영어 페이지 안내·사실 확인·보도 사진 요청. 2차 묶음. 문안은 E003–E016 항목. |
+| E014 | 2026-11-13 | 이메일 · 김사월(자체 운영) (aprilsour@gmail.com) | 발송 | 2026-11-30 hello@indiek.com 발송(서명 indiek 편집팀). 답장 대기. 김사월 영어 페이지 안내·사실 확인·보도 사진 요청. 2차 묶음. 문안은 E003–E016 항목. |
+| E015 | 2026-11-13 | 이메일 · 오칠(밴드) (rockduo57@gmail.com) | 발송 | 2026-11-30 hello@indiek.com 발송(서명 indiek 편집팀). 답장 대기. 오칠 영어 페이지 안내·사실 확인·보도 사진 요청. 2차 묶음. 문안은 E003–E016 항목. |
 | E016 | 2026-11-13 | 이메일 · 오소리웍스 (단편선 Bandcamp 문의 양식) | 보류 | 사용자 요청(11/16)으로 발송 보류. 단편선 순간들 영어 페이지 안내·사실 확인·보도 사진 요청. 2차 묶음. 문안은 E003–E016 항목. |
 
 
@@ -343,6 +343,15 @@ https://indiek.com/artists/sunwoojunga/?from=instagram
 - 추가 요청 · API 게시 확인: 운영자가 공식 재킷의 SNS 사용 허락을 구두로 확인했다고 알렸으며, 같은 재킷으로 게시를 승인했다. 이번 Threads·Instagram 공유에 한해 허락을 기록했다. 각 플랫폼의 최종 검수를 통과했고, 같은 공식 재킷 원본과 출처 표기로 게시했다.
 - 확인: 2026-11-23 [Threads 게시물](https://www.threads.com/@indiekdotcom/post/DgEEDHqgZ8X) 09:12:14 KST, [Instagram 게시물](https://www.instagram.com/p/DgEEIXIAcTE/) 09:12:26 KST. 공식 API로 게시 ID, 정확한 문안과 고유 주소를 확인했다. 비로그인 열람은 도구에서 확인되지 않았다.
 - 새 요청 감사 기록: `promotion/state/stories/on-demand/huiwon-light-and-birth.json`. 정확한 플랫폼별 문안과 작업 ID는 아래 자동 기록에 있다. 정기 예약과 타이머는 유지했다.
+
+## E001–E016 · 연락 메일 발송 (2026-11-30)
+
+- 사용자 요청("메일은 한번에 발송", 서명 "indiek 편집팀")으로 보류를 풀고 메일 주소가 있는 14건(E001–E005, E007–E015)을 hello@indiek.com(Spacemail)에서 20초 간격으로 발송했다. 발송 전 자기 주소 시험 메일에서 DKIM(`d=indiek.com`, 선택자 `spacemail`)·SPF 통과를 확인했다. DMARC 기록은 없다.
+- 준비 때 문안에서 바꾼 점: 한국어 공통 본문에 3번째 부탁(공식 영어 번역이 있거나 번역 게재를 허락할 곡)을 추가했고, 고정 수량 "31팀"을 "서른 팀 넘게"로 바꿨다. 영어 메일(E001·E005)은 팀 서명에 맞춰 1인칭을 we로 바꾸고 "The indiek editorial team"으로 서명했다. 그 밖의 문안은 E001–E016 항목과 같다.
+- 결과: 13건은 반송 없음. E004(MPMG, music@mpmg.co.kr)는 상대 메일함 용량 초과(Quota Violation)로 반송됐다. 다른 공개 연락처를 확인해 다시 보낸다.
+- 미발송: E006(ACT 문의 양식)·E016(단편선 Bandcamp 문의 양식)은 양식 제출이라 사용자가 직접 넣는다.
+- 발송 기록(받는 곳·제목·Message-ID·시각)은 로컬 `qa/outreach/sent-log.json`, 발송 사본은 메일함의 Sent에 있다. 계정 정보는 저장소 밖 `~/.config/indiek-outreach/`에 둔다.
+- 후속: 답장 확인(1주 뒤 무응답이면 한 번만 짧게 재문의), 사진·번역 허락을 받으면 이용 범위를 `content/image-rights.json`과 조사 기록에 남긴 뒤에만 쓴다. Korean Indie·Muzip이 링크를 추가하면 확인일과 함께 기록한다.
 
 <!-- automatic-promotion:start -->
 ## 자동 게시 기록
