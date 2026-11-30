@@ -98,6 +98,27 @@
       "kind": "label",
       "basis": "Label of Salamanda’s ashbalkum (Apple Music US: ℗ 2022 Human Pitch); the channel links humanpitch.fm and humanpitch.bandcamp.com, which lists the Salamanda releases",
       "checked": "2026-11-12"
+    },
+    {
+      "channel": "KBS Kpop",
+      "channelURL": "https://www.youtube.com/@KBSKpop",
+      "kind": "broadcaster",
+      "basis": "KBS's own music channel; uploads its broadcast performances. Added with user approval for catalogue batches 4-5.",
+      "checked": "2026-12-01"
+    },
+    {
+      "channel": "Wish 107.5",
+      "channelURL": "https://www.youtube.com/@WishFM1075official",
+      "kind": "broadcaster",
+      "basis": "Official channel of the Philippine radio station Wish 107.5; its Wish Bus sessions are performances it records itself. Added with user approval for catalogue batches 4-5.",
+      "checked": "2026-12-01"
+    },
+    {
+      "channel": "Sofar Sounds",
+      "channelURL": "https://www.youtube.com/@Sofarsounds",
+      "kind": "live-series",
+      "basis": "Official channel of the Sofar Sounds concert series; uploads sets it films at its own shows. Added with user approval for catalogue batches 4-5.",
+      "checked": "2026-12-01"
     }
   ]
 }

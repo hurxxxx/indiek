@@ -12,7 +12,7 @@ Score (0–100) = 0.05 × streaming + 0.15 × community + 0.4 × recognition + 0
 | 4 | `meaningful-stone` | Meaningful Stone (김뜻돌) | solo | indie | 33 | 674 | community 0.25, recognition 0.67 | Beep-Boop, Beep-Boop | added (batch-1) |
 | 5 | `ohchill` | OHCHILL (오칠) | bands | band-scene, indie | 31.3 | 9 | community 0.25, recognition 0.67 | Dead Letter | added (batch-2) |
 | 6 | `leehi` | LEEHI (이하이) | solo | rnb-soul | 30.7 | 30748 | recognition 0.67 | H.S.K.T. (feat. Wonstein) | proposed |
-| 7 | `jannabi` | JANNABI (잔나비) | bands | band-scene, indie | 28.6 | 2918 | community 0.25, scene 0.33, recognition 0.33 | For Lovers Who Hesitate / A Thought on an Autumn Night | approved (batch-4) |
+| 7 | `jannabi` | JANNABI (잔나비) | bands | band-scene, indie | 28.6 | 2918 | community 0.25, scene 0.33, recognition 0.33 | For Lovers Who Hesitate / A Thought on an Autumn Night | proposed (2026-11-30: withdrawn from batch-4 by the user after three rejected drafts; replaced with batch-5.) |
 | 8 | `redoor` | Redoor (리도어) | bands | band-scene | 28.6 | 143 | recognition 0.67 |  | proposed |
 | 9 | `jooyoung` | Jooyoung (주영) | solo | rnb-soul | 28.3 | 1581 | community 0.25, scene 0.33, recognition 0.33 | Planet Girl (feat. pH-1) / Dive | proposed |
 | 10 | `kang-asol` | Kang Asol (강아솔) | solo | folk-acoustic | 28.3 | 66 | recognition 0.67 | Island | added (batch-2) |
@@ -35,7 +35,7 @@ Score (0–100) = 0.05 × streaming + 0.15 × community + 0.4 × recognition + 0
 | 27 | `hyukoh` | HYUKOH (혁오) | bands | indie, band-scene | 20.7 | 10100 | community 0.25, recognition 0.33 | Comes and Goes / New born | approved (batch-4) |
 | 28 | `tabber` | Tabber (태버) | solo | rnb-soul | 20.6 | 8129 | community 0.25, recognition 0.33 | Chi-Ka (feat. DEAN) / 007 (feat. Syd) | proposed |
 | 29 | `rad-museum` | Rad Museum (라드뮤지엄) | solo | rnb-soul | 20.5 | 5976 | community 0.25, recognition 0.33 | Dancing In The Rain / Tiny Little Boy (feat. DEAN) | proposed |
-| 30 | `parannoul` | Parannoul (파란노을) | solo | indie | 20.3 | 3236 | community 0.25, recognition 0.33 |  | proposed |
+| 30 | `parannoul` | Parannoul (파란노을) | solo | indie | 20.3 | 3236 | community 0.25, recognition 0.33 |  | approved (batch-5) |
 | 31 | `bye-bye-badman` | Bye Bye Badman (바이바이배드맨) | bands | band-scene, indie | 19.5 | 488 | community 0.25, recognition 0.33 | Wave | proposed |
 | 32 | `crying-nut` | Crying Nut (크라잉넛) | bands | band-scene | 19.4 | 392 | community 0.25, recognition 0.33 | Myeong-dong Calling | proposed |
 | 33 | `dragon-pony` | Dragon Pony (드래곤포니) | bands | band-scene | 19.3 | 740 | scene 0.67 |  | proposed |
@@ -60,7 +60,7 @@ Score (0–100) = 0.05 × streaming + 0.15 × community + 0.4 × recognition + 0
 | 52 | `jiselle` | JISELLE (지셀) | solo | rnb-soul | 16.4 | 2162 | recognition 0.33 | Missed call (feat. CHANCELLOR) | proposed |
 | 53 | `madmans-esprit` | Madmans Esprit (매드맨즈 에스프리) | solo | other-adjacent | 16.4 | 2275 | recognition 0.33 |  | proposed |
 | 54 | `trap` | TRAP (트랩) | bands | band-scene | 16.4 | 2229 | recognition 0.33 |  | proposed |
-| 55 | `leenalchi` | LEENALCHI (이날치) | bands | band-scene | 16.3 | 1967 | recognition 0.33 | Tiger Is Coming | proposed |
+| 55 | `leenalchi` | LEENALCHI (이날치) | bands | band-scene | 16.3 | 1967 | recognition 0.33 | Tiger Is Coming | approved (batch-5) |
 | 56 | `moonsun` | MOONSUN (문선) | solo | indie | 16.3 | 2066 | recognition 0.33 | TOM | proposed |
 | 57 | `devita` | DeVita (드비타) | solo | rnb-soul | 16.2 | 1542 | recognition 0.33 | Bonnie & Clyde | proposed |
 | 58 | `w24` | W24 (더블유24) | bands | idol-band | 16.1 | 1283 | recognition 0.33 |  | proposed |
@@ -103,7 +103,7 @@ Score (0–100) = 0.05 × streaming + 0.15 × community + 0.4 × recognition + 0
 | 95 | `milena` | Milena (밀레나) | solo | rnb-soul | 15.3 | 140 | recognition 0.33 |  | proposed |
 | 96 | `parasol` | Parasol (파라솔) | bands | indie | 15.3 | 154 | recognition 0.33 | Pillow and Ceiling | proposed |
 | 97 | `yi-sung-yol` | Yi Sung Yol (이승열) | solo | indie | 15.3 | 163 | recognition 0.33 | Fly | proposed |
-| 98 | `chudahye-chagis` | Chudahye Chagis (추다혜차지스) | bands | rnb-soul | 15.2 | 112 | recognition 0.33 | Heosse! | proposed |
+| 98 | `chudahye-chagis` | Chudahye Chagis (추다혜차지스) | bands | rnb-soul | 15.2 | 112 | recognition 0.33 | Heosse! | approved (batch-5) |
 | 99 | `jambinai` | Jambinai (잠비나이) | bands | band-scene | 15.2 | 2535 | community 0.25, scene 0.33 |  | proposed |
 | 100 | `jihye-lee-orchestra` | Jihye Lee Orchestra (지혜리 오케스트라) | bands | jazz | 15.2 | 130 | recognition 0.33 | Why is That | proposed |
 | 101 | `jung-in` | Jung In (정인) | solo | rnb-soul | 15.2 | 117 | recognition 0.33 | Blame | proposed |
@@ -113,7 +113,7 @@ Score (0–100) = 0.05 × streaming + 0.15 × community + 0.4 × recognition + 0
 | 105 | `damons-year` | Damons year (데이먼스이어) | solo | indie | 15.1 | 86 | recognition 0.33 |  | proposed |
 | 106 | `jclef` | JCLEF (제이클레프) | solo | rnb-soul | 15.1 | 95 | recognition 0.33 | mama, see | proposed |
 | 107 | `jisokuryclub` | jisokuryClub (지소쿠리클럽) | bands | band-scene | 15.1 | 81 | recognition 0.33 |  | proposed |
-| 108 | `shin-in-ryu` | Shin In Ryu (신인류) | bands | band-scene | 15.1 | 78 | recognition 0.33 |  | proposed |
+| 108 | `shin-in-ryu` | Shin In Ryu (신인류) | bands | band-scene | 15.1 | 78 | recognition 0.33 |  | approved (batch-5) |
 | 109 | `tuesday-beach-club` | Tuesday Beach Club (튜즈데이 비치 클럽) | bands | indie | 15.1 | 88 | recognition 0.33 | LOBSTER KING | proposed |
 | 110 | `9-and-the-numbers` | 9 and the Numbers (9와 숫자들) | bands | indie | 15 | 62 | recognition 0.33 | Tear Wind | proposed |
 | 111 | `adoy` | ADOY (아도이) | bands | band-scene, indie | 15 | 1814 | community 0.25, scene 0.33 | Wonder / Grace | approved (batch-4) |

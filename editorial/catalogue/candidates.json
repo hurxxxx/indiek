@@ -682,7 +682,7 @@
         }
       ],
       "officialURL": "",
-      "status": "approved",
+      "status": "proposed",
       "deezer": {
         "id": 5811224,
         "name": "Jannabi",
@@ -716,12 +716,9 @@
       "score": 28.6,
       "blockers": [],
       "rank": 7,
-      "notes": [],
-      "batch": "batch-4",
-      "approved": {
-        "date": "2026-11-30",
-        "by": "user"
-      }
+      "notes": [
+        "2026-11-30: withdrawn from batch-4 by the user after three rejected drafts; replaced with batch-5."
+      ]
     },
     {
       "id": "redoor",
@@ -2709,7 +2706,7 @@
       ],
       "tracks": [],
       "officialURL": "",
-      "status": "proposed",
+      "status": "approved",
       "deezer": {
         "id": 130058152,
         "name": "Parannoul",
@@ -2743,7 +2740,12 @@
       "score": 20.3,
       "blockers": [],
       "rank": 30,
-      "notes": []
+      "notes": [],
+      "batch": "batch-5",
+      "approved": {
+        "date": "2026-11-30",
+        "by": "user"
+      }
     },
     {
       "id": "bye-bye-badman",
@@ -4655,7 +4657,7 @@
         }
       ],
       "officialURL": "",
-      "status": "proposed",
+      "status": "approved",
       "deezer": {
         "id": 81087052,
         "name": "LEENALCHI",
@@ -4689,7 +4691,12 @@
       "score": 16.3,
       "blockers": [],
       "rank": 55,
-      "notes": []
+      "notes": [],
+      "batch": "batch-5",
+      "approved": {
+        "date": "2026-11-30",
+        "by": "user"
+      }
     },
     {
       "id": "moonsun",
@@ -7569,7 +7576,7 @@
         }
       ],
       "officialURL": "",
-      "status": "proposed",
+      "status": "approved",
       "deezer": {
         "id": 96171322,
         "name": "Chudahye Chagis",
@@ -7603,7 +7610,12 @@
       "score": 15.2,
       "blockers": [],
       "rank": 98,
-      "notes": []
+      "notes": [],
+      "batch": "batch-5",
+      "approved": {
+        "date": "2026-11-30",
+        "by": "user"
+      }
     },
     {
       "id": "jambinai",
@@ -8233,7 +8245,7 @@
       ],
       "tracks": [],
       "officialURL": "",
-      "status": "proposed",
+      "status": "approved",
       "deezer": {
         "id": 51910252,
         "name": "Shin In Ryu",
@@ -8267,7 +8279,12 @@
       "score": 15.1,
       "blockers": [],
       "rank": 108,
-      "notes": []
+      "notes": [],
+      "batch": "batch-5",
+      "approved": {
+        "date": "2026-11-30",
+        "by": "user"
+      }
     },
     {
       "id": "tuesday-beach-club",

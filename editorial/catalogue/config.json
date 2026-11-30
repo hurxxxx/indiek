@@ -13,7 +13,7 @@
   "researchTimeoutSeconds": 1200,
   "callTimeoutSeconds": 900,
   "trackConcurrency": 3,
-  "maxVersionsPerTrack": 3,
+  "maxVersionsPerTrack": 5,
   "maxTracksPerRun": 10,
   "deadlineSeconds": 14400,
   "tracksPerNewArtist": 2,
