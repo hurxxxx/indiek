@@ -38,7 +38,7 @@ async function run() {
     if(command!=='publish'&&!audit.commit&&audit.status!=='approved'&&audit.status!=='published') {
       if(!due(prior,stories,config,now)){console.log('No issue due; publication limits or schedule apply.');return;}
       const catalogue=loadCatalogue(root),tracks=[...catalogue.records,catalogue.editorPick],authors=readJSON(path.join(root,'content/authors.json'));
-      const topics=readJSON(path.join(root,'editorial/topics.json')).filter(t=>!stories.some(s=>s.id===t.id)&&!t.duplicateOf&&t.status!=='retired');
+      const topics=readJSON(path.join(root,'editorial/topics.json')).filter(t=>!stories.some(s=>s.id===t.id)&&!t.duplicateOf&&!['retired','held'].includes(t.status));
       const skill=instructions(root);
       audit.startedAt ||= new Date().toISOString();await save(audit);
       const ask=(stage,prompt)=>{

@@ -6,8 +6,8 @@
     "artistId": null,
     "angle": "A year-end roundup built from published Korean critics' and webzines' 2026 lists: name each list, the records it chose and why, link catalogue pages where they exist, and point readers to the indiek Listeners' Picks 2026 poll. Do not present indiek's own ranking or claim popularity without a cited list.",
     "researchNeeded": "Published 2026 year-end lists from Korean critics and webzines, Korean Music Awards nominations if announced, official release credits",
-    "timingTrigger": "Korean critics' year-end lists (mid-December 2026); publish before the end of December",
-    "status": "idea",
+    "timingTrigger": "Held 2026-11-30 by the user until Korean critics' year-end lists appear (mid-December 2026); set status back to idea then.",
+    "status": "held",
     "lastChecked": "2026-11-30",
     "sourceLeads": [],
     "duplicateOf": null
