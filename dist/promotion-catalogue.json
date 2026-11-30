@@ -3,6 +3,18 @@
   "origin": "https://indiek.com",
   "items": [
     {
+      "id": "wave-to-earth-next",
+      "kind": "story",
+      "title": "Where next after wave to earth? Follow Daniel and John",
+      "path": "/stories/wave-to-earth-next/",
+      "description": "The Poles and Potatoi offer two routes through familiar musicians: Daniel Kim’s work in another trio and John Cha’s ambitions beyond bass.",
+      "artistIds": [],
+      "image": "/assets/social/stories-wave-to-earth-next.jpg",
+      "altText": "Where next after wave to earth? Follow Daniel and John — indiek. Original typographic article card.",
+      "revision": "c811819ee5e1411406dd38de941885e91c6b08494cbe4fa0aef68b18037d9112",
+      "published": "2026-12-01"
+    },
+    {
       "id": "huiwon-light-and-birth",
       "kind": "story",
       "title": "Huiwon, from a flash to a spark",
