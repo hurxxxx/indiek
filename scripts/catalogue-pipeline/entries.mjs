@@ -18,6 +18,8 @@ export const reviewedArtist = artist => Object.fromEntries(ARTIST_REVIEWED.filte
 export const entryHash = (artist, track) => digest({artist:reviewedArtist(artist), track});
 
 export const isAppleMusic = url => { try { const u = new URL(url); return u.hostname === 'music.apple.com' && u.pathname.startsWith('/us/'); } catch { return false; } };
+// A Topic upload is shown as official audio even when its title says Live; reviewers see this same value.
+export const siteVideoType = video => / - Topic$/.test(video.channel || '') ? 'audio' : video.videoType;
 export const backgroundSourcesOf = track => [...(track.extraSources || []), ...(track.lyricNotes?.backgroundSources || [])];
 // Grade A: complete song page with lyric notes (music notes for an instrumental piece). Grade B:
 // everything except those notes.
@@ -87,7 +89,7 @@ export function assembleEntries({unit, dossier, draft, releases, videos, existin
     // Guests link by an artist's own English or Korean name only: aliases also hold member and solo
     // names (So!YoON! is listed under SE SO NEON), and a solo feature is not the band's.
     const featured = (research.featuredArtists || []).map(name => existingArtists.find(a => [a.artist, a.korean].map(normalizeName).includes(normalizeName(name)))?.id).filter(id => id && id !== unit.artistId);
-    const videoType = / - Topic$/.test(video.channel) ? 'audio' : video.videoType;
+    const videoType = siteVideoType(video);
     const entry = {
       id:trackId(unit.artistId, title), artistId:unit.artistId, slug:songSlug(title),
       ...(featured.length ? {featuredArtistIds:[...new Set(featured)]} : {}),

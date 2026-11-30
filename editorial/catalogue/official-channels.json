@@ -119,6 +119,13 @@
       "kind": "live-series",
       "basis": "Official channel of the Sofar Sounds concert series; uploads sets it films at its own shows. Added with user approval for catalogue batches 4-5.",
       "checked": "2026-12-01"
+    },
+    {
+      "channel": "아지트라이브 AZIT LIVE",
+      "channelURL": "https://www.youtube.com/@CJculture",
+      "kind": "live-series",
+      "basis": "CJ Cultural Foundation live series; cjazit.org links youtube.com/user/CJculture",
+      "checked": "2026-12-01"
     }
   ]
 }
