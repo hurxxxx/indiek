@@ -96,6 +96,13 @@ test('critically recognised experimental artists are in scope; mainstream adjace
   assert.deepEqual(['drone','unreviewed','ballad','declared'].map(blocked), [false, true, true, false]);
 });
 
+test('idol-label bands named in the config are blocked with the reason', () => {
+  const base = {aliases:[], tracks:[], deezer:{id:1, fans:10, verified:true}, apple:{url:'https://music.apple.com/us/artist/x/1'}, scopes:['band-scene'], genres:['rock'], signals:[]};
+  const ranked = scoreCandidates([{...base, id:'idol-band', name:'Idol Band'}, {...base, id:'indie-band', name:'Indie Band'}], {weights:{streaming:1}, excluded:{'idol-band':'idol-label band'}});
+  assert.deepEqual(ranked.find(c => c.id === 'idol-band').blockers, ['excluded from scope (D1): idol-label band']);
+  assert.deepEqual(ranked.find(c => c.id === 'indie-band').blockers, []);
+});
+
 test('Search Console exports are parsed in English or Korean and matched by artist names', () => {
   const dir = mkdtempSync(path.join(tmpdir(), 'indiek-sc-'));
   try {

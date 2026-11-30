@@ -70,7 +70,7 @@ function score() {
   const data=readJSON(files.candidates,null);
   if(!data)throw new Error('No candidates yet: run candidates research, then candidates enrich');
   const search=loadSearchRows(files.search);
-  const ranked=scoreCandidates(data.candidates,{weights:config.weights,searchRows:search.rows});
+  const ranked=scoreCandidates(data.candidates,{weights:config.weights,searchRows:search.rows,excluded:config.excluded||{}});
   ranked.forEach((c,i)=>{c.rank=i+1;});
   write(files.candidates,{generated:data.generated,scored:day,weights:config.weights,searchConsole:search.note,candidates:ranked});
   atomicWrite(files.markdown,renderCandidates(ranked,{checked:day,weights:config.weights,signalsNote:search.note}));

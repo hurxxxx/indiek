@@ -21,5 +21,12 @@
   "playback": {
     "timeoutSeconds": 45,
     "minimumSeconds": 3
+  },
+  "excluded": {
+    "day6": "idol-label band",
+    "the-rose": "idol-label band",
+    "n-flying": "idol-label band",
+    "xdinary-heroes": "idol-label band",
+    "qwer": "idol-label band"
   }
 }
