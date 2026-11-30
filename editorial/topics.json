@@ -1,5 +1,18 @@
 [
   {
+    "id": "korean-indie-2026-year-end",
+    "category": "Scene guides",
+    "question": "Which Korean indie releases did critics single out in 2026, and where should a new listener start?",
+    "artistId": null,
+    "angle": "A year-end roundup built from published Korean critics' and webzines' 2026 lists: name each list, the records it chose and why, link catalogue pages where they exist, and point readers to the indiek Listeners' Picks 2026 poll. Do not present indiek's own ranking or claim popularity without a cited list.",
+    "researchNeeded": "Published 2026 year-end lists from Korean critics and webzines, Korean Music Awards nominations if announced, official release credits",
+    "timingTrigger": "Korean critics' year-end lists (mid-December 2026); publish before the end of December",
+    "status": "idea",
+    "lastChecked": "2026-11-30",
+    "sourceLeads": [],
+    "duplicateOf": null
+  },
+  {
     "id": "sunwoojunga-run-with-me",
     "category": "Song stories",
     "question": "What does Run with Me mean to its writer?",
