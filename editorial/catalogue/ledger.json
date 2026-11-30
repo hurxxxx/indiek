@@ -284,6 +284,44 @@
         ]
       }
     },
+    "soombee": {
+      "artistId": "soombee",
+      "batch": "batch-3",
+      "addedAt": "2026-11-16",
+      "candidate": {
+        "score": 15.2,
+        "rank": 105,
+        "approved": {
+          "date": "2026-11-16",
+          "by": "user"
+        },
+        "signals": [
+          {
+            "type": "recognition",
+            "url": "https://about.ebs.co.kr/board/bbs?boardId=31&boardTypeId=1&cmd=view&no=5&option=&pageNo=205&postId=30001783189&searchCondition=title&searchKeyword="
+          }
+        ]
+      }
+    },
+    "nell": {
+      "artistId": "nell",
+      "batch": "batch-3",
+      "addedAt": "2026-11-16",
+      "candidate": {
+        "score": 5.1,
+        "rank": 290,
+        "approved": {
+          "date": "2026-11-16",
+          "by": "user"
+        },
+        "signals": [
+          {
+            "type": "community",
+            "url": "https://www.reddit.com/r/BeginnerKorean/comments/1lt2b5b/korean_music_recommendations_not_kpop/"
+          }
+        ]
+      }
+    },
     "huiwon": {
       "artistId": "huiwon",
       "batch": "batch-3",
@@ -2713,6 +2751,650 @@
         "date": "2026-11-12",
         "by": "user",
         "note": "Checked by Claude at the user's request against the cited sources and live playback. Producer, credits, release date and WOMEX instrumental listing confirmed. Added voice to the personnel list, wrote evil spirits, and separated Genie's and Heo's points. Re-reviewed before approval."
+      }
+    },
+    "soombee-eighteen-winter": {
+      "trackId": "soombee-eighteen-winter",
+      "artistId": "soombee",
+      "batch": "batch-3",
+      "grade": "A",
+      "role": "primary",
+      "addedAt": "2026-11-16",
+      "contentHash": "a09a46c72b019d15c80664e37c0657edd2f2628e5724206938f61e17c028b1e0",
+      "skillRevision": "14f9ba6bf06f79a25012969b0e734b5dbc841a74d46243008a5fe6977cd022d4",
+      "reviewedAt": "2026-11-16T04:11:29.846Z",
+      "sources": [
+        "https://poclanos.com/artist/%EC%88%A8%EB%B9%84/",
+        "https://poclanos.com/album/msb5672/",
+        "https://music.bugs.co.kr/track/32452815?wl_ref=list_tr_08"
+      ],
+      "release": {
+        "appleMusic": "https://music.apple.com/us/album/eighteen-winter-single/1606697451",
+        "trackName": "eighteen winter",
+        "releaseDate": "2022-01-26",
+        "checkedAt": "2026-11-16T04:02:58.632Z"
+      },
+      "playback": {
+        "videoId": "n76BoDSgd70",
+        "state": "playing",
+        "checkedAt": "2026-11-16T04:03:08.877Z",
+        "advancedSeconds": 3.5,
+        "method": "headless Chrome, youtube-nocookie embed with the site player parameters, muted autoplay",
+        "channel": "POCLANOS",
+        "official": "label channel on the official-channel list (Hand-reviewed official upload in the catalogue (kim-sawol))",
+        "tried": [
+          {
+            "videoId": "qYJa4rCykHA",
+            "channel": "스페이스 공감",
+            "state": "error",
+            "error": "embedding disabled by the owner"
+          },
+          {
+            "videoId": "n76BoDSgd70",
+            "channel": "POCLANOS",
+            "state": "playing"
+          }
+        ],
+        "recheckedAt": "2026-11-16T04:22:01.141Z"
+      },
+      "facts": {
+        "approved": true,
+        "reason": "No unresolved blocking factual issues. The supplied originals support the artist context, release facts, credits and attributed statements. The lyric commentary stays close to the verified text. Recording descriptions agree with the pipeline checks.",
+        "checkedURLs": [
+          "https://poclanos.com/artist/%EC%88%A8%EB%B9%84/",
+          "https://poclanos.com/album/msb5672/",
+          "https://music.bugs.co.kr/track/32452815?wl_ref=list_tr_08",
+          "https://poclanos.com/album/water/",
+          "https://poclanos.com/artist/%EB%B3%B5%EB%8B%A4%EC%A7%84/",
+          "https://poclanos.com/album/%EA%B3%B5%EC%9B%90-%EC%82%B0%EC%B1%85/"
+        ],
+        "supportedClaims": [
+          {
+            "claim": "Soombee describes herself as a singer-songwriter telling stories she wants to hear.",
+            "sourceURL": "https://poclanos.com/artist/%EC%88%A8%EB%B9%84/",
+            "evidence": "‘내가 듣고 싶은 이야기를 하는’ 싱어송라이터 숨비입니다."
+          },
+          {
+            "claim": "Her name derives from sumbisori, the whistling exhalation of surfacing Jeju women divers.",
+            "sourceURL": "https://poclanos.com/artist/%EC%88%A8%EB%B9%84/",
+            "evidence": "제주도에서는 해녀가 숨이 턱 끝까지 차오르면 물 밖으로 나오면서 내뿜는 휘파람 소리를 ‘숨비소리’라고 합니다."
+          },
+          {
+            "claim": "She chose the name after learning the word sumbisori.",
+            "sourceURL": "https://poclanos.com/artist/%EC%88%A8%EB%B9%84/",
+            "evidence": "‘숨비소리’ 라는 말을 알게 되고 바로 내꺼다 싶어 숨비로 이름짓게 되었습니다."
+          },
+          {
+            "claim": "Her discography includes To. My Lover, WATER and eighteen winter.",
+            "sourceURL": "https://poclanos.com/artist/%EC%88%A8%EB%B9%84/",
+            "evidence": "To. My Lover 숨비 사랑하는 너에게 숨비 WATER 숨비 열여덟의 겨울"
+          },
+          {
+            "claim": "eighteen winter was released on January 26, 2022, as a rock single.",
+            "sourceURL": "https://poclanos.com/album/msb5672/",
+            "evidence": "Release 2022.01.26 Genre Rock , Label 숨비 Format Single"
+          },
+          {
+            "claim": "The release note places the song's writing in the coldest autumn of her eighteenth year, under a full moon.",
+            "sourceURL": "https://poclanos.com/album/msb5672/",
+            "evidence": "보름달이 뜨고 가장 추웠던 열여덟의 가을에 만든 곡이다."
+          },
+          {
+            "claim": "Soombee wrote eighteen winter; 복다진 produced and arranged it.",
+            "sourceURL": "https://poclanos.com/album/msb5672/",
+            "evidence": "프로듀싱– 복다진 작곡, 작사- 숨비 편곡– 복다진"
+          },
+          {
+            "claim": "The winter affecting the speaker's feelings contrasts with the other person's warm coffee.",
+            "sourceURL": "https://music.bugs.co.kr/track/32452815?wl_ref=list_tr_08",
+            "evidence": "널 향한 내 마음에도 겨울이 왔다 너의 커피는 식지 않았는데"
+          },
+          {
+            "claim": "The lyric includes a round moon.",
+            "sourceURL": "https://music.bugs.co.kr/track/32452815?wl_ref=list_tr_08",
+            "evidence": "이렇게 달이 동그랗게 뜨는데"
+          },
+          {
+            "claim": "The speaker wonders where the autumn of being eighteen has gone and describes cold hands and feet.",
+            "sourceURL": "https://music.bugs.co.kr/track/32452815?wl_ref=list_tr_08",
+            "evidence": "나의 열여덟의 가을은 어디로 갔나 내 손과 발이 차가워지네"
+          },
+          {
+            "claim": "The speaker questions whether the cold comes from their heart or the wind.",
+            "sourceURL": "https://music.bugs.co.kr/track/32452815?wl_ref=list_tr_08",
+            "evidence": "내 마음이 차가웠나 이 바람이 차가운가"
+          },
+          {
+            "claim": "The lyric ends by repeating the still-warm coffee image.",
+            "sourceURL": "https://music.bugs.co.kr/track/32452815?wl_ref=list_tr_08",
+            "evidence": "너의 커피는 식지 않았는데 너의 커피는 식지 않았는데"
+          },
+          {
+            "claim": "WATER was released on July 21, 2022, as a rock single.",
+            "sourceURL": "https://poclanos.com/album/water/",
+            "evidence": "Release 2022.07.21 Genre Rock , Label soombee Format Single"
+          },
+          {
+            "claim": "Soombee says WATER expresses wanting to travel freely like water and become vast and deep like the sea.",
+            "sourceURL": "https://poclanos.com/album/water/",
+            "evidence": "물처럼 어디든 갈 수 있고, 바다처럼 크고 깊어지고 싶은 마음을 표현했습니다."
+          },
+          {
+            "claim": "She wanted to share WATER during the hot summer.",
+            "sourceURL": "https://poclanos.com/album/water/",
+            "evidence": "더운 여름, 저는 이 노래를 꼭 들려드리고 싶었습니다."
+          },
+          {
+            "claim": "Her release note connects the song to a shared thirst for freedom.",
+            "sourceURL": "https://poclanos.com/album/water/",
+            "evidence": "그리고 한없이 자유로워지고 싶은, 저를 포함한 모든 이들의 갈증을 풀기 위해 노래했습니다."
+          },
+          {
+            "claim": "Soombee wrote WATER and co-arranged it with producer 조희원.",
+            "sourceURL": "https://poclanos.com/album/water/",
+            "evidence": "프로듀싱 – 조희원 작곡, 작사 – 숨비 편곡 – 숨비, 조희원"
+          }
+        ]
+      },
+      "editorial": {
+        "approved": true,
+        "reason": "The entries are plain, specific and measured. Concrete lyric details and attributed release context give each song a distinct introduction. The lyric commentary keeps the speaker separate from Soombee and preserves uncertainty without adding drama. Repeated details across descriptions and expanded notes serve their different lengths; comparison with recent entries reveals no borrowed phrasing or generic filler. Both requested grades meet the editorial requirements. Factual verification remains with the separate fact review.",
+        "gradeChecks": [
+          {
+            "key": "t1",
+            "grade": "A",
+            "meets": true,
+            "missing": []
+          },
+          {
+            "key": "t2",
+            "grade": "B",
+            "meets": true,
+            "missing": []
+          }
+        ]
+      }
+    },
+    "soombee-water": {
+      "trackId": "soombee-water",
+      "artistId": "soombee",
+      "batch": "batch-3",
+      "grade": "B",
+      "role": "additional",
+      "addedAt": "2026-11-16",
+      "contentHash": "e204363cecbc99cd59d4f8bfa610587e548b3c060eea4f135284227462b6bfe1",
+      "skillRevision": "14f9ba6bf06f79a25012969b0e734b5dbc841a74d46243008a5fe6977cd022d4",
+      "reviewedAt": "2026-11-16T04:11:29.846Z",
+      "sources": [
+        "https://poclanos.com/artist/%EC%88%A8%EB%B9%84/",
+        "https://poclanos.com/album/water/"
+      ],
+      "release": {
+        "appleMusic": "https://music.apple.com/us/album/water-single/1635515512",
+        "trackName": "WATER",
+        "releaseDate": "2022-07-21",
+        "checkedAt": "2026-11-16T04:03:09.842Z"
+      },
+      "playback": {
+        "videoId": "J_pBCr0eg1E",
+        "state": "playing",
+        "checkedAt": "2026-11-16T04:03:17.466Z",
+        "advancedSeconds": 3.5,
+        "method": "headless Chrome, youtube-nocookie embed with the site player parameters, muted autoplay",
+        "channel": "온스테이지ONSTAGE",
+        "official": "live-series channel on the official-channel list (Hand-reviewed official upload in the catalogue (youra-flicker))",
+        "tried": [
+          {
+            "videoId": "J_pBCr0eg1E",
+            "channel": "온스테이지ONSTAGE",
+            "state": "playing"
+          }
+        ],
+        "recheckedAt": "2026-11-16T04:22:06.189Z"
+      },
+      "facts": {
+        "approved": true,
+        "reason": "No unresolved blocking factual issues. The supplied originals support the artist context, release facts, credits and attributed statements. The lyric commentary stays close to the verified text. Recording descriptions agree with the pipeline checks.",
+        "checkedURLs": [
+          "https://poclanos.com/artist/%EC%88%A8%EB%B9%84/",
+          "https://poclanos.com/album/msb5672/",
+          "https://music.bugs.co.kr/track/32452815?wl_ref=list_tr_08",
+          "https://poclanos.com/album/water/",
+          "https://poclanos.com/artist/%EB%B3%B5%EB%8B%A4%EC%A7%84/",
+          "https://poclanos.com/album/%EA%B3%B5%EC%9B%90-%EC%82%B0%EC%B1%85/"
+        ],
+        "supportedClaims": [
+          {
+            "claim": "Soombee describes herself as a singer-songwriter telling stories she wants to hear.",
+            "sourceURL": "https://poclanos.com/artist/%EC%88%A8%EB%B9%84/",
+            "evidence": "‘내가 듣고 싶은 이야기를 하는’ 싱어송라이터 숨비입니다."
+          },
+          {
+            "claim": "Her name derives from sumbisori, the whistling exhalation of surfacing Jeju women divers.",
+            "sourceURL": "https://poclanos.com/artist/%EC%88%A8%EB%B9%84/",
+            "evidence": "제주도에서는 해녀가 숨이 턱 끝까지 차오르면 물 밖으로 나오면서 내뿜는 휘파람 소리를 ‘숨비소리’라고 합니다."
+          },
+          {
+            "claim": "She chose the name after learning the word sumbisori.",
+            "sourceURL": "https://poclanos.com/artist/%EC%88%A8%EB%B9%84/",
+            "evidence": "‘숨비소리’ 라는 말을 알게 되고 바로 내꺼다 싶어 숨비로 이름짓게 되었습니다."
+          },
+          {
+            "claim": "Her discography includes To. My Lover, WATER and eighteen winter.",
+            "sourceURL": "https://poclanos.com/artist/%EC%88%A8%EB%B9%84/",
+            "evidence": "To. My Lover 숨비 사랑하는 너에게 숨비 WATER 숨비 열여덟의 겨울"
+          },
+          {
+            "claim": "eighteen winter was released on January 26, 2022, as a rock single.",
+            "sourceURL": "https://poclanos.com/album/msb5672/",
+            "evidence": "Release 2022.01.26 Genre Rock , Label 숨비 Format Single"
+          },
+          {
+            "claim": "The release note places the song's writing in the coldest autumn of her eighteenth year, under a full moon.",
+            "sourceURL": "https://poclanos.com/album/msb5672/",
+            "evidence": "보름달이 뜨고 가장 추웠던 열여덟의 가을에 만든 곡이다."
+          },
+          {
+            "claim": "Soombee wrote eighteen winter; 복다진 produced and arranged it.",
+            "sourceURL": "https://poclanos.com/album/msb5672/",
+            "evidence": "프로듀싱– 복다진 작곡, 작사- 숨비 편곡– 복다진"
+          },
+          {
+            "claim": "The winter affecting the speaker's feelings contrasts with the other person's warm coffee.",
+            "sourceURL": "https://music.bugs.co.kr/track/32452815?wl_ref=list_tr_08",
+            "evidence": "널 향한 내 마음에도 겨울이 왔다 너의 커피는 식지 않았는데"
+          },
+          {
+            "claim": "The lyric includes a round moon.",
+            "sourceURL": "https://music.bugs.co.kr/track/32452815?wl_ref=list_tr_08",
+            "evidence": "이렇게 달이 동그랗게 뜨는데"
+          },
+          {
+            "claim": "The speaker wonders where the autumn of being eighteen has gone and describes cold hands and feet.",
+            "sourceURL": "https://music.bugs.co.kr/track/32452815?wl_ref=list_tr_08",
+            "evidence": "나의 열여덟의 가을은 어디로 갔나 내 손과 발이 차가워지네"
+          },
+          {
+            "claim": "The speaker questions whether the cold comes from their heart or the wind.",
+            "sourceURL": "https://music.bugs.co.kr/track/32452815?wl_ref=list_tr_08",
+            "evidence": "내 마음이 차가웠나 이 바람이 차가운가"
+          },
+          {
+            "claim": "The lyric ends by repeating the still-warm coffee image.",
+            "sourceURL": "https://music.bugs.co.kr/track/32452815?wl_ref=list_tr_08",
+            "evidence": "너의 커피는 식지 않았는데 너의 커피는 식지 않았는데"
+          },
+          {
+            "claim": "WATER was released on July 21, 2022, as a rock single.",
+            "sourceURL": "https://poclanos.com/album/water/",
+            "evidence": "Release 2022.07.21 Genre Rock , Label soombee Format Single"
+          },
+          {
+            "claim": "Soombee says WATER expresses wanting to travel freely like water and become vast and deep like the sea.",
+            "sourceURL": "https://poclanos.com/album/water/",
+            "evidence": "물처럼 어디든 갈 수 있고, 바다처럼 크고 깊어지고 싶은 마음을 표현했습니다."
+          },
+          {
+            "claim": "She wanted to share WATER during the hot summer.",
+            "sourceURL": "https://poclanos.com/album/water/",
+            "evidence": "더운 여름, 저는 이 노래를 꼭 들려드리고 싶었습니다."
+          },
+          {
+            "claim": "Her release note connects the song to a shared thirst for freedom.",
+            "sourceURL": "https://poclanos.com/album/water/",
+            "evidence": "그리고 한없이 자유로워지고 싶은, 저를 포함한 모든 이들의 갈증을 풀기 위해 노래했습니다."
+          },
+          {
+            "claim": "Soombee wrote WATER and co-arranged it with producer 조희원.",
+            "sourceURL": "https://poclanos.com/album/water/",
+            "evidence": "프로듀싱 – 조희원 작곡, 작사 – 숨비 편곡 – 숨비, 조희원"
+          }
+        ]
+      },
+      "editorial": {
+        "approved": true,
+        "reason": "The entries are plain, specific and measured. Concrete lyric details and attributed release context give each song a distinct introduction. The lyric commentary keeps the speaker separate from Soombee and preserves uncertainty without adding drama. Repeated details across descriptions and expanded notes serve their different lengths; comparison with recent entries reveals no borrowed phrasing or generic filler. Both requested grades meet the editorial requirements. Factual verification remains with the separate fact review.",
+        "gradeChecks": [
+          {
+            "key": "t1",
+            "grade": "A",
+            "meets": true,
+            "missing": []
+          },
+          {
+            "key": "t2",
+            "grade": "B",
+            "meets": true,
+            "missing": []
+          }
+        ]
+      }
+    },
+    "nell-the-time-of-walking-on-remembrance": {
+      "trackId": "nell-the-time-of-walking-on-remembrance",
+      "artistId": "nell",
+      "batch": "batch-3",
+      "grade": "A",
+      "role": "primary",
+      "addedAt": "2026-11-16",
+      "contentHash": "ce48ea8a4a080bcd01c693ea87a532c728ec86c4a2942ae5131282afe31b571e",
+      "skillRevision": "14f9ba6bf06f79a25012969b0e734b5dbc841a74d46243008a5fe6977cd022d4",
+      "reviewedAt": "2026-11-16T04:17:50.107Z",
+      "sources": [
+        "https://www.genie.co.kr/detail/albumInfo?axnm=15027599",
+        "https://www.genie.co.kr/detail/albumInfo?axnm=57744294",
+        "https://www.genie.co.kr/detail/songInfo?xgnm=57749806"
+      ],
+      "release": {
+        "appleMusic": "https://music.apple.com/us/album/separation-anxiety/1648914913",
+        "trackName": "The Time of Walking On Remembrance",
+        "releaseDate": "2008-03-20",
+        "checkedAt": "2026-11-16T04:14:35.754Z"
+      },
+      "playback": {
+        "videoId": "83IfZhO4Pd0",
+        "state": "playing",
+        "checkedAt": "2026-11-16T04:14:42.432Z",
+        "advancedSeconds": 3.5,
+        "method": "headless Chrome, youtube-nocookie embed with the site player parameters, muted autoplay",
+        "channel": "온스테이지ONSTAGE",
+        "official": "live-series channel on the official-channel list (Hand-reviewed official upload in the catalogue (youra-flicker))",
+        "tried": [
+          {
+            "videoId": "83IfZhO4Pd0",
+            "channel": "온스테이지ONSTAGE",
+            "state": "playing"
+          }
+        ],
+        "recheckedAt": "2026-11-16T04:22:12.975Z"
+      },
+      "facts": {
+        "approved": true,
+        "reason": "The exact entries are supported by the supplied source texts. Lyric interpretations preserve the speakers’ perspectives and emotional scale. Prose agrees with the pipeline-verified recordings and releases. No unresolved blocking factual issues.",
+        "checkedURLs": [
+          "https://www.genie.co.kr/detail/albumInfo?axnm=15027599",
+          "https://www.genie.co.kr/detail/albumInfo?axnm=57744294",
+          "https://www.genie.co.kr/detail/songInfo?xgnm=57749806",
+          "https://www.genie.co.kr/detail/songInfo?xgnm=16158413"
+        ],
+        "supportedClaims": [
+          {
+            "claim": "NELL began activities in summer 1999.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=15027599",
+            "evidence": "본격적인 활동을 시작한 것이 지난 1999년 여름이었다."
+          },
+          {
+            "claim": "Kim Jong-wan is identified as the vocalist and guitarist responsible for lyrics and composition.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=15027599",
+            "evidence": "작사?작곡을 전담하는 보컬 겸 기타리스트 김종완"
+          },
+          {
+            "claim": "Reflection Of Nell debuted in January 2001, followed by Speechless that September.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=15027599",
+            "evidence": "2001년 1월에 붉은색 재킷이 인상적인 데뷔 앨범 [Reflection Of Nell] 그리고 같은 해 9월에 2집 [Speechless]를 발매한 바"
+          },
+          {
+            "claim": "Let It Rain was released on June 12, 2003.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=15027599",
+            "evidence": "서태지컴퍼니 2003.06.12"
+          },
+          {
+            "claim": "Seo Taiji participated as the album’s executive producer.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=15027599",
+            "evidence": "서태지를 총 책임 프로듀서(executive producer)로 참여시키는"
+          },
+          {
+            "claim": "The release notes identify Stay as the title track and describe distress over losing good memories.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=15027599",
+            "evidence": "좋은 기억들을 잃어가게 만드는 현실에 대한 안타까움을 토로한 타이틀 트랙 'Stay'"
+          },
+          {
+            "claim": "Separation Anxiety was released on March 21, 2008.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=57744294",
+            "evidence": "STONE MUSIC 2008.03.21"
+          },
+          {
+            "claim": "The release notes identify 기억을 걷는 시간 as the title track and connect everyday encounters with memories of someone who has left.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=57744294",
+            "evidence": "타이틀곡 '기억을 걷는 시간'은 일상 모든 것들과의 조우에서 떠나간 이와 함께 했던 수많은 추억들을 연상케 되는 실연의 심리에 초점을 맞춰"
+          },
+          {
+            "claim": "기억을 걷는 시간 credits Kim Jong-wan for lyrics and composition, and Kim Jong-wan, Lee Jae-gyeong, Lee Jeong-hun and Jeong Jae-won for arrangement.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=57749806",
+            "evidence": "작사가 김종완 (NELL) 작곡가 김종완 (NELL) 편곡자 김종완 (NELL) , 이재경 , 이정훈 , 정재원"
+          },
+          {
+            "claim": "The primary song’s ordinary reminders include a stranger, fallen leaves and evening air.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=57749806",
+            "evidence": "길을 지나는 어떤 낯선 이의 모습 속에도 바람을 타고 쓸쓸히 춤추는 저 낙엽 위에도 뺨을 스치는 어느 저녁에 그 공기 속에도"
+          },
+          {
+            "claim": "A drinking glass and a mirror extend those reminders into everyday habits and looking at oneself.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=57749806",
+            "evidence": "물을 마시려 무심코 집어든 유리잔 안에도 나를 바라보기 위해 마주한 그 거울 속에도"
+          },
+          {
+            "claim": "The speaker initially asks whether the other person feels the same.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=57749806",
+            "evidence": "어떤가요 그댄 당신도 나와 같나요"
+          },
+          {
+            "claim": "The later worry that the other person has forgotten supports the interpretation of unequal remembering.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=57749806",
+            "evidence": "어떡하죠 이젠 그대는 지웠을텐데"
+          },
+          {
+            "claim": "The ending returns to memories, tears and pain without supplying a resolution.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=57749806",
+            "evidence": "너의 기억이 날 찾아와 자꾸 눈시울이 붉어져 그리움의 문을 열고 너의 기억이 날 찾아와 자꾸만 가슴이 미어져"
+          },
+          {
+            "claim": "Stay credits Kim Jong-wan for lyrics, composition and arrangement.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=16158413",
+            "evidence": "작사가 김종완 (NELL) 작곡가 김종완 (NELL) 편곡자 김종완 (NELL)"
+          },
+          {
+            "claim": "Stay asks the addressee to remain in memory until the speaker lets them go.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=16158413",
+            "evidence": "Stay 내가 널 보내줄 때까지 Stay 내 기억 속에서라도"
+          },
+          {
+            "claim": "Keeping a little warmth while feeling cold is explicit in Stay.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=16158413",
+            "evidence": "간직할 수 있게 해줘 난 이미 얼어버릴 듯 한없이 차가워"
+          },
+          {
+            "claim": "Stay’s speaker describes feeling abandoned.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=16158413",
+            "evidence": "난 이미 버려져 있고"
+          }
+        ]
+      },
+      "editorial": {
+        "approved": true,
+        "reason": "The introductions lead with concrete lyric details, and the prose stays plain, specific and measured. Commentary distinguishes the speaker from the performer and explains the movement from shared remembering to feared forgetting without inventing relationship history or listening impressions. Release context follows the song descriptions. Comparison with recent entries reveals no distinctive borrowed phrasing or repetitive narrative structure. Both entries meet their requested grades; factual verification remains with the separate review.",
+        "gradeChecks": [
+          {
+            "key": "t1",
+            "grade": "A",
+            "meets": true,
+            "missing": []
+          },
+          {
+            "key": "t2",
+            "grade": "B",
+            "meets": true,
+            "missing": []
+          }
+        ]
+      }
+    },
+    "nell-stay": {
+      "trackId": "nell-stay",
+      "artistId": "nell",
+      "batch": "batch-3",
+      "grade": "B",
+      "role": "additional",
+      "addedAt": "2026-11-16",
+      "contentHash": "c112e002627b68e38e1726461e9b588a4401470be9f2378c63242ddc404e7b23",
+      "skillRevision": "14f9ba6bf06f79a25012969b0e734b5dbc841a74d46243008a5fe6977cd022d4",
+      "reviewedAt": "2026-11-16T04:17:50.107Z",
+      "sources": [
+        "https://www.genie.co.kr/detail/albumInfo?axnm=15027599",
+        "https://www.genie.co.kr/detail/songInfo?xgnm=16158413"
+      ],
+      "release": {
+        "appleMusic": "https://music.apple.com/us/album/let-it-rain/1645517169",
+        "trackName": "Stay",
+        "releaseDate": "2003-06-12",
+        "checkedAt": "2026-11-16T04:14:44.501Z"
+      },
+      "playback": {
+        "videoId": "bmivgWKzGkM",
+        "state": "playing",
+        "checkedAt": "2026-11-16T04:14:51.112Z",
+        "advancedSeconds": 3.5,
+        "method": "headless Chrome, youtube-nocookie embed with the site player parameters, muted autoplay",
+        "channel": "NELL - Topic",
+        "official": "the artist’s YouTube Topic channel (official audio)",
+        "tried": [
+          {
+            "videoId": "NQe0pbstjHQ",
+            "channel": "MBCkpop",
+            "channelURL": "https://www.youtube.com/@MBCkpop",
+            "state": "channel not confirmed as official"
+          },
+          {
+            "videoId": "bmivgWKzGkM",
+            "channel": "NELL - Topic",
+            "state": "playing"
+          }
+        ],
+        "recheckedAt": "2026-11-16T04:22:18.023Z"
+      },
+      "facts": {
+        "approved": true,
+        "reason": "The exact entries are supported by the supplied source texts. Lyric interpretations preserve the speakers’ perspectives and emotional scale. Prose agrees with the pipeline-verified recordings and releases. No unresolved blocking factual issues.",
+        "checkedURLs": [
+          "https://www.genie.co.kr/detail/albumInfo?axnm=15027599",
+          "https://www.genie.co.kr/detail/albumInfo?axnm=57744294",
+          "https://www.genie.co.kr/detail/songInfo?xgnm=57749806",
+          "https://www.genie.co.kr/detail/songInfo?xgnm=16158413"
+        ],
+        "supportedClaims": [
+          {
+            "claim": "NELL began activities in summer 1999.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=15027599",
+            "evidence": "본격적인 활동을 시작한 것이 지난 1999년 여름이었다."
+          },
+          {
+            "claim": "Kim Jong-wan is identified as the vocalist and guitarist responsible for lyrics and composition.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=15027599",
+            "evidence": "작사?작곡을 전담하는 보컬 겸 기타리스트 김종완"
+          },
+          {
+            "claim": "Reflection Of Nell debuted in January 2001, followed by Speechless that September.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=15027599",
+            "evidence": "2001년 1월에 붉은색 재킷이 인상적인 데뷔 앨범 [Reflection Of Nell] 그리고 같은 해 9월에 2집 [Speechless]를 발매한 바"
+          },
+          {
+            "claim": "Let It Rain was released on June 12, 2003.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=15027599",
+            "evidence": "서태지컴퍼니 2003.06.12"
+          },
+          {
+            "claim": "Seo Taiji participated as the album’s executive producer.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=15027599",
+            "evidence": "서태지를 총 책임 프로듀서(executive producer)로 참여시키는"
+          },
+          {
+            "claim": "The release notes identify Stay as the title track and describe distress over losing good memories.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=15027599",
+            "evidence": "좋은 기억들을 잃어가게 만드는 현실에 대한 안타까움을 토로한 타이틀 트랙 'Stay'"
+          },
+          {
+            "claim": "Separation Anxiety was released on March 21, 2008.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=57744294",
+            "evidence": "STONE MUSIC 2008.03.21"
+          },
+          {
+            "claim": "The release notes identify 기억을 걷는 시간 as the title track and connect everyday encounters with memories of someone who has left.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=57744294",
+            "evidence": "타이틀곡 '기억을 걷는 시간'은 일상 모든 것들과의 조우에서 떠나간 이와 함께 했던 수많은 추억들을 연상케 되는 실연의 심리에 초점을 맞춰"
+          },
+          {
+            "claim": "기억을 걷는 시간 credits Kim Jong-wan for lyrics and composition, and Kim Jong-wan, Lee Jae-gyeong, Lee Jeong-hun and Jeong Jae-won for arrangement.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=57749806",
+            "evidence": "작사가 김종완 (NELL) 작곡가 김종완 (NELL) 편곡자 김종완 (NELL) , 이재경 , 이정훈 , 정재원"
+          },
+          {
+            "claim": "The primary song’s ordinary reminders include a stranger, fallen leaves and evening air.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=57749806",
+            "evidence": "길을 지나는 어떤 낯선 이의 모습 속에도 바람을 타고 쓸쓸히 춤추는 저 낙엽 위에도 뺨을 스치는 어느 저녁에 그 공기 속에도"
+          },
+          {
+            "claim": "A drinking glass and a mirror extend those reminders into everyday habits and looking at oneself.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=57749806",
+            "evidence": "물을 마시려 무심코 집어든 유리잔 안에도 나를 바라보기 위해 마주한 그 거울 속에도"
+          },
+          {
+            "claim": "The speaker initially asks whether the other person feels the same.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=57749806",
+            "evidence": "어떤가요 그댄 당신도 나와 같나요"
+          },
+          {
+            "claim": "The later worry that the other person has forgotten supports the interpretation of unequal remembering.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=57749806",
+            "evidence": "어떡하죠 이젠 그대는 지웠을텐데"
+          },
+          {
+            "claim": "The ending returns to memories, tears and pain without supplying a resolution.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=57749806",
+            "evidence": "너의 기억이 날 찾아와 자꾸 눈시울이 붉어져 그리움의 문을 열고 너의 기억이 날 찾아와 자꾸만 가슴이 미어져"
+          },
+          {
+            "claim": "Stay credits Kim Jong-wan for lyrics, composition and arrangement.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=16158413",
+            "evidence": "작사가 김종완 (NELL) 작곡가 김종완 (NELL) 편곡자 김종완 (NELL)"
+          },
+          {
+            "claim": "Stay asks the addressee to remain in memory until the speaker lets them go.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=16158413",
+            "evidence": "Stay 내가 널 보내줄 때까지 Stay 내 기억 속에서라도"
+          },
+          {
+            "claim": "Keeping a little warmth while feeling cold is explicit in Stay.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=16158413",
+            "evidence": "간직할 수 있게 해줘 난 이미 얼어버릴 듯 한없이 차가워"
+          },
+          {
+            "claim": "Stay’s speaker describes feeling abandoned.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=16158413",
+            "evidence": "난 이미 버려져 있고"
+          }
+        ]
+      },
+      "editorial": {
+        "approved": true,
+        "reason": "The introductions lead with concrete lyric details, and the prose stays plain, specific and measured. Commentary distinguishes the speaker from the performer and explains the movement from shared remembering to feared forgetting without inventing relationship history or listening impressions. Release context follows the song descriptions. Comparison with recent entries reveals no distinctive borrowed phrasing or repetitive narrative structure. Both entries meet their requested grades; factual verification remains with the separate review.",
+        "gradeChecks": [
+          {
+            "key": "t1",
+            "grade": "A",
+            "meets": true,
+            "missing": []
+          },
+          {
+            "key": "t2",
+            "grade": "B",
+            "meets": true,
+            "missing": []
+          }
+        ]
+      },
+      "humanSample": true,
+      "humanReview": {
+        "status": "pending"
       }
     },
     "huiwon-light": {

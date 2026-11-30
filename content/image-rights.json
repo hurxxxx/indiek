@@ -500,6 +500,50 @@
       "notes": "Release artwork used to identify the selected recording. No reuse licence established; source credit does not establish permission."
     },
     {
+      "file": "soombee-eighteen-winter.jpg",
+      "label": "Soombee — eighteen winter - Single artwork",
+      "source": "https://music.apple.com/us/album/eighteen-winter-single/1606697451",
+      "original": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c2/2c/d2/c22cd27c-a9fc-1098-9f50-1a4b2ffba63b/8809851792742.jpg/1200x1200bb.jpg",
+      "credit": "Apple Music release artwork",
+      "language": "English",
+      "status": "unconfirmed",
+      "checked": "2026-11-16",
+      "notes": "Release artwork used to identify the selected recording. No reuse licence established; source credit does not establish permission."
+    },
+    {
+      "file": "soombee-water.jpg",
+      "label": "Soombee — WATER - Single artwork",
+      "source": "https://music.apple.com/us/album/water-single/1635515512",
+      "original": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/44/b0/d8/44b0d8e7-a865-ef2b-ce3f-70ccb24f5d03/8809851798850.jpg/1200x1200bb.jpg",
+      "credit": "Apple Music release artwork",
+      "language": "English",
+      "status": "unconfirmed",
+      "checked": "2026-11-16",
+      "notes": "Release artwork used to identify the selected recording. No reuse licence established; source credit does not establish permission."
+    },
+    {
+      "file": "nell-separation-anxiety.jpg",
+      "label": "NELL — Separation Anxiety artwork",
+      "source": "https://music.apple.com/us/album/separation-anxiety/1648914913",
+      "original": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/82/20/8e/82208ea5-ebf1-b282-19be-44f91dea046d/8809231381283_Cover.jpg/1200x1200bb.jpg",
+      "credit": "Apple Music release artwork",
+      "language": "English",
+      "status": "unconfirmed",
+      "checked": "2026-11-16",
+      "notes": "Release artwork used to identify the selected recording. No reuse licence established; source credit does not establish permission."
+    },
+    {
+      "file": "nell-let-it-rain.jpg",
+      "label": "NELL — Let It Rain artwork",
+      "source": "https://music.apple.com/us/album/let-it-rain/1645517169",
+      "original": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/99/8c/af/998caf0b-cb03-ae86-c253-66258b77abfc/8809704420785_Cover.jpg/1200x1200bb.jpg",
+      "credit": "Apple Music release artwork",
+      "language": "English",
+      "status": "unconfirmed",
+      "checked": "2026-11-16",
+      "notes": "Release artwork used to identify the selected recording. No reuse licence established; source credit does not establish permission."
+    },
+    {
       "file": "huiwon-.jpg",
       "label": "Huiwon — 反骨商會 - EP artwork",
       "source": "https://music.apple.com/us/album/ep/1814078888",
@@ -525,7 +569,8 @@
       "file": "huiwon-feature.jpg",
       "label": "Huiwon feature illustration",
       "source": "https://indiek.com/stories/huiwon-light-and-birth/",
-      "credit": "indiek · AI-assisted editorial illustration",
+      "credit": "Illustration for indiek",
+      "notes": "Created with AI for the Huiwon feature.",
       "language": "English",
       "status": "original",
       "checked": "2026-11-23"

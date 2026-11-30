@@ -37,7 +37,8 @@ test('rendered articles escape text, attribute sources and keep one shared-playe
   const t={id:'known',track:'A song',artist:'Artist',videoType:'live'};
   const html=storyViews({stories:[s],authors,media:{},tracks:[t],pick:t}).article(s);
   assert.ok(html.includes('A &lt;song&gt;'));assert.ok(!html.includes('<iframe'));assert.equal((html.match(/data-load-player=/g)||[]).length,1);
-  assert.ok(html.includes('AI-assisted'));assert.ok(html.includes('id="source-a"'));
+  assert.ok(html.includes('href="/about/#editorial"'));assert.ok(html.includes('id="source-a"'));
+  assert.doesNotMatch(html,/AI-assisted research/);
 });
 test('story listening reuses catalogue tracks and only registers extra recordings for the shared player',()=>{
   const s=story();

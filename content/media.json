@@ -767,6 +767,54 @@
       }
     ]
   },
+  "nell-let-it-rain.jpg": {
+    "width": 1200,
+    "height": 1200,
+    "variants": [
+      {
+        "src": "/assets/optimized/nell-let-it-rain-320.webp",
+        "width": 320,
+        "height": 320,
+        "bytes": 32170
+      },
+      {
+        "src": "/assets/optimized/nell-let-it-rain-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 90726
+      },
+      {
+        "src": "/assets/optimized/nell-let-it-rain-1000.webp",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 153972
+      }
+    ]
+  },
+  "nell-separation-anxiety.jpg": {
+    "width": 1200,
+    "height": 1200,
+    "variants": [
+      {
+        "src": "/assets/optimized/nell-separation-anxiety-320.webp",
+        "width": 320,
+        "height": 320,
+        "bytes": 27204
+      },
+      {
+        "src": "/assets/optimized/nell-separation-anxiety-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 76484
+      },
+      {
+        "src": "/assets/optimized/nell-separation-anxiety-1000.webp",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 132392
+      }
+    ]
+  },
   "ohchill-the-burning-city.jpg": {
     "width": 1200,
     "height": 1200,
@@ -908,6 +956,54 @@
         "width": 1000,
         "height": 1000,
         "bytes": 74950
+      }
+    ]
+  },
+  "soombee-eighteen-winter.jpg": {
+    "width": 1200,
+    "height": 1200,
+    "variants": [
+      {
+        "src": "/assets/optimized/soombee-eighteen-winter-320.webp",
+        "width": 320,
+        "height": 320,
+        "bytes": 10916
+      },
+      {
+        "src": "/assets/optimized/soombee-eighteen-winter-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 37946
+      },
+      {
+        "src": "/assets/optimized/soombee-eighteen-winter-1000.webp",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 86344
+      }
+    ]
+  },
+  "soombee-water.jpg": {
+    "width": 1200,
+    "height": 1200,
+    "variants": [
+      {
+        "src": "/assets/optimized/soombee-water-320.webp",
+        "width": 320,
+        "height": 320,
+        "bytes": 11084
+      },
+      {
+        "src": "/assets/optimized/soombee-water-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 36544
+      },
+      {
+        "src": "/assets/optimized/soombee-water-1000.webp",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 81876
       }
     ]
   },

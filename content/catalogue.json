@@ -634,6 +634,40 @@
       }
     },
     {
+      "id": "soombee",
+      "primaryTrackId": "soombee-eighteen-winter",
+      "artist": "Soombee",
+      "korean": "숨비",
+      "aliases": "숨비 Soombee soombee",
+      "category": "solo",
+      "artistIntro": "Soombee is a singer-songwriter who describes her work as telling stories she wants to hear. Her name comes from sumbisori, the whistling breath Jeju’s women divers release when they surface.",
+      "artistSource": "https://poclanos.com/artist/%EC%88%A8%EB%B9%84/",
+      "artistSourceName": "POCLANOS — Soombee artist introduction and discography",
+      "artistSourceLanguage": "Korean",
+      "biography": "Her releases include “eighteen winter”, “WATER” and “To. My Lover”.",
+      "editorial": {
+        "author": "indiek",
+        "updated": "2026-11-16"
+      }
+    },
+    {
+      "id": "nell",
+      "primaryTrackId": "nell-the-time-of-walking-on-remembrance",
+      "artist": "NELL",
+      "korean": "넬",
+      "aliases": "NELL Nell 넬 넬(NELL) 넬 (NELL)",
+      "category": "bands",
+      "artistIntro": "In NELL’s songs, a drinking glass can bring back someone absent, and a memory can become something the speaker pleads to keep. Vocalist and guitarist Kim Jong-wan writes the band’s lyrics and music.",
+      "artistSource": "https://www.genie.co.kr/detail/albumInfo?axnm=15027599",
+      "artistSourceName": "Genie — Let It Rain release notes and early band history",
+      "artistSourceLanguage": "Korean",
+      "biography": "NELL began activities in summer 1999. They released their debut album, Reflection Of Nell, in January 2001, followed by Speechless that September.",
+      "editorial": {
+        "author": "indiek",
+        "updated": "2026-11-16"
+      }
+    },
+    {
       "id": "huiwon",
       "primaryTrackId": "huiwon-light",
       "artist": "Huiwon",
@@ -2891,6 +2925,202 @@
           }
         ]
       }
+    },
+    {
+      "id": "soombee-eighteen-winter",
+      "artistId": "soombee",
+      "slug": "eighteen-winter",
+      "album": "eighteen winter",
+      "release": "eighteen winter - Single",
+      "year": "2022",
+      "releaseDate": "2022-01-26",
+      "genre": "ROCK",
+      "image": "soombee-eighteen-winter.jpg",
+      "track": "eighteen winter",
+      "koreanTitle": "열여덟의 겨울",
+      "duration": "03:53",
+      "provider": "youtube",
+      "videoId": "n76BoDSgd70",
+      "channel": "POCLANOS",
+      "url": "https://www.youtube.com/watch?v=n76BoDSgd70",
+      "videoType": "music-video",
+      "note": "Warm coffee and feelings turning cold.",
+      "description": "In “eighteen winter”, someone’s coffee is still warm while the speaker describes winter arriving in their feelings toward them. Soombee wrote both the words and music.",
+      "source": "https://music.apple.com/us/album/eighteen-winter-single/1606697451",
+      "sourceName": "Soombee — eighteen winter - Single on Apple Music",
+      "sourceLanguage": "English",
+      "extraSources": [
+        {
+          "url": "https://poclanos.com/album/msb5672/",
+          "label": "POCLANOS — eighteen winter release note and credits",
+          "language": "Korean"
+        }
+      ],
+      "guideTags": [
+        "guitars-and-bands",
+        "distinct-voices"
+      ],
+      "listeningNote": "Soombee’s release note places the song’s writing in the coldest autumn of her eighteenth year, beneath a full moon. The single came out on January 26, 2022.",
+      "credits": "Lyrics by Soombee; music by Soombee; arranged by Bok Da-jin (복다진); produced by Bok Da-jin (복다진).",
+      "lyricNotes": {
+        "heading": "Where the cold comes from",
+        "themes": [
+          "Changing feelings",
+          "Passing seasons",
+          "Uncertainty"
+        ],
+        "paragraphs": [
+          "The other person’s coffee has not cooled, but the speaker describes winter arriving in their feelings toward them. The contrast gives an ordinary object a role in expressing affection growing cold, without explaining what happened between the two people.",
+          "A round moon and cold hands and feet keep the scene close to the body. The speaker’s question about where the autumn of being eighteen has gone connects the changing season with a sense of time slipping away.",
+          "The speaker also questions whether the cold comes from their own heart or the wind. That uncertainty complicates the earlier declaration: they can describe the feeling without settling its cause. The repeated return to the still-warm coffee leaves the contrast unresolved."
+        ],
+        "source": {
+          "url": "https://music.bugs.co.kr/track/32452815?wl_ref=list_tr_08",
+          "label": "Bugs — eighteen winter lyrics and credits",
+          "language": "Korean"
+        }
+      }
+    },
+    {
+      "id": "soombee-water",
+      "artistId": "soombee",
+      "slug": "water",
+      "album": "WATER",
+      "release": "WATER - Single",
+      "year": "2022",
+      "releaseDate": "2022-07-21",
+      "genre": "ROCK",
+      "image": "soombee-water.jpg",
+      "track": "WATER",
+      "duration": "04:17",
+      "provider": "youtube",
+      "videoId": "J_pBCr0eg1E",
+      "channel": "온스테이지ONSTAGE",
+      "url": "https://www.youtube.com/watch?v=J_pBCr0eg1E",
+      "videoType": "live",
+      "note": "A wish to move freely and grow deep like the sea.",
+      "description": "Soombee describes “WATER” as a wish to go anywhere like water and become vast and deep like the sea. She wrote the words and music, and co-arranged the recording with its producer, Jo Hee-won (조희원).",
+      "source": "https://music.apple.com/us/album/water-single/1635515512",
+      "sourceName": "Soombee — WATER - Single on Apple Music",
+      "sourceLanguage": "English",
+      "extraSources": [
+        {
+          "url": "https://poclanos.com/album/water/",
+          "label": "POCLANOS — WATER release note and credits",
+          "language": "Korean"
+        }
+      ],
+      "guideTags": [
+        "guitars-and-bands",
+        "distinct-voices"
+      ],
+      "listeningNote": "Released on July 21, 2022, “WATER” was a song Soombee says she wanted to share during the hot summer. Her release note connects it to a thirst for freedom shared by herself and others.",
+      "credits": "Lyrics by Soombee; music by Soombee; arranged by Soombee and Jo Hee-won (조희원); produced by Jo Hee-won (조희원)."
+    },
+    {
+      "id": "nell-the-time-of-walking-on-remembrance",
+      "artistId": "nell",
+      "slug": "the-time-of-walking-on-remembrance",
+      "album": "Separation Anxiety",
+      "release": "Separation Anxiety",
+      "year": "2008",
+      "releaseDate": "2008-03-21",
+      "genre": "ROCK",
+      "image": "nell-separation-anxiety.jpg",
+      "track": "The Time of Walking On Remembrance",
+      "koreanTitle": "기억을 걷는 시간",
+      "duration": "05:45",
+      "provider": "youtube",
+      "videoId": "83IfZhO4Pd0",
+      "channel": "온스테이지ONSTAGE",
+      "url": "https://www.youtube.com/watch?v=83IfZhO4Pd0",
+      "videoType": "live",
+      "note": "Someone absent keeps appearing in ordinary things.",
+      "description": "In “The Time of Walking On Remembrance”, a stranger, a drinking glass and a mirror all bring someone back to mind. The speaker wonders whether that person remembers them too.",
+      "source": "https://music.apple.com/us/album/separation-anxiety/1648914913",
+      "sourceName": "NELL — Separation Anxiety on Apple Music",
+      "sourceLanguage": "English",
+      "extraSources": [
+        {
+          "url": "https://www.genie.co.kr/detail/albumInfo?axnm=57744294",
+          "label": "Genie — Separation Anxiety release notes and date",
+          "language": "Korean"
+        },
+        {
+          "url": "https://www.genie.co.kr/detail/songInfo?xgnm=57749806",
+          "label": "Genie — original recording credits and lyrics",
+          "language": "Korean"
+        }
+      ],
+      "guideTags": [
+        "guitars-and-bands"
+      ],
+      "listeningNote": "The song is the title track of Separation Anxiety, released in March 2008. The album’s release notes describe its focus as the way everyday encounters recall memories of someone who has left.",
+      "credits": "Lyrics by Kim Jong-wan; music by Kim Jong-wan; arranged by Kim Jong-wan, Lee Jae-gyeong (이재경), Lee Jeong-hun (이정훈) and Jeong Jae-won (정재원).",
+      "lyricNotes": {
+        "heading": "Reminders that arrive without asking",
+        "themes": [
+          "Everyday reminders",
+          "Separation",
+          "Unequal remembering"
+        ],
+        "paragraphs": [
+          "A passing stranger, fallen leaves and evening air all remind the speaker of someone absent. Remembering needs no special occasion: it happens through ordinary seeing, hearing and touch. Later, a drinking glass and a mirror bring that presence into everyday habits and even the act of looking at oneself.",
+          "The speaker initially asks whether the other person feels the same. Later, that question becomes a worry that the other has already forgotten. The memories remain vivid, while the possibility that they are no longer shared adds to the speaker’s distress. The ending returns to memories arriving and causing pain, without resolving how the speaker might let them go."
+        ],
+        "source": {
+          "url": "https://www.genie.co.kr/detail/songInfo?xgnm=57749806",
+          "label": "Genie — Korean lyrics and credits",
+          "language": "Korean"
+        },
+        "backgroundSources": [
+          {
+            "url": "https://www.genie.co.kr/detail/albumInfo?axnm=57744294",
+            "label": "Genie — release notes on everyday reminders after separation",
+            "language": "Korean"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nell-stay",
+      "artistId": "nell",
+      "slug": "stay",
+      "album": "Let It Rain",
+      "release": "Let It Rain",
+      "year": "2003",
+      "releaseDate": "2003-06-12",
+      "genre": "ROCK",
+      "image": "nell-let-it-rain.jpg",
+      "track": "Stay",
+      "duration": "03:39",
+      "provider": "youtube",
+      "videoId": "bmivgWKzGkM",
+      "channel": "NELL - Topic",
+      "url": "https://www.youtube.com/watch?v=bmivgWKzGkM",
+      "videoType": "audio",
+      "note": "A plea to keep someone in memory a little longer.",
+      "description": "“Stay” asks someone to remain in the speaker’s memories until the speaker is ready to let them go. Holding on means keeping a little warmth when they feel cold and abandoned.",
+      "source": "https://music.apple.com/us/album/let-it-rain/1645517169",
+      "sourceName": "NELL — Let It Rain on Apple Music",
+      "sourceLanguage": "English",
+      "extraSources": [
+        {
+          "url": "https://www.genie.co.kr/detail/songInfo?xgnm=16158413",
+          "label": "Genie — Stay lyrics and songwriting credits",
+          "language": "Korean"
+        },
+        {
+          "url": "https://www.genie.co.kr/detail/albumInfo?axnm=15027599",
+          "label": "Genie — Let It Rain release notes and production context",
+          "language": "Korean"
+        }
+      ],
+      "guideTags": [
+        "guitars-and-bands"
+      ],
+      "listeningNote": "“Stay” is the title track of Let It Rain, released in June 2003. The album’s release notes name Seo Taiji as executive producer and describe the song as expressing distress at losing good memories.",
+      "credits": "Lyrics by Kim Jong-wan; music by Kim Jong-wan; arranged by Kim Jong-wan. Album executive producer: Seo Taiji."
     },
     {
       "id": "huiwon-light",

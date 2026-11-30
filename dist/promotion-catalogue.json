@@ -487,6 +487,30 @@
       "altText": "indiek listening notes: Black String — Mask Dance. Typographic card."
     },
     {
+      "id": "soombee",
+      "kind": "artist",
+      "title": "Soombee — eighteen winter",
+      "path": "/artists/soombee/",
+      "description": "In “eighteen winter”, someone’s coffee is still warm while the speaker describes winter arriving in their feelings toward them. Soombee wrote both the words and music.",
+      "artistIds": [
+        "soombee"
+      ],
+      "image": "/assets/social/artists-soombee.jpg",
+      "altText": "indiek listening notes: Soombee — eighteen winter. Typographic card."
+    },
+    {
+      "id": "nell",
+      "kind": "artist",
+      "title": "NELL — The Time of Walking On Remembrance",
+      "path": "/artists/nell/",
+      "description": "In “The Time of Walking On Remembrance”, a stranger, a drinking glass and a mirror all bring someone back to mind. The speaker wonders whether that person remembers them too.",
+      "artistIds": [
+        "nell"
+      ],
+      "image": "/assets/social/artists-nell.jpg",
+      "altText": "indiek listening notes: NELL — The Time of Walking On Remembrance. Typographic card."
+    },
+    {
       "id": "huiwon",
       "kind": "artist",
       "title": "Huiwon — light",
@@ -547,6 +571,8 @@
         "kang-asol",
         "danpyunsun-and-the-moments-ensemble",
         "black-string",
+        "soombee",
+        "nell",
         "huiwon",
         "yoon-mirae"
       ],
@@ -579,7 +605,9 @@
         "lacuna",
         "ohchill",
         "danpyunsun-and-the-moments-ensemble",
-        "black-string"
+        "black-string",
+        "soombee",
+        "nell"
       ],
       "image": "/assets/social/notes-on-stage.jpg",
       "altText": "indiek listening guide: On stage. Typographic card."
@@ -610,6 +638,8 @@
         "kang-asol",
         "danpyunsun-and-the-moments-ensemble",
         "black-string",
+        "soombee",
+        "nell",
         "huiwon"
       ],
       "image": "/assets/social/notes-guitars-and-bands.jpg",
@@ -641,7 +671,8 @@
         "mrch",
         "lang-lee",
         "jeongmilla",
-        "kang-asol"
+        "kang-asol",
+        "soombee"
       ],
       "image": "/assets/social/notes-distinct-voices.jpg",
       "altText": "indiek listening guide: Distinct voices. Typographic card."

@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-12",
-  "scored": "2026-11-12",
+  "generated": "2026-11-16",
+  "scored": "2026-11-16",
   "weights": {
     "streaming": 0.05,
     "community": 0.15,
@@ -8063,7 +8063,7 @@
       ],
       "tracks": [],
       "officialURL": "",
-      "status": "proposed",
+      "status": "added",
       "apple": {
         "id": 1543975955,
         "name": "Soombee",
@@ -8097,7 +8097,19 @@
       },
       "score": 15.2,
       "blockers": [],
-      "rank": 105
+      "rank": 105,
+      "batch": "batch-3",
+      "approved": {
+        "date": "2026-11-16",
+        "by": "user"
+      },
+      "added": {
+        "date": "2026-11-16",
+        "trackIds": [
+          "soombee-eighteen-winter",
+          "soombee-water"
+        ]
+      }
     },
     {
       "id": "damons-year",
@@ -8354,6 +8366,73 @@
       "notes": []
     },
     {
+      "id": "tuesday-beach-club",
+      "name": "Tuesday Beach Club",
+      "korean": "튜즈데이 비치 클럽",
+      "aliases": [],
+      "category": "bands",
+      "genres": [
+        "Indie rock"
+      ],
+      "scopes": [
+        "indie"
+      ],
+      "lenses": [
+        "space-gonggam"
+      ],
+      "signals": [
+        {
+          "type": "recognition",
+          "url": "https://about.ebs.co.kr/board/bbs?boardId=31&boardTypeId=1&cmd=view&no=5&option=&pageNo=205&postId=30001783189&searchCondition=title&searchKeyword=",
+          "publisher": "EBS",
+          "detail": "EBS identifies Tuesday Beach Club performing LOBSTER KING in its December 30, 2022 Hello Rookie special."
+        }
+      ],
+      "tracks": [
+        {
+          "title": "LOBSTER KING",
+          "korean": "",
+          "reason": "Named performance in the EBS special; title verified on https://music.apple.com/us/song/1606698367."
+        }
+      ],
+      "officialURL": "",
+      "status": "proposed",
+      "search": {
+        "queries": [],
+        "impressions": 0,
+        "clicks": 0
+      },
+      "notes": [],
+      "components": {
+        "streaming": 0.35,
+        "search": 0,
+        "community": 0,
+        "ost": 0,
+        "scene": 0,
+        "recognition": 0.33
+      },
+      "score": 15.1,
+      "blockers": [],
+      "rank": 110,
+      "apple": {
+        "id": 1606687003,
+        "name": "Tuesday Beach Club",
+        "url": "https://music.apple.com/us/artist/tuesday-beach-club/1606687003",
+        "genre": "Alternative"
+      },
+      "deezer": {
+        "id": 158379062,
+        "name": "Tuesday Beach Club",
+        "fans": 88,
+        "albums": 15,
+        "url": "https://www.deezer.com/artist/158379062",
+        "profiles": 1,
+        "verified": true,
+        "sharedReleases": 15
+      },
+      "checked": "2026-11-16"
+    },
+    {
       "id": "9-and-the-numbers",
       "name": "9 and the Numbers",
       "korean": "9와 숫자들",
@@ -8419,7 +8498,7 @@
       },
       "score": 15,
       "blockers": [],
-      "rank": 110
+      "rank": 111
     },
     {
       "id": "adoy",
@@ -8522,7 +8601,7 @@
       },
       "score": 15,
       "blockers": [],
-      "rank": 111,
+      "rank": 112,
       "notes": []
     },
     {
@@ -8614,7 +8693,7 @@
       },
       "score": 15,
       "blockers": [],
-      "rank": 112,
+      "rank": 113,
       "notes": []
     },
     {
@@ -8682,7 +8761,7 @@
       },
       "score": 15,
       "blockers": [],
-      "rank": 113,
+      "rank": 114,
       "notes": []
     },
     {
@@ -8757,7 +8836,7 @@
       },
       "score": 15,
       "blockers": [],
-      "rank": 114,
+      "rank": 115,
       "notes": []
     },
     {
@@ -8826,7 +8905,7 @@
       },
       "score": 15,
       "blockers": [],
-      "rank": 115
+      "rank": 116
     },
     {
       "id": "tengger",
@@ -8895,7 +8974,7 @@
       },
       "score": 15,
       "blockers": [],
-      "rank": 116
+      "rank": 117
     },
     {
       "id": "yetsuby",
@@ -8964,7 +9043,7 @@
       },
       "score": 15,
       "blockers": [],
-      "rank": 117
+      "rank": 118
     },
     {
       "id": "250",
@@ -9033,7 +9112,7 @@
       },
       "score": 14.9,
       "blockers": [],
-      "rank": 118
+      "rank": 119
     },
     {
       "id": "a-fuzz",
@@ -9101,7 +9180,7 @@
       },
       "score": 14.9,
       "blockers": [],
-      "rank": 119
+      "rank": 120
     },
     {
       "id": "budung",
@@ -9169,7 +9248,7 @@
       },
       "score": 14.9,
       "blockers": [],
-      "rank": 120
+      "rank": 121
     },
     {
       "id": "haepaary",
@@ -9238,7 +9317,7 @@
       },
       "score": 14.9,
       "blockers": [],
-      "rank": 121
+      "rank": 122
     },
     {
       "id": "monday-off-with-bluesy",
@@ -9299,7 +9378,7 @@
       },
       "score": 14.9,
       "blockers": [],
-      "rank": 122,
+      "rank": 123,
       "notes": []
     },
     {
@@ -9360,7 +9439,7 @@
       },
       "score": 14.8,
       "blockers": [],
-      "rank": 123,
+      "rank": 124,
       "notes": []
     },
     {
@@ -9422,7 +9501,7 @@
       },
       "score": 14.8,
       "blockers": [],
-      "rank": 124,
+      "rank": 125,
       "notes": []
     },
     {
@@ -9491,7 +9570,7 @@
       },
       "score": 14.8,
       "blockers": [],
-      "rank": 125
+      "rank": 126
     },
     {
       "id": "bongjeingan",
@@ -9551,7 +9630,7 @@
       },
       "score": 14.8,
       "blockers": [],
-      "rank": 126,
+      "rank": 127,
       "notes": []
     },
     {
@@ -9613,7 +9692,7 @@
       },
       "score": 14.8,
       "blockers": [],
-      "rank": 127,
+      "rank": 128,
       "notes": []
     },
     {
@@ -9675,7 +9754,7 @@
       },
       "score": 14.8,
       "blockers": [],
-      "rank": 128
+      "rank": 129
     },
     {
       "id": "mind-combined",
@@ -9744,7 +9823,7 @@
       },
       "score": 14.8,
       "blockers": [],
-      "rank": 129
+      "rank": 130
     },
     {
       "id": "miso",
@@ -9817,7 +9896,7 @@
       },
       "score": 14.8,
       "blockers": [],
-      "rank": 130,
+      "rank": 131,
       "notes": []
     },
     {
@@ -9879,7 +9958,7 @@
       },
       "score": 14.8,
       "blockers": [],
-      "rank": 131
+      "rank": 132
     },
     {
       "id": "the-rose",
@@ -9970,7 +10049,7 @@
       },
       "score": 14.8,
       "blockers": [],
-      "rank": 132,
+      "rank": 133,
       "notes": []
     },
     {
@@ -10044,7 +10123,7 @@
       },
       "score": 14.8,
       "blockers": [],
-      "rank": 133,
+      "rank": 134,
       "notes": []
     },
     {
@@ -10111,7 +10190,7 @@
       },
       "score": 14.7,
       "blockers": [],
-      "rank": 134,
+      "rank": 135,
       "notes": []
     },
     {
@@ -10174,7 +10253,7 @@
       },
       "score": 14.7,
       "blockers": [],
-      "rank": 135
+      "rank": 136
     },
     {
       "id": "lowdown-30",
@@ -10234,7 +10313,7 @@
       },
       "score": 14.7,
       "blockers": [],
-      "rank": 136,
+      "rank": 137,
       "notes": []
     },
     {
@@ -10296,7 +10375,7 @@
       },
       "score": 14.7,
       "blockers": [],
-      "rank": 137
+      "rank": 138
     },
     {
       "id": "pakk",
@@ -10359,7 +10438,7 @@
       },
       "score": 14.7,
       "blockers": [],
-      "rank": 138
+      "rank": 139
     },
     {
       "id": "the-volunteers",
@@ -10434,7 +10513,7 @@
       },
       "score": 14.7,
       "blockers": [],
-      "rank": 139,
+      "rank": 140,
       "notes": []
     },
     {
@@ -10502,7 +10581,7 @@
       },
       "score": 14.7,
       "blockers": [],
-      "rank": 140,
+      "rank": 141,
       "notes": []
     },
     {
@@ -10570,7 +10649,7 @@
       },
       "score": 14.6,
       "blockers": [],
-      "rank": 141,
+      "rank": 142,
       "notes": []
     },
     {
@@ -10644,7 +10723,7 @@
       },
       "score": 14.6,
       "blockers": [],
-      "rank": 142,
+      "rank": 143,
       "notes": []
     },
     {
@@ -10706,7 +10785,7 @@
       },
       "score": 14.6,
       "blockers": [],
-      "rank": 143,
+      "rank": 144,
       "notes": []
     },
     {
@@ -10774,7 +10853,7 @@
       },
       "score": 14.6,
       "blockers": [],
-      "rank": 144,
+      "rank": 145,
       "notes": []
     },
     {
@@ -10843,7 +10922,7 @@
       },
       "score": 14.6,
       "blockers": [],
-      "rank": 145
+      "rank": 146
     },
     {
       "id": "airy",
@@ -10911,7 +10990,7 @@
       },
       "score": 14.5,
       "blockers": [],
-      "rank": 146
+      "rank": 147
     },
     {
       "id": "damye",
@@ -10973,7 +11052,7 @@
       },
       "score": 14.5,
       "blockers": [],
-      "rank": 147
+      "rank": 148
     },
     {
       "id": "hwanho",
@@ -11034,7 +11113,7 @@
       },
       "score": 14.5,
       "blockers": [],
-      "rank": 148
+      "rank": 149
     },
     {
       "id": "mild-beats",
@@ -11101,7 +11180,7 @@
       },
       "score": 14.5,
       "blockers": [],
-      "rank": 149,
+      "rank": 150,
       "notes": []
     },
     {
@@ -11163,7 +11242,7 @@
       },
       "score": 14.5,
       "blockers": [],
-      "rank": 150
+      "rank": 151
     },
     {
       "id": "trampauline",
@@ -11237,7 +11316,7 @@
       },
       "score": 14.5,
       "blockers": [],
-      "rank": 151
+      "rank": 152
     },
     {
       "id": "arexibo",
@@ -11305,7 +11384,7 @@
       },
       "score": 14.4,
       "blockers": [],
-      "rank": 152
+      "rank": 153
     },
     {
       "id": "b-jeong",
@@ -11365,7 +11444,7 @@
       },
       "score": 14.4,
       "blockers": [],
-      "rank": 153,
+      "rank": 154,
       "notes": []
     },
     {
@@ -11426,7 +11505,7 @@
       },
       "score": 14.4,
       "blockers": [],
-      "rank": 154,
+      "rank": 155,
       "notes": []
     },
     {
@@ -11495,7 +11574,7 @@
       },
       "score": 14.4,
       "blockers": [],
-      "rank": 155
+      "rank": 156
     },
     {
       "id": "huijun-woo",
@@ -11556,7 +11635,7 @@
       },
       "score": 14.4,
       "blockers": [],
-      "rank": 156,
+      "rank": 157,
       "notes": []
     },
     {
@@ -11625,7 +11704,7 @@
       },
       "score": 14.4,
       "blockers": [],
-      "rank": 157
+      "rank": 158
     },
     {
       "id": "soumbalgwang",
@@ -11698,7 +11777,7 @@
       },
       "score": 14.4,
       "blockers": [],
-      "rank": 158,
+      "rank": 159,
       "notes": []
     },
     {
@@ -11760,7 +11839,7 @@
       },
       "score": 14.3,
       "blockers": [],
-      "rank": 159
+      "rank": 160
     },
     {
       "id": "asian-chairshot",
@@ -11827,7 +11906,7 @@
       },
       "score": 14.3,
       "blockers": [],
-      "rank": 160
+      "rank": 161
     },
     {
       "id": "electriceels",
@@ -11888,7 +11967,7 @@
       },
       "score": 14.3,
       "blockers": [],
-      "rank": 161
+      "rank": 162
     },
     {
       "id": "hammering",
@@ -11955,7 +12034,7 @@
       },
       "score": 14.3,
       "blockers": [],
-      "rank": 162
+      "rank": 163
     },
     {
       "id": "juliadream",
@@ -12016,7 +12095,7 @@
       },
       "score": 14.3,
       "blockers": [],
-      "rank": 163
+      "rank": 164
     },
     {
       "id": "kachisan",
@@ -12076,7 +12155,7 @@
       },
       "score": 14.3,
       "blockers": [],
-      "rank": 164,
+      "rank": 165,
       "notes": []
     },
     {
@@ -12137,7 +12216,7 @@
       },
       "score": 14.3,
       "blockers": [],
-      "rank": 165,
+      "rank": 166,
       "notes": []
     },
     {
@@ -12198,7 +12277,7 @@
       },
       "score": 14.3,
       "blockers": [],
-      "rank": 166,
+      "rank": 167,
       "notes": []
     },
     {
@@ -12267,7 +12346,7 @@
       },
       "score": 14.3,
       "blockers": [],
-      "rank": 167
+      "rank": 168
     },
     {
       "id": "spit-on-my-tomb",
@@ -12329,7 +12408,7 @@
       },
       "score": 14.3,
       "blockers": [],
-      "rank": 168
+      "rank": 169
     },
     {
       "id": "the-shepherd-bois",
@@ -12389,7 +12468,7 @@
       },
       "score": 14.3,
       "blockers": [],
-      "rank": 169,
+      "rank": 170,
       "notes": []
     },
     {
@@ -12452,7 +12531,7 @@
       },
       "score": 14.3,
       "blockers": [],
-      "rank": 170
+      "rank": 171
     },
     {
       "id": "boys-in-the-kitchen",
@@ -12519,7 +12598,7 @@
       },
       "score": 14.2,
       "blockers": [],
-      "rank": 171
+      "rank": 172
     },
     {
       "id": "cott",
@@ -12580,7 +12659,7 @@
       },
       "score": 14.2,
       "blockers": [],
-      "rank": 172,
+      "rank": 173,
       "notes": []
     },
     {
@@ -12648,7 +12727,7 @@
       },
       "score": 14.2,
       "blockers": [],
-      "rank": 173,
+      "rank": 174,
       "notes": []
     },
     {
@@ -12710,7 +12789,7 @@
       },
       "score": 14.2,
       "blockers": [],
-      "rank": 174,
+      "rank": 175,
       "notes": []
     },
     {
@@ -12771,7 +12850,7 @@
       },
       "score": 14.2,
       "blockers": [],
-      "rank": 175,
+      "rank": 176,
       "notes": []
     },
     {
@@ -12833,7 +12912,7 @@
       },
       "score": 14.2,
       "blockers": [],
-      "rank": 176,
+      "rank": 177,
       "notes": []
     },
     {
@@ -12895,7 +12974,7 @@
       },
       "score": 14.2,
       "blockers": [],
-      "rank": 177
+      "rank": 178
     },
     {
       "id": "summer-of-thoughts",
@@ -12955,7 +13034,7 @@
       },
       "score": 14.2,
       "blockers": [],
-      "rank": 178,
+      "rank": 179,
       "notes": []
     },
     {
@@ -13023,7 +13102,7 @@
       },
       "score": 14.1,
       "blockers": [],
-      "rank": 179
+      "rank": 180
     },
     {
       "id": "line-and-circle",
@@ -13090,7 +13169,7 @@
       },
       "score": 14.1,
       "blockers": [],
-      "rank": 180,
+      "rank": 181,
       "notes": []
     },
     {
@@ -13159,7 +13238,7 @@
       },
       "score": 14.1,
       "blockers": [],
-      "rank": 181
+      "rank": 182
     },
     {
       "id": "yang-chang-keun",
@@ -13227,7 +13306,7 @@
       },
       "score": 14.1,
       "blockers": [],
-      "rank": 182
+      "rank": 183
     },
     {
       "id": "crush",
@@ -13319,7 +13398,7 @@
       },
       "score": 14,
       "blockers": [],
-      "rank": 183,
+      "rank": 184,
       "notes": []
     },
     {
@@ -13380,7 +13459,7 @@
       },
       "score": 14,
       "blockers": [],
-      "rank": 184,
+      "rank": 185,
       "notes": []
     },
     {
@@ -13441,7 +13520,7 @@
       },
       "score": 14,
       "blockers": [],
-      "rank": 185,
+      "rank": 186,
       "notes": []
     },
     {
@@ -13514,7 +13593,7 @@
       },
       "score": 14,
       "blockers": [],
-      "rank": 186
+      "rank": 187
     },
     {
       "id": "meeroo-choi",
@@ -13581,7 +13660,7 @@
       },
       "score": 14,
       "blockers": [],
-      "rank": 187,
+      "rank": 188,
       "notes": []
     },
     {
@@ -13650,7 +13729,7 @@
       },
       "score": 14,
       "blockers": [],
-      "rank": 188
+      "rank": 189
     },
     {
       "id": "oysters",
@@ -13711,7 +13790,7 @@
       },
       "score": 14,
       "blockers": [],
-      "rank": 189,
+      "rank": 190,
       "notes": []
     },
     {
@@ -13773,7 +13852,7 @@
       },
       "score": 14,
       "blockers": [],
-      "rank": 190
+      "rank": 191
     },
     {
       "id": "sanmanhan",
@@ -13834,7 +13913,7 @@
       },
       "score": 14,
       "blockers": [],
-      "rank": 191,
+      "rank": 192,
       "notes": []
     },
     {
@@ -13896,7 +13975,7 @@
       },
       "score": 13.9,
       "blockers": [],
-      "rank": 192
+      "rank": 193
     },
     {
       "id": "gate-flowers",
@@ -13957,7 +14036,7 @@
       },
       "score": 13.9,
       "blockers": [],
-      "rank": 193
+      "rank": 194
     },
     {
       "id": "kwon-tree",
@@ -14031,7 +14110,7 @@
       },
       "score": 13.9,
       "blockers": [],
-      "rank": 194,
+      "rank": 195,
       "notes": []
     },
     {
@@ -14110,7 +14189,7 @@
       },
       "score": 13.9,
       "blockers": [],
-      "rank": 195,
+      "rank": 196,
       "notes": []
     },
     {
@@ -14178,7 +14257,7 @@
       },
       "score": 13.8,
       "blockers": [],
-      "rank": 196
+      "rank": 197
     },
     {
       "id": "n-flying",
@@ -14268,7 +14347,7 @@
       },
       "score": 13.8,
       "blockers": [],
-      "rank": 197,
+      "rank": 198,
       "notes": []
     },
     {
@@ -14329,7 +14408,7 @@
       },
       "score": 13.8,
       "blockers": [],
-      "rank": 198,
+      "rank": 199,
       "notes": []
     },
     {
@@ -14396,7 +14475,7 @@
       },
       "score": 13.6,
       "blockers": [],
-      "rank": 199,
+      "rank": 200,
       "notes": []
     },
     {
@@ -14458,7 +14537,7 @@
       },
       "score": 13.6,
       "blockers": [],
-      "rank": 200
+      "rank": 201
     },
     {
       "id": "haihm",
@@ -14526,7 +14605,7 @@
       },
       "score": 13.6,
       "blockers": [],
-      "rank": 201
+      "rank": 202
     },
     {
       "id": "heo-jeonghyuk",
@@ -14592,8 +14671,101 @@
       },
       "score": 13.6,
       "blockers": [],
-      "rank": 202,
+      "rank": 203,
       "notes": []
+    },
+    {
+      "id": "huiwon",
+      "name": "Huiwon",
+      "korean": "천희원",
+      "aliases": [
+        "Heewon Cheon"
+      ],
+      "category": "solo",
+      "genres": [
+        "Rock",
+        "Indie rock"
+      ],
+      "scopes": [
+        "band-scene"
+      ],
+      "lenses": [
+        "user-request"
+      ],
+      "signals": [
+        {
+          "type": "recognition",
+          "url": "https://www.koreanindie.com/2025/07/17/heewon-cheon-%EB%B0%98%EA%B3%A8%EC%83%81%ED%9A%8C-%E5%8F%8D%E9%AA%A8%E5%95%86%E6%9C%83/",
+          "publisher": "Korean Indie (Chris P)",
+          "detail": "Review of the debut EP 반골상회 (反骨商會), July 17, 2025; names “light” the strongest of its four songs."
+        },
+        {
+          "type": "recognition",
+          "url": "https://www.melon.com/musicstory/inform.htm?mstorySeq=16241",
+          "publisher": "Melon Track Zero",
+          "detail": "Track Zero feature of July 10, 2025 lists 섬광 (light) with a comment by Melon expert 박준우."
+        }
+      ],
+      "tracks": [
+        {
+          "title": "light",
+          "korean": "섬광",
+          "reason": "Preferred primary song: Korean Indie review (Chris P, 2025-07-17) calls it the strongest of the four songs on 反骨商會, and Melon Track Zero selected it on 2025-07-10. Official recording found on 2026-11-16: Topic audio https://www.youtube.com/watch?v=qpPGZmvqPD8 (channel: Huiwon - Topic). Credits and lyrics: https://music.bugs.co.kr/track/33535216 ; release notes and per-song credits: https://poclanos.com/album/%eb%b0%98%ea%b3%a8%ec%83%81%ed%9a%8c/"
+        },
+        {
+          "title": "Birth…",
+          "korean": "태동…",
+          "reason": "Latest single, released 2026-07-08. Official recordings found on 2026-11-16: POCLANOS official audio https://www.youtube.com/watch?v=hIrarQHXTDg and Topic audio https://www.youtube.com/watch?v=aQXMskCspb0 (channel: Huiwon - Topic). Credits and lyrics: https://music.bugs.co.kr/track/33989697 ; release notes and credits: https://poclanos.com/album/%ed%83%9c%eb%8f%99/"
+        }
+      ],
+      "officialURL": "https://music.apple.com/us/artist/huiwon/1814068957",
+      "status": "added",
+      "apple": {
+        "id": 1814068957,
+        "name": "Heewon Cheon",
+        "url": "https://music.apple.com/us/artist/huiwon/1814068957",
+        "genre": "Rock"
+      },
+      "deezer": {
+        "id": 339947951,
+        "name": "HUIWON",
+        "fans": 1,
+        "albums": 2,
+        "url": "https://www.deezer.com/artist/339947951",
+        "profiles": 1,
+        "verified": true,
+        "sharedReleases": 2
+      },
+      "checked": "2026-11-16",
+      "search": {
+        "queries": [],
+        "impressions": 0,
+        "clicks": 0
+      },
+      "notes": [],
+      "components": {
+        "streaming": 0.05,
+        "search": 0,
+        "community": 0,
+        "ost": 0,
+        "scene": 0,
+        "recognition": 0.33
+      },
+      "score": 13.6,
+      "blockers": [],
+      "rank": 204,
+      "batch": "batch-3",
+      "approved": {
+        "date": "2026-11-16",
+        "by": "user"
+      },
+      "added": {
+        "date": "2026-11-16",
+        "trackIds": [
+          "huiwon-light",
+          "huiwon-birth"
+        ]
+      }
     },
     {
       "id": "jeon-ho-kwon",
@@ -14653,7 +14825,7 @@
       },
       "score": 13.6,
       "blockers": [],
-      "rank": 203,
+      "rank": 205,
       "notes": []
     },
     {
@@ -14722,7 +14894,7 @@
       },
       "score": 13.6,
       "blockers": [],
-      "rank": 204
+      "rank": 206
     },
     {
       "id": "kim-feel",
@@ -14799,7 +14971,7 @@
       },
       "score": 13.4,
       "blockers": [],
-      "rank": 205,
+      "rank": 207,
       "notes": []
     },
     {
@@ -14864,7 +15036,7 @@
       },
       "score": 13.3,
       "blockers": [],
-      "rank": 206
+      "rank": 208
     },
     {
       "id": "eobchae",
@@ -14926,7 +15098,7 @@
       },
       "score": 13.3,
       "blockers": [],
-      "rank": 207
+      "rank": 209
     },
     {
       "id": "jay-park",
@@ -14987,7 +15159,7 @@
       },
       "score": 13.3,
       "blockers": [],
-      "rank": 208,
+      "rank": 210,
       "notes": []
     },
     {
@@ -15061,7 +15233,7 @@
       },
       "score": 13.3,
       "blockers": [],
-      "rank": 209,
+      "rank": 211,
       "notes": []
     },
     {
@@ -15130,7 +15302,7 @@
       },
       "score": 13.3,
       "blockers": [],
-      "rank": 210
+      "rank": 212
     },
     {
       "id": "silkbell",
@@ -15192,7 +15364,7 @@
       },
       "score": 13.3,
       "blockers": [],
-      "rank": 211
+      "rank": 213
     },
     {
       "id": "winter-to-spring",
@@ -15259,7 +15431,7 @@
       },
       "score": 13.3,
       "blockers": [],
-      "rank": 212
+      "rank": 214
     },
     {
       "id": "yajasu",
@@ -15319,7 +15491,7 @@
       },
       "score": 13.3,
       "blockers": [],
-      "rank": 213,
+      "rank": 215,
       "notes": []
     },
     {
@@ -15388,7 +15560,7 @@
       },
       "score": 13.3,
       "blockers": [],
-      "rank": 214
+      "rank": 216
     },
     {
       "id": "baekhyun",
@@ -15449,7 +15621,7 @@
       },
       "score": 13.2,
       "blockers": [],
-      "rank": 215,
+      "rank": 217,
       "notes": []
     },
     {
@@ -15524,7 +15696,7 @@
       },
       "score": 13.1,
       "blockers": [],
-      "rank": 216,
+      "rank": 218,
       "notes": []
     },
     {
@@ -15602,7 +15774,7 @@
       },
       "score": 12.9,
       "blockers": [],
-      "rank": 217,
+      "rank": 219,
       "notes": []
     },
     {
@@ -15700,7 +15872,7 @@
       },
       "score": 12.8,
       "blockers": [],
-      "rank": 218,
+      "rank": 220,
       "notes": []
     },
     {
@@ -15780,7 +15952,7 @@
       },
       "score": 12.7,
       "blockers": [],
-      "rank": 219,
+      "rank": 221,
       "notes": []
     },
     {
@@ -15859,7 +16031,7 @@
       },
       "score": 12.6,
       "blockers": [],
-      "rank": 220,
+      "rank": 222,
       "notes": []
     },
     {
@@ -15921,7 +16093,7 @@
       },
       "score": 11.8,
       "blockers": [],
-      "rank": 221,
+      "rank": 223,
       "notes": []
     },
     {
@@ -16000,7 +16172,7 @@
       },
       "score": 11.5,
       "blockers": [],
-      "rank": 222,
+      "rank": 224,
       "notes": []
     },
     {
@@ -16077,7 +16249,7 @@
       },
       "score": 11.5,
       "blockers": [],
-      "rank": 223,
+      "rank": 225,
       "notes": []
     },
     {
@@ -16139,7 +16311,7 @@
       },
       "score": 11.4,
       "blockers": [],
-      "rank": 224,
+      "rank": 226,
       "notes": []
     },
     {
@@ -16219,7 +16391,7 @@
       },
       "score": 11.3,
       "blockers": [],
-      "rank": 225,
+      "rank": 227,
       "notes": []
     },
     {
@@ -16292,7 +16464,7 @@
       },
       "score": 11.3,
       "blockers": [],
-      "rank": 226,
+      "rank": 228,
       "notes": []
     },
     {
@@ -16381,7 +16553,7 @@
       },
       "score": 11.3,
       "blockers": [],
-      "rank": 227,
+      "rank": 229,
       "notes": []
     },
     {
@@ -16443,7 +16615,7 @@
       },
       "score": 11.2,
       "blockers": [],
-      "rank": 228,
+      "rank": 230,
       "notes": []
     },
     {
@@ -16523,7 +16695,7 @@
       },
       "score": 11.2,
       "blockers": [],
-      "rank": 229,
+      "rank": 231,
       "notes": []
     },
     {
@@ -16610,7 +16782,7 @@
       },
       "score": 11.2,
       "blockers": [],
-      "rank": 230,
+      "rank": 232,
       "notes": []
     },
     {
@@ -16678,7 +16850,7 @@
       },
       "score": 11,
       "blockers": [],
-      "rank": 231,
+      "rank": 233,
       "notes": []
     },
     {
@@ -16751,7 +16923,7 @@
       },
       "score": 10.7,
       "blockers": [],
-      "rank": 232,
+      "rank": 234,
       "notes": []
     },
     {
@@ -16813,7 +16985,7 @@
       },
       "score": 10.7,
       "blockers": [],
-      "rank": 233,
+      "rank": 235,
       "notes": []
     },
     {
@@ -16892,7 +17064,7 @@
       },
       "score": 10.6,
       "blockers": [],
-      "rank": 234,
+      "rank": 236,
       "notes": []
     },
     {
@@ -16954,7 +17126,7 @@
       },
       "score": 10.5,
       "blockers": [],
-      "rank": 235,
+      "rank": 237,
       "notes": []
     },
     {
@@ -17033,7 +17205,7 @@
       },
       "score": 10.5,
       "blockers": [],
-      "rank": 236,
+      "rank": 238,
       "notes": []
     },
     {
@@ -17106,7 +17278,7 @@
       },
       "score": 10.3,
       "blockers": [],
-      "rank": 237,
+      "rank": 239,
       "notes": []
     },
     {
@@ -17180,7 +17352,7 @@
       },
       "score": 10.2,
       "blockers": [],
-      "rank": 238,
+      "rank": 240,
       "notes": []
     },
     {
@@ -17248,7 +17420,7 @@
       },
       "score": 10.2,
       "blockers": [],
-      "rank": 239,
+      "rank": 241,
       "notes": []
     },
     {
@@ -17322,7 +17494,7 @@
       },
       "score": 10.1,
       "blockers": [],
-      "rank": 240,
+      "rank": 242,
       "notes": []
     },
     {
@@ -17401,7 +17573,7 @@
       },
       "score": 10,
       "blockers": [],
-      "rank": 241,
+      "rank": 243,
       "notes": []
     },
     {
@@ -17469,7 +17641,7 @@
       },
       "score": 9.9,
       "blockers": [],
-      "rank": 242,
+      "rank": 244,
       "notes": []
     },
     {
@@ -17555,7 +17727,7 @@
       },
       "score": 9.9,
       "blockers": [],
-      "rank": 243,
+      "rank": 245,
       "notes": []
     },
     {
@@ -17617,7 +17789,7 @@
       },
       "score": 9.9,
       "blockers": [],
-      "rank": 244,
+      "rank": 246,
       "notes": []
     },
     {
@@ -17695,7 +17867,7 @@
       },
       "score": 9.5,
       "blockers": [],
-      "rank": 245,
+      "rank": 247,
       "notes": []
     },
     {
@@ -17769,7 +17941,7 @@
       },
       "score": 9.5,
       "blockers": [],
-      "rank": 246,
+      "rank": 248,
       "notes": []
     },
     {
@@ -17862,7 +18034,7 @@
       },
       "score": 9.1,
       "blockers": [],
-      "rank": 247,
+      "rank": 249,
       "notes": []
     },
     {
@@ -17936,7 +18108,7 @@
       },
       "score": 8.9,
       "blockers": [],
-      "rank": 248,
+      "rank": 250,
       "notes": []
     },
     {
@@ -18004,7 +18176,7 @@
       },
       "score": 8.3,
       "blockers": [],
-      "rank": 249,
+      "rank": 251,
       "notes": []
     },
     {
@@ -18089,7 +18261,7 @@
       },
       "score": 8.1,
       "blockers": [],
-      "rank": 250,
+      "rank": 252,
       "notes": []
     },
     {
@@ -18167,7 +18339,7 @@
       },
       "score": 7.9,
       "blockers": [],
-      "rank": 251,
+      "rank": 253,
       "notes": []
     },
     {
@@ -18264,7 +18436,7 @@
       },
       "score": 7.6,
       "blockers": [],
-      "rank": 252,
+      "rank": 254,
       "notes": []
     },
     {
@@ -18338,7 +18510,7 @@
       },
       "score": 7.6,
       "blockers": [],
-      "rank": 253,
+      "rank": 255,
       "notes": []
     },
     {
@@ -18417,7 +18589,7 @@
       },
       "score": 7.5,
       "blockers": [],
-      "rank": 254,
+      "rank": 256,
       "notes": []
     },
     {
@@ -18485,7 +18657,7 @@
       },
       "score": 7.2,
       "blockers": [],
-      "rank": 255,
+      "rank": 257,
       "notes": []
     },
     {
@@ -18553,7 +18725,7 @@
       },
       "score": 7,
       "blockers": [],
-      "rank": 256,
+      "rank": 258,
       "notes": []
     },
     {
@@ -18615,7 +18787,7 @@
       },
       "score": 6.9,
       "blockers": [],
-      "rank": 257,
+      "rank": 259,
       "notes": []
     },
     {
@@ -18696,7 +18868,7 @@
       },
       "score": 6.8,
       "blockers": [],
-      "rank": 258,
+      "rank": 260,
       "notes": []
     },
     {
@@ -18763,7 +18935,7 @@
       },
       "score": 6.8,
       "blockers": [],
-      "rank": 259,
+      "rank": 261,
       "notes": []
     },
     {
@@ -18830,7 +19002,7 @@
       },
       "score": 6.7,
       "blockers": [],
-      "rank": 260,
+      "rank": 262,
       "notes": []
     },
     {
@@ -18898,7 +19070,7 @@
       },
       "score": 6.7,
       "blockers": [],
-      "rank": 261,
+      "rank": 263,
       "notes": []
     },
     {
@@ -18959,7 +19131,7 @@
       },
       "score": 6.7,
       "blockers": [],
-      "rank": 262,
+      "rank": 264,
       "notes": []
     },
     {
@@ -19026,7 +19198,7 @@
       },
       "score": 6.6,
       "blockers": [],
-      "rank": 263,
+      "rank": 265,
       "notes": []
     },
     {
@@ -19094,7 +19266,7 @@
       },
       "score": 6.5,
       "blockers": [],
-      "rank": 264,
+      "rank": 266,
       "notes": []
     },
     {
@@ -19162,7 +19334,7 @@
       },
       "score": 6.5,
       "blockers": [],
-      "rank": 265,
+      "rank": 267,
       "notes": []
     },
     {
@@ -19224,7 +19396,7 @@
       },
       "score": 6.5,
       "blockers": [],
-      "rank": 266,
+      "rank": 268,
       "notes": []
     },
     {
@@ -19286,7 +19458,7 @@
       },
       "score": 6.5,
       "blockers": [],
-      "rank": 267,
+      "rank": 269,
       "notes": []
     },
     {
@@ -19353,7 +19525,7 @@
       },
       "score": 6.5,
       "blockers": [],
-      "rank": 268,
+      "rank": 270,
       "notes": []
     },
     {
@@ -19420,7 +19592,7 @@
       },
       "score": 6.4,
       "blockers": [],
-      "rank": 269,
+      "rank": 271,
       "notes": []
     },
     {
@@ -19488,7 +19660,7 @@
       },
       "score": 6.3,
       "blockers": [],
-      "rank": 270,
+      "rank": 272,
       "notes": []
     },
     {
@@ -19550,7 +19722,7 @@
       },
       "score": 6.2,
       "blockers": [],
-      "rank": 271,
+      "rank": 273,
       "notes": []
     },
     {
@@ -19618,7 +19790,7 @@
       },
       "score": 6,
       "blockers": [],
-      "rank": 272,
+      "rank": 274,
       "notes": []
     },
     {
@@ -19717,7 +19889,7 @@
       },
       "score": 6,
       "blockers": [],
-      "rank": 273,
+      "rank": 275,
       "notes": []
     },
     {
@@ -19785,7 +19957,7 @@
       },
       "score": 5.9,
       "blockers": [],
-      "rank": 274,
+      "rank": 276,
       "notes": []
     },
     {
@@ -19846,7 +20018,7 @@
       },
       "score": 5.8,
       "blockers": [],
-      "rank": 275,
+      "rank": 277,
       "notes": []
     },
     {
@@ -19907,7 +20079,7 @@
       },
       "score": 5.8,
       "blockers": [],
-      "rank": 276,
+      "rank": 278,
       "notes": []
     },
     {
@@ -19974,7 +20146,7 @@
       },
       "score": 5.7,
       "blockers": [],
-      "rank": 277,
+      "rank": 279,
       "notes": []
     },
     {
@@ -20064,7 +20236,7 @@
       },
       "score": 5.7,
       "blockers": [],
-      "rank": 278,
+      "rank": 280,
       "notes": []
     },
     {
@@ -20132,7 +20304,7 @@
       },
       "score": 5.7,
       "blockers": [],
-      "rank": 279,
+      "rank": 281,
       "notes": []
     },
     {
@@ -20204,7 +20376,7 @@
       },
       "score": 5.6,
       "blockers": [],
-      "rank": 280,
+      "rank": 282,
       "notes": []
     },
     {
@@ -20266,7 +20438,7 @@
       },
       "score": 5.6,
       "blockers": [],
-      "rank": 281,
+      "rank": 283,
       "notes": []
     },
     {
@@ -20327,7 +20499,7 @@
       },
       "score": 5.5,
       "blockers": [],
-      "rank": 282,
+      "rank": 284,
       "notes": []
     },
     {
@@ -20394,7 +20566,7 @@
       },
       "score": 5.5,
       "blockers": [],
-      "rank": 283,
+      "rank": 285,
       "notes": []
     },
     {
@@ -20462,7 +20634,7 @@
       },
       "score": 5.3,
       "blockers": [],
-      "rank": 284,
+      "rank": 286,
       "notes": []
     },
     {
@@ -20529,7 +20701,7 @@
       },
       "score": 5.3,
       "blockers": [],
-      "rank": 285,
+      "rank": 287,
       "notes": []
     },
     {
@@ -20597,7 +20769,7 @@
       },
       "score": 5.2,
       "blockers": [],
-      "rank": 286,
+      "rank": 288,
       "notes": []
     },
     {
@@ -20690,7 +20862,7 @@
       },
       "score": 5.2,
       "blockers": [],
-      "rank": 287,
+      "rank": 289,
       "notes": []
     },
     {
@@ -20757,7 +20929,7 @@
       },
       "score": 5.2,
       "blockers": [],
-      "rank": 288,
+      "rank": 290,
       "notes": []
     },
     {
@@ -20825,7 +20997,7 @@
       },
       "score": 5.1,
       "blockers": [],
-      "rank": 289,
+      "rank": 291,
       "notes": []
     },
     {
@@ -20859,7 +21031,7 @@
         }
       ],
       "officialURL": "",
-      "status": "proposed",
+      "status": "added",
       "deezer": {
         "id": 223346675,
         "name": "Nell",
@@ -20892,8 +21064,20 @@
       },
       "score": 5.1,
       "blockers": [],
-      "rank": 290,
-      "notes": []
+      "rank": 292,
+      "notes": [],
+      "batch": "batch-3",
+      "approved": {
+        "date": "2026-11-16",
+        "by": "user"
+      },
+      "added": {
+        "date": "2026-11-16",
+        "trackIds": [
+          "nell-the-time-of-walking-on-remembrance",
+          "nell-stay"
+        ]
+      }
     },
     {
       "id": "stella-jang",
@@ -20972,7 +21156,7 @@
       },
       "score": 5.1,
       "blockers": [],
-      "rank": 291,
+      "rank": 293,
       "notes": []
     },
     {
@@ -21039,7 +21223,7 @@
       },
       "score": 5,
       "blockers": [],
-      "rank": 292,
+      "rank": 294,
       "notes": [
         "streaming profile unconfirmed: no Apple Music discography to compare"
       ]
@@ -21102,7 +21286,7 @@
       },
       "score": 5,
       "blockers": [],
-      "rank": 293,
+      "rank": 295,
       "notes": []
     },
     {
@@ -21170,7 +21354,7 @@
       },
       "score": 4.9,
       "blockers": [],
-      "rank": 294,
+      "rank": 296,
       "notes": []
     },
     {
@@ -21238,7 +21422,7 @@
       },
       "score": 4.9,
       "blockers": [],
-      "rank": 295,
+      "rank": 297,
       "notes": []
     },
     {
@@ -21306,7 +21490,7 @@
       },
       "score": 4.9,
       "blockers": [],
-      "rank": 296,
+      "rank": 298,
       "notes": []
     },
     {
@@ -21374,7 +21558,7 @@
       },
       "score": 4.9,
       "blockers": [],
-      "rank": 297,
+      "rank": 299,
       "notes": [
         "streaming profile unconfirmed: catalogue hidden in this region, so the profile could not be compared"
       ]
@@ -21444,7 +21628,7 @@
       },
       "score": 4.9,
       "blockers": [],
-      "rank": 298,
+      "rank": 300,
       "notes": []
     },
     {
@@ -21512,7 +21696,7 @@
       },
       "score": 4.8,
       "blockers": [],
-      "rank": 299,
+      "rank": 301,
       "notes": []
     },
     {
@@ -21580,7 +21764,7 @@
       },
       "score": 4.8,
       "blockers": [],
-      "rank": 300,
+      "rank": 302,
       "notes": []
     },
     {
@@ -21653,7 +21837,7 @@
       },
       "score": 4.7,
       "blockers": [],
-      "rank": 301,
+      "rank": 303,
       "notes": []
     },
     {
@@ -21721,7 +21905,7 @@
       },
       "score": 4.7,
       "blockers": [],
-      "rank": 302,
+      "rank": 304,
       "notes": []
     },
     {
@@ -21789,7 +21973,7 @@
       },
       "score": 4.7,
       "blockers": [],
-      "rank": 303,
+      "rank": 305,
       "notes": []
     },
     {
@@ -21857,7 +22041,7 @@
       },
       "score": 4.7,
       "blockers": [],
-      "rank": 304,
+      "rank": 306,
       "notes": []
     },
     {
@@ -21924,7 +22108,7 @@
       },
       "score": 4.6,
       "blockers": [],
-      "rank": 305,
+      "rank": 307,
       "notes": []
     },
     {
@@ -21992,7 +22176,7 @@
       },
       "score": 4.6,
       "blockers": [],
-      "rank": 306,
+      "rank": 308,
       "notes": []
     },
     {
@@ -22060,7 +22244,7 @@
       },
       "score": 4.6,
       "blockers": [],
-      "rank": 307,
+      "rank": 309,
       "notes": []
     },
     {
@@ -22142,7 +22326,7 @@
       },
       "score": 4.6,
       "blockers": [],
-      "rank": 308,
+      "rank": 310,
       "notes": []
     },
     {
@@ -22210,7 +22394,7 @@
       },
       "score": 4.5,
       "blockers": [],
-      "rank": 309,
+      "rank": 311,
       "notes": []
     },
     {
@@ -22278,7 +22462,7 @@
       },
       "score": 4.5,
       "blockers": [],
-      "rank": 310,
+      "rank": 312,
       "notes": []
     },
     {
@@ -22345,7 +22529,7 @@
       },
       "score": 4.5,
       "blockers": [],
-      "rank": 311,
+      "rank": 313,
       "notes": []
     },
     {
@@ -22412,7 +22596,7 @@
       },
       "score": 4.5,
       "blockers": [],
-      "rank": 312,
+      "rank": 314,
       "notes": []
     },
     {
@@ -22480,7 +22664,7 @@
       },
       "score": 4.5,
       "blockers": [],
-      "rank": 313,
+      "rank": 315,
       "notes": []
     },
     {
@@ -22559,7 +22743,7 @@
       },
       "score": 4.5,
       "blockers": [],
-      "rank": 314,
+      "rank": 316,
       "notes": []
     },
     {
@@ -22632,7 +22816,7 @@
       },
       "score": 4.4,
       "blockers": [],
-      "rank": 315,
+      "rank": 317,
       "notes": []
     },
     {
@@ -22711,7 +22895,7 @@
       },
       "score": 4.4,
       "blockers": [],
-      "rank": 316,
+      "rank": 318,
       "notes": []
     },
     {
@@ -22791,7 +22975,7 @@
       },
       "score": 4.4,
       "blockers": [],
-      "rank": 317,
+      "rank": 319,
       "notes": []
     },
     {
@@ -22859,7 +23043,7 @@
       },
       "score": 4.4,
       "blockers": [],
-      "rank": 318,
+      "rank": 320,
       "notes": []
     },
     {
@@ -22926,7 +23110,7 @@
       },
       "score": 4.4,
       "blockers": [],
-      "rank": 319,
+      "rank": 321,
       "notes": [
         "streaming profile unconfirmed: catalogue hidden in this region, so the profile could not be compared"
       ]
@@ -22996,7 +23180,7 @@
       },
       "score": 4.4,
       "blockers": [],
-      "rank": 320,
+      "rank": 322,
       "notes": []
     },
     {
@@ -23064,7 +23248,7 @@
       },
       "score": 4.3,
       "blockers": [],
-      "rank": 321,
+      "rank": 323,
       "notes": []
     },
     {
@@ -23132,7 +23316,7 @@
       },
       "score": 4.3,
       "blockers": [],
-      "rank": 322,
+      "rank": 324,
       "notes": []
     },
     {
@@ -23216,7 +23400,7 @@
       },
       "score": 4.2,
       "blockers": [],
-      "rank": 323,
+      "rank": 325,
       "notes": []
     },
     {
@@ -23295,7 +23479,7 @@
       },
       "score": 4.1,
       "blockers": [],
-      "rank": 324,
+      "rank": 326,
       "notes": []
     },
     {
@@ -23362,7 +23546,7 @@
       },
       "score": 4.1,
       "blockers": [],
-      "rank": 325,
+      "rank": 327,
       "notes": []
     },
     {
@@ -23430,7 +23614,7 @@
       },
       "score": 4.1,
       "blockers": [],
-      "rank": 326,
+      "rank": 328,
       "notes": []
     },
     {
@@ -23497,7 +23681,7 @@
       },
       "score": 4,
       "blockers": [],
-      "rank": 327,
+      "rank": 329,
       "notes": []
     },
     {
@@ -23564,7 +23748,7 @@
       },
       "score": 3.9,
       "blockers": [],
-      "rank": 328,
+      "rank": 330,
       "notes": []
     },
     {
@@ -23632,7 +23816,7 @@
       },
       "score": 3.8,
       "blockers": [],
-      "rank": 329,
+      "rank": 331,
       "notes": []
     },
     {
@@ -23700,7 +23884,7 @@
       },
       "score": 3.8,
       "blockers": [],
-      "rank": 330,
+      "rank": 332,
       "notes": []
     },
     {
@@ -23768,7 +23952,7 @@
       },
       "score": 3.7,
       "blockers": [],
-      "rank": 331,
+      "rank": 333,
       "notes": []
     },
     {
@@ -23836,7 +24020,7 @@
       },
       "score": 3.7,
       "blockers": [],
-      "rank": 332,
+      "rank": 334,
       "notes": []
     },
     {
@@ -23917,7 +24101,7 @@
       },
       "score": 3.7,
       "blockers": [],
-      "rank": 333,
+      "rank": 335,
       "notes": []
     },
     {
@@ -23990,7 +24174,7 @@
       },
       "score": 3.6,
       "blockers": [],
-      "rank": 334,
+      "rank": 336,
       "notes": []
     },
     {
@@ -24063,7 +24247,7 @@
       },
       "score": 3.6,
       "blockers": [],
-      "rank": 335,
+      "rank": 337,
       "notes": []
     },
     {
@@ -24131,7 +24315,7 @@
       },
       "score": 3.5,
       "blockers": [],
-      "rank": 336,
+      "rank": 338,
       "notes": []
     },
     {
@@ -24217,7 +24401,7 @@
       },
       "score": 3.5,
       "blockers": [],
-      "rank": 337,
+      "rank": 339,
       "notes": []
     },
     {
@@ -24295,7 +24479,7 @@
       },
       "score": 3.5,
       "blockers": [],
-      "rank": 338,
+      "rank": 340,
       "notes": []
     },
     {
@@ -24369,7 +24553,7 @@
       },
       "score": 3.5,
       "blockers": [],
-      "rank": 339,
+      "rank": 341,
       "notes": []
     },
     {
@@ -24442,7 +24626,7 @@
       },
       "score": 3.4,
       "blockers": [],
-      "rank": 340,
+      "rank": 342,
       "notes": []
     },
     {
@@ -24520,7 +24704,7 @@
       },
       "score": 3.4,
       "blockers": [],
-      "rank": 341,
+      "rank": 343,
       "notes": []
     },
     {
@@ -24588,7 +24772,7 @@
       },
       "score": 3.3,
       "blockers": [],
-      "rank": 342,
+      "rank": 344,
       "notes": []
     },
     {
@@ -24656,7 +24840,7 @@
       },
       "score": 3.3,
       "blockers": [],
-      "rank": 343,
+      "rank": 345,
       "notes": []
     },
     {
@@ -24735,7 +24919,7 @@
       },
       "score": 3.3,
       "blockers": [],
-      "rank": 344,
+      "rank": 346,
       "notes": []
     },
     {
@@ -24809,7 +24993,7 @@
       },
       "score": 3.2,
       "blockers": [],
-      "rank": 345,
+      "rank": 347,
       "notes": []
     },
     {
@@ -24883,7 +25067,7 @@
       },
       "score": 3.2,
       "blockers": [],
-      "rank": 346,
+      "rank": 348,
       "notes": []
     },
     {
@@ -24963,7 +25147,7 @@
       },
       "score": 3.1,
       "blockers": [],
-      "rank": 347,
+      "rank": 349,
       "notes": []
     },
     {
@@ -25048,7 +25232,7 @@
       },
       "score": 3.1,
       "blockers": [],
-      "rank": 348,
+      "rank": 350,
       "notes": []
     },
     {
@@ -25127,7 +25311,7 @@
       },
       "score": 3.1,
       "blockers": [],
-      "rank": 349,
+      "rank": 351,
       "notes": []
     },
     {
@@ -25200,7 +25384,7 @@
       },
       "score": 3,
       "blockers": [],
-      "rank": 350,
+      "rank": 352,
       "notes": []
     },
     {
@@ -25279,7 +25463,7 @@
       },
       "score": 3,
       "blockers": [],
-      "rank": 351,
+      "rank": 353,
       "notes": []
     },
     {
@@ -25353,7 +25537,7 @@
       },
       "score": 3,
       "blockers": [],
-      "rank": 352,
+      "rank": 354,
       "notes": []
     },
     {
@@ -25421,7 +25605,7 @@
       },
       "score": 3,
       "blockers": [],
-      "rank": 353,
+      "rank": 355,
       "notes": [
         "streaming profile unconfirmed: catalogue hidden in this region, so the profile could not be compared"
       ]
@@ -25502,7 +25686,7 @@
       },
       "score": 3,
       "blockers": [],
-      "rank": 354,
+      "rank": 356,
       "notes": []
     },
     {
@@ -25582,7 +25766,7 @@
       },
       "score": 2.9,
       "blockers": [],
-      "rank": 355,
+      "rank": 357,
       "notes": []
     },
     {
@@ -25644,7 +25828,7 @@
       },
       "score": 2.9,
       "blockers": [],
-      "rank": 356,
+      "rank": 358,
       "notes": []
     },
     {
@@ -25712,7 +25896,7 @@
       },
       "score": 2.9,
       "blockers": [],
-      "rank": 357,
+      "rank": 359,
       "notes": []
     },
     {
@@ -25791,7 +25975,7 @@
       },
       "score": 2.9,
       "blockers": [],
-      "rank": 358,
+      "rank": 360,
       "notes": []
     },
     {
@@ -25859,7 +26043,7 @@
       },
       "score": 2.9,
       "blockers": [],
-      "rank": 359,
+      "rank": 361,
       "notes": []
     },
     {
@@ -25933,7 +26117,7 @@
       },
       "score": 2.9,
       "blockers": [],
-      "rank": 360,
+      "rank": 362,
       "notes": []
     },
     {
@@ -26001,7 +26185,7 @@
       },
       "score": 2.9,
       "blockers": [],
-      "rank": 361,
+      "rank": 363,
       "notes": []
     },
     {
@@ -26069,7 +26253,7 @@
       },
       "score": 2.7,
       "blockers": [],
-      "rank": 362,
+      "rank": 364,
       "notes": []
     },
     {
@@ -26137,7 +26321,7 @@
       },
       "score": 2.7,
       "blockers": [],
-      "rank": 363,
+      "rank": 365,
       "notes": []
     },
     {
@@ -26210,7 +26394,7 @@
       },
       "score": 2.7,
       "blockers": [],
-      "rank": 364,
+      "rank": 366,
       "notes": []
     },
     {
@@ -26283,7 +26467,7 @@
       },
       "score": 2.6,
       "blockers": [],
-      "rank": 365,
+      "rank": 367,
       "notes": []
     },
     {
@@ -26351,7 +26535,7 @@
       },
       "score": 2.4,
       "blockers": [],
-      "rank": 366,
+      "rank": 368,
       "notes": []
     },
     {
@@ -26429,7 +26613,7 @@
       },
       "score": 2.3,
       "blockers": [],
-      "rank": 367,
+      "rank": 369,
       "notes": []
     },
     {
@@ -26492,7 +26676,7 @@
       },
       "score": 2.3,
       "blockers": [],
-      "rank": 368,
+      "rank": 370,
       "notes": []
     },
     {
@@ -26565,7 +26749,7 @@
       },
       "score": 2.2,
       "blockers": [],
-      "rank": 369,
+      "rank": 371,
       "notes": []
     },
     {
@@ -26638,7 +26822,7 @@
       },
       "score": 2.1,
       "blockers": [],
-      "rank": 370,
+      "rank": 372,
       "notes": []
     },
     {
@@ -26711,7 +26895,7 @@
       },
       "score": 2.1,
       "blockers": [],
-      "rank": 371,
+      "rank": 373,
       "notes": []
     },
     {
@@ -26791,7 +26975,7 @@
       },
       "score": 1.9,
       "blockers": [],
-      "rank": 372,
+      "rank": 374,
       "notes": []
     },
     {
@@ -26864,7 +27048,7 @@
       },
       "score": 1.8,
       "blockers": [],
-      "rank": 373,
+      "rank": 375,
       "notes": []
     },
     {
@@ -26932,7 +27116,7 @@
       },
       "score": 1.6,
       "blockers": [],
-      "rank": 374,
+      "rank": 376,
       "notes": []
     },
     {
@@ -27005,7 +27189,7 @@
       },
       "score": 1.6,
       "blockers": [],
-      "rank": 375,
+      "rank": 377,
       "notes": []
     },
     {
@@ -27084,7 +27268,7 @@
       },
       "score": 1.6,
       "blockers": [],
-      "rank": 376,
+      "rank": 378,
       "notes": []
     },
     {
@@ -27158,7 +27342,7 @@
       },
       "score": 1.5,
       "blockers": [],
-      "rank": 377,
+      "rank": 379,
       "notes": []
     },
     {
@@ -27231,7 +27415,7 @@
       },
       "score": 1.4,
       "blockers": [],
-      "rank": 378,
+      "rank": 380,
       "notes": []
     },
     {
@@ -27293,7 +27477,7 @@
       },
       "score": 1.4,
       "blockers": [],
-      "rank": 379,
+      "rank": 381,
       "notes": []
     },
     {
@@ -27372,7 +27556,7 @@
       },
       "score": 1.4,
       "blockers": [],
-      "rank": 380,
+      "rank": 382,
       "notes": []
     },
     {
@@ -27448,7 +27632,7 @@
       },
       "score": 1.3,
       "blockers": [],
-      "rank": 381,
+      "rank": 383,
       "notes": []
     },
     {
@@ -27516,7 +27700,7 @@
       },
       "score": 0,
       "blockers": [],
-      "rank": 382,
+      "rank": 384,
       "notes": []
     },
     {
@@ -27584,7 +27768,7 @@
       },
       "score": 0,
       "blockers": [],
-      "rank": 383,
+      "rank": 385,
       "notes": []
     },
     {
@@ -27653,7 +27837,7 @@
       "blockers": [
         "no streaming profile shares a release with the Apple Music discography (possible name clash)"
       ],
-      "rank": 384,
+      "rank": 386,
       "notes": []
     },
     {
@@ -27723,7 +27907,7 @@
       "blockers": [
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 385,
+      "rank": 387,
       "notes": []
     },
     {
@@ -27805,7 +27989,7 @@
       "blockers": [
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 386,
+      "rank": 388,
       "notes": []
     },
     {
@@ -27874,7 +28058,7 @@
       "blockers": [
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 387,
+      "rank": 389,
       "notes": []
     },
     {
@@ -27933,7 +28117,7 @@
       "blockers": [
         "no English Apple Music artist page found"
       ],
-      "rank": 388,
+      "rank": 390,
       "notes": [
         "streaming profile unconfirmed: no Apple Music discography to compare"
       ]
@@ -28005,7 +28189,7 @@
       "blockers": [
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 389
+      "rank": 391
     },
     {
       "id": "wooseok",
@@ -28068,7 +28252,7 @@
       "blockers": [
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 390,
+      "rank": 392,
       "notes": []
     },
     {
@@ -28135,7 +28319,7 @@
       "blockers": [
         "no English Apple Music artist page found"
       ],
-      "rank": 391
+      "rank": 393
     },
     {
       "id": "samsan",
@@ -28198,7 +28382,7 @@
       "blockers": [
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 392,
+      "rank": 394,
       "notes": []
     },
     {
@@ -28263,7 +28447,7 @@
       "blockers": [
         "no streaming profile shares a release with the Apple Music discography (possible name clash)"
       ],
-      "rank": 393
+      "rank": 395
     },
     {
       "id": "computer-music-club",
@@ -28315,7 +28499,7 @@
         "no English Apple Music artist page found",
         "streaming profile not matched"
       ],
-      "rank": 394
+      "rank": 396
     },
     {
       "id": "g-dragon",
@@ -28378,7 +28562,7 @@
       "blockers": [
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 395,
+      "rank": 397,
       "notes": []
     },
     {
@@ -28454,7 +28638,7 @@
       "blockers": [
         "no streaming profile shares a release with the Apple Music discography (possible name clash)"
       ],
-      "rank": 396
+      "rank": 398
     },
     {
       "id": "jun-bum-sun-and-the-yangbans",
@@ -28508,7 +28692,7 @@
       "blockers": [
         "streaming profile not matched"
       ],
-      "rank": 397
+      "rank": 399
     },
     {
       "id": "lee-eun-mee",
@@ -28572,7 +28756,7 @@
         "no streaming profile shares a release with the Apple Music discography (possible name clash)",
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 398
+      "rank": 400
     },
     {
       "id": "lee-jin-ah",
@@ -28647,7 +28831,7 @@
       "blockers": [
         "no streaming profile shares a release with the Apple Music discography (possible name clash)"
       ],
-      "rank": 399,
+      "rank": 401,
       "notes": []
     },
     {
@@ -28704,7 +28888,7 @@
       "blockers": [
         "streaming profile not matched"
       ],
-      "rank": 400
+      "rank": 402
     },
     {
       "id": "near-east-quartet",
@@ -28767,7 +28951,7 @@
         "no English Apple Music artist page found",
         "streaming profile not matched"
       ],
-      "rank": 401
+      "rank": 403
     },
     {
       "id": "rm",
@@ -28830,7 +29014,7 @@
       "blockers": [
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 402,
+      "rank": 404,
       "notes": []
     },
     {
@@ -28890,60 +29074,7 @@
       "blockers": [
         "no English Apple Music artist page found"
       ],
-      "rank": 403
-    },
-    {
-      "id": "tuesday-beach-club",
-      "name": "Tuesday Beach Club",
-      "korean": "튜즈데이 비치 클럽",
-      "aliases": [],
-      "category": "bands",
-      "genres": [
-        "Indie rock"
-      ],
-      "scopes": [
-        "indie"
-      ],
-      "lenses": [
-        "space-gonggam"
-      ],
-      "signals": [
-        {
-          "type": "recognition",
-          "url": "https://about.ebs.co.kr/board/bbs?boardId=31&boardTypeId=1&cmd=view&no=5&option=&pageNo=205&postId=30001783189&searchCondition=title&searchKeyword=",
-          "publisher": "EBS",
-          "detail": "EBS identifies Tuesday Beach Club performing LOBSTER KING in its December 30, 2022 Hello Rookie special."
-        }
-      ],
-      "tracks": [
-        {
-          "title": "LOBSTER KING",
-          "korean": "",
-          "reason": "Named performance in the EBS special; title verified on https://music.apple.com/us/song/1606698367."
-        }
-      ],
-      "officialURL": "",
-      "status": "proposed",
-      "search": {
-        "queries": [],
-        "impressions": 0,
-        "clicks": 0
-      },
-      "notes": [],
-      "components": {
-        "streaming": 0,
-        "search": 0,
-        "community": 0,
-        "ost": 0,
-        "scene": 0,
-        "recognition": 0.33
-      },
-      "score": 13.3,
-      "blockers": [
-        "no English Apple Music artist page found",
-        "streaming profile not matched"
-      ],
-      "rank": 404
+      "rank": 405
     },
     {
       "id": "youn-sun-nah",
@@ -29024,7 +29155,7 @@
       "blockers": [
         "no streaming profile shares a release with the Apple Music discography (possible name clash)"
       ],
-      "rank": 405,
+      "rank": 406,
       "notes": []
     },
     {
@@ -29088,7 +29219,7 @@
       "blockers": [
         "no streaming profile shares a release with the Apple Music discography (possible name clash)"
       ],
-      "rank": 406
+      "rank": 407
     },
     {
       "id": "suga",
@@ -29150,7 +29281,7 @@
       "blockers": [
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 407,
+      "rank": 408,
       "notes": []
     },
     {
@@ -29213,7 +29344,7 @@
       "blockers": [
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 408,
+      "rank": 409,
       "notes": []
     },
     {
@@ -29276,7 +29407,7 @@
       "blockers": [
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 409,
+      "rank": 410,
       "notes": []
     },
     {
@@ -29339,7 +29470,7 @@
       "blockers": [
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 410,
+      "rank": 411,
       "notes": []
     },
     {
@@ -29402,7 +29533,7 @@
       "blockers": [
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 411,
+      "rank": 412,
       "notes": []
     },
     {
@@ -29465,7 +29596,7 @@
       "blockers": [
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 412,
+      "rank": 413,
       "notes": []
     },
     {
@@ -29535,7 +29666,7 @@
       "blockers": [
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 413,
+      "rank": 414,
       "notes": []
     },
     {
@@ -29599,7 +29730,7 @@
       "blockers": [
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 414,
+      "rank": 415,
       "notes": []
     },
     {
@@ -29674,7 +29805,7 @@
       "blockers": [
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 415,
+      "rank": 416,
       "notes": []
     },
     {
@@ -29744,7 +29875,7 @@
       "blockers": [
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 416,
+      "rank": 417,
       "notes": []
     },
     {
@@ -29808,7 +29939,7 @@
       "blockers": [
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 417,
+      "rank": 418,
       "notes": []
     },
     {
@@ -29891,7 +30022,7 @@
       "blockers": [
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 418,
+      "rank": 419,
       "notes": []
     },
     {
@@ -29981,7 +30112,7 @@
       "blockers": [
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 419,
+      "rank": 420,
       "notes": []
     },
     {
@@ -30045,7 +30176,7 @@
       "blockers": [
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 420,
+      "rank": 421,
       "notes": []
     },
     {
@@ -30122,7 +30253,7 @@
       "blockers": [
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 421,
+      "rank": 422,
       "notes": []
     },
     {
@@ -30186,7 +30317,7 @@
       "blockers": [
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 422,
+      "rank": 423,
       "notes": []
     },
     {
@@ -30249,7 +30380,7 @@
       "blockers": [
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 423,
+      "rank": 424,
       "notes": [
         "streaming profile unconfirmed: no Apple Music discography to compare"
       ]
@@ -30315,7 +30446,7 @@
       "blockers": [
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 424,
+      "rank": 425,
       "notes": [
         "streaming profile unconfirmed: catalogue hidden in this region, so the profile could not be compared"
       ]
@@ -30379,7 +30510,7 @@
         "streaming profile not matched",
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 425,
+      "rank": 426,
       "notes": []
     },
     {
@@ -30442,7 +30573,7 @@
         "no streaming profile shares a release with the Apple Music discography (possible name clash)",
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 426,
+      "rank": 427,
       "notes": []
     },
     {
@@ -30524,7 +30655,7 @@
         "no streaming profile shares a release with the Apple Music discography (possible name clash)",
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 427,
+      "rank": 428,
       "notes": []
     },
     {
@@ -30599,7 +30730,7 @@
       "blockers": [
         "no English Apple Music artist page found"
       ],
-      "rank": 428,
+      "rank": 429,
       "notes": [
         "streaming profile unconfirmed: no Apple Music discography to compare"
       ]
@@ -30665,7 +30796,7 @@
       "blockers": [
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 429,
+      "rank": 430,
       "notes": []
     },
     {
@@ -30739,7 +30870,7 @@
       "blockers": [
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 430,
+      "rank": 431,
       "notes": []
     },
     {
@@ -30809,7 +30940,7 @@
       "blockers": [
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 431,
+      "rank": 432,
       "notes": []
     },
     {
@@ -30891,7 +31022,7 @@
       "blockers": [
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 432,
+      "rank": 433,
       "notes": []
     },
     {
@@ -30973,7 +31104,7 @@
       "blockers": [
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 433,
+      "rank": 434,
       "notes": []
     },
     {
@@ -31043,7 +31174,7 @@
       "blockers": [
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 434,
+      "rank": 435,
       "notes": []
     },
     {
@@ -31124,7 +31255,7 @@
       "blockers": [
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 435,
+      "rank": 436,
       "notes": []
     },
     {
@@ -31192,7 +31323,7 @@
       "blockers": [
         "no streaming profile shares a release with the Apple Music discography (possible name clash)"
       ],
-      "rank": 436,
+      "rank": 437,
       "notes": []
     },
     {
@@ -31260,7 +31391,7 @@
       "blockers": [
         "no streaming profile shares a release with the Apple Music discography (possible name clash)"
       ],
-      "rank": 437,
+      "rank": 438,
       "notes": []
     },
     {
@@ -31340,7 +31471,7 @@
       "blockers": [
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 438,
+      "rank": 439,
       "notes": []
     },
     {
@@ -31419,7 +31550,7 @@
       "blockers": [
         "no streaming profile shares a release with the Apple Music discography (possible name clash)"
       ],
-      "rank": 439,
+      "rank": 440,
       "notes": []
     },
     {
@@ -31483,7 +31614,7 @@
       "blockers": [
         "no English Apple Music artist page found"
       ],
-      "rank": 440,
+      "rank": 441,
       "notes": [
         "streaming profile unconfirmed: no Apple Music discography to compare"
       ]
@@ -31555,7 +31686,7 @@
       "blockers": [
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 441,
+      "rank": 442,
       "notes": []
     },
     {
@@ -31625,7 +31756,7 @@
         "no streaming profile shares a release with the Apple Music discography (possible name clash)",
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 442,
+      "rank": 443,
       "notes": []
     },
     {
@@ -31695,7 +31826,7 @@
         "no streaming profile shares a release with the Apple Music discography (possible name clash)",
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 443,
+      "rank": 444,
       "notes": []
     },
     {
@@ -31764,7 +31895,7 @@
       "blockers": [
         "no streaming profile shares a release with the Apple Music discography (possible name clash)"
       ],
-      "rank": 444,
+      "rank": 445,
       "notes": []
     },
     {
@@ -31826,7 +31957,7 @@
       "blockers": [
         "no streaming profile shares a release with the Apple Music discography (possible name clash)"
       ],
-      "rank": 445,
+      "rank": 446,
       "notes": []
     },
     {
@@ -31890,7 +32021,7 @@
       "blockers": [
         "outside the indie-centred scope (D1); approve only deliberately"
       ],
-      "rank": 446,
+      "rank": 447,
       "notes": []
     },
     {
@@ -31952,7 +32083,7 @@
       "blockers": [
         "no streaming profile shares a release with the Apple Music discography (possible name clash)"
       ],
-      "rank": 447,
+      "rank": 448,
       "notes": []
     },
     {
@@ -32025,7 +32156,7 @@
       "blockers": [
         "no streaming profile shares a release with the Apple Music discography (possible name clash)"
       ],
-      "rank": 448,
+      "rank": 449,
       "notes": []
     }
   ]
