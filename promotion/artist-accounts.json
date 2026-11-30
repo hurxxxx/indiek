@@ -1,5 +1,238 @@
 {
   "version": 1,
   "rule": "Official artist accounts that a post may tag (growth plan D6). Add an entry only after opening an official source (artist, label or agency site, or the artist's official channel) that links this exact account on this platform. Threads and Instagram are separate entries; an Instagram handle does not prove a Threads profile.",
-  "accounts": []
+  "accounts": [
+    {
+      "artistId": "black-skirts",
+      "platform": "instagram",
+      "handle": "holideez",
+      "source": "https://www.youtube.com/@TheBlackSkirts/about",
+      "sourceNote": "The Black Skirts' official YouTube channel About section lists this as the artist Instagram.",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "artistId": "sunwoojunga",
+      "platform": "instagram",
+      "handle": "sunwoojunga_official",
+      "source": "https://poclanos.com/artist/%EC%84%A0%EC%9A%B0%EC%A0%95%EC%95%84/",
+      "sourceNote": "Poclanos artist page for 선우정아 links this Instagram; her official YouTube About links it too.",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "artistId": "car-the-garden",
+      "platform": "instagram",
+      "handle": "carthegarden",
+      "source": "https://www.youtube.com/@Carthegarden/about",
+      "sourceNote": "Car, the garden's official YouTube channel About links lists this Instagram.",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "artistId": "choi-yu-ree",
+      "platform": "instagram",
+      "handle": "_choiyuree",
+      "source": "https://linktr.ee/choiyuree",
+      "sourceNote": "Linktree linked from Choi Yu Ree's official YouTube About lists this Instagram.",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "artistId": "bol4",
+      "platform": "instagram",
+      "handle": "official_bol4",
+      "source": "https://bol4.jp/profiles",
+      "sourceNote": "BOL4 official Japanese site header links this as the BOL4 Instagram.",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "artistId": "esegye",
+      "platform": "instagram",
+      "handle": "band_esegye",
+      "source": "https://poclanos.com/artist/%EC%9D%B4%EC%84%B8%EA%B3%84/",
+      "sourceNote": "Poclanos artist page for 이세계 links this Instagram; the band's YouTube About links it too.",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "artistId": "se-so-neon",
+      "platform": "instagram",
+      "handle": "se_so_neon",
+      "source": "https://www.youtube.com/@SESONEON/about",
+      "sourceNote": "SE SO NEON's official YouTube About links lists this band Instagram.",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "artistId": "ydbb",
+      "platform": "instagram",
+      "handle": "ydbband",
+      "source": "https://mpmgmusic.com/yudabinband",
+      "sourceNote": "MPMG artist page for YdBB links this Instagram.",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "artistId": "whiteusedsocks",
+      "platform": "instagram",
+      "handle": "whiteusedsocksofficial",
+      "source": "https://www.youtube.com/@WhiteusedsocksOfficial/about",
+      "sourceNote": "The WhiteusedsocksOfficial YouTube channel About links lists this Instagram.",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "artistId": "hanroro",
+      "platform": "instagram",
+      "handle": "hanr0r0",
+      "source": "https://poclanos.com/artist/%ED%95%9C%EB%A1%9C%EB%A1%9C/",
+      "sourceNote": "Poclanos artist page for 한로로 links this Instagram.",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "artistId": "kim-sawol",
+      "platform": "instagram",
+      "handle": "april_sour",
+      "source": "https://poclanos.com/artist/%EA%B9%80%EC%82%AC%EC%9B%94/",
+      "sourceNote": "Poclanos artist page for 김사월 links this Instagram.",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "artistId": "yerin-baek",
+      "platform": "instagram",
+      "handle": "yerin_the_genuine",
+      "source": "https://www.youtube.com/@YerinBaekOfficial/about",
+      "sourceNote": "Yerin Baek's official YouTube About links and her linked Linktree list this Instagram.",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "artistId": "gongwon",
+      "platform": "instagram",
+      "handle": "gongwon_official",
+      "source": "https://linktr.ee/g0ngw0n",
+      "sourceNote": "Linktree linked from gongwon's official YouTube About labels this the Official Instagram.",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "artistId": "yebit",
+      "platform": "instagram",
+      "handle": "yebit.official",
+      "source": "https://msbsound.com/artist/yebit/",
+      "sourceNote": "Magic Strawberry Sound artist page labels this link OFFICIAL INSTAGRAM.",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "artistId": "baek-a",
+      "platform": "instagram",
+      "handle": "100.a__a",
+      "source": "https://poclanos.com/artist/%EB%B0%B1%EC%95%84/",
+      "sourceNote": "Poclanos artist page for 백아 links this Instagram.",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "artistId": "youra",
+      "platform": "instagram",
+      "handle": "you.ra",
+      "source": "https://www.youtube.com/@youra_official/about",
+      "sourceNote": "youra's official YouTube channel About links lists this Instagram.",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "artistId": "mrch",
+      "platform": "instagram",
+      "handle": "yooonmarch",
+      "source": "https://www.youtube.com/@MRCHyouregonnaloveme/about",
+      "sourceNote": "MRCH's official YouTube channel (윤마치(MRCH)) About links lists this Instagram.",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "artistId": "say-sue-me",
+      "platform": "instagram",
+      "handle": "saysueme",
+      "source": "https://saysueme.com/",
+      "sourceNote": "Say Sue Me's official site social icons link this Instagram.",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "artistId": "meaningful-stone",
+      "platform": "instagram",
+      "handle": "meaningful_stone",
+      "source": "https://poclanos.com/artist/%EA%B9%80%EB%9C%BB%EB%8F%8C/",
+      "sourceNote": "Poclanos artist page for 김뜻돌 links this Instagram.",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "artistId": "lang-lee",
+      "platform": "instagram",
+      "handle": "langleeschool",
+      "source": "https://www.youtube.com/@langleeschool/about",
+      "sourceNote": "Lang Lee's official YouTube channel About links lists this Instagram.",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "artistId": "jeongmilla",
+      "platform": "instagram",
+      "handle": "jeongmilla",
+      "source": "https://poclanos.com/artist/%EC%A0%95%EB%B0%80%EC%95%84/",
+      "sourceNote": "Poclanos artist page for 정밀아 links this Instagram alongside her label's.",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "artistId": "lacuna",
+      "platform": "instagram",
+      "handle": "band_lacuna",
+      "source": "https://mpmgmusic.com/lacuna",
+      "sourceNote": "MPMG artist page for Lacuna links this Instagram; the band's YouTube About links it too.",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "artistId": "ohchill",
+      "platform": "instagram",
+      "handle": "ohchill_kr",
+      "source": "https://ohchill.bandcamp.com/",
+      "sourceNote": "OHCHILL's official Bandcamp profile links this Instagram.",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "artistId": "kang-asol",
+      "platform": "instagram",
+      "handle": "kangasol__official",
+      "source": "https://www.youtube.com/@asorry87/about",
+      "sourceNote": "Kang Asol's official YouTube About labels this link Official Instagram.",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "artistId": "danpyunsun-and-the-moments-ensemble",
+      "platform": "instagram",
+      "handle": "danpyunsun.moments.ens",
+      "source": "https://www.youtube.com/@danpyunsun-moments-ens/about",
+      "sourceNote": "The ensemble's official YouTube channel About links lists this Instagram.",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "artistId": "black-string",
+      "platform": "instagram",
+      "handle": "blackstringband",
+      "source": "https://www.youtube.com/@blackstringband/about",
+      "sourceNote": "Black String's YouTube channel About links lists this Instagram.",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "artistId": "soombee",
+      "platform": "instagram",
+      "handle": "soomb_ee",
+      "source": "https://poclanos.com/artist/%EC%88%A8%EB%B9%84/",
+      "sourceNote": "Poclanos artist page for 숨비 links this Instagram.",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "artistId": "nell",
+      "platform": "instagram",
+      "handle": "spacebohemians",
+      "source": "https://www.spacebohemian.com/front/",
+      "sourceNote": "NELL's official site Space Bohemian links this Instagram; the OFFICIAL_NELL YouTube About labels it Official instagram.",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "artistId": "silica-gel",
+      "platform": "instagram",
+      "handle": "silicagel.official",
+      "source": "https://linktr.ee/silicagel",
+      "sourceNote": "The band's Linktree, linked from the official Silica Gel YouTube channel About, links this Instagram account; the poclanos page still lists an older handle.",
+      "checkedAt": "2026-11-30"
+    }
+  ]
 }
