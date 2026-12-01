@@ -448,3 +448,14 @@ test('a song re-reviewed on its own also gets the pages its artist fields were a
     assert.deepEqual(JSON.parse(readFileSync(files.ledger, 'utf8')).tracks[trackId], ledger.tracks[trackId], 'a rejected review leaves the ledger unchanged');
   } finally { rmSync(dir, {recursive:true, force:true}); }
 });
+
+test('a re-review blocks only unresolved findings and hard-rule breaches; new wording preferences become suggestions', async () => {
+  const {prompts} = await import('./catalogue-pipeline/tracks.mjs');
+  const first = prompts.review({skill:'', entries:{}, recent:[], recordings:[]});
+  assert.doesNotMatch(first, /RE-REVIEW/);
+  const again = prompts.review({skill:'', entries:{}, recent:[], recordings:[], previous:['t1.note — too vague']});
+  assert.match(again, /RE-REVIEW[\s\S]*t1\.note — too vague[\s\S]*suggestions/);
+  const schema = JSON.parse(readFileSync(new URL('./catalogue-pipeline/review.schema.json', import.meta.url)));
+  assert.ok(schema.required.includes('suggestions'));
+  assert.match(prompts.draft({skill:'', unit:{}, dossier:{}, recordings:[], previous:[{}], source:{tracks:[], artists:[]}, pages:{}}), /keep every other sentence word for word/);
+});
