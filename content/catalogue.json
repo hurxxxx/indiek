@@ -772,6 +772,23 @@
         "author": "indiek",
         "updated": "2026-12-01"
       }
+    },
+    {
+      "id": "parannoul",
+      "primaryTrackId": "parannoul-we-shine-at-night",
+      "artist": "Parannoul",
+      "korean": "파란노을",
+      "aliases": "Parannoul 파란노을",
+      "category": "solo",
+      "artistIntro": "Parannoul is a solo rock project that grew out of home recording. At the Cafe Idaho afterparty following his live debut in Seoul, fellow solo artists including Asian Glow and Della Zyr joined him to play songs he’d written on his computer.",
+      "artistSource": "https://pitchfork.com/features/article/parannoul-and-the-new-generation-of-korean-indie/",
+      "artistSourceName": "Pitchfork — Parannoul interview and scene report",
+      "artistSourceLanguage": "English",
+      "biography": "Parannoul began making music in his bedroom in high school, using a free trial of recording software. His first release under the name was Let’s Walk on the Path of a Blue Cat, followed by To See the Next Part of the Dream.",
+      "editorial": {
+        "author": "indiek",
+        "updated": "2026-12-01"
+      }
     }
   ],
   "tracks": [
@@ -3725,6 +3742,109 @@
       ],
       "listeningNote": "“Ritual Dance” appeared on the band’s 2020 debut, Underneath the Dangsan Tree Tonight. Simun told POCLANOS that the answering voices in Seoujesori seemed to sing in a different key from the lead, so Simun tried fitting the chords around that response.",
       "credits": "Music by Simun and Chu Da-hye; arranged by Chudahye Chagis."
+    },
+    {
+      "id": "parannoul-we-shine-at-night",
+      "artistId": "parannoul",
+      "slug": "we-shine-at-night",
+      "album": "We Shine at Night",
+      "release": "We Shine at Night - Single",
+      "year": "2023",
+      "releaseDate": "2023-01-11",
+      "genre": "INDIE ROCK",
+      "image": "parannoul-we-shine-at-night.jpg",
+      "track": "We Shine at Night",
+      "koreanTitle": "우리는 밤이 되면 빛난다",
+      "duration": "06:31",
+      "provider": "youtube",
+      "videoId": "s7JAPnGPOVI",
+      "channel": "POCLANOS",
+      "url": "https://www.youtube.com/watch?v=s7JAPnGPOVI",
+      "videoType": "music-video",
+      "note": "An old photo album and a forgotten promise.",
+      "description": "An old photo album holds memories of the days the group spent together, even as the details begin to fade. In “We Shine at Night,” the speaker wonders whether they’ll remember one another once those days are behind them.",
+      "source": "https://music.apple.com/us/album/we-shine-at-night-single/1664006241",
+      "sourceName": "Parannoul — We Shine at Night - Single on Apple Music",
+      "sourceLanguage": "English",
+      "extraSources": [
+        {
+          "url": "https://www.genie.co.kr/detail/songInfo?xgnm=99907362",
+          "label": "Genie — single songwriting and arrangement credits",
+          "language": "Korean"
+        },
+        {
+          "url": "https://poclanos.com/album/%EC%9A%B0%EB%A6%AC%EB%8A%94-%EB%B0%A4%EC%9D%B4-%EB%90%98%EB%A9%B4-%EB%B9%9B%EB%82%9C%EB%8B%A4-we-shine-at-night/",
+          "label": "POCLANOS — single release and guest vocal credits",
+          "language": "Korean and English"
+        },
+        {
+          "url": "https://parannoul.bandcamp.com/track/we-shine-at-night",
+          "label": "Parannoul on Bandcamp — After the Magic track and release date",
+          "language": "Korean and English"
+        }
+      ],
+      "guideTags": [
+        "guitars-and-bands"
+      ],
+      "listeningNote": "POCLANOS credits Della Zyr and contributors from around the world with guest vocals. The song came out as a single on January 11, 2023, and appeared later that month on After the Magic.",
+      "credits": "Lyrics by Parannoul; music by Parannoul; arranged by Parannoul.",
+      "lyricNotes": {
+        "heading": "What the photo album can hold",
+        "themes": [
+          "Shared memories",
+          "Growing apart"
+        ],
+        "paragraphs": [
+          "The old photo album preserves the days they spent together, but the speaker can no longer remember what they promised. What lingers is the feeling of taking unfamiliar hands on a summer night. The fireworks keep going after the group has lost its own brightness, and the speaker wonders how much of that closeness will stay with them.",
+          "The speaker then asks the others to put some colour into their ordinary days. The repeated invitation to go home leaves room for two wishes at once: to return to a place they know, or to feel close again as they did that night."
+        ],
+        "source": {
+          "url": "https://music.bugs.co.kr/track/32761201?wl_ref=list_tr_08_mab",
+          "label": "Bugs — lyrics for We Shine at Night",
+          "language": "Korean and English"
+        }
+      }
+    },
+    {
+      "id": "parannoul-gold-river",
+      "artistId": "parannoul",
+      "slug": "gold-river",
+      "album": "Gold River",
+      "release": "Gold River - Single",
+      "year": "2024",
+      "releaseDate": "2024-05-09",
+      "genre": "INDIE ROCK",
+      "image": "parannoul-gold-river.jpg",
+      "track": "Gold River",
+      "koreanTitle": "황금빛 강",
+      "duration": "05:12",
+      "provider": "youtube",
+      "videoId": "5SoXPvpADRs",
+      "channel": "파란노을 (Parannoul)",
+      "url": "https://www.youtube.com/watch?v=5SoXPvpADRs",
+      "videoType": "music-video",
+      "note": "A promise to remember someone as the years pass.",
+      "description": "A sunrise and a remark they never answered stay with the speaker. As the years pass, they promise to remember the other person’s golden river.",
+      "source": "https://music.apple.com/us/album/gold-river-single/1744324194",
+      "sourceName": "Parannoul — Gold River - Single on Apple Music",
+      "sourceLanguage": "English",
+      "extraSources": [
+        {
+          "url": "https://www.genie.co.kr/detail/songInfo?xgnm=106376824",
+          "label": "Genie — lyrics and single credits",
+          "language": "Korean"
+        },
+        {
+          "url": "https://poclanos.com/album/%ED%99%A9%EA%B8%88%EB%B9%9B-%EA%B0%95-gold-river/",
+          "label": "POCLANOS — single release note and production credits",
+          "language": "Korean and English"
+        }
+      ],
+      "guideTags": [
+        "guitars-and-bands"
+      ],
+      "listeningNote": "The POCLANOS release note asks whether a life can be said to have ended once a person forgets everything they achieved. Parannoul produced, mixed and mastered the single, which came out on May 9, 2024.",
+      "credits": "Lyrics by Parannoul; music by Parannoul; arranged by Parannoul."
     }
   ],
   "featuredArtists": [

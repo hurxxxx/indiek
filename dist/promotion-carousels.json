@@ -1403,6 +1403,44 @@
     },
     {
       "pageKind": "artist",
+      "pageId": "parannoul",
+      "path": "/artists/parannoul/we-shine-at-night/",
+      "description": "An old photo album holds memories of the days the group spent together, even as the details begin to fade. In “We Shine at Night,” the speaker wonders whether they’ll remember one another once those days are behind them. Lyrics meaning in English, credits, background and release details.",
+      "artistIds": [
+        "parannoul"
+      ],
+      "title": "Parannoul — We Shine at Night",
+      "slides": [
+        {
+          "kind": "cover",
+          "image": "/assets/social/carousel/artists-parannoul-1.jpg",
+          "altText": "Slide 1 of 4. indiek lyric notes: Parannoul — “We Shine at Night”. What the photo album can hold.",
+          "sha256": "1f6829bc582285c0c1e316234cbd892200cfad1b4c0d78a0d1214b0b1d7cced9"
+        },
+        {
+          "kind": "text",
+          "image": "/assets/social/carousel/artists-parannoul-2.jpg",
+          "altText": "Slide 2 of 4. The old photo album preserves the days they spent together, but the speaker can no longer remember what they promised. What lingers is the feeling of taking unfamiliar hands on a summer night. The fireworks keep going after the group has lost its own brightness, and the speaker wonders how much of that closeness will stay with them.",
+          "text": "The old photo album preserves the days they spent together, but the speaker can no longer remember what they promised. What lingers is the feeling of taking unfamiliar hands on a summer night. The fireworks keep going after the group has lost its own brightness, and the speaker wonders how much of that closeness will stay with them.",
+          "sha256": "a70691984eebf5691ee06459fd25b0156cc608b942145d8426998454c120a79b"
+        },
+        {
+          "kind": "text",
+          "image": "/assets/social/carousel/artists-parannoul-3.jpg",
+          "altText": "Slide 3 of 4. The speaker then asks the others to put some colour into their ordinary days. The repeated invitation to go home leaves room for two wishes at once: to return to a place they know, or to feel close again as they did that night.",
+          "text": "The speaker then asks the others to put some colour into their ordinary days. The repeated invitation to go home leaves room for two wishes at once: to return to a place they know, or to feel close again as they did that night.",
+          "sha256": "333b78c4cd8d96ea983ee5edfb032d222f792b6616b1e2fec47e9ddac5775275"
+        },
+        {
+          "kind": "end",
+          "image": "/assets/social/carousel/artists-parannoul-4.jpg",
+          "altText": "Slide 4 of 4. Read the full notes and play the official recording at indiek.com/artists/parannoul/we-shine-at-night/",
+          "sha256": "c1a4fea917307ceb94ae10f2c906fb332bb5529b7c54a6c8b44e4eec4ae09d08"
+        }
+      ]
+    },
+    {
+      "pageKind": "artist",
       "pageId": "yoon-mirae",
       "path": "/artists/yoon-mirae/breath/",
       "description": "In “Breath”, guitar leaves plenty of space around Yoon Mirae’s voice. The song is about the ordinary things that keep bringing back someone who is no longer there. Lyrics meaning in English, credits, background and release details.",

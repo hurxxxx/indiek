@@ -595,6 +595,18 @@
       "altText": "indiek listening notes: Chudahye Chagis — Heosse!. Typographic card."
     },
     {
+      "id": "parannoul",
+      "kind": "artist",
+      "title": "Parannoul — We Shine at Night",
+      "path": "/artists/parannoul/",
+      "description": "An old photo album holds memories of the days the group spent together, even as the details begin to fade. In “We Shine at Night,” the speaker wonders whether they’ll remember one another once those days are behind them.",
+      "artistIds": [
+        "parannoul"
+      ],
+      "image": "/assets/social/artists-parannoul.jpg",
+      "altText": "indiek listening notes: Parannoul — We Shine at Night. Typographic card."
+    },
+    {
       "id": "yoon-mirae",
       "kind": "artist",
       "title": "Yoon Mirae — Breath",
@@ -651,6 +663,7 @@
         "hyukoh",
         "adoy",
         "chudahye-chagis",
+        "parannoul",
         "yoon-mirae"
       ],
       "image": "/assets/social/notes-korean-indie-where-to-start.jpg",
@@ -725,7 +738,8 @@
         "shin-in-ryu",
         "hyukoh",
         "adoy",
-        "chudahye-chagis"
+        "chudahye-chagis",
+        "parannoul"
       ],
       "image": "/assets/social/notes-guitars-and-bands.jpg",
       "altText": "indiek listening guide: Guitars & bands. Typographic card."

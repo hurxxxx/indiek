@@ -662,6 +662,28 @@
       "status": "unconfirmed",
       "checked": "2026-12-01",
       "notes": "Release artwork used to identify the selected recording. No reuse licence established; source credit does not establish permission."
+    },
+    {
+      "file": "parannoul-we-shine-at-night.jpg",
+      "label": "Parannoul — We Shine at Night - Single artwork",
+      "source": "https://music.apple.com/us/album/we-shine-at-night-single/1664006241",
+      "original": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/b0/f2/a7/b0f2a713-257a-6a9e-2701-72b141774e8d/8809900756060.jpg/1200x1200bb.jpg",
+      "credit": "Apple Music release artwork",
+      "language": "English",
+      "status": "unconfirmed",
+      "checked": "2026-12-01",
+      "notes": "Release artwork used to identify the selected recording. No reuse licence established; source credit does not establish permission."
+    },
+    {
+      "file": "parannoul-gold-river.jpg",
+      "label": "Parannoul — Gold River - Single artwork",
+      "source": "https://music.apple.com/us/album/gold-river-single/1744324194",
+      "original": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fa/d7/c0/fad7c0dd-0cf8-788b-5344-9d798d046069/8800242663436.jpg/1200x1200bb.jpg",
+      "credit": "Apple Music release artwork",
+      "language": "English",
+      "status": "unconfirmed",
+      "checked": "2026-12-01",
+      "notes": "Release artwork used to identify the selected recording. No reuse licence established; source credit does not establish permission."
     }
   ]
 }

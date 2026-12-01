@@ -463,6 +463,29 @@
           }
         ]
       }
+    },
+    "parannoul": {
+      "artistId": "parannoul",
+      "batch": "batch-5",
+      "addedAt": "2026-12-01",
+      "candidate": {
+        "score": 20.3,
+        "rank": 30,
+        "approved": {
+          "date": "2026-11-30",
+          "by": "user"
+        },
+        "signals": [
+          {
+            "type": "community",
+            "url": "https://www.reddit.com/r/kpophelp/comments/1vgqdjg/any_artist_recommendations_based_on_my_current/"
+          },
+          {
+            "type": "recognition",
+            "url": "https://koreanmusicawards.com/project/파란노을parannoul-after-the-magic/"
+          }
+        ]
+      }
     }
   },
   "tracks": {
@@ -5196,6 +5219,402 @@
             "missing": []
           }
         ]
+      }
+    },
+    "parannoul-we-shine-at-night": {
+      "trackId": "parannoul-we-shine-at-night",
+      "artistId": "parannoul",
+      "batch": "batch-5",
+      "grade": "A",
+      "role": "primary",
+      "addedAt": "2026-12-01",
+      "contentHash": "6884d4c1b99f1525616199ea090f38fa55f3b8bdc611676faa8016faced7e8ea",
+      "skillRevision": "dc16dfda19fca2b823e8083a79fc371d979f8469ed3087c3efc346ac1a009f23",
+      "reviewedAt": "2026-12-01T03:17:31.427Z",
+      "sources": [
+        "https://pitchfork.com/features/article/parannoul-and-the-new-generation-of-korean-indie/",
+        "https://www.genie.co.kr/detail/songInfo?xgnm=99907362",
+        "https://poclanos.com/album/%EC%9A%B0%EB%A6%AC%EB%8A%94-%EB%B0%A4%EC%9D%B4-%EB%90%98%EB%A9%B4-%EB%B9%9B%EB%82%9C%EB%8B%A4-we-shine-at-night/",
+        "https://parannoul.bandcamp.com/track/we-shine-at-night",
+        "https://music.bugs.co.kr/track/32761201?wl_ref=list_tr_08_mab"
+      ],
+      "release": {
+        "appleMusic": "https://music.apple.com/us/album/we-shine-at-night-single/1664006241",
+        "trackName": "We Shine at Night",
+        "releaseDate": "2023-01-11",
+        "checkedAt": "2026-12-01T03:13:42.555Z"
+      },
+      "playback": {
+        "videoId": "s7JAPnGPOVI",
+        "state": "playing",
+        "checkedAt": "2026-12-01T03:13:48.164Z",
+        "advancedSeconds": 3.5,
+        "method": "headless Chrome, youtube-nocookie embed with the site player parameters, muted autoplay",
+        "channel": "POCLANOS",
+        "official": "label channel on the official-channel list (Hand-reviewed official upload in the catalogue (kim-sawol))",
+        "tried": [
+          {
+            "videoId": "s7JAPnGPOVI",
+            "channel": "POCLANOS",
+            "state": "playing"
+          }
+        ],
+        "recheckedAt": "2026-12-01T03:36:21.040Z"
+      },
+      "facts": {
+        "approved": true,
+        "reason": "The exact entries are supported by the seven supplied page captures and the pipeline’s Apple Music and embedded-player checks. The Genie credits match the single editions. The album edition’s additional arrangement credit does not apply to the single entry. The lyric descriptions follow the cited text, and the reading of the invitation to go home is framed as a possibility.",
+        "checkedURLs": [
+          "https://pitchfork.com/features/article/parannoul-and-the-new-generation-of-korean-indie/",
+          "https://www.genie.co.kr/detail/songInfo?xgnm=99907362",
+          "https://poclanos.com/album/%EC%9A%B0%EB%A6%AC%EB%8A%94-%EB%B0%A4%EC%9D%B4-%EB%90%98%EB%A9%B4-%EB%B9%9B%EB%82%9C%EB%8B%A4-we-shine-at-night/",
+          "https://parannoul.bandcamp.com/track/we-shine-at-night",
+          "https://music.bugs.co.kr/track/32761201?wl_ref=list_tr_08_mab",
+          "https://www.genie.co.kr/detail/songInfo?xgnm=106376824",
+          "https://poclanos.com/album/%ED%99%A9%EA%B8%88%EB%B9%9B-%EA%B0%95-gold-river/"
+        ],
+        "supportedClaims": [
+          {
+            "claim": "The Pitchfork profile identifies the artist as 파란노을 (Parannoul) and covers him as a rock artist.",
+            "sourceURL": "https://pitchfork.com/features/article/parannoul-and-the-new-generation-of-korean-indie/",
+            "evidence": "Tags 파란노을 (Parannoul) Rock"
+          },
+          {
+            "claim": "Parannoul started making music at home in high school using a recording program’s free trial.",
+            "sourceURL": "https://pitchfork.com/features/article/parannoul-and-the-new-generation-of-korean-indie/",
+            "evidence": "making music with a free trial of a recording program in his bedroom as a high school student"
+          },
+          {
+            "claim": "The Cafe Idaho set in Seoul followed Parannoul’s first live show the previous night at Rolling Hall.",
+            "sourceURL": "https://pitchfork.com/features/article/parannoul-and-the-new-generation-of-korean-indie/",
+            "evidence": "Cafe Idaho, an art space in Seoul’s laidback Mangwon-dong neighborhood. It’s an afterparty, and a bit of an encore, after Parannoul’s first-ever live show the previous night at Rolling Hall"
+          },
+          {
+            "claim": "Asian Glow and Della Zyr were among the solo artists backing Parannoul at Cafe Idaho.",
+            "sourceURL": "https://pitchfork.com/features/article/parannoul-and-the-new-generation-of-korean-indie/",
+            "evidence": "Asian Glow (Shin Gyungwon), Brokenteeth (Kim Minha), Della Zyr , Wapddi (Yang Jihoon), and Fin Fior (Lee Junha), all similarly minded solo artists, take the stage as the backing band"
+          },
+          {
+            "claim": "The backing band played songs Parannoul had written alone on his computer.",
+            "sourceURL": "https://pitchfork.com/features/article/parannoul-and-the-new-generation-of-korean-indie/",
+            "evidence": "songs that Parannoul initially composed in solitude at his computer"
+          },
+          {
+            "claim": "Let’s Walk on the Path of a Blue Cat was his first release under the Parannoul name.",
+            "sourceURL": "https://pitchfork.com/features/article/parannoul-and-the-new-generation-of-korean-indie/",
+            "evidence": "Let’s Walk on the Path of a Blue Cat , his first release under the Parannoul moniker"
+          },
+          {
+            "claim": "His second album was To See the Next Part of the Dream.",
+            "sourceURL": "https://pitchfork.com/features/article/parannoul-and-the-new-generation-of-korean-indie/",
+            "evidence": "That second album was To See the Next Part of the Dream"
+          },
+          {
+            "claim": "Genie credits Parannoul with lyrics, composition and arrangement for the We Shine at Night single.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=99907362",
+            "evidence": "작사가 파란노을 (Parannoul) 작곡가 파란노을 (Parannoul) 편곡자 파란노을 (Parannoul)"
+          },
+          {
+            "claim": "POCLANOS lists the bilingual title and dates the rock single to January 11, 2023.",
+            "sourceURL": "https://poclanos.com/album/%EC%9A%B0%EB%A6%AC%EB%8A%94-%EB%B0%A4%EC%9D%B4-%EB%90%98%EB%A9%B4-%EB%B9%9B%EB%82%9C%EB%8B%A4-we-shine-at-night/",
+            "evidence": "우리는 밤이 되면 빛난다 (We Shine at Night) Artist 파란노을 (Parannoul) , Release 2023.01.11 Genre Rock , Label 파란노을 Format Single"
+          },
+          {
+            "claim": "POCLANOS credits Della Zyr and contributors from around the world with guest vocals.",
+            "sourceURL": "https://poclanos.com/album/%EC%9A%B0%EB%A6%AC%EB%8A%94-%EB%B0%A4%EC%9D%B4-%EB%90%98%EB%A9%B4-%EB%B9%9B%EB%82%9C%EB%8B%A4-we-shine-at-night/",
+            "evidence": "Featuring Vocal by Della Zyr and people around the world"
+          },
+          {
+            "claim": "We Shine at Night appears on After the Magic, released January 28, 2023.",
+            "sourceURL": "https://parannoul.bandcamp.com/track/we-shine-at-night",
+            "evidence": "credits from After the Magic , released January 28, 2023"
+          },
+          {
+            "claim": "The We Shine at Night lyric recalls days recorded in an old photo album.",
+            "sourceURL": "https://music.bugs.co.kr/track/32761201?wl_ref=list_tr_08_mab",
+            "evidence": "낡은 사진첩에 기록되었던 유리구슬 같은 날들"
+          },
+          {
+            "claim": "The speaker has forgotten what was promised.",
+            "sourceURL": "https://music.bugs.co.kr/track/32761201?wl_ref=list_tr_08_mab",
+            "evidence": "내용을 잊어버린 약속"
+          },
+          {
+            "claim": "The fireworks continue after the group loses its brightness.",
+            "sourceURL": "https://music.bugs.co.kr/track/32761201?wl_ref=list_tr_08_mab",
+            "evidence": "불꽃놀이는 계속되지만 우린 금방 빛을 잃었어"
+          },
+          {
+            "claim": "The lyric recalls taking unfamiliar hands on a summer night and asks whether the group will remember one another.",
+            "sourceURL": "https://music.bugs.co.kr/track/32761201?wl_ref=list_tr_08_mab",
+            "evidence": "낯선 손을 잡고 서로를 이어 세상을 앞질렀던 여름밤 이젠 오지 않는 시간들 이후 우린 서로를 기억할까요"
+          },
+          {
+            "claim": "The speaker invites the group to put colour into their everyday lives.",
+            "sourceURL": "https://music.bugs.co.kr/track/32761201?wl_ref=list_tr_08_mab",
+            "evidence": "흑백의 매일을 칠해보자"
+          },
+          {
+            "claim": "The closing refrain repeats an invitation to go home, which the entry reads as a possible wish to recover the group’s closeness.",
+            "sourceURL": "https://music.bugs.co.kr/track/32761201?wl_ref=list_tr_08_mab",
+            "evidence": "집으로 돌아가자 끝나지 않았어 집으로 돌아가자"
+          },
+          {
+            "claim": "Genie credits Parannoul with lyrics, composition and arrangement for the Gold River single.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=106376824",
+            "evidence": "작사가 파란노을 (Parannoul) 작곡가 파란노을 (Parannoul) 편곡자 파란노을 (Parannoul)"
+          },
+          {
+            "claim": "The Gold River speaker recalls the impression left by a sunrise.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=106376824",
+            "evidence": "눈에 남긴 그 일출의 감각을 되새겨"
+          },
+          {
+            "claim": "The lyric mentions a remark the speaker could not answer.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=106376824",
+            "evidence": "답장 못 한 그 혼잣말"
+          },
+          {
+            "claim": "The ending connects the passing years with a promise to remember the other person’s golden river.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=106376824",
+            "evidence": "해가 또 지나가도 하늘의 모습이 수백 번 달라지고 흐려져도 난 기억의 기억을 기억해 기억의 기억을 잊지 않을게 찬란했던 너의 황금빛 강"
+          },
+          {
+            "claim": "POCLANOS lists the bilingual title and dates the indie rock single to May 9, 2024.",
+            "sourceURL": "https://poclanos.com/album/%ED%99%A9%EA%B8%88%EB%B9%9B-%EA%B0%95-gold-river/",
+            "evidence": "황금빛 강 (Gold River) Artist 파란노을 (Parannoul) , Release 2024-05-09 Genre Alternative , Rock , indie , Label 파란노을 Format single"
+          },
+          {
+            "claim": "The POCLANOS release note asks whether a life can be said to have ended once someone forgets all they achieved.",
+            "sourceURL": "https://poclanos.com/album/%ED%99%A9%EA%B8%88%EB%B9%9B-%EA%B0%95-gold-river/",
+            "evidence": "자신이 이룬 모든 것을 잊은 삶은 죽었다고 할 수 있을까요"
+          },
+          {
+            "claim": "Parannoul produced, mixed and mastered Gold River.",
+            "sourceURL": "https://poclanos.com/album/%ED%99%A9%EA%B8%88%EB%B9%9B-%EA%B0%95-gold-river/",
+            "evidence": "Produced, Mixed, Mastered by Parannoul"
+          }
+        ]
+      },
+      "editorial": {
+        "approved": true,
+        "reason": "The exact revision resolves all three prior findings. Both introductions lead with details specific to their songs, and the Grade A commentary grounds its reading in the photo album, the forgotten promise and the invitation to go home. Both tracks meet their assigned grades using the pipeline’s recording verification. The lyric details were checked against [Bugs for “We Shine at Night”](https://music.bugs.co.kr/track/32761201?wl_ref=list_tr_08_mab) and [Genie for “Gold River”](https://www.genie.co.kr/detail/songInfo?xgnm=106376824).",
+        "gradeChecks": [
+          {
+            "key": "t1",
+            "grade": "A",
+            "meets": true,
+            "missing": []
+          },
+          {
+            "key": "t2",
+            "grade": "B",
+            "meets": true,
+            "missing": []
+          }
+        ]
+      }
+    },
+    "parannoul-gold-river": {
+      "trackId": "parannoul-gold-river",
+      "artistId": "parannoul",
+      "batch": "batch-5",
+      "grade": "B",
+      "role": "additional",
+      "addedAt": "2026-12-01",
+      "contentHash": "244474838137aa9c47810fc4f34688adb50ee706482e981363c50eb676d02fad",
+      "skillRevision": "dc16dfda19fca2b823e8083a79fc371d979f8469ed3087c3efc346ac1a009f23",
+      "reviewedAt": "2026-12-01T03:17:31.427Z",
+      "sources": [
+        "https://pitchfork.com/features/article/parannoul-and-the-new-generation-of-korean-indie/",
+        "https://www.genie.co.kr/detail/songInfo?xgnm=106376824",
+        "https://poclanos.com/album/%ED%99%A9%EA%B8%88%EB%B9%9B-%EA%B0%95-gold-river/"
+      ],
+      "release": {
+        "appleMusic": "https://music.apple.com/us/album/gold-river-single/1744324194",
+        "trackName": "Gold River",
+        "releaseDate": "2024-05-09",
+        "checkedAt": "2026-12-01T03:13:48.327Z"
+      },
+      "playback": {
+        "videoId": "5SoXPvpADRs",
+        "state": "playing",
+        "checkedAt": "2026-12-01T03:13:53.995Z",
+        "advancedSeconds": 3.5,
+        "method": "headless Chrome, youtube-nocookie embed with the site player parameters, muted autoplay",
+        "channel": "파란노을 (Parannoul)",
+        "official": "the artist’s own channel",
+        "tried": [
+          {
+            "videoId": "ACkP8S0nBMU",
+            "channel": "Commune's LIve",
+            "channelURL": "https://www.youtube.com/@communeslive1126",
+            "state": "channel not confirmed as official"
+          },
+          {
+            "videoId": "5SoXPvpADRs",
+            "channel": "파란노을 (Parannoul)",
+            "state": "playing"
+          }
+        ],
+        "recheckedAt": "2026-12-01T03:36:26.089Z"
+      },
+      "facts": {
+        "approved": true,
+        "reason": "The exact entries are supported by the seven supplied page captures and the pipeline’s Apple Music and embedded-player checks. The Genie credits match the single editions. The album edition’s additional arrangement credit does not apply to the single entry. The lyric descriptions follow the cited text, and the reading of the invitation to go home is framed as a possibility.",
+        "checkedURLs": [
+          "https://pitchfork.com/features/article/parannoul-and-the-new-generation-of-korean-indie/",
+          "https://www.genie.co.kr/detail/songInfo?xgnm=99907362",
+          "https://poclanos.com/album/%EC%9A%B0%EB%A6%AC%EB%8A%94-%EB%B0%A4%EC%9D%B4-%EB%90%98%EB%A9%B4-%EB%B9%9B%EB%82%9C%EB%8B%A4-we-shine-at-night/",
+          "https://parannoul.bandcamp.com/track/we-shine-at-night",
+          "https://music.bugs.co.kr/track/32761201?wl_ref=list_tr_08_mab",
+          "https://www.genie.co.kr/detail/songInfo?xgnm=106376824",
+          "https://poclanos.com/album/%ED%99%A9%EA%B8%88%EB%B9%9B-%EA%B0%95-gold-river/"
+        ],
+        "supportedClaims": [
+          {
+            "claim": "The Pitchfork profile identifies the artist as 파란노을 (Parannoul) and covers him as a rock artist.",
+            "sourceURL": "https://pitchfork.com/features/article/parannoul-and-the-new-generation-of-korean-indie/",
+            "evidence": "Tags 파란노을 (Parannoul) Rock"
+          },
+          {
+            "claim": "Parannoul started making music at home in high school using a recording program’s free trial.",
+            "sourceURL": "https://pitchfork.com/features/article/parannoul-and-the-new-generation-of-korean-indie/",
+            "evidence": "making music with a free trial of a recording program in his bedroom as a high school student"
+          },
+          {
+            "claim": "The Cafe Idaho set in Seoul followed Parannoul’s first live show the previous night at Rolling Hall.",
+            "sourceURL": "https://pitchfork.com/features/article/parannoul-and-the-new-generation-of-korean-indie/",
+            "evidence": "Cafe Idaho, an art space in Seoul’s laidback Mangwon-dong neighborhood. It’s an afterparty, and a bit of an encore, after Parannoul’s first-ever live show the previous night at Rolling Hall"
+          },
+          {
+            "claim": "Asian Glow and Della Zyr were among the solo artists backing Parannoul at Cafe Idaho.",
+            "sourceURL": "https://pitchfork.com/features/article/parannoul-and-the-new-generation-of-korean-indie/",
+            "evidence": "Asian Glow (Shin Gyungwon), Brokenteeth (Kim Minha), Della Zyr , Wapddi (Yang Jihoon), and Fin Fior (Lee Junha), all similarly minded solo artists, take the stage as the backing band"
+          },
+          {
+            "claim": "The backing band played songs Parannoul had written alone on his computer.",
+            "sourceURL": "https://pitchfork.com/features/article/parannoul-and-the-new-generation-of-korean-indie/",
+            "evidence": "songs that Parannoul initially composed in solitude at his computer"
+          },
+          {
+            "claim": "Let’s Walk on the Path of a Blue Cat was his first release under the Parannoul name.",
+            "sourceURL": "https://pitchfork.com/features/article/parannoul-and-the-new-generation-of-korean-indie/",
+            "evidence": "Let’s Walk on the Path of a Blue Cat , his first release under the Parannoul moniker"
+          },
+          {
+            "claim": "His second album was To See the Next Part of the Dream.",
+            "sourceURL": "https://pitchfork.com/features/article/parannoul-and-the-new-generation-of-korean-indie/",
+            "evidence": "That second album was To See the Next Part of the Dream"
+          },
+          {
+            "claim": "Genie credits Parannoul with lyrics, composition and arrangement for the We Shine at Night single.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=99907362",
+            "evidence": "작사가 파란노을 (Parannoul) 작곡가 파란노을 (Parannoul) 편곡자 파란노을 (Parannoul)"
+          },
+          {
+            "claim": "POCLANOS lists the bilingual title and dates the rock single to January 11, 2023.",
+            "sourceURL": "https://poclanos.com/album/%EC%9A%B0%EB%A6%AC%EB%8A%94-%EB%B0%A4%EC%9D%B4-%EB%90%98%EB%A9%B4-%EB%B9%9B%EB%82%9C%EB%8B%A4-we-shine-at-night/",
+            "evidence": "우리는 밤이 되면 빛난다 (We Shine at Night) Artist 파란노을 (Parannoul) , Release 2023.01.11 Genre Rock , Label 파란노을 Format Single"
+          },
+          {
+            "claim": "POCLANOS credits Della Zyr and contributors from around the world with guest vocals.",
+            "sourceURL": "https://poclanos.com/album/%EC%9A%B0%EB%A6%AC%EB%8A%94-%EB%B0%A4%EC%9D%B4-%EB%90%98%EB%A9%B4-%EB%B9%9B%EB%82%9C%EB%8B%A4-we-shine-at-night/",
+            "evidence": "Featuring Vocal by Della Zyr and people around the world"
+          },
+          {
+            "claim": "We Shine at Night appears on After the Magic, released January 28, 2023.",
+            "sourceURL": "https://parannoul.bandcamp.com/track/we-shine-at-night",
+            "evidence": "credits from After the Magic , released January 28, 2023"
+          },
+          {
+            "claim": "The We Shine at Night lyric recalls days recorded in an old photo album.",
+            "sourceURL": "https://music.bugs.co.kr/track/32761201?wl_ref=list_tr_08_mab",
+            "evidence": "낡은 사진첩에 기록되었던 유리구슬 같은 날들"
+          },
+          {
+            "claim": "The speaker has forgotten what was promised.",
+            "sourceURL": "https://music.bugs.co.kr/track/32761201?wl_ref=list_tr_08_mab",
+            "evidence": "내용을 잊어버린 약속"
+          },
+          {
+            "claim": "The fireworks continue after the group loses its brightness.",
+            "sourceURL": "https://music.bugs.co.kr/track/32761201?wl_ref=list_tr_08_mab",
+            "evidence": "불꽃놀이는 계속되지만 우린 금방 빛을 잃었어"
+          },
+          {
+            "claim": "The lyric recalls taking unfamiliar hands on a summer night and asks whether the group will remember one another.",
+            "sourceURL": "https://music.bugs.co.kr/track/32761201?wl_ref=list_tr_08_mab",
+            "evidence": "낯선 손을 잡고 서로를 이어 세상을 앞질렀던 여름밤 이젠 오지 않는 시간들 이후 우린 서로를 기억할까요"
+          },
+          {
+            "claim": "The speaker invites the group to put colour into their everyday lives.",
+            "sourceURL": "https://music.bugs.co.kr/track/32761201?wl_ref=list_tr_08_mab",
+            "evidence": "흑백의 매일을 칠해보자"
+          },
+          {
+            "claim": "The closing refrain repeats an invitation to go home, which the entry reads as a possible wish to recover the group’s closeness.",
+            "sourceURL": "https://music.bugs.co.kr/track/32761201?wl_ref=list_tr_08_mab",
+            "evidence": "집으로 돌아가자 끝나지 않았어 집으로 돌아가자"
+          },
+          {
+            "claim": "Genie credits Parannoul with lyrics, composition and arrangement for the Gold River single.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=106376824",
+            "evidence": "작사가 파란노을 (Parannoul) 작곡가 파란노을 (Parannoul) 편곡자 파란노을 (Parannoul)"
+          },
+          {
+            "claim": "The Gold River speaker recalls the impression left by a sunrise.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=106376824",
+            "evidence": "눈에 남긴 그 일출의 감각을 되새겨"
+          },
+          {
+            "claim": "The lyric mentions a remark the speaker could not answer.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=106376824",
+            "evidence": "답장 못 한 그 혼잣말"
+          },
+          {
+            "claim": "The ending connects the passing years with a promise to remember the other person’s golden river.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=106376824",
+            "evidence": "해가 또 지나가도 하늘의 모습이 수백 번 달라지고 흐려져도 난 기억의 기억을 기억해 기억의 기억을 잊지 않을게 찬란했던 너의 황금빛 강"
+          },
+          {
+            "claim": "POCLANOS lists the bilingual title and dates the indie rock single to May 9, 2024.",
+            "sourceURL": "https://poclanos.com/album/%ED%99%A9%EA%B8%88%EB%B9%9B-%EA%B0%95-gold-river/",
+            "evidence": "황금빛 강 (Gold River) Artist 파란노을 (Parannoul) , Release 2024-05-09 Genre Alternative , Rock , indie , Label 파란노을 Format single"
+          },
+          {
+            "claim": "The POCLANOS release note asks whether a life can be said to have ended once someone forgets all they achieved.",
+            "sourceURL": "https://poclanos.com/album/%ED%99%A9%EA%B8%88%EB%B9%9B-%EA%B0%95-gold-river/",
+            "evidence": "자신이 이룬 모든 것을 잊은 삶은 죽었다고 할 수 있을까요"
+          },
+          {
+            "claim": "Parannoul produced, mixed and mastered Gold River.",
+            "sourceURL": "https://poclanos.com/album/%ED%99%A9%EA%B8%88%EB%B9%9B-%EA%B0%95-gold-river/",
+            "evidence": "Produced, Mixed, Mastered by Parannoul"
+          }
+        ]
+      },
+      "editorial": {
+        "approved": true,
+        "reason": "The exact revision resolves all three prior findings. Both introductions lead with details specific to their songs, and the Grade A commentary grounds its reading in the photo album, the forgotten promise and the invitation to go home. Both tracks meet their assigned grades using the pipeline’s recording verification. The lyric details were checked against [Bugs for “We Shine at Night”](https://music.bugs.co.kr/track/32761201?wl_ref=list_tr_08_mab) and [Genie for “Gold River”](https://www.genie.co.kr/detail/songInfo?xgnm=106376824).",
+        "gradeChecks": [
+          {
+            "key": "t1",
+            "grade": "A",
+            "meets": true,
+            "missing": []
+          },
+          {
+            "key": "t2",
+            "grade": "B",
+            "meets": true,
+            "missing": []
+          }
+        ]
+      },
+      "humanSample": true,
+      "humanReview": {
+        "status": "pending"
       }
     }
   }

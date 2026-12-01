@@ -983,6 +983,54 @@
       }
     ]
   },
+  "parannoul-gold-river.jpg": {
+    "width": 1200,
+    "height": 1200,
+    "variants": [
+      {
+        "src": "/assets/optimized/parannoul-gold-river-320.webp",
+        "width": 320,
+        "height": 320,
+        "bytes": 14540
+      },
+      {
+        "src": "/assets/optimized/parannoul-gold-river-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 34298
+      },
+      {
+        "src": "/assets/optimized/parannoul-gold-river-1000.webp",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 60014
+      }
+    ]
+  },
+  "parannoul-we-shine-at-night.jpg": {
+    "width": 1200,
+    "height": 1200,
+    "variants": [
+      {
+        "src": "/assets/optimized/parannoul-we-shine-at-night-320.webp",
+        "width": 320,
+        "height": 320,
+        "bytes": 27584
+      },
+      {
+        "src": "/assets/optimized/parannoul-we-shine-at-night-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 72952
+      },
+      {
+        "src": "/assets/optimized/parannoul-we-shine-at-night-1000.webp",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 128096
+      }
+    ]
+  },
   "say-sue-me-where-we-were-together.jpg": {
     "width": 1200,
     "height": 1200,
