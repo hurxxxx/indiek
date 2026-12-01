@@ -8,7 +8,7 @@ Score (0–100) = 0.05 × streaming + 0.15 × community + 0.4 × recognition + 0
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | `say-sue-me` | Say Sue Me (세이수미) | bands | band-scene, indie | 44.9 | 1432 | community 0.25, ost 0.67, scene 0.33, recognition 0.67 | So Tender / My Heart | added (batch-1) |
 | 2 | `lacuna` | Lacuna (라쿠나) | bands | band-scene, indie | 41.2 | 466 | community 0.25, scene 0.33, recognition 0.67 | Dancing in the Rain | added (batch-2) |
-| 3 | `wave-to-earth` | wave to earth (웨이브투어스) | bands | indie | 34.6 | 44024 | community 0.25, recognition 0.67 | seasons / bad | approved (batch-4) |
+| 3 | `wave-to-earth` | wave to earth (웨이브투어스) | bands | indie | 34.6 | 44024 | community 0.25, recognition 0.67 | seasons / bad | proposed (2026-12-01: batch-4 preparation found no embeddable official recording (official, Topic and broadcaster uploads all disable embedding); set aside.) |
 | 4 | `meaningful-stone` | Meaningful Stone (김뜻돌) | solo | indie | 33 | 674 | community 0.25, recognition 0.67 | Beep-Boop, Beep-Boop | added (batch-1) |
 | 5 | `ohchill` | OHCHILL (오칠) | bands | band-scene, indie | 31.3 | 9 | community 0.25, recognition 0.67 | Dead Letter | added (batch-2) |
 | 6 | `leehi` | LEEHI (이하이) | solo | rnb-soul | 30.7 | 30748 | recognition 0.67 | H.S.K.T. (feat. Wonstein) | proposed |
@@ -32,10 +32,10 @@ Score (0–100) = 0.05 × streaming + 0.15 × community + 0.4 × recognition + 0
 | 24 | `suran` | SURAN (수란) | solo | rnb-soul | 22 | 12783 | ost 0.33, scene 0.67 | Heartbeat / Wine (feat. 창모) | proposed |
 | 25 | `dasutt` | DASUTT (다섯) | bands | indie, band-scene | 21.3 | 656 | community 0.25, ost 0.33, recognition 0.33 | YOUR EYES / Youth | proposed (streaming profile unconfirmed: catalogue hidden in this region, so the profile could not be compared) |
 | 26 | `onewe` | ONEWE (원위) | bands | idol-band | 20.9 | 14748 | community 0.25, recognition 0.33 | AuRoRa | proposed |
-| 27 | `hyukoh` | HYUKOH (혁오) | bands | indie, band-scene | 20.7 | 10100 | community 0.25, recognition 0.33 | Comes and Goes / New born | approved (batch-4) |
+| 27 | `hyukoh` | HYUKOH (혁오) | bands | indie, band-scene | 20.7 | 10100 | community 0.25, recognition 0.33 | Comes and Goes / New born | proposed (2026-12-01: added in batch-4, then withdrawn by the user before publication; not on indiek.) |
 | 28 | `tabber` | Tabber (태버) | solo | rnb-soul | 20.6 | 8129 | community 0.25, recognition 0.33 | Chi-Ka (feat. DEAN) / 007 (feat. Syd) | proposed |
 | 29 | `rad-museum` | Rad Museum (라드뮤지엄) | solo | rnb-soul | 20.5 | 5976 | community 0.25, recognition 0.33 | Dancing In The Rain / Tiny Little Boy (feat. DEAN) | proposed |
-| 30 | `parannoul` | Parannoul (파란노을) | solo | indie | 20.3 | 3236 | community 0.25, recognition 0.33 |  | approved (batch-5) |
+| 30 | `parannoul` | Parannoul (파란노을) | solo | indie | 20.3 | 3236 | community 0.25, recognition 0.33 |  | added (batch-5) |
 | 31 | `bye-bye-badman` | Bye Bye Badman (바이바이배드맨) | bands | band-scene, indie | 19.5 | 488 | community 0.25, recognition 0.33 | Wave | proposed |
 | 32 | `crying-nut` | Crying Nut (크라잉넛) | bands | band-scene | 19.4 | 392 | community 0.25, recognition 0.33 | Myeong-dong Calling | proposed |
 | 33 | `dragon-pony` | Dragon Pony (드래곤포니) | bands | band-scene | 19.3 | 740 | scene 0.67 |  | proposed |
@@ -47,7 +47,7 @@ Score (0–100) = 0.05 × streaming + 0.15 × community + 0.4 × recognition + 0
 | 39 | `hathaw9y` | hathaw9y (해서웨이) | bands | band-scene | 18.6 | 122 | scene 0.67 |  | proposed |
 | 40 | `isaac-hong` | Isaac Hong (홍이삭) | solo | indie, folk-acoustic | 18 | 2185 | ost 0.33, recognition 0.33 | I Think I Know / I Can | proposed |
 | 41 | `savina-and-drones` | Savina & Drones (사비나앤드론즈) | solo | indie | 18 | 2085 | ost 0.33, recognition 0.33 | Glass Bridge / Nobody Knows | proposed |
-| 42 | `10cm` | 10CM (십센치) | solo | folk-acoustic | 17.7 | 21097 | community 0.25, ost 0.33, scene 0.33 | Spring Snow / Tell Me It's Not a Dream | approved (batch-4) |
+| 42 | `10cm` | 10CM (십센치) | solo | folk-acoustic | 17.7 | 21097 | community 0.25, ost 0.33, scene 0.33 | Spring Snow / Tell Me It's Not a Dream | approved (batch-6) (2026-12-01: batch-4 preparation exhausted repeatedly (unresolved credit and soundtrack-source fact issues); set aside by the user decision to publish the rest.) |
 | 43 | `leebada` | LEEBADA (이바다) | solo | rnb-soul | 17.7 | 1052 | ost 0.33, recognition 0.33 | Dreams / High (feat. PENOMECO) | proposed |
 | 44 | `yaeji` | Yaeji (예지) | solo | other-adjacent | 17.4 | 28867 | recognition 0.33 | For Granted | proposed |
 | 45 | `gemini` | Gemini (제미나이) | solo | rnb-soul | 17.3 | 24229 | recognition 0.33 | Know me / mon amour | proposed |
@@ -60,7 +60,7 @@ Score (0–100) = 0.05 × streaming + 0.15 × community + 0.4 × recognition + 0
 | 52 | `jiselle` | JISELLE (지셀) | solo | rnb-soul | 16.4 | 2162 | recognition 0.33 | Missed call (feat. CHANCELLOR) | proposed |
 | 53 | `madmans-esprit` | Madmans Esprit (매드맨즈 에스프리) | solo | other-adjacent | 16.4 | 2275 | recognition 0.33 |  | proposed |
 | 54 | `trap` | TRAP (트랩) | bands | band-scene | 16.4 | 2229 | recognition 0.33 |  | proposed |
-| 55 | `leenalchi` | LEENALCHI (이날치) | bands | band-scene | 16.3 | 1967 | recognition 0.33 | Tiger Is Coming | approved (batch-5) |
+| 55 | `leenalchi` | LEENALCHI (이날치) | bands | band-scene | 16.3 | 1967 | recognition 0.33 | Tiger Is Coming | added (batch-5) |
 | 56 | `moonsun` | MOONSUN (문선) | solo | indie | 16.3 | 2066 | recognition 0.33 | TOM | proposed |
 | 57 | `devita` | DeVita (드비타) | solo | rnb-soul | 16.2 | 1542 | recognition 0.33 | Bonnie & Clyde | proposed |
 | 58 | `w24` | W24 (더블유24) | bands | idol-band | 16.1 | 1283 | recognition 0.33 |  | proposed |
@@ -103,7 +103,7 @@ Score (0–100) = 0.05 × streaming + 0.15 × community + 0.4 × recognition + 0
 | 95 | `milena` | Milena (밀레나) | solo | rnb-soul | 15.3 | 140 | recognition 0.33 |  | proposed |
 | 96 | `parasol` | Parasol (파라솔) | bands | indie | 15.3 | 154 | recognition 0.33 | Pillow and Ceiling | proposed |
 | 97 | `yi-sung-yol` | Yi Sung Yol (이승열) | solo | indie | 15.3 | 163 | recognition 0.33 | Fly | proposed |
-| 98 | `chudahye-chagis` | Chudahye Chagis (추다혜차지스) | bands | rnb-soul | 15.2 | 112 | recognition 0.33 | Heosse! | approved (batch-5) |
+| 98 | `chudahye-chagis` | Chudahye Chagis (추다혜차지스) | bands | rnb-soul | 15.2 | 112 | recognition 0.33 | Heosse! | added (batch-5) |
 | 99 | `jambinai` | Jambinai (잠비나이) | bands | band-scene | 15.2 | 2535 | community 0.25, scene 0.33 |  | proposed |
 | 100 | `jihye-lee-orchestra` | Jihye Lee Orchestra (지혜리 오케스트라) | bands | jazz | 15.2 | 130 | recognition 0.33 | Why is That | proposed |
 | 101 | `jung-in` | Jung In (정인) | solo | rnb-soul | 15.2 | 117 | recognition 0.33 | Blame | proposed |
@@ -113,10 +113,10 @@ Score (0–100) = 0.05 × streaming + 0.15 × community + 0.4 × recognition + 0
 | 105 | `damons-year` | Damons year (데이먼스이어) | solo | indie | 15.1 | 86 | recognition 0.33 |  | proposed |
 | 106 | `jclef` | JCLEF (제이클레프) | solo | rnb-soul | 15.1 | 95 | recognition 0.33 | mama, see | proposed |
 | 107 | `jisokuryclub` | jisokuryClub (지소쿠리클럽) | bands | band-scene | 15.1 | 81 | recognition 0.33 |  | proposed |
-| 108 | `shin-in-ryu` | Shin In Ryu (신인류) | bands | band-scene | 15.1 | 78 | recognition 0.33 |  | approved (batch-5) |
+| 108 | `shin-in-ryu` | Shin In Ryu (신인류) | bands | band-scene | 15.1 | 78 | recognition 0.33 |  | added (batch-5) |
 | 109 | `tuesday-beach-club` | Tuesday Beach Club (튜즈데이 비치 클럽) | bands | indie | 15.1 | 88 | recognition 0.33 | LOBSTER KING | proposed |
 | 110 | `9-and-the-numbers` | 9 and the Numbers (9와 숫자들) | bands | indie | 15 | 62 | recognition 0.33 | Tear Wind | proposed |
-| 111 | `adoy` | ADOY (아도이) | bands | band-scene, indie | 15 | 1814 | community 0.25, scene 0.33 | Wonder / Grace | approved (batch-4) |
+| 111 | `adoy` | ADOY (아도이) | bands | band-scene, indie | 15 | 1814 | community 0.25, scene 0.33 | Wonder / Grace | added (batch-4) |
 | 112 | `cheeze` | CHEEZE (치즈) | solo | indie | 15 | 4927 | ost 0.67, scene 0.33 | Little by Little / Madeleine Love | proposed |
 | 113 | `dabda` | Dabda (다브다) | bands | indie | 15 | 62 | recognition 0.33 | Flower Tail | proposed |
 | 114 | `jinbo-the-superfreak` | JINBO the SuperFreak (진보) | solo | rnb-soul | 15 | 68 | recognition 0.33 | So to Say (feat. Crush & Hoody) | proposed |

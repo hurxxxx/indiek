@@ -13,7 +13,7 @@ const freshCatalogue = () => JSON.parse(JSON.stringify(catalogue));
 test('listening guides cover every artist with the intended opening tracks and counts',()=>{
   const guides = getListeningGuides(catalogue);
   assert.deepEqual(guides.filter(g=>g.selection!=='curated').map(g=>[g.id,g.records.length,g.records[0].id]),[
-    ['on-stage',29,'sunwoojunga'],['guitars-and-bands',38,'black-skirts'],['distinct-voices',30,'yoon-mirae'],
+    ['on-stage',30,'sunwoojunga'],['guitars-and-bands',38,'black-skirts'],['distinct-voices',32,'yoon-mirae'],
   ]);
   assert.deepEqual([...new Set(guides.flatMap(g=>g.records.map(r=>r.id)))].sort(),[...records,editorPick].map(r=>r.id).sort());
   for (const guide of guides) assert.equal(new Set(guide.records.map(r=>r.id)).size,guide.records.length);
@@ -76,7 +76,7 @@ test('empty search includes all shelf entries and the editor pick',()=>{
 });
 test('the artist directory includes new artists and the editor pick without changing saved playback order',()=>{
   const edited=freshCatalogue();
-  const added={...edited.records[0],id:'new-artist',artistId:'new-artist',primaryTrackId:'new-artist',artist:'Aaa New Artist'};
+  const added={...edited.records[0],id:'new-artist',artistId:'new-artist',primaryTrackId:'new-artist',artist:'00 New Artist'};
   edited.records.push(added);
   const original=edited.records.map(r=>r.id);
   const directory=getArtistDirectory(edited);

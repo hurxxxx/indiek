@@ -92,7 +92,8 @@ export async function applyApproved({root, state, config, files, batch, deps = {
   atomicWrite(batchFile, json(data));
   (deps.images || (() => execFileSync('python3', [path.join(root, 'scripts/prepare-images.py')], {cwd:root, stdio:'inherit'})))();
   // Non-blocking review notes are printed so the human check sees them alongside the sample.
-  for (const id of added) { const r = ledger.tracks[id]; for (const n of [...(r.facts?.notes || []), ...(r.editorial?.suggestions || [])]) console.log(`note ${id}: ${n}`); }
+  // One review covers an artist's songs, so each note is printed once.
+  for (const n of new Set(added.flatMap(id => [...(ledger.tracks[id].facts?.notes || []), ...(ledger.tracks[id].editorial?.suggestions || [])]))) console.log(`note: ${n}`);
   console.log(`Added ${added.length} tracks: ${added.join(', ')}. Human review sample: ${[...sample].join(', ')}.\nNext: npm run build && npm run check, then review the pages on desktop and mobile.`);
   return {added, sample:[...sample]};
 }

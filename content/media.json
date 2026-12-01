@@ -1,4 +1,52 @@
 {
+  "10cm-lovely-runner-original-television-soundtrack-pt-8.jpg": {
+    "width": 1200,
+    "height": 1200,
+    "variants": [
+      {
+        "src": "/assets/optimized/10cm-lovely-runner-original-television-soundtrack-pt-8-320.webp",
+        "width": 320,
+        "height": 320,
+        "bytes": 19416
+      },
+      {
+        "src": "/assets/optimized/10cm-lovely-runner-original-television-soundtrack-pt-8-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 45608
+      },
+      {
+        "src": "/assets/optimized/10cm-lovely-runner-original-television-soundtrack-pt-8-1000.webp",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 77210
+      }
+    ]
+  },
+  "10cm-our-beloved-summer-original-television-soundtrack-pt-1.jpg": {
+    "width": 1200,
+    "height": 1200,
+    "variants": [
+      {
+        "src": "/assets/optimized/10cm-our-beloved-summer-original-television-soundtrack-pt-1-320.webp",
+        "width": 320,
+        "height": 320,
+        "bytes": 21258
+      },
+      {
+        "src": "/assets/optimized/10cm-our-beloved-summer-original-television-soundtrack-pt-1-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 72792
+      },
+      {
+        "src": "/assets/optimized/10cm-our-beloved-summer-original-television-soundtrack-pt-1-1000.webp",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 154334
+      }
+    ]
+  },
   "adoy-her.jpg": {
     "width": 1200,
     "height": 1200,

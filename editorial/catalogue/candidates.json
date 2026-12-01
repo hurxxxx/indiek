@@ -3701,7 +3701,7 @@
         }
       ],
       "officialURL": "",
-      "status": "proposed",
+      "status": "added",
       "deezer": {
         "id": 3849141,
         "name": "10cm",
@@ -3737,7 +3737,19 @@
       "rank": 42,
       "notes": [
         "2026-12-01: batch-4 preparation exhausted repeatedly (unresolved credit and soundtrack-source fact issues); set aside by the user decision to publish the rest."
-      ]
+      ],
+      "batch": "batch-6",
+      "approved": {
+        "date": "2026-12-01",
+        "by": "user"
+      },
+      "added": {
+        "date": "2026-12-01",
+        "trackIds": [
+          "10cm-spring-snow",
+          "10cm-drawer"
+        ]
+      }
     },
     {
       "id": "leebada",

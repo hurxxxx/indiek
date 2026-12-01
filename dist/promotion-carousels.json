@@ -1403,6 +1403,44 @@
     },
     {
       "pageKind": "artist",
+      "pageId": "10cm",
+      "path": "/artists/10cm/spring-snow/",
+      "description": "In “Spring Snow,” falling for someone happens slowly, even though the two have already shared a past. The speaker remembers how happy they were together and wonders if they might meet again. Lyrics meaning in English, credits, background and release details.",
+      "artistIds": [
+        "10cm"
+      ],
+      "title": "10CM — Spring Snow",
+      "slides": [
+        {
+          "kind": "cover",
+          "image": "/assets/social/carousel/artists-10cm-1.jpg",
+          "altText": "Slide 1 of 4. indiek lyric notes: 10CM — “Spring Snow”. Falling in love again.",
+          "sha256": "793d779a6928eb76e86ad648ddf9457f2b94d3341df17aa4864a7819ab7b3cab"
+        },
+        {
+          "kind": "text",
+          "image": "/assets/social/carousel/artists-10cm-2.jpg",
+          "altText": "Slide 2 of 4. The speaker calls the person they’ve waited for spring. The feeling comes on slowly, even though the song already hints at time they’ve spent together. Falling in love feels new to the speaker even as the past comes back into view.",
+          "text": "The speaker calls the person they’ve waited for spring. The feeling comes on slowly, even though the song already hints at time they’ve spent together. Falling in love feels new to the speaker even as the past comes back into view.",
+          "sha256": "8275d9aa93ab71712ac2aa8ef644fce71c5aeac7ae2a9366ee8bd542d73613f1"
+        },
+        {
+          "kind": "text",
+          "image": "/assets/social/carousel/artists-10cm-3.jpg",
+          "altText": "Slide 3 of 4. Late in the song, the speaker remembers the two of them happy together on a white path where petals drifted. The speaker is sure they’ll go looking for the other person, but the memory ends in a wish to meet again. The refrain leaves open what might be erased a second time.",
+          "text": "Late in the song, the speaker remembers the two of them happy together on a white path where petals drifted. The speaker is sure they’ll go looking for the other person, but the memory ends in a wish to meet again. The refrain leaves open what might be erased a second time.",
+          "sha256": "9aaec67148d32e6988e14e27fc0f5e1d6c31c38a8993b2b9de30fe49986652a2"
+        },
+        {
+          "kind": "end",
+          "image": "/assets/social/carousel/artists-10cm-4.jpg",
+          "altText": "Slide 4 of 4. Read the full notes and play the official recording at indiek.com/artists/10cm/spring-snow/",
+          "sha256": "de6719e6e18f3b50da67f1c817d98e54923fe783c3614ab4082ac8fdb2a869b3"
+        }
+      ]
+    },
+    {
+      "pageKind": "artist",
       "pageId": "yoon-mirae",
       "path": "/artists/yoon-mirae/breath/",
       "description": "In “Breath”, guitar leaves plenty of space around Yoon Mirae’s voice. The song is about the ordinary things that keep bringing back someone who is no longer there. Lyrics meaning in English, credits, background and release details.",

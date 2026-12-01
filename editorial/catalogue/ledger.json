@@ -455,6 +455,41 @@
           }
         ]
       }
+    },
+    "10cm": {
+      "artistId": "10cm",
+      "batch": "batch-6",
+      "addedAt": "2026-12-01",
+      "candidate": {
+        "score": 17.7,
+        "rank": 42,
+        "approved": {
+          "date": "2026-12-01",
+          "by": "user"
+        },
+        "signals": [
+          {
+            "type": "scene",
+            "url": "https://www.etnews.com/20240220000306?m=1"
+          },
+          {
+            "type": "ost",
+            "url": "https://music.apple.com/us/artist/10cm/448032126"
+          },
+          {
+            "type": "community",
+            "url": "https://www.reddit.com/r/BeginnerKorean/comments/1lt2b5b/korean_music_recommendations_not_kpop/"
+          },
+          {
+            "type": "chart",
+            "url": "https://kworb.net/spotify/artist/6zn0ihyAApAYV51zpXxdEp_songs.html"
+          },
+          {
+            "type": "chart",
+            "url": "https://music.apple.com/us/artist/10cm/448032126"
+          }
+        ]
+      }
     }
   },
   "tracks": {
@@ -5241,6 +5276,383 @@
       "humanSample": true,
       "humanReview": {
         "status": "pending"
+      }
+    },
+    "10cm-spring-snow": {
+      "trackId": "10cm-spring-snow",
+      "artistId": "10cm",
+      "batch": "batch-6",
+      "grade": "A",
+      "role": "primary",
+      "addedAt": "2026-12-01",
+      "contentHash": "455a57d952de4af77a6e5c8f5711d7ea5183c9ec592560ba32dbe9bdf1f995fa",
+      "skillRevision": "dc16dfda19fca2b823e8083a79fc371d979f8469ed3087c3efc346ac1a009f23",
+      "reviewedAt": "2026-12-01T05:38:06.013Z",
+      "sources": [
+        "https://news.sbs.co.kr/news/endPage.do?news_id=N1004280041",
+        "https://www.genie.co.kr/detail/albumInfo?axnm=85141743",
+        "https://csmusicn.com/21/?bmode=view&idx=154125978",
+        "https://www.genie.co.kr/detail/songInfo?xgnm=106473248"
+      ],
+      "release": {
+        "appleMusic": "https://music.apple.com/us/album/lovely-runner-original-television-soundtrack-pt-8-single/1745664123",
+        "trackName": "Spring Snow",
+        "releaseDate": "2024-05-14",
+        "checkedAt": "2026-12-01T05:34:25.874Z"
+      },
+      "playback": {
+        "videoId": "BCaIO1yELbQ",
+        "state": "playing",
+        "checkedAt": "2026-12-01T05:34:32.747Z",
+        "advancedSeconds": 3.5,
+        "method": "headless Chrome, youtube-nocookie embed with the site player parameters, muted autoplay",
+        "channel": "10CM - Topic",
+        "official": "the artist’s YouTube Topic channel (official audio)",
+        "tried": [
+          {
+            "videoId": "bTi33YI5Z0Y",
+            "channel": "10CM_Official",
+            "title": "10CM/십센치 - 봄 눈/Spring Snow - 선재 업고 튀어 OST (작업실 라이브)",
+            "state": "live format not shown by the title"
+          },
+          {
+            "videoId": "oooXooHspAk",
+            "channel": "10CM_Official",
+            "title": "10CM/십센치 - 봄 눈/Spring Snow - 선재 업고 튀어 OST (쇼츠쇼츠 대작전 직캠)",
+            "state": "live format not shown by the title"
+          },
+          {
+            "videoId": "BCaIO1yELbQ",
+            "channel": "10CM - Topic",
+            "state": "playing"
+          }
+        ],
+        "recheckedAt": "2026-12-01T05:38:20.934Z"
+      },
+      "facts": {
+        "approved": true,
+        "reason": "The supplied source texts support the artist biography, both soundtrack entries, and the credited roles. The Spring Snow commentary follows the lyric’s images and preserves the uncertainty of a reunion. The recording and Apple Music fields agree with the pipeline verification.",
+        "checkedURLs": [
+          "https://news.sbs.co.kr/news/endPage.do?news_id=N1004280041",
+          "https://www.genie.co.kr/detail/albumInfo?axnm=85141743",
+          "https://csmusicn.com/21/?bmode=view&idx=154125978",
+          "https://www.genie.co.kr/detail/songInfo?xgnm=106473248",
+          "https://www.genie.co.kr/detail/albumInfo?axnm=82427538",
+          "https://www.mostcontents.com/OST/view/299019"
+        ],
+        "supportedClaims": [
+          {
+            "claim": "Yoon Cheol-jong and Kwon Jung-yeol knew each other through their high school band and formed 10CM.",
+            "sourceURL": "https://news.sbs.co.kr/news/endPage.do?news_id=N1004280041",
+            "evidence": "고교시절 스쿨밴드 선후배 사이인 윤철종과 권정열이 결성한 인디 밴드 10cm"
+          },
+          {
+            "claim": "10CM gained attention with the 2010 release Americano.",
+            "sourceURL": "https://news.sbs.co.kr/news/endPage.do?news_id=N1004280041",
+            "evidence": "2010년 발매한 음반 '아메리카노'로 주목받기 시작했습니다."
+          },
+          {
+            "claim": "SBS reported Yoon Cheol-jong’s departure in July 2017.",
+            "sourceURL": "https://news.sbs.co.kr/news/endPage.do?news_id=N1004280041",
+            "evidence": "작성 2017.07.05 10:46 조회 조회수 이미지 확대하기 10cm의 멤버 윤철종이 팀을 탈퇴합니다."
+          },
+          {
+            "claim": "Kwon continued alone under the 10CM name.",
+            "sourceURL": "https://news.sbs.co.kr/news/endPage.do?news_id=N1004280041",
+            "evidence": "10cm의 이름을 지키고자 새로운 멤버의 영입 없이 권정열 1인 체제로 활동하기로 합의 했습니다"
+          },
+          {
+            "claim": "The Drawer release notes identify 10CM as a singer-songwriter.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=82427538",
+            "evidence": "싱어송라이터 '10CM'는"
+          },
+          {
+            "claim": "10CM recorded Spring Snow for Part 8 of tvN’s Lovely Runner soundtrack.",
+            "sourceURL": "https://csmusicn.com/21/?bmode=view&idx=154125978",
+            "evidence": "tvN 선재업고튀어OST Part.8 '10CM - 봄눈' REC"
+          },
+          {
+            "claim": "Lovely Runner soundtrack Part 8 was released on May 14, 2024.",
+            "sourceURL": "https://csmusicn.com/21/?bmode=view&idx=154125978",
+            "evidence": "Album Release 。 2024.05.14"
+          },
+          {
+            "claim": "The Spring Snow release notes describe the guitar, piano and strings as evoking a night of longing for a first love.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=85141743",
+            "evidence": "잔잔한 기타, 피아노, 스트링 사운드 조화가 첫사랑을 그리워하는 밤의 정서를 담고 있다."
+          },
+          {
+            "claim": "The Spring Snow single notes credit 최인영 with lyrics, composition and arrangement.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=85141743",
+            "evidence": "Lyrics & Composed & Arranged by 최인영"
+          },
+          {
+            "claim": "The refrain describes falling in love slowly and calls the person the speaker has long waited for spring.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=106473248",
+            "evidence": "I’m falling slowly love with you 오랫동안 기다려온 너는 봄이야"
+          },
+          {
+            "claim": "The lyric remembers happiness together on a white path amid drifting petals and entertains the possibility of meeting again.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=106473248",
+            "evidence": "꽃잎 날리던 하얀 길위에 행복했던 너와 나 다시 만날 수 있다면"
+          },
+          {
+            "claim": "The speaker resolves to seek the other person out.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=106473248",
+            "evidence": "어떤 순간이 와도 난 너를 찾아 갈거야"
+          },
+          {
+            "claim": "The refrain raises the possibility of being erased again and leaves the subject implicit.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=106473248",
+            "evidence": "다시 지워진다 해도"
+          },
+          {
+            "claim": "The drama reunites former lovers through the popularity of a documentary they filmed in high school.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=82427538",
+            "evidence": "헤어진 연인이 고등학교 시절 촬영한 다큐멘터리의 인기로 강제 소환되면서"
+          },
+          {
+            "claim": "The Drawer release notes frame its memories as fragments tucked away in an old drawer.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=82427538",
+            "evidence": "낡은 서랍 귀퉁이에 꼭꼭 숨겨두어 몰래 들여다보곤 했던 작고 소중한 기억의 조각들."
+          },
+          {
+            "claim": "The release notes connect Drawer to the two leads’ memories and identify it as soundtrack Part 1.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=82427538",
+            "evidence": "두 사람의 반짝이는 추억을 닮은 OST Part.1 '서랍 - 10CM'가 공개되었다."
+          },
+          {
+            "claim": "The Drawer single was released on December 7, 2021.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=82427538",
+            "evidence": "모스트콘텐츠 2021.12.07"
+          },
+          {
+            "claim": "MOST CONTENTS lists 10CM’s Drawer first on the Our Beloved Summer soundtrack.",
+            "sourceURL": "https://www.mostcontents.com/OST/view/299019",
+            "evidence": "[Track List] 01. 서랍 - 10CM"
+          },
+          {
+            "claim": "Nam Hye-seung was the drama’s music director.",
+            "sourceURL": "https://www.mostcontents.com/OST/view/299019",
+            "evidence": "[DRAMA MUSIC DIRECTOR] 남혜승 음악감독"
+          },
+          {
+            "claim": "The Drawer credits name 남혜승 and Janet Suhh for lyrics, 남혜승 and 전종혁 for composition, and 전종혁, 허석 and 이재우 for arrangement.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=82427538",
+            "evidence": "Lyrics by 남혜승, Janet Suhh Composed by 남혜승, 전종혁 Arranged by 전종혁, 허석, 이재우"
+          }
+        ],
+        "notes": [
+          "Reviewed the supplied page captures and relied on the pipeline for Apple Music and embedded playback.",
+          "Genie’s Spring Snow track metadata uses muii for all three roles. The single notes and recording studio name 최인영, which matches the entry’s Hangul.",
+          "The first-love theme in Spring Snow draws on the release notes. The lyric itself leaves the speaker’s relationship history open.",
+          "Drawer’s 03:58 duration describes the linked live video. The Apple Music track runs 03:57."
+        ]
+      },
+      "editorial": {
+        "approved": true,
+        "reason": "The revision assigns the memory to the speaker and preserves the uncertainty of the reunion. Both entries lead with details specific to their songs, and both meet their assigned grades using the supplied recording verification.",
+        "gradeChecks": [
+          {
+            "key": "t1",
+            "grade": "A",
+            "meets": true,
+            "missing": []
+          },
+          {
+            "key": "t2",
+            "grade": "B",
+            "meets": true,
+            "missing": []
+          }
+        ],
+        "suggestions": [
+          "In t1.description, consider leading with the slow arrival of the feeling. The current title-first opening echoes the recent entries for “Simply” and “Heosse!”."
+        ]
+      },
+      "humanSample": true,
+      "humanReview": {
+        "status": "pending"
+      }
+    },
+    "10cm-drawer": {
+      "trackId": "10cm-drawer",
+      "artistId": "10cm",
+      "batch": "batch-6",
+      "grade": "B",
+      "role": "additional",
+      "addedAt": "2026-12-01",
+      "contentHash": "a8d20e8d50490d040949a80762a7af58cb753447901d0d70355f15becc452a4a",
+      "skillRevision": "dc16dfda19fca2b823e8083a79fc371d979f8469ed3087c3efc346ac1a009f23",
+      "reviewedAt": "2026-12-01T05:38:06.013Z",
+      "sources": [
+        "https://news.sbs.co.kr/news/endPage.do?news_id=N1004280041",
+        "https://www.genie.co.kr/detail/albumInfo?axnm=82427538",
+        "https://www.mostcontents.com/OST/view/299019"
+      ],
+      "release": {
+        "appleMusic": "https://music.apple.com/us/album/our-beloved-summer-original-television-soundtrack-pt-1-single/1598506867",
+        "trackName": "Drawer",
+        "releaseDate": "2021-12-07",
+        "checkedAt": "2026-12-01T05:34:32.899Z"
+      },
+      "playback": {
+        "videoId": "aTSJXSJ4Rbk",
+        "state": "playing",
+        "checkedAt": "2026-12-01T05:34:39.483Z",
+        "advancedSeconds": 3.5,
+        "method": "headless Chrome, youtube-nocookie embed with the site player parameters, muted autoplay",
+        "channel": "10CM_Official",
+        "official": "the artist’s own channel",
+        "tried": [
+          {
+            "videoId": "aTSJXSJ4Rbk",
+            "channel": "10CM_Official",
+            "state": "playing"
+          }
+        ],
+        "recheckedAt": "2026-12-01T05:38:25.984Z"
+      },
+      "facts": {
+        "approved": true,
+        "reason": "The supplied source texts support the artist biography, both soundtrack entries, and the credited roles. The Spring Snow commentary follows the lyric’s images and preserves the uncertainty of a reunion. The recording and Apple Music fields agree with the pipeline verification.",
+        "checkedURLs": [
+          "https://news.sbs.co.kr/news/endPage.do?news_id=N1004280041",
+          "https://www.genie.co.kr/detail/albumInfo?axnm=85141743",
+          "https://csmusicn.com/21/?bmode=view&idx=154125978",
+          "https://www.genie.co.kr/detail/songInfo?xgnm=106473248",
+          "https://www.genie.co.kr/detail/albumInfo?axnm=82427538",
+          "https://www.mostcontents.com/OST/view/299019"
+        ],
+        "supportedClaims": [
+          {
+            "claim": "Yoon Cheol-jong and Kwon Jung-yeol knew each other through their high school band and formed 10CM.",
+            "sourceURL": "https://news.sbs.co.kr/news/endPage.do?news_id=N1004280041",
+            "evidence": "고교시절 스쿨밴드 선후배 사이인 윤철종과 권정열이 결성한 인디 밴드 10cm"
+          },
+          {
+            "claim": "10CM gained attention with the 2010 release Americano.",
+            "sourceURL": "https://news.sbs.co.kr/news/endPage.do?news_id=N1004280041",
+            "evidence": "2010년 발매한 음반 '아메리카노'로 주목받기 시작했습니다."
+          },
+          {
+            "claim": "SBS reported Yoon Cheol-jong’s departure in July 2017.",
+            "sourceURL": "https://news.sbs.co.kr/news/endPage.do?news_id=N1004280041",
+            "evidence": "작성 2017.07.05 10:46 조회 조회수 이미지 확대하기 10cm의 멤버 윤철종이 팀을 탈퇴합니다."
+          },
+          {
+            "claim": "Kwon continued alone under the 10CM name.",
+            "sourceURL": "https://news.sbs.co.kr/news/endPage.do?news_id=N1004280041",
+            "evidence": "10cm의 이름을 지키고자 새로운 멤버의 영입 없이 권정열 1인 체제로 활동하기로 합의 했습니다"
+          },
+          {
+            "claim": "The Drawer release notes identify 10CM as a singer-songwriter.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=82427538",
+            "evidence": "싱어송라이터 '10CM'는"
+          },
+          {
+            "claim": "10CM recorded Spring Snow for Part 8 of tvN’s Lovely Runner soundtrack.",
+            "sourceURL": "https://csmusicn.com/21/?bmode=view&idx=154125978",
+            "evidence": "tvN 선재업고튀어OST Part.8 '10CM - 봄눈' REC"
+          },
+          {
+            "claim": "Lovely Runner soundtrack Part 8 was released on May 14, 2024.",
+            "sourceURL": "https://csmusicn.com/21/?bmode=view&idx=154125978",
+            "evidence": "Album Release 。 2024.05.14"
+          },
+          {
+            "claim": "The Spring Snow release notes describe the guitar, piano and strings as evoking a night of longing for a first love.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=85141743",
+            "evidence": "잔잔한 기타, 피아노, 스트링 사운드 조화가 첫사랑을 그리워하는 밤의 정서를 담고 있다."
+          },
+          {
+            "claim": "The Spring Snow single notes credit 최인영 with lyrics, composition and arrangement.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=85141743",
+            "evidence": "Lyrics & Composed & Arranged by 최인영"
+          },
+          {
+            "claim": "The refrain describes falling in love slowly and calls the person the speaker has long waited for spring.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=106473248",
+            "evidence": "I’m falling slowly love with you 오랫동안 기다려온 너는 봄이야"
+          },
+          {
+            "claim": "The lyric remembers happiness together on a white path amid drifting petals and entertains the possibility of meeting again.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=106473248",
+            "evidence": "꽃잎 날리던 하얀 길위에 행복했던 너와 나 다시 만날 수 있다면"
+          },
+          {
+            "claim": "The speaker resolves to seek the other person out.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=106473248",
+            "evidence": "어떤 순간이 와도 난 너를 찾아 갈거야"
+          },
+          {
+            "claim": "The refrain raises the possibility of being erased again and leaves the subject implicit.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=106473248",
+            "evidence": "다시 지워진다 해도"
+          },
+          {
+            "claim": "The drama reunites former lovers through the popularity of a documentary they filmed in high school.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=82427538",
+            "evidence": "헤어진 연인이 고등학교 시절 촬영한 다큐멘터리의 인기로 강제 소환되면서"
+          },
+          {
+            "claim": "The Drawer release notes frame its memories as fragments tucked away in an old drawer.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=82427538",
+            "evidence": "낡은 서랍 귀퉁이에 꼭꼭 숨겨두어 몰래 들여다보곤 했던 작고 소중한 기억의 조각들."
+          },
+          {
+            "claim": "The release notes connect Drawer to the two leads’ memories and identify it as soundtrack Part 1.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=82427538",
+            "evidence": "두 사람의 반짝이는 추억을 닮은 OST Part.1 '서랍 - 10CM'가 공개되었다."
+          },
+          {
+            "claim": "The Drawer single was released on December 7, 2021.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=82427538",
+            "evidence": "모스트콘텐츠 2021.12.07"
+          },
+          {
+            "claim": "MOST CONTENTS lists 10CM’s Drawer first on the Our Beloved Summer soundtrack.",
+            "sourceURL": "https://www.mostcontents.com/OST/view/299019",
+            "evidence": "[Track List] 01. 서랍 - 10CM"
+          },
+          {
+            "claim": "Nam Hye-seung was the drama’s music director.",
+            "sourceURL": "https://www.mostcontents.com/OST/view/299019",
+            "evidence": "[DRAMA MUSIC DIRECTOR] 남혜승 음악감독"
+          },
+          {
+            "claim": "The Drawer credits name 남혜승 and Janet Suhh for lyrics, 남혜승 and 전종혁 for composition, and 전종혁, 허석 and 이재우 for arrangement.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=82427538",
+            "evidence": "Lyrics by 남혜승, Janet Suhh Composed by 남혜승, 전종혁 Arranged by 전종혁, 허석, 이재우"
+          }
+        ],
+        "notes": [
+          "Reviewed the supplied page captures and relied on the pipeline for Apple Music and embedded playback.",
+          "Genie’s Spring Snow track metadata uses muii for all three roles. The single notes and recording studio name 최인영, which matches the entry’s Hangul.",
+          "The first-love theme in Spring Snow draws on the release notes. The lyric itself leaves the speaker’s relationship history open.",
+          "Drawer’s 03:58 duration describes the linked live video. The Apple Music track runs 03:57."
+        ]
+      },
+      "editorial": {
+        "approved": true,
+        "reason": "The revision assigns the memory to the speaker and preserves the uncertainty of the reunion. Both entries lead with details specific to their songs, and both meet their assigned grades using the supplied recording verification.",
+        "gradeChecks": [
+          {
+            "key": "t1",
+            "grade": "A",
+            "meets": true,
+            "missing": []
+          },
+          {
+            "key": "t2",
+            "grade": "B",
+            "meets": true,
+            "missing": []
+          }
+        ],
+        "suggestions": [
+          "In t1.description, consider leading with the slow arrival of the feeling. The current title-first opening echoes the recent entries for “Simply” and “Heosse!”."
+        ]
       }
     }
   }

@@ -776,6 +776,23 @@
         "updated": "2026-12-01",
         "published": "2026-12-01"
       }
+    },
+    {
+      "id": "10cm",
+      "primaryTrackId": "10cm-spring-snow",
+      "artist": "10CM",
+      "korean": "십센치",
+      "aliases": "10cm 십센치 권정열 Kwon Jung-yeol",
+      "category": "solo",
+      "artistIntro": "10CM (십센치) is the solo project of singer-songwriter Kwon Jung-yeol. He also sings for Korean television dramas, including Lovely Runner and Our Beloved Summer.",
+      "artistSource": "https://news.sbs.co.kr/news/endPage.do?news_id=N1004280041",
+      "artistSourceName": "SBS News — 10CM’s beginnings and transition to a solo act",
+      "artistSourceLanguage": "Korean",
+      "biography": "Kwon and Yoon Cheol-jong played in the same high school band before forming 10CM, which drew attention with “Americano” in 2010. Kwon kept the name when Yoon left in 2017.",
+      "editorial": {
+        "author": "indiek",
+        "updated": "2026-12-01"
+      }
     }
   ],
   "tracks": [
@@ -3739,6 +3756,105 @@
       ],
       "listeningNote": "The POCLANOS release note asks whether a life can be said to have ended once a person forgets everything they achieved. Parannoul produced, mixed and mastered the single, which came out on May 9, 2024.",
       "credits": "Lyrics by Parannoul; music by Parannoul; arranged by Parannoul."
+    },
+    {
+      "id": "10cm-spring-snow",
+      "artistId": "10cm",
+      "slug": "spring-snow",
+      "album": "Lovely Runner (Original Television Soundtrack), Pt. 8",
+      "release": "Lovely Runner (Original Television Soundtrack), Pt. 8 - Single",
+      "year": "2024",
+      "releaseDate": "2024-05-14",
+      "genre": "DRAMA OST",
+      "image": "10cm-lovely-runner-original-television-soundtrack-pt-8.jpg",
+      "track": "Spring Snow",
+      "koreanTitle": "봄눈",
+      "duration": "03:22",
+      "provider": "youtube",
+      "videoId": "BCaIO1yELbQ",
+      "channel": "10CM - Topic",
+      "url": "https://www.youtube.com/watch?v=BCaIO1yELbQ",
+      "videoType": "audio",
+      "note": "A white path, falling petals and a wish to meet again.",
+      "description": "In “Spring Snow,” falling for someone happens slowly, even though the two have already shared a past. The speaker remembers how happy they were together and wonders if they might meet again.",
+      "source": "https://music.apple.com/us/album/lovely-runner-original-television-soundtrack-pt-8-single/1745664123",
+      "sourceName": "10CM — Lovely Runner (Original Television Soundtrack), Pt. 8 - Single on Apple Music",
+      "sourceLanguage": "English",
+      "extraSources": [
+        {
+          "url": "https://www.genie.co.kr/detail/albumInfo?axnm=85141743",
+          "label": "Genie Music — Part 8 release notes and credits",
+          "language": "Korean"
+        },
+        {
+          "url": "https://csmusicn.com/21/?bmode=view&idx=154125978",
+          "label": "CSMUSIC& Studios — Spring Snow recording entry",
+          "language": "Korean"
+        }
+      ],
+      "guideTags": [
+        "distinct-voices"
+      ],
+      "listeningNote": "10CM recorded “Spring Snow” for Part 8 of tvN’s Lovely Runner soundtrack, released on May 14, 2024. The release notes describe the guitar, piano and strings as evoking a night spent missing a first love.",
+      "credits": "Lyrics by Choi In-young (최인영); music by Choi In-young (최인영); arranged by Choi In-young (최인영).",
+      "lyricNotes": {
+        "heading": "Falling in love again",
+        "themes": [
+          "First love",
+          "Memory",
+          "Reunion"
+        ],
+        "paragraphs": [
+          "The speaker calls the person they’ve waited for spring. The feeling comes on slowly, even though the song already hints at time they’ve spent together. Falling in love feels new to the speaker even as the past comes back into view.",
+          "Late in the song, the speaker remembers the two of them happy together on a white path where petals drifted. The speaker is sure they’ll go looking for the other person, but the memory ends in a wish to meet again. The refrain leaves open what might be erased a second time."
+        ],
+        "source": {
+          "url": "https://www.genie.co.kr/detail/songInfo?xgnm=106473248",
+          "label": "Genie Music — Spring Snow lyrics",
+          "language": "Korean"
+        }
+      }
+    },
+    {
+      "id": "10cm-drawer",
+      "artistId": "10cm",
+      "slug": "drawer",
+      "album": "Our Beloved Summer (Original Television Soundtrack), Pt. 1",
+      "release": "Our Beloved Summer (Original Television Soundtrack), Pt. 1 - Single",
+      "year": "2021",
+      "releaseDate": "2021-12-07",
+      "genre": "DRAMA OST",
+      "image": "10cm-our-beloved-summer-original-television-soundtrack-pt-1.jpg",
+      "track": "Drawer",
+      "koreanTitle": "서랍",
+      "duration": "03:58",
+      "provider": "youtube",
+      "videoId": "aTSJXSJ4Rbk",
+      "channel": "10CM_Official",
+      "url": "https://www.youtube.com/watch?v=aTSJXSJ4Rbk",
+      "videoType": "live",
+      "note": "Old memories brought back by a high school documentary.",
+      "description": "In Our Beloved Summer, a documentary filmed in high school brings two exes back into each other’s lives. The release notes tie “Drawer” to the memories the pair have kept tucked away since their first love.",
+      "source": "https://music.apple.com/us/album/our-beloved-summer-original-television-soundtrack-pt-1-single/1598506867",
+      "sourceName": "10CM — Our Beloved Summer (Original Television Soundtrack), Pt. 1 - Single on Apple Music",
+      "sourceLanguage": "English",
+      "extraSources": [
+        {
+          "url": "https://www.genie.co.kr/detail/albumInfo?axnm=82427538",
+          "label": "Genie Music — Part 1 release notes and credits",
+          "language": "Korean"
+        },
+        {
+          "url": "https://www.mostcontents.com/OST/view/299019",
+          "label": "MOST CONTENTS — soundtrack track list and music director",
+          "language": "Korean"
+        }
+      ],
+      "guideTags": [
+        "distinct-voices"
+      ],
+      "listeningNote": "“Drawer” opens the Our Beloved Summer soundtrack and came out as its first single on December 7, 2021. The drama’s music director, Nam Hye-seung, co-wrote the music with Jeon Jong-hyeok.",
+      "credits": "Lyrics by Nam Hye-seung (남혜승) and Janet Suhh; music by Nam Hye-seung (남혜승) and Jeon Jong-hyeok (전종혁); arranged by Jeon Jong-hyeok (전종혁), Heo Seok (허석), and Lee Jae-u (이재우)."
     }
   ],
   "featuredArtists": [
