@@ -459,3 +459,14 @@ test('a re-review blocks only unresolved findings and hard-rule breaches; new wo
   assert.ok(schema.required.includes('suggestions'));
   assert.match(prompts.draft({skill:'', unit:{}, dossier:{}, recordings:[], previous:[{}], source:{tracks:[], artists:[]}, pages:{}}), /keep every other sentence word for word/);
 });
+
+test('fact notes and editorial suggestions do not block approval and are kept for the human sample', async () => {
+  const {prompts} = await import('./catalogue-pipeline/tracks.mjs');
+  assert.match(prompts.facts({skill:'', entries:{}, dossier:{}, pages:{}, recordings:[]}), /SEVERITY[\s\S]*notes and does not block/);
+  const schema = JSON.parse(readFileSync(new URL('./catalogue-pipeline/facts.schema.json', import.meta.url)));
+  assert.ok(schema.required.includes('notes'));
+  const entries = {artist:null, tracks:[{entry:{id:'x-song'}}]};
+  const ok = approval({facts:{approved:true, reason:'', issues:[], notes:['genre label'], checkedURLs:[], supportedClaims:[]}, editorial:{approved:true, reason:'', issues:[], invented:[], suggestions:['tighter note'], gradeChecks:[{meets:true}]}, entries, revision:'r', playback:{}});
+  assert.deepEqual([ok.facts.notes, ok.editorial.suggestions], [['genre label'], ['tighter note']]);
+  assert.equal(approval({facts:{approved:true, reason:'', issues:['wrong date'], notes:[], checkedURLs:[], supportedClaims:[]}, editorial:{approved:true, reason:'', issues:[], invented:[], suggestions:[], gradeChecks:[{meets:true}]}, entries, revision:'r', playback:{}}), null);
+});

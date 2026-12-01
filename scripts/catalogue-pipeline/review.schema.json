@@ -69,7 +69,7 @@
       "items": {
         "type": "string"
       },
-      "description": "Re-review only: new wording preferences that break no rule. They do not block approval."
+      "description": "Wording preferences that break no rule. Recorded for the human sample; they do not block approval."
     }
   }
 }
