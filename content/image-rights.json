@@ -585,6 +585,28 @@
       "status": "unconfirmed",
       "checked": "2026-12-01",
       "notes": "Release artwork used to identify the selected recording. No reuse licence established; source credit does not establish permission."
+    },
+    {
+      "file": "shin-in-ryu-we-wish-docx.jpg",
+      "label": "Shin In Ryu — WE WISH.docx - EP artwork",
+      "source": "https://music.apple.com/us/album/we-wish-docx-ep/1653543984",
+      "original": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/0e/ee/34/0eee34d8-8742-5d95-0adf-6344686b6241/8809900754349.jpg/1200x1200bb.jpg",
+      "credit": "Apple Music release artwork",
+      "language": "English",
+      "status": "unconfirmed",
+      "checked": "2026-12-01",
+      "notes": "Release artwork used to identify the selected recording. No reuse licence established; source credit does not establish permission."
+    },
+    {
+      "file": "shin-in-ryu-shining-strike.jpg",
+      "label": "Shin In Ryu — Shining Strike artwork",
+      "source": "https://music.apple.com/us/album/shining-strike/1805116227",
+      "original": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/97/36/f2/9736f2b8-5aa5-8828-334c-c1e1b8d09672/8800303089762_cover.jpg/1200x1200bb.jpg",
+      "credit": "Apple Music release artwork",
+      "language": "English",
+      "status": "unconfirmed",
+      "checked": "2026-12-01",
+      "notes": "Release artwork used to identify the selected recording. No reuse licence established; source credit does not establish permission."
     }
   ]
 }

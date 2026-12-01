@@ -363,6 +363,25 @@
           }
         ]
       }
+    },
+    "shin-in-ryu": {
+      "artistId": "shin-in-ryu",
+      "batch": "batch-5",
+      "addedAt": "2026-12-01",
+      "candidate": {
+        "score": 15.1,
+        "rank": 108,
+        "approved": {
+          "date": "2026-11-30",
+          "by": "user"
+        },
+        "signals": [
+          {
+            "type": "recognition",
+            "url": "https://koreanmusicawards.com/winners/genre-2026/"
+          }
+        ]
+      }
     }
   },
   "tracks": {
@@ -3880,6 +3899,366 @@
       "humanSample": true,
       "humanReview": {
         "status": "pending"
+      }
+    },
+    "shin-in-ryu-fairy-castor": {
+      "trackId": "shin-in-ryu-fairy-castor",
+      "artistId": "shin-in-ryu",
+      "batch": "batch-5",
+      "grade": "A",
+      "role": "primary",
+      "addedAt": "2026-12-01",
+      "contentHash": "6a0111dafa116d0d48017036648f7760a5c61658def5b04a6878f18e99faab87",
+      "skillRevision": "ec03b3deeefa152772e54aea75f3ab02bd49b957ef4538372060be959c940c14",
+      "reviewedAt": "2026-12-01T00:20:20.649Z",
+      "sources": [
+        "https://www.genie.co.kr/detail/artistInfo?xxnm=80653036",
+        "https://poclanos.com/album/%ED%9D%AC%EB%A7%9D%EC%84%9C/",
+        "https://www.genie.co.kr/detail/songInfo?xgnm=98933834"
+      ],
+      "release": {
+        "appleMusic": "https://music.apple.com/us/album/we-wish-docx-ep/1653543984",
+        "trackName": "Fairy Castor",
+        "releaseDate": "2022-11-12",
+        "checkedAt": "2026-12-01T00:16:48.431Z"
+      },
+      "playback": {
+        "videoId": "LF8c7PsLFhQ",
+        "state": "playing",
+        "checkedAt": "2026-12-01T00:17:02.566Z",
+        "advancedSeconds": 3.5,
+        "method": "headless Chrome, youtube-nocookie embed with the site player parameters, muted autoplay",
+        "channel": "Shin In Ryu - Topic",
+        "official": "the artist’s YouTube Topic channel (official audio)",
+        "tried": [
+          {
+            "videoId": "XLrVTQ_KuTM",
+            "channel": "KBS Kpop",
+            "state": "error",
+            "error": "embedding disabled by the owner"
+          },
+          {
+            "videoId": "JphToKQhF2g",
+            "channel": "POCLANOS",
+            "title": "[Live] 신인류 (Shin In Ryu) - 나를 보고 말해요, 날씨의 요정, 허밍 / Live Video",
+            "state": "plays, but 713s is too long for a 227s song (likely several songs)"
+          },
+          {
+            "videoId": "LF8c7PsLFhQ",
+            "channel": "Shin In Ryu - Topic",
+            "state": "playing"
+          }
+        ],
+        "recheckedAt": "2026-12-01T01:24:38.662Z"
+      },
+      "facts": {
+        "approved": true,
+        "reason": "The fetched sources support the artist profile, release facts, credits and song background. The “Fairy Castor” commentary follows the lyric’s progression from occasional visits to a wish to see the other person often, and its reading of the weather talk stays close to the text. The recording and Apple Music fields agree with the supplied pipeline verification. The 04:18 duration for “First-Person Narrative” belongs to the linked live performance.",
+        "checkedURLs": [
+          "https://www.genie.co.kr/detail/artistInfo?xxnm=80653036",
+          "https://poclanos.com/album/%ED%9D%AC%EB%A7%9D%EC%84%9C/",
+          "https://www.genie.co.kr/detail/songInfo?xgnm=98933834",
+          "https://music.bugs.co.kr/album/4117549?wl_ref=list_ab_03_ab",
+          "https://www.genie.co.kr/detail/songInfo?xgnm=109709759",
+          "https://music.apple.com/us/album/we-wish-docx-ep/1653543984",
+          "https://music.apple.com/us/album/shining-strike/1805116227"
+        ],
+        "supportedClaims": [
+          {
+            "claim": "Shin In Ryu (신인류) is a Korean rock trio.",
+            "sourceURL": "https://www.genie.co.kr/detail/artistInfo?xxnm=80653036",
+            "evidence": "신인류는 신온유, 문정환, 하형언으로 구성된 대한민국의 록 밴드이다."
+          },
+          {
+            "claim": "Shin Onyu sings, Ha Hyungeon plays keyboards and Moon Junghwan plays bass.",
+            "sourceURL": "https://poclanos.com/album/%ED%9D%AC%EB%A7%9D%EC%84%9C/",
+            "evidence": "Vocal 신온유 Keyboard 하형언 Bass 문정환"
+          },
+          {
+            "claim": "Ha Hyungeon contributes to the band’s arrangements.",
+            "sourceURL": "https://www.genie.co.kr/detail/artistInfo?xxnm=80653036",
+            "evidence": "미디 프로그래밍, 작/편곡을 비롯해 신인류의 중추 역할을 담당하는 키보디스트 하형언까지."
+          },
+          {
+            "claim": "Bassist Moon Junghwan handles recording and studio mixing.",
+            "sourceURL": "https://www.genie.co.kr/detail/artistInfo?xxnm=80653036",
+            "evidence": "밴드의 베이시스트이자 수록곡 녹음을 비롯해 스튜디오 믹스 등 그룹의 전반적인 음향 관리를 담당하는 스페셜리스트 문정환"
+          },
+          {
+            "claim": "The band debuted in September 2018 with the single 너의 한마디.",
+            "sourceURL": "https://www.genie.co.kr/detail/artistInfo?xxnm=80653036",
+            "evidence": "2018년 9월 싱글 [너의 한마디] 발표와 함께 정식으로 데뷔했다."
+          },
+          {
+            "claim": "Shining Strike was the band's first full-length album and came out on April 8, 2025.",
+            "sourceURL": "https://www.genie.co.kr/detail/artistInfo?xxnm=80653036",
+            "evidence": "2025년 4월 8일, 11곡을 수록한 대망의 첫 번째 정규 앨범 [빛나는 스트라이크]를 발표했다."
+          },
+          {
+            "claim": "The EP that contains 날씨의 요정 was released on November 12, 2022.",
+            "sourceURL": "https://poclanos.com/album/%ED%9D%AC%EB%A7%9D%EC%84%9C/",
+            "evidence": "Release 2022.11.12 Genre Rock , Label 신인류 Format EP"
+          },
+          {
+            "claim": "The release note for Fairy Castor illustrates unpredictable weather with a dry day when an umbrella is brought and a sudden shower when it is left behind.",
+            "sourceURL": "https://poclanos.com/album/%ED%9D%AC%EB%A7%9D%EC%84%9C/",
+            "evidence": "우산을 챙기고 나가는 날에는 비가 안 오고, 우산을 안 챙기는 날에는 갑자기 소나기가 내려요."
+          },
+          {
+            "claim": "Shin Onyu, Ha Hyungeon and Moon Junghwan produced the EP.",
+            "sourceURL": "https://poclanos.com/album/%ED%9D%AC%EB%A7%9D%EC%84%9C/",
+            "evidence": "Album Producer 신온유, 하형언, 문정환"
+          },
+          {
+            "claim": "Shin Onyu wrote the lyrics and music for Fairy Castor, and all three members arranged it.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=98933834",
+            "evidence": "작사가 신온유 작곡가 신온유 편곡자 신온유 , 하형언 , 문정환"
+          },
+          {
+            "claim": "The Fairy Castor speaker asks to keep talking about the weather, compares the addressee to sunshine and first wishes for occasional visits.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=98933834",
+            "evidence": "우리 지금처럼 날씨 이야기를 해요 햇살 같은 그대가 가끔 와주면 좋겠어요"
+          },
+          {
+            "claim": "The returning refrain asks the person to keep visiting.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=98933834",
+            "evidence": "계속 와주면 좋겠어요"
+          },
+          {
+            "claim": "The ending voices a wish for frequent visits.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=98933834",
+            "evidence": "내게 자주 찾아와줘요"
+          },
+          {
+            "claim": "The later lyric places rain alongside a rainbow.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=98933834",
+            "evidence": "비가 오네요 다정한 여기 무지개로 있잖아"
+          },
+          {
+            "claim": "The speaker says that being with this person makes them happy even when the weather gets complicated.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=98933834",
+            "evidence": "복잡한 날씨가 있대도 너랑 있으면 행복해"
+          },
+          {
+            "claim": "The First-Person Narrative release note addresses people approaching 29, living through it and looking back on it.",
+            "sourceURL": "https://music.bugs.co.kr/album/4117549?wl_ref=list_ab_03_ab",
+            "evidence": "그 순간을 기다리는 이들이 있고, 지금을 온전히 살아내며 자신만의 길을 개척하는 이들도 있고, 그 시절의 빛나는 순간들을 가슴 깊이 간직하며 미소 짓는 이들도 있어."
+          },
+          {
+            "claim": "First-Person Narrative (일인칭 관찰자 시점) is a title track and closes the eleven-track album.",
+            "sourceURL": "https://music.bugs.co.kr/album/4117549?wl_ref=list_ab_03_ab",
+            "evidence": "11 [타이틀곡] 곡정보 일인칭 관찰자 시점 신인류"
+          },
+          {
+            "claim": "The album notes describe a lookout at the top of Soul Village with a view across the village.",
+            "sourceURL": "https://music.bugs.co.kr/album/4117549?wl_ref=list_ab_03_ab",
+            "evidence": "마지막 꼭대기 10층에는 빌리지의 모든 것을 한눈에 볼 수 있는 전망대가 있어요."
+          },
+          {
+            "claim": "Shin Onyu wrote the lyrics for First-Person Narrative, and all three members composed and arranged it.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=109709759",
+            "evidence": "작사가 신온유 작곡가 신온유 , 하형언 , 문정환 편곡자 신온유 , 하형언 , 문정환"
+          },
+          {
+            "claim": "All three members produced Shining Strike.",
+            "sourceURL": "https://music.bugs.co.kr/album/4117549?wl_ref=list_ab_03_ab",
+            "evidence": "Album Producer 신온유, 하형언, 문정환"
+          }
+        ]
+      },
+      "editorial": {
+        "approved": true,
+        "reason": "The revised “Fairy Castor” paragraph resolves the previous finding. The lyric explicitly connects unsettled weather with the speaker’s happiness in the other person’s company, then returns to the wish for more visits. Both entries meet their assigned grades using the pipeline’s recording verification. [Genie’s “Fairy Castor” lyrics](https://www.genie.co.kr/detail/songInfo?xgnm=98933834)",
+        "gradeChecks": [
+          {
+            "key": "t1",
+            "grade": "A",
+            "meets": true,
+            "missing": []
+          },
+          {
+            "key": "t2",
+            "grade": "B",
+            "meets": true,
+            "missing": []
+          }
+        ]
+      },
+      "humanSample": true,
+      "humanReview": {
+        "status": "pending"
+      }
+    },
+    "shin-in-ryu-first-person-narrative": {
+      "trackId": "shin-in-ryu-first-person-narrative",
+      "artistId": "shin-in-ryu",
+      "batch": "batch-5",
+      "grade": "B",
+      "role": "additional",
+      "addedAt": "2026-12-01",
+      "contentHash": "f072df1cbc624052a1710af7d9bf92503d25d735bc6a58523618582ae77633ba",
+      "skillRevision": "ec03b3deeefa152772e54aea75f3ab02bd49b957ef4538372060be959c940c14",
+      "reviewedAt": "2026-12-01T00:20:20.649Z",
+      "sources": [
+        "https://www.genie.co.kr/detail/artistInfo?xxnm=80653036",
+        "https://music.bugs.co.kr/album/4117549?wl_ref=list_ab_03_ab",
+        "https://www.genie.co.kr/detail/songInfo?xgnm=109709759"
+      ],
+      "release": {
+        "appleMusic": "https://music.apple.com/us/album/shining-strike/1805116227",
+        "trackName": "First-Person Narrative",
+        "releaseDate": "2025-04-08",
+        "checkedAt": "2026-12-01T00:17:02.830Z"
+      },
+      "playback": {
+        "videoId": "UtTc1D5ExOM",
+        "state": "playing",
+        "checkedAt": "2026-12-01T00:17:09.336Z",
+        "advancedSeconds": 3.5,
+        "method": "headless Chrome, youtube-nocookie embed with the site player parameters, muted autoplay",
+        "channel": "SHIN IN RYU",
+        "official": "the artist’s own channel",
+        "tried": [
+          {
+            "videoId": "UtTc1D5ExOM",
+            "channel": "SHIN IN RYU",
+            "state": "playing"
+          }
+        ],
+        "recheckedAt": "2026-12-01T01:24:43.713Z"
+      },
+      "facts": {
+        "approved": true,
+        "reason": "The fetched sources support the artist profile, release facts, credits and song background. The “Fairy Castor” commentary follows the lyric’s progression from occasional visits to a wish to see the other person often, and its reading of the weather talk stays close to the text. The recording and Apple Music fields agree with the supplied pipeline verification. The 04:18 duration for “First-Person Narrative” belongs to the linked live performance.",
+        "checkedURLs": [
+          "https://www.genie.co.kr/detail/artistInfo?xxnm=80653036",
+          "https://poclanos.com/album/%ED%9D%AC%EB%A7%9D%EC%84%9C/",
+          "https://www.genie.co.kr/detail/songInfo?xgnm=98933834",
+          "https://music.bugs.co.kr/album/4117549?wl_ref=list_ab_03_ab",
+          "https://www.genie.co.kr/detail/songInfo?xgnm=109709759",
+          "https://music.apple.com/us/album/we-wish-docx-ep/1653543984",
+          "https://music.apple.com/us/album/shining-strike/1805116227"
+        ],
+        "supportedClaims": [
+          {
+            "claim": "Shin In Ryu (신인류) is a Korean rock trio.",
+            "sourceURL": "https://www.genie.co.kr/detail/artistInfo?xxnm=80653036",
+            "evidence": "신인류는 신온유, 문정환, 하형언으로 구성된 대한민국의 록 밴드이다."
+          },
+          {
+            "claim": "Shin Onyu sings, Ha Hyungeon plays keyboards and Moon Junghwan plays bass.",
+            "sourceURL": "https://poclanos.com/album/%ED%9D%AC%EB%A7%9D%EC%84%9C/",
+            "evidence": "Vocal 신온유 Keyboard 하형언 Bass 문정환"
+          },
+          {
+            "claim": "Ha Hyungeon contributes to the band’s arrangements.",
+            "sourceURL": "https://www.genie.co.kr/detail/artistInfo?xxnm=80653036",
+            "evidence": "미디 프로그래밍, 작/편곡을 비롯해 신인류의 중추 역할을 담당하는 키보디스트 하형언까지."
+          },
+          {
+            "claim": "Bassist Moon Junghwan handles recording and studio mixing.",
+            "sourceURL": "https://www.genie.co.kr/detail/artistInfo?xxnm=80653036",
+            "evidence": "밴드의 베이시스트이자 수록곡 녹음을 비롯해 스튜디오 믹스 등 그룹의 전반적인 음향 관리를 담당하는 스페셜리스트 문정환"
+          },
+          {
+            "claim": "The band debuted in September 2018 with the single 너의 한마디.",
+            "sourceURL": "https://www.genie.co.kr/detail/artistInfo?xxnm=80653036",
+            "evidence": "2018년 9월 싱글 [너의 한마디] 발표와 함께 정식으로 데뷔했다."
+          },
+          {
+            "claim": "Shining Strike was the band's first full-length album and came out on April 8, 2025.",
+            "sourceURL": "https://www.genie.co.kr/detail/artistInfo?xxnm=80653036",
+            "evidence": "2025년 4월 8일, 11곡을 수록한 대망의 첫 번째 정규 앨범 [빛나는 스트라이크]를 발표했다."
+          },
+          {
+            "claim": "The EP that contains 날씨의 요정 was released on November 12, 2022.",
+            "sourceURL": "https://poclanos.com/album/%ED%9D%AC%EB%A7%9D%EC%84%9C/",
+            "evidence": "Release 2022.11.12 Genre Rock , Label 신인류 Format EP"
+          },
+          {
+            "claim": "The release note for Fairy Castor illustrates unpredictable weather with a dry day when an umbrella is brought and a sudden shower when it is left behind.",
+            "sourceURL": "https://poclanos.com/album/%ED%9D%AC%EB%A7%9D%EC%84%9C/",
+            "evidence": "우산을 챙기고 나가는 날에는 비가 안 오고, 우산을 안 챙기는 날에는 갑자기 소나기가 내려요."
+          },
+          {
+            "claim": "Shin Onyu, Ha Hyungeon and Moon Junghwan produced the EP.",
+            "sourceURL": "https://poclanos.com/album/%ED%9D%AC%EB%A7%9D%EC%84%9C/",
+            "evidence": "Album Producer 신온유, 하형언, 문정환"
+          },
+          {
+            "claim": "Shin Onyu wrote the lyrics and music for Fairy Castor, and all three members arranged it.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=98933834",
+            "evidence": "작사가 신온유 작곡가 신온유 편곡자 신온유 , 하형언 , 문정환"
+          },
+          {
+            "claim": "The Fairy Castor speaker asks to keep talking about the weather, compares the addressee to sunshine and first wishes for occasional visits.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=98933834",
+            "evidence": "우리 지금처럼 날씨 이야기를 해요 햇살 같은 그대가 가끔 와주면 좋겠어요"
+          },
+          {
+            "claim": "The returning refrain asks the person to keep visiting.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=98933834",
+            "evidence": "계속 와주면 좋겠어요"
+          },
+          {
+            "claim": "The ending voices a wish for frequent visits.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=98933834",
+            "evidence": "내게 자주 찾아와줘요"
+          },
+          {
+            "claim": "The later lyric places rain alongside a rainbow.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=98933834",
+            "evidence": "비가 오네요 다정한 여기 무지개로 있잖아"
+          },
+          {
+            "claim": "The speaker says that being with this person makes them happy even when the weather gets complicated.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=98933834",
+            "evidence": "복잡한 날씨가 있대도 너랑 있으면 행복해"
+          },
+          {
+            "claim": "The First-Person Narrative release note addresses people approaching 29, living through it and looking back on it.",
+            "sourceURL": "https://music.bugs.co.kr/album/4117549?wl_ref=list_ab_03_ab",
+            "evidence": "그 순간을 기다리는 이들이 있고, 지금을 온전히 살아내며 자신만의 길을 개척하는 이들도 있고, 그 시절의 빛나는 순간들을 가슴 깊이 간직하며 미소 짓는 이들도 있어."
+          },
+          {
+            "claim": "First-Person Narrative (일인칭 관찰자 시점) is a title track and closes the eleven-track album.",
+            "sourceURL": "https://music.bugs.co.kr/album/4117549?wl_ref=list_ab_03_ab",
+            "evidence": "11 [타이틀곡] 곡정보 일인칭 관찰자 시점 신인류"
+          },
+          {
+            "claim": "The album notes describe a lookout at the top of Soul Village with a view across the village.",
+            "sourceURL": "https://music.bugs.co.kr/album/4117549?wl_ref=list_ab_03_ab",
+            "evidence": "마지막 꼭대기 10층에는 빌리지의 모든 것을 한눈에 볼 수 있는 전망대가 있어요."
+          },
+          {
+            "claim": "Shin Onyu wrote the lyrics for First-Person Narrative, and all three members composed and arranged it.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=109709759",
+            "evidence": "작사가 신온유 작곡가 신온유 , 하형언 , 문정환 편곡자 신온유 , 하형언 , 문정환"
+          },
+          {
+            "claim": "All three members produced Shining Strike.",
+            "sourceURL": "https://music.bugs.co.kr/album/4117549?wl_ref=list_ab_03_ab",
+            "evidence": "Album Producer 신온유, 하형언, 문정환"
+          }
+        ]
+      },
+      "editorial": {
+        "approved": true,
+        "reason": "The revised “Fairy Castor” paragraph resolves the previous finding. The lyric explicitly connects unsettled weather with the speaker’s happiness in the other person’s company, then returns to the wish for more visits. Both entries meet their assigned grades using the pipeline’s recording verification. [Genie’s “Fairy Castor” lyrics](https://www.genie.co.kr/detail/songInfo?xgnm=98933834)",
+        "gradeChecks": [
+          {
+            "key": "t1",
+            "grade": "A",
+            "meets": true,
+            "missing": []
+          },
+          {
+            "key": "t2",
+            "grade": "B",
+            "meets": true,
+            "missing": []
+          }
+        ]
       }
     }
   }

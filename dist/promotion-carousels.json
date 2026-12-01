@@ -1251,6 +1251,44 @@
     },
     {
       "pageKind": "artist",
+      "pageId": "shin-in-ryu",
+      "path": "/artists/shin-in-ryu/fairy-castor/",
+      "description": "In “Fairy Castor,” the speaker keeps bringing up the weather with someone they hope will come by. Each time the subject comes around, the speaker is a little more open about wanting to see them. Lyrics meaning in English, credits, background and release details.",
+      "artistIds": [
+        "shin-in-ryu"
+      ],
+      "title": "Shin In Ryu — Fairy Castor",
+      "slides": [
+        {
+          "kind": "cover",
+          "image": "/assets/social/carousel/artists-shin-in-ryu-1.jpg",
+          "altText": "Slide 1 of 4. indiek lyric notes: Shin In Ryu — “Fairy Castor”. A reason to keep talking.",
+          "sha256": "7e448c74f39fabd83c8ad8e2faf9f713f067da8a159d0d7bf058638793355ab5"
+        },
+        {
+          "kind": "text",
+          "image": "/assets/social/carousel/artists-shin-in-ryu-2.jpg",
+          "altText": "Slide 2 of 4. The speaker asks to keep talking about the weather and likens the person they’re speaking to to sunshine. At first, a visit now and then would be enough. As the refrain returns, the speaker hopes the visits will continue, and by the end they ask to see the person often. The same bit of small talk gives them room to say a little more each time.",
+          "text": "The speaker asks to keep talking about the weather and likens the person they’re speaking to to sunshine. At first, a visit now and then would be enough. As the refrain returns, the speaker hopes the visits will continue, and by the end they ask to see the person often. The same bit of small talk gives them room to say a little more each time.",
+          "sha256": "110f3c146e1de74ff669f7477d43035c71ab1a2ca0dd48275b83b31647133ffa"
+        },
+        {
+          "kind": "text",
+          "image": "/assets/social/carousel/artists-shin-in-ryu-3.jpg",
+          "altText": "Slide 3 of 4. Near the end, the lyric puts rain and a rainbow side by side. The speaker says that even when the weather gets complicated, being with this person makes them happy. The wish for another visit has room for rainy days, too.",
+          "text": "Near the end, the lyric puts rain and a rainbow side by side. The speaker says that even when the weather gets complicated, being with this person makes them happy. The wish for another visit has room for rainy days, too.",
+          "sha256": "595130d3c9729c5cc1aabf5da3b10a216ca8bf056b5350836faaa61ba82e17f4"
+        },
+        {
+          "kind": "end",
+          "image": "/assets/social/carousel/artists-shin-in-ryu-4.jpg",
+          "altText": "Slide 4 of 4. Read the full notes and play the official recording at indiek.com/artists/shin-in-ryu/fairy-castor/",
+          "sha256": "83036c8ac40c58b9b43852d5cb49e678fb3651d6fa55bcc5860e087967a603ce"
+        }
+      ]
+    },
+    {
+      "pageKind": "artist",
       "pageId": "yoon-mirae",
       "path": "/artists/yoon-mirae/breath/",
       "description": "In “Breath”, guitar leaves plenty of space around Yoon Mirae’s voice. The song is about the ordinary things that keep bringing back someone who is no longer there. Lyrics meaning in English, credits, background and release details.",

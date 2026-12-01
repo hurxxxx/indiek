@@ -547,6 +547,18 @@
       "altText": "indiek listening notes: LEENALCHI — Bird. Typographic card."
     },
     {
+      "id": "shin-in-ryu",
+      "kind": "artist",
+      "title": "Shin In Ryu — Fairy Castor",
+      "path": "/artists/shin-in-ryu/",
+      "description": "In “Fairy Castor,” the speaker keeps bringing up the weather with someone they hope will come by. Each time the subject comes around, the speaker is a little more open about wanting to see them.",
+      "artistIds": [
+        "shin-in-ryu"
+      ],
+      "image": "/assets/social/artists-shin-in-ryu.jpg",
+      "altText": "indiek listening notes: Shin In Ryu — Fairy Castor. Typographic card."
+    },
+    {
       "id": "yoon-mirae",
       "kind": "artist",
       "title": "Yoon Mirae — Breath",
@@ -599,6 +611,7 @@
         "nell",
         "huiwon",
         "leenalchi",
+        "shin-in-ryu",
         "yoon-mirae"
       ],
       "image": "/assets/social/notes-korean-indie-where-to-start.jpg",
@@ -633,7 +646,8 @@
         "black-string",
         "soombee",
         "nell",
-        "leenalchi"
+        "leenalchi",
+        "shin-in-ryu"
       ],
       "image": "/assets/social/notes-on-stage.jpg",
       "altText": "indiek listening guide: On stage. Typographic card."
@@ -666,7 +680,8 @@
         "black-string",
         "soombee",
         "nell",
-        "huiwon"
+        "huiwon",
+        "shin-in-ryu"
       ],
       "image": "/assets/social/notes-guitars-and-bands.jpg",
       "altText": "indiek listening guide: Guitars & bands. Typographic card."

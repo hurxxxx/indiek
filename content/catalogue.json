@@ -704,6 +704,23 @@
         "updated": "2026-12-01",
         "published": "2026-12-01"
       }
+    },
+    {
+      "id": "shin-in-ryu",
+      "primaryTrackId": "shin-in-ryu-fairy-castor",
+      "artist": "Shin In Ryu",
+      "korean": "신인류",
+      "aliases": "신인류 Shin In Ryu SHIN IN RYU",
+      "category": "bands",
+      "artistIntro": "Shin In Ryu is a Korean rock trio with Shin Onyu on vocals, Ha Hyungeon on keyboards and Moon Junghwan on bass. Onyu writes lyrics, Hyungeon helps shape the arrangements, and Junghwan handles recording and mixing.",
+      "artistSource": "https://www.genie.co.kr/detail/artistInfo?xxnm=80653036",
+      "artistSourceName": "Genie — Shin In Ryu artist profile",
+      "artistSourceLanguage": "Korean",
+      "biography": "The band debuted in September 2018 with the single “너의 한마디”. Their first full-length album, Shining Strike, came out in April 2025.",
+      "editorial": {
+        "author": "indiek",
+        "updated": "2026-12-01"
+      }
     }
   ],
   "tracks": [
@@ -3299,6 +3316,104 @@
           }
         ]
       }
+    },
+    {
+      "id": "shin-in-ryu-fairy-castor",
+      "artistId": "shin-in-ryu",
+      "slug": "fairy-castor",
+      "album": "WE WISH.docx",
+      "release": "WE WISH.docx - EP",
+      "year": "2022",
+      "releaseDate": "2022-11-12",
+      "genre": "INDIE ROCK",
+      "image": "shin-in-ryu-we-wish-docx.jpg",
+      "track": "Fairy Castor",
+      "koreanTitle": "날씨의 요정",
+      "duration": "03:47",
+      "provider": "youtube",
+      "videoId": "LF8c7PsLFhQ",
+      "channel": "Shin In Ryu - Topic",
+      "url": "https://www.youtube.com/watch?v=LF8c7PsLFhQ",
+      "videoType": "audio",
+      "note": "A weather chat becomes a wish for another visit.",
+      "description": "In “Fairy Castor,” the speaker keeps bringing up the weather with someone they hope will come by. Each time the subject comes around, the speaker is a little more open about wanting to see them.",
+      "source": "https://music.apple.com/us/album/we-wish-docx-ep/1653543984",
+      "sourceName": "Shin In Ryu — WE WISH.docx - EP on Apple Music",
+      "sourceLanguage": "English",
+      "extraSources": [
+        {
+          "url": "https://poclanos.com/album/%ED%9D%AC%EB%A7%9D%EC%84%9C/",
+          "label": "POCLANOS — EP release notes and production credits",
+          "language": "Korean"
+        },
+        {
+          "url": "https://www.genie.co.kr/detail/songInfo?xgnm=98933834",
+          "label": "Genie — original EP track credits",
+          "language": "Korean"
+        }
+      ],
+      "guideTags": [
+        "guitars-and-bands"
+      ],
+      "listeningNote": "The release note for “Fairy Castor” gives an example of how hard it is to plan for the weather. It doesn’t rain on the day you bring an umbrella, and a shower catches you on the day you leave it at home. The song came out on WE WISH.docx - EP in November 2022.",
+      "credits": "Lyrics by Shin Onyu; music by Shin Onyu; arranged by Shin Onyu, Ha Hyungeon and Moon Junghwan. EP produced by Shin Onyu, Ha Hyungeon and Moon Junghwan.",
+      "lyricNotes": {
+        "heading": "A reason to keep talking",
+        "themes": [
+          "Longing",
+          "Small talk"
+        ],
+        "paragraphs": [
+          "The speaker asks to keep talking about the weather and likens the person they’re speaking to to sunshine. At first, a visit now and then would be enough. As the refrain returns, the speaker hopes the visits will continue, and by the end they ask to see the person often. The same bit of small talk gives them room to say a little more each time.",
+          "Near the end, the lyric puts rain and a rainbow side by side. The speaker says that even when the weather gets complicated, being with this person makes them happy. The wish for another visit has room for rainy days, too."
+        ],
+        "source": {
+          "url": "https://www.genie.co.kr/detail/songInfo?xgnm=98933834",
+          "label": "Genie — Fairy Castor lyrics",
+          "language": "Korean"
+        }
+      }
+    },
+    {
+      "id": "shin-in-ryu-first-person-narrative",
+      "artistId": "shin-in-ryu",
+      "slug": "first-person-narrative",
+      "album": "Shining Strike",
+      "release": "Shining Strike",
+      "year": "2025",
+      "releaseDate": "2025-04-08",
+      "genre": "INDIE ROCK",
+      "image": "shin-in-ryu-shining-strike.jpg",
+      "track": "First-Person Narrative",
+      "koreanTitle": "일인칭 관찰자 시점",
+      "duration": "04:18",
+      "provider": "youtube",
+      "videoId": "UtTc1D5ExOM",
+      "channel": "SHIN IN RYU",
+      "url": "https://www.youtube.com/watch?v=UtTc1D5ExOM",
+      "videoType": "live",
+      "note": "A song for anyone looking ahead to or back on 29.",
+      "description": "The release note for “First-Person Narrative” makes room for three ways of thinking about being 29. Some people are still looking ahead to it, some are living through it, and some are remembering it.",
+      "source": "https://music.apple.com/us/album/shining-strike/1805116227",
+      "sourceName": "Shin In Ryu — Shining Strike on Apple Music",
+      "sourceLanguage": "English",
+      "extraSources": [
+        {
+          "url": "https://music.bugs.co.kr/album/4117549?wl_ref=list_ab_03_ab",
+          "label": "Bugs — Shining Strike track list, release notes and production credits",
+          "language": "Korean"
+        },
+        {
+          "url": "https://www.genie.co.kr/detail/songInfo?xgnm=109709759",
+          "label": "Genie — First-Person Narrative track credits",
+          "language": "Korean"
+        }
+      ],
+      "guideTags": [
+        "guitars-and-bands"
+      ],
+      "listeningNote": "“First-Person Narrative” is a title track and the closer on Shining Strike, released in April 2025. The album’s release notes place it at the top of the fictional Soul Village, where a lookout gives visitors a view of the whole village.",
+      "credits": "Lyrics by Shin Onyu; music by Shin Onyu, Ha Hyungeon and Moon Junghwan; arranged by Shin Onyu, Ha Hyungeon and Moon Junghwan. Album produced by Shin Onyu, Ha Hyungeon and Moon Junghwan."
     }
   ],
   "featuredArtists": [
