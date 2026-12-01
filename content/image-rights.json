@@ -640,6 +640,28 @@
       "status": "unconfirmed",
       "checked": "2026-12-01",
       "notes": "Release artwork used to identify the selected recording. No reuse licence established; source credit does not establish permission."
+    },
+    {
+      "file": "chudahye-chagis-sosuminjok.jpg",
+      "label": "Chudahye Chagis — SOSUMINJOK artwork",
+      "source": "https://music.apple.com/us/album/sosuminjok/1818525322",
+      "original": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/49/10/d9/4910d9c1-70c7-71c2-f64c-108f3473db3f/8800283958232.jpg/1200x1200bb.jpg",
+      "credit": "Apple Music release artwork",
+      "language": "English",
+      "status": "unconfirmed",
+      "checked": "2026-12-01",
+      "notes": "Release artwork used to identify the selected recording. No reuse licence established; source credit does not establish permission."
+    },
+    {
+      "file": "chudahye-chagis-underneath-the-dangsan-tree-tonight.jpg",
+      "label": "Chudahye Chagis — Underneath the Dangsan Tree Tonight artwork",
+      "source": "https://music.apple.com/us/album/underneath-the-dangsan-tree-tonight/1821637582",
+      "original": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/35/0b/03/350b034a-145f-781e-08c6-65f71eb4f9ca/195335085720.jpg/1200x1200bb.jpg",
+      "credit": "Apple Music release artwork",
+      "language": "English",
+      "status": "unconfirmed",
+      "checked": "2026-12-01",
+      "notes": "Release artwork used to identify the selected recording. No reuse licence established; source credit does not establish permission."
     }
   ]
 }

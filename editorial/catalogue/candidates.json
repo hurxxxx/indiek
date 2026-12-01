@@ -7589,7 +7589,7 @@
         }
       ],
       "officialURL": "",
-      "status": "approved",
+      "status": "added",
       "deezer": {
         "id": 96171322,
         "name": "Chudahye Chagis",
@@ -7628,6 +7628,13 @@
       "approved": {
         "date": "2026-11-30",
         "by": "user"
+      },
+      "added": {
+        "date": "2026-12-01",
+        "trackIds": [
+          "chudahye-chagis-heosse",
+          "chudahye-chagis-ritual-dance"
+        ]
       }
     },
     {

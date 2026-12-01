@@ -444,6 +444,25 @@
           }
         ]
       }
+    },
+    "chudahye-chagis": {
+      "artistId": "chudahye-chagis",
+      "batch": "batch-5",
+      "addedAt": "2026-12-01",
+      "candidate": {
+        "score": 15.2,
+        "rank": 98,
+        "approved": {
+          "date": "2026-11-30",
+          "by": "user"
+        },
+        "signals": [
+          {
+            "type": "recognition",
+            "url": "https://koreanmusicawards.com/project/추다혜차지스-허쎄/"
+          }
+        ]
+      }
     }
   },
   "tracks": {
@@ -4830,6 +4849,353 @@
       "humanSample": true,
       "humanReview": {
         "status": "pending"
+      }
+    },
+    "chudahye-chagis-heosse": {
+      "trackId": "chudahye-chagis-heosse",
+      "artistId": "chudahye-chagis",
+      "batch": "batch-5",
+      "grade": "A",
+      "role": "primary",
+      "addedAt": "2026-12-01",
+      "contentHash": "f2e19c80f66bb948ee2e9f4601a4f16771afa060d062fb4bbf110c8b4349f73c",
+      "skillRevision": "dc16dfda19fca2b823e8083a79fc371d979f8469ed3087c3efc346ac1a009f23",
+      "reviewedAt": "2026-12-01T02:39:09.325Z",
+      "sources": [
+        "https://www.khan.co.kr/article/202603241509011",
+        "https://poclanos.com/album/po25a00459/",
+        "https://music.bugs.co.kr/track/33560378?wl_ref=list_tr_08"
+      ],
+      "release": {
+        "appleMusic": "https://music.apple.com/us/album/sosuminjok/1818525322",
+        "trackName": "Heosse!",
+        "releaseDate": "2025-06-13",
+        "checkedAt": "2026-12-01T02:35:45.002Z"
+      },
+      "playback": {
+        "videoId": "_GruzbtXZLQ",
+        "state": "playing",
+        "checkedAt": "2026-12-01T02:35:50.600Z",
+        "advancedSeconds": 3.5,
+        "method": "headless Chrome, youtube-nocookie embed with the site player parameters, muted autoplay",
+        "channel": "CHUDAHYE CHAGIS",
+        "official": "the artist’s own channel",
+        "tried": [
+          {
+            "videoId": "_GruzbtXZLQ",
+            "channel": "CHUDAHYE CHAGIS",
+            "state": "playing"
+          }
+        ],
+        "recheckedAt": "2026-12-01T03:07:16.107Z"
+      },
+      "facts": {
+        "approved": true,
+        "reason": "The supplied source text supports the factual claims in both exact entries. The closing invitation in “Heosse!” supports the qualified reading of the speaker coaxing the spirits away. Simun’s account supports the description of the chord choices in “Ritual Dance.” Recording and Apple Music fields agree with the pipeline verification.",
+        "checkedURLs": [
+          "https://www.khan.co.kr/article/202603241509011",
+          "https://poclanos.com/album/po25a00459/",
+          "https://music.bugs.co.kr/track/33560378?wl_ref=list_tr_08",
+          "https://www.genie.co.kr/detail/songInfo?xgnm=90246407",
+          "https://poclanos.com/featured/bonus-track-chudahye/",
+          "https://poclanos.com/album/%EC%98%A4%EB%8A%98%EB%B0%A4-%EB%8B%B9%EC%82%B0%EB%82%98%EB%AC%B4-%EC%95%84%EB%9E%98%EC%84%9C/"
+        ],
+        "supportedClaims": [
+          {
+            "claim": "Chudahye Chagis draw on Korean shamanic songs and funk.",
+            "sourceURL": "https://www.khan.co.kr/article/202603241509011",
+            "evidence": "무가에 레게, 재즈, 힙합, 펑크(funk), 댄스, 록 등 다양한 서양음악 장르가 섞여 있는"
+          },
+          {
+            "claim": "Chu Da-hye draws on oral sources and collections of shamanic songs.",
+            "sourceURL": "https://www.khan.co.kr/article/202603241509011",
+            "evidence": "구술 자료에서 발췌하거나 무가집 같은 자료를 보면서"
+          },
+          {
+            "claim": "Chu Da-hye sometimes uses dialect and older language.",
+            "sourceURL": "https://www.khan.co.kr/article/202603241509011",
+            "evidence": "사투리나 고어를 쓰기도 하죠."
+          },
+          {
+            "claim": "“Heosse!” won the R&B and soul song award at the 2026 Korean Music Awards.",
+            "sourceURL": "https://www.khan.co.kr/article/202603241509011",
+            "evidence": "수록곡 ‘허쎄’는 ‘최우수 알앤비&소울’상을 받았다."
+          },
+          {
+            "claim": "The band's first full-length album came out in May 2020.",
+            "sourceURL": "https://poclanos.com/album/%EC%98%A4%EB%8A%98%EB%B0%A4-%EB%8B%B9%EC%82%B0%EB%82%98%EB%AC%B4-%EC%95%84%EB%9E%98%EC%84%9C/",
+            "evidence": "2020년 5월, 추다혜는 그 누구도 아닌 자신만의 색채로 가득 찬 ‘추다혜차지스’의 첫 정규앨범"
+          },
+          {
+            "claim": "The debut lineup included guitarist Simun, bassist Jaeho Kim and drummer Davin Kim alongside Chu Da-hye.",
+            "sourceURL": "https://poclanos.com/album/%EC%98%A4%EB%8A%98%EB%B0%A4-%EB%8B%B9%EC%82%B0%EB%82%98%EB%AC%B4-%EC%95%84%EB%9E%98%EC%84%9C/",
+            "evidence": "추다혜와 기타에 이시문, 베이스에 김재호, 드럼에 김다빈"
+          },
+          {
+            "claim": "Chu Da-hye sang on the debut album.",
+            "sourceURL": "https://poclanos.com/album/%EC%98%A4%EB%8A%98%EB%B0%A4-%EB%8B%B9%EC%82%B0%EB%82%98%EB%AC%B4-%EC%95%84%EB%9E%98%EC%84%9C/",
+            "evidence": "Vocal 추다혜"
+          },
+          {
+            "claim": "The debut album, which includes “Ritual Dance,” was released on May 24, 2020.",
+            "sourceURL": "https://poclanos.com/album/%EC%98%A4%EB%8A%98%EB%B0%A4-%EB%8B%B9%EC%82%B0%EB%82%98%EB%AC%B4-%EC%95%84%EB%9E%98%EC%84%9C/",
+            "evidence": "Release 2020.05.24"
+          },
+          {
+            "claim": "SOSUMINJOK was the band's second full-length album and was released on June 13.",
+            "sourceURL": "https://poclanos.com/album/po25a00459/",
+            "evidence": "오는 6월 13일, 두 번째 정규 앨범 『소수민족』을 발매한다."
+          },
+          {
+            "claim": "The release date was June 13, 2025.",
+            "sourceURL": "https://poclanos.com/album/po25a00459/",
+            "evidence": "Release 2025-06-13"
+          },
+          {
+            "claim": "The release lists “Heosse!” under the Korean title 허쎄.",
+            "sourceURL": "https://poclanos.com/album/po25a00459/",
+            "evidence": "07 허쎄 (Heosse!)"
+          },
+          {
+            "claim": "Bugs credits Chu Da-hye, Simun, Jaeho Kim and Davin Kim for music and Chudahye Chagis for arrangement on “Heosse!”",
+            "sourceURL": "https://music.bugs.co.kr/track/33560378?wl_ref=list_tr_08",
+            "evidence": "작곡 추다혜 , 시문 , 김재호 , davin kim 편곡 추다혜차지스"
+          },
+          {
+            "claim": "The “Heosse!” lyric names spirits of the sky and earth.",
+            "sourceURL": "https://music.bugs.co.kr/track/33560378?wl_ref=list_tr_08",
+            "evidence": "하늘귀신 천근이여 땅귀신은 지근이여"
+          },
+          {
+            "claim": "The speaker names fever in the chest.",
+            "sourceURL": "https://music.bugs.co.kr/track/33560378?wl_ref=list_tr_08",
+            "evidence": "가슴에는 열병 열병"
+          },
+          {
+            "claim": "The speaker names pain in the head.",
+            "sourceURL": "https://music.bugs.co.kr/track/33560378?wl_ref=list_tr_08",
+            "evidence": "머리엔 두통 두통"
+          },
+          {
+            "claim": "The speaker closes with an invitation to come along.",
+            "sourceURL": "https://music.bugs.co.kr/track/33560378?wl_ref=list_tr_08",
+            "evidence": "고양고양 나하고 가자"
+          },
+          {
+            "claim": "Genie credits Simun and Chu Da-hye for music and Chudahye Chagis for arrangement on “Ritual Dance.”",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=90246407",
+            "evidence": "작곡가 시문 , 추다혜 편곡자 추다혜차지스"
+          },
+          {
+            "claim": "Chu Da-hye says the band drew on Seoujesori to make “Ritual Dance.”",
+            "sourceURL": "https://poclanos.com/featured/bonus-track-chudahye/",
+            "evidence": "이건 서우제소리를 차용해서 만들었던 건데"
+          },
+          {
+            "claim": "Chu Da-hye credits Simun with suggesting the title “Ritual Dance.”",
+            "sourceURL": "https://poclanos.com/featured/bonus-track-chudahye/",
+            "evidence": "시문 씨가 아이디어를 줘서 ‘리츄얼댄스’"
+          },
+          {
+            "claim": "Simun recalls that the answering voices seemed to sing in a different key and describes trying chords fitted to that response.",
+            "sourceURL": "https://poclanos.com/featured/bonus-track-chudahye/",
+            "evidence": "받아주는 소리가 부르는 사람하고 다른 조에서 노래를 하는 느낌이었어요. 그래서 그걸 살려서 코드를 거기에 맞춰보면 어떨까 하면서 작업했던 것 같아요."
+          }
+        ]
+      },
+      "editorial": {
+        "approved": true,
+        "reason": "The revised “Ritual Dance” note resolves the previous finding by naming Simun’s specific choice to shape the chords around the answering voices. Both entries lead with details particular to the songs. The “Heosse!” lyric notes ground their reading of coaxing in the repeated bodily complaints and the closing invitation, and keep the speaker distinct from the performer. Both entries meet their assigned grades.",
+        "gradeChecks": [
+          {
+            "key": "t1",
+            "grade": "A",
+            "meets": true,
+            "missing": []
+          },
+          {
+            "key": "t2",
+            "grade": "B",
+            "meets": true,
+            "missing": []
+          }
+        ]
+      },
+      "humanSample": true,
+      "humanReview": {
+        "status": "pending"
+      }
+    },
+    "chudahye-chagis-ritual-dance": {
+      "trackId": "chudahye-chagis-ritual-dance",
+      "artistId": "chudahye-chagis",
+      "batch": "batch-5",
+      "grade": "B",
+      "role": "additional",
+      "addedAt": "2026-12-01",
+      "contentHash": "63117743fff1dc4d9023fed3156920c672197ea55aa54103745592d2b5960833",
+      "skillRevision": "dc16dfda19fca2b823e8083a79fc371d979f8469ed3087c3efc346ac1a009f23",
+      "reviewedAt": "2026-12-01T02:39:09.325Z",
+      "sources": [
+        "https://www.khan.co.kr/article/202603241509011",
+        "https://www.genie.co.kr/detail/songInfo?xgnm=90246407",
+        "https://poclanos.com/featured/bonus-track-chudahye/",
+        "https://poclanos.com/album/%EC%98%A4%EB%8A%98%EB%B0%A4-%EB%8B%B9%EC%82%B0%EB%82%98%EB%AC%B4-%EC%95%84%EB%9E%98%EC%84%9C/"
+      ],
+      "release": {
+        "appleMusic": "https://music.apple.com/us/album/underneath-the-dangsan-tree-tonight/1821637582",
+        "trackName": "Ritual Dance",
+        "releaseDate": "2020-05-24",
+        "checkedAt": "2026-12-01T02:35:50.866Z"
+      },
+      "playback": {
+        "videoId": "3SBb0LbvrrY",
+        "state": "playing",
+        "checkedAt": "2026-12-01T02:35:57.376Z",
+        "advancedSeconds": 3.5,
+        "method": "headless Chrome, youtube-nocookie embed with the site player parameters, muted autoplay",
+        "channel": "온스테이지ONSTAGE",
+        "official": "live-series channel on the official-channel list (Hand-reviewed official upload in the catalogue (youra-flicker))",
+        "tried": [
+          {
+            "videoId": "3SBb0LbvrrY",
+            "channel": "온스테이지ONSTAGE",
+            "state": "playing"
+          }
+        ],
+        "recheckedAt": "2026-12-01T03:07:21.160Z"
+      },
+      "facts": {
+        "approved": true,
+        "reason": "The supplied source text supports the factual claims in both exact entries. The closing invitation in “Heosse!” supports the qualified reading of the speaker coaxing the spirits away. Simun’s account supports the description of the chord choices in “Ritual Dance.” Recording and Apple Music fields agree with the pipeline verification.",
+        "checkedURLs": [
+          "https://www.khan.co.kr/article/202603241509011",
+          "https://poclanos.com/album/po25a00459/",
+          "https://music.bugs.co.kr/track/33560378?wl_ref=list_tr_08",
+          "https://www.genie.co.kr/detail/songInfo?xgnm=90246407",
+          "https://poclanos.com/featured/bonus-track-chudahye/",
+          "https://poclanos.com/album/%EC%98%A4%EB%8A%98%EB%B0%A4-%EB%8B%B9%EC%82%B0%EB%82%98%EB%AC%B4-%EC%95%84%EB%9E%98%EC%84%9C/"
+        ],
+        "supportedClaims": [
+          {
+            "claim": "Chudahye Chagis draw on Korean shamanic songs and funk.",
+            "sourceURL": "https://www.khan.co.kr/article/202603241509011",
+            "evidence": "무가에 레게, 재즈, 힙합, 펑크(funk), 댄스, 록 등 다양한 서양음악 장르가 섞여 있는"
+          },
+          {
+            "claim": "Chu Da-hye draws on oral sources and collections of shamanic songs.",
+            "sourceURL": "https://www.khan.co.kr/article/202603241509011",
+            "evidence": "구술 자료에서 발췌하거나 무가집 같은 자료를 보면서"
+          },
+          {
+            "claim": "Chu Da-hye sometimes uses dialect and older language.",
+            "sourceURL": "https://www.khan.co.kr/article/202603241509011",
+            "evidence": "사투리나 고어를 쓰기도 하죠."
+          },
+          {
+            "claim": "“Heosse!” won the R&B and soul song award at the 2026 Korean Music Awards.",
+            "sourceURL": "https://www.khan.co.kr/article/202603241509011",
+            "evidence": "수록곡 ‘허쎄’는 ‘최우수 알앤비&소울’상을 받았다."
+          },
+          {
+            "claim": "The band's first full-length album came out in May 2020.",
+            "sourceURL": "https://poclanos.com/album/%EC%98%A4%EB%8A%98%EB%B0%A4-%EB%8B%B9%EC%82%B0%EB%82%98%EB%AC%B4-%EC%95%84%EB%9E%98%EC%84%9C/",
+            "evidence": "2020년 5월, 추다혜는 그 누구도 아닌 자신만의 색채로 가득 찬 ‘추다혜차지스’의 첫 정규앨범"
+          },
+          {
+            "claim": "The debut lineup included guitarist Simun, bassist Jaeho Kim and drummer Davin Kim alongside Chu Da-hye.",
+            "sourceURL": "https://poclanos.com/album/%EC%98%A4%EB%8A%98%EB%B0%A4-%EB%8B%B9%EC%82%B0%EB%82%98%EB%AC%B4-%EC%95%84%EB%9E%98%EC%84%9C/",
+            "evidence": "추다혜와 기타에 이시문, 베이스에 김재호, 드럼에 김다빈"
+          },
+          {
+            "claim": "Chu Da-hye sang on the debut album.",
+            "sourceURL": "https://poclanos.com/album/%EC%98%A4%EB%8A%98%EB%B0%A4-%EB%8B%B9%EC%82%B0%EB%82%98%EB%AC%B4-%EC%95%84%EB%9E%98%EC%84%9C/",
+            "evidence": "Vocal 추다혜"
+          },
+          {
+            "claim": "The debut album, which includes “Ritual Dance,” was released on May 24, 2020.",
+            "sourceURL": "https://poclanos.com/album/%EC%98%A4%EB%8A%98%EB%B0%A4-%EB%8B%B9%EC%82%B0%EB%82%98%EB%AC%B4-%EC%95%84%EB%9E%98%EC%84%9C/",
+            "evidence": "Release 2020.05.24"
+          },
+          {
+            "claim": "SOSUMINJOK was the band's second full-length album and was released on June 13.",
+            "sourceURL": "https://poclanos.com/album/po25a00459/",
+            "evidence": "오는 6월 13일, 두 번째 정규 앨범 『소수민족』을 발매한다."
+          },
+          {
+            "claim": "The release date was June 13, 2025.",
+            "sourceURL": "https://poclanos.com/album/po25a00459/",
+            "evidence": "Release 2025-06-13"
+          },
+          {
+            "claim": "The release lists “Heosse!” under the Korean title 허쎄.",
+            "sourceURL": "https://poclanos.com/album/po25a00459/",
+            "evidence": "07 허쎄 (Heosse!)"
+          },
+          {
+            "claim": "Bugs credits Chu Da-hye, Simun, Jaeho Kim and Davin Kim for music and Chudahye Chagis for arrangement on “Heosse!”",
+            "sourceURL": "https://music.bugs.co.kr/track/33560378?wl_ref=list_tr_08",
+            "evidence": "작곡 추다혜 , 시문 , 김재호 , davin kim 편곡 추다혜차지스"
+          },
+          {
+            "claim": "The “Heosse!” lyric names spirits of the sky and earth.",
+            "sourceURL": "https://music.bugs.co.kr/track/33560378?wl_ref=list_tr_08",
+            "evidence": "하늘귀신 천근이여 땅귀신은 지근이여"
+          },
+          {
+            "claim": "The speaker names fever in the chest.",
+            "sourceURL": "https://music.bugs.co.kr/track/33560378?wl_ref=list_tr_08",
+            "evidence": "가슴에는 열병 열병"
+          },
+          {
+            "claim": "The speaker names pain in the head.",
+            "sourceURL": "https://music.bugs.co.kr/track/33560378?wl_ref=list_tr_08",
+            "evidence": "머리엔 두통 두통"
+          },
+          {
+            "claim": "The speaker closes with an invitation to come along.",
+            "sourceURL": "https://music.bugs.co.kr/track/33560378?wl_ref=list_tr_08",
+            "evidence": "고양고양 나하고 가자"
+          },
+          {
+            "claim": "Genie credits Simun and Chu Da-hye for music and Chudahye Chagis for arrangement on “Ritual Dance.”",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=90246407",
+            "evidence": "작곡가 시문 , 추다혜 편곡자 추다혜차지스"
+          },
+          {
+            "claim": "Chu Da-hye says the band drew on Seoujesori to make “Ritual Dance.”",
+            "sourceURL": "https://poclanos.com/featured/bonus-track-chudahye/",
+            "evidence": "이건 서우제소리를 차용해서 만들었던 건데"
+          },
+          {
+            "claim": "Chu Da-hye credits Simun with suggesting the title “Ritual Dance.”",
+            "sourceURL": "https://poclanos.com/featured/bonus-track-chudahye/",
+            "evidence": "시문 씨가 아이디어를 줘서 ‘리츄얼댄스’"
+          },
+          {
+            "claim": "Simun recalls that the answering voices seemed to sing in a different key and describes trying chords fitted to that response.",
+            "sourceURL": "https://poclanos.com/featured/bonus-track-chudahye/",
+            "evidence": "받아주는 소리가 부르는 사람하고 다른 조에서 노래를 하는 느낌이었어요. 그래서 그걸 살려서 코드를 거기에 맞춰보면 어떨까 하면서 작업했던 것 같아요."
+          }
+        ]
+      },
+      "editorial": {
+        "approved": true,
+        "reason": "The revised “Ritual Dance” note resolves the previous finding by naming Simun’s specific choice to shape the chords around the answering voices. Both entries lead with details particular to the songs. The “Heosse!” lyric notes ground their reading of coaxing in the repeated bodily complaints and the closing invitation, and keep the speaker distinct from the performer. Both entries meet their assigned grades.",
+        "gradeChecks": [
+          {
+            "key": "t1",
+            "grade": "A",
+            "meets": true,
+            "missing": []
+          },
+          {
+            "key": "t2",
+            "grade": "B",
+            "meets": true,
+            "missing": []
+          }
+        ]
       }
     }
   }

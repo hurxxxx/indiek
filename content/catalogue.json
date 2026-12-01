@@ -755,6 +755,23 @@
         "author": "indiek",
         "updated": "2026-12-01"
       }
+    },
+    {
+      "id": "chudahye-chagis",
+      "primaryTrackId": "chudahye-chagis-heosse",
+      "artist": "Chudahye Chagis",
+      "korean": "추다혜차지스",
+      "aliases": "CHUDAHYE CHAGIS 추다혜차지스 추다혜 차지스",
+      "category": "bands",
+      "artistIntro": "Chudahye Chagis build funk songs around Korean shamanic chants. Singer Chu Da-hye told Kyunghyang Shinmun that she pieces together lyrics from oral accounts and collections of ritual songs, sometimes keeping regional speech and older turns of phrase.",
+      "artistSource": "https://www.khan.co.kr/article/202603241509011",
+      "artistSourceName": "Kyunghyang Shinmun — interview with Chu Da-hye",
+      "artistSourceLanguage": "Korean",
+      "biography": "The band released its first album, Underneath the Dangsan Tree Tonight, in May 2020. The debut lineup was vocalist Chu Da-hye, guitarist Simun, bassist Jaeho Kim and drummer Davin Kim.",
+      "editorial": {
+        "author": "indiek",
+        "updated": "2026-12-01"
+      }
     }
   ],
   "tracks": [
@@ -3602,6 +3619,112 @@
           "language": "Korean page, English lyrics"
         }
       }
+    },
+    {
+      "id": "chudahye-chagis-heosse",
+      "artistId": "chudahye-chagis",
+      "slug": "heosse",
+      "album": "SOSUMINJOK",
+      "release": "SOSUMINJOK",
+      "year": "2025",
+      "releaseDate": "2025-06-13",
+      "genre": "R&B / SOUL",
+      "image": "chudahye-chagis-sosuminjok.jpg",
+      "track": "Heosse!",
+      "koreanTitle": "허쎄",
+      "duration": "03:38",
+      "provider": "youtube",
+      "videoId": "_GruzbtXZLQ",
+      "channel": "CHUDAHYE CHAGIS",
+      "url": "https://www.youtube.com/watch?v=_GruzbtXZLQ",
+      "videoType": "live",
+      "note": "A chant that calls to spirits and asks them to come along.",
+      "description": "In “Heosse!”, a speaker asks the spirits who they were in life. Later, the speaker names bodily complaints. The song closes with an invitation to go along.",
+      "source": "https://music.apple.com/us/album/sosuminjok/1818525322",
+      "sourceName": "Chudahye Chagis — SOSUMINJOK on Apple Music",
+      "sourceLanguage": "English",
+      "extraSources": [
+        {
+          "url": "https://poclanos.com/album/po25a00459/",
+          "label": "POCLANOS — SOSUMINJOK release notes and composition credits",
+          "language": "Korean"
+        },
+        {
+          "url": "https://www.khan.co.kr/article/202603241509011",
+          "label": "Kyunghyang Shinmun — interview and award coverage",
+          "language": "Korean"
+        }
+      ],
+      "guideTags": [
+        "guitars-and-bands",
+        "distinct-voices"
+      ],
+      "listeningNote": "“Heosse!” appeared on the band’s second album, SOSUMINJOK, in June 2025. It won Best R&B & Soul Song at the 2026 Korean Music Awards.",
+      "credits": "Music by Chu Da-hye, Simun, Jaeho Kim and Davin Kim; arranged by Chudahye Chagis.",
+      "lyricNotes": {
+        "heading": "Questions for the spirits",
+        "themes": [
+          "Spirits",
+          "Bodily pain",
+          "Departure"
+        ],
+        "paragraphs": [
+          "The speaker names spirits of the sky and earth, then asks more personal questions. Were they men or women when they died? Were they old or young? The questions give the spirits possible lives and ages, even as their identities remain open.",
+          "When the words turn to the body, fever in the chest and pain in the head are each named several times. At the end, the opening chant returns with an invitation to go with the speaker. It sounds like coaxing in the words themselves, as if the speaker could persuade the spirits to leave by asking them to come along."
+        ],
+        "source": {
+          "url": "https://music.bugs.co.kr/track/33560378?wl_ref=list_tr_08",
+          "label": "Bugs — Korean lyrics and track credits",
+          "language": "Korean"
+        }
+      }
+    },
+    {
+      "id": "chudahye-chagis-ritual-dance",
+      "artistId": "chudahye-chagis",
+      "slug": "ritual-dance",
+      "album": "Underneath the Dangsan Tree Tonight",
+      "release": "Underneath the Dangsan Tree Tonight",
+      "year": "2020",
+      "releaseDate": "2020-05-24",
+      "genre": "R&B / SOUL",
+      "image": "chudahye-chagis-underneath-the-dangsan-tree-tonight.jpg",
+      "track": "Ritual Dance",
+      "koreanTitle": "리츄얼댄스",
+      "duration": "05:24",
+      "provider": "youtube",
+      "videoId": "3SBb0LbvrrY",
+      "channel": "온스테이지ONSTAGE",
+      "url": "https://www.youtube.com/watch?v=3SBb0LbvrrY",
+      "videoType": "live",
+      "note": "A ritual chant with chords shaped around the reply.",
+      "description": "Chu Da-hye says the band made “Ritual Dance” from Seoujesori, a traditional ritual song. She credits guitarist Simun with suggesting the title.",
+      "source": "https://music.apple.com/us/album/underneath-the-dangsan-tree-tonight/1821637582",
+      "sourceName": "Chudahye Chagis — Underneath the Dangsan Tree Tonight on Apple Music",
+      "sourceLanguage": "English",
+      "extraSources": [
+        {
+          "url": "https://www.genie.co.kr/detail/songInfo?xgnm=90246407",
+          "label": "Genie — Ritual Dance track credits",
+          "language": "Korean"
+        },
+        {
+          "url": "https://poclanos.com/featured/bonus-track-chudahye/",
+          "label": "POCLANOS — band interview on the title and arrangement",
+          "language": "Korean"
+        },
+        {
+          "url": "https://poclanos.com/album/%EC%98%A4%EB%8A%98%EB%B0%A4-%EB%8B%B9%EC%82%B0%EB%82%98%EB%AC%B4-%EC%95%84%EB%9E%98%EC%84%9C/",
+          "label": "POCLANOS — debut album release notes and personnel",
+          "language": "Korean"
+        }
+      ],
+      "guideTags": [
+        "guitars-and-bands",
+        "distinct-voices"
+      ],
+      "listeningNote": "“Ritual Dance” appeared on the band’s 2020 debut, Underneath the Dangsan Tree Tonight. Simun told POCLANOS that the answering voices in Seoujesori seemed to sing in a different key from the lead, so Simun tried fitting the chords around that response.",
+      "credits": "Music by Simun and Chu Da-hye; arranged by Chudahye Chagis."
     }
   ],
   "featuredArtists": [

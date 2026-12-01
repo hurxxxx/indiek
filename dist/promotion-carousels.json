@@ -1365,6 +1365,44 @@
     },
     {
       "pageKind": "artist",
+      "pageId": "chudahye-chagis",
+      "path": "/artists/chudahye-chagis/heosse/",
+      "description": "In “Heosse!”, a speaker asks the spirits who they were in life. Later, the speaker names bodily complaints. The song closes with an invitation to go along. Lyrics meaning in English, credits, background and release details.",
+      "artistIds": [
+        "chudahye-chagis"
+      ],
+      "title": "Chudahye Chagis — Heosse!",
+      "slides": [
+        {
+          "kind": "cover",
+          "image": "/assets/social/carousel/artists-chudahye-chagis-1.jpg",
+          "altText": "Slide 1 of 4. indiek lyric notes: Chudahye Chagis — “Heosse!”. Questions for the spirits.",
+          "sha256": "02c9d18dd9cf7bb98cc9a04ea2a1b4e6d305ff10ce7ce91e6a20738f20899375"
+        },
+        {
+          "kind": "text",
+          "image": "/assets/social/carousel/artists-chudahye-chagis-2.jpg",
+          "altText": "Slide 2 of 4. The speaker names spirits of the sky and earth, then asks more personal questions. Were they men or women when they died? Were they old or young? The questions give the spirits possible lives and ages, even as their identities remain open.",
+          "text": "The speaker names spirits of the sky and earth, then asks more personal questions. Were they men or women when they died? Were they old or young? The questions give the spirits possible lives and ages, even as their identities remain open.",
+          "sha256": "ba78846dbea92f78f62c5cf0545edf435bfcb70db7d3f4548d74337719a9b475"
+        },
+        {
+          "kind": "text",
+          "image": "/assets/social/carousel/artists-chudahye-chagis-3.jpg",
+          "altText": "Slide 3 of 4. When the words turn to the body, fever in the chest and pain in the head are each named several times. At the end, the opening chant returns with an invitation to go with the speaker. It sounds like coaxing in the words themselves, as if the speaker could persuade the spirits to leave by asking them to come along.",
+          "text": "When the words turn to the body, fever in the chest and pain in the head are each named several times. At the end, the opening chant returns with an invitation to go with the speaker. It sounds like coaxing in the words themselves, as if the speaker could persuade the spirits to leave by asking them to come along.",
+          "sha256": "bd3620becfd49fb9e31bae07326abf80dd24ffdcb19058f4c5a8c592cb59b27c"
+        },
+        {
+          "kind": "end",
+          "image": "/assets/social/carousel/artists-chudahye-chagis-4.jpg",
+          "altText": "Slide 4 of 4. Read the full notes and play the official recording at indiek.com/artists/chudahye-chagis/heosse/",
+          "sha256": "52320452abb3e8a522c63a937ebb118757086a1c519a33591b7253dc8823933b"
+        }
+      ]
+    },
+    {
+      "pageKind": "artist",
       "pageId": "yoon-mirae",
       "path": "/artists/yoon-mirae/breath/",
       "description": "In “Breath”, guitar leaves plenty of space around Yoon Mirae’s voice. The song is about the ordinary things that keep bringing back someone who is no longer there. Lyrics meaning in English, credits, background and release details.",

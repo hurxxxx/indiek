@@ -215,6 +215,54 @@
       }
     ]
   },
+  "chudahye-chagis-sosuminjok.jpg": {
+    "width": 1200,
+    "height": 1200,
+    "variants": [
+      {
+        "src": "/assets/optimized/chudahye-chagis-sosuminjok-320.webp",
+        "width": 320,
+        "height": 320,
+        "bytes": 10470
+      },
+      {
+        "src": "/assets/optimized/chudahye-chagis-sosuminjok-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 21382
+      },
+      {
+        "src": "/assets/optimized/chudahye-chagis-sosuminjok-1000.webp",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 31972
+      }
+    ]
+  },
+  "chudahye-chagis-underneath-the-dangsan-tree-tonight.jpg": {
+    "width": 1200,
+    "height": 1200,
+    "variants": [
+      {
+        "src": "/assets/optimized/chudahye-chagis-underneath-the-dangsan-tree-tonight-320.webp",
+        "width": 320,
+        "height": 320,
+        "bytes": 6942
+      },
+      {
+        "src": "/assets/optimized/chudahye-chagis-underneath-the-dangsan-tree-tonight-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 32660
+      },
+      {
+        "src": "/assets/optimized/chudahye-chagis-underneath-the-dangsan-tree-tonight-1000.webp",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 128810
+      }
+    ]
+  },
   "danpyunsun-and-the-moments-ensemble-hail-to-the-music.jpg": {
     "width": 1200,
     "height": 1200,

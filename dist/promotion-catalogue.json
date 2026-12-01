@@ -583,6 +583,18 @@
       "altText": "indiek listening notes: ADOY — Simply. Typographic card."
     },
     {
+      "id": "chudahye-chagis",
+      "kind": "artist",
+      "title": "Chudahye Chagis — Heosse!",
+      "path": "/artists/chudahye-chagis/",
+      "description": "In “Heosse!”, a speaker asks the spirits who they were in life. Later, the speaker names bodily complaints. The song closes with an invitation to go along.",
+      "artistIds": [
+        "chudahye-chagis"
+      ],
+      "image": "/assets/social/artists-chudahye-chagis.jpg",
+      "altText": "indiek listening notes: Chudahye Chagis — Heosse!. Typographic card."
+    },
+    {
       "id": "yoon-mirae",
       "kind": "artist",
       "title": "Yoon Mirae — Breath",
@@ -638,6 +650,7 @@
         "shin-in-ryu",
         "hyukoh",
         "adoy",
+        "chudahye-chagis",
         "yoon-mirae"
       ],
       "image": "/assets/social/notes-korean-indie-where-to-start.jpg",
@@ -674,7 +687,8 @@
         "nell",
         "leenalchi",
         "shin-in-ryu",
-        "adoy"
+        "adoy",
+        "chudahye-chagis"
       ],
       "image": "/assets/social/notes-on-stage.jpg",
       "altText": "indiek listening guide: On stage. Typographic card."
@@ -710,7 +724,8 @@
         "huiwon",
         "shin-in-ryu",
         "hyukoh",
-        "adoy"
+        "adoy",
+        "chudahye-chagis"
       ],
       "image": "/assets/social/notes-guitars-and-bands.jpg",
       "altText": "indiek listening guide: Guitars & bands. Typographic card."
@@ -743,7 +758,8 @@
         "jeongmilla",
         "kang-asol",
         "soombee",
-        "leenalchi"
+        "leenalchi",
+        "chudahye-chagis"
       ],
       "image": "/assets/social/notes-distinct-voices.jpg",
       "altText": "indiek listening guide: Distinct voices. Typographic card."
