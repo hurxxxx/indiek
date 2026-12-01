@@ -298,7 +298,7 @@
         }
       ],
       "officialURL": "",
-      "status": "approved",
+      "status": "proposed",
       "deezer": {
         "id": 72302562,
         "name": "wave to earth",
@@ -332,12 +332,9 @@
       "score": 34.6,
       "blockers": [],
       "rank": 3,
-      "notes": [],
-      "batch": "batch-4",
-      "approved": {
-        "date": "2026-11-30",
-        "by": "user"
-      }
+      "notes": [
+        "2026-12-01: batch-4 preparation found no embeddable official recording (official, Topic and broadcaster uploads all disable embedding); set aside."
+      ]
     },
     {
       "id": "meaningful-stone",
@@ -2439,7 +2436,7 @@
         }
       ],
       "officialURL": "",
-      "status": "added",
+      "status": "proposed",
       "deezer": {
         "id": 6839351,
         "name": "Hyukoh",
@@ -2473,18 +2470,12 @@
       "score": 20.7,
       "blockers": [],
       "rank": 27,
-      "notes": [],
-      "batch": "batch-4",
+      "notes": [
+        "2026-12-01: added in batch-4, then withdrawn by the user before publication; not on indiek."
+      ],
       "approved": {
         "date": "2026-11-30",
         "by": "user"
-      },
-      "added": {
-        "date": "2026-12-01",
-        "trackIds": [
-          "hyukoh-wi-ing-wi-ing",
-          "hyukoh-tomboy"
-        ]
       }
     },
     {
@@ -3710,7 +3701,7 @@
         }
       ],
       "officialURL": "",
-      "status": "approved",
+      "status": "proposed",
       "deezer": {
         "id": 3849141,
         "name": "10cm",
@@ -3744,12 +3735,9 @@
       "score": 17.7,
       "blockers": [],
       "rank": 42,
-      "notes": [],
-      "batch": "batch-4",
-      "approved": {
-        "date": "2026-11-30",
-        "by": "user"
-      }
+      "notes": [
+        "2026-12-01: batch-4 preparation exhausted repeatedly (unresolved credit and soundtrack-source fact issues); set aside by the user decision to publish the rest."
+      ]
     },
     {
       "id": "leebada",

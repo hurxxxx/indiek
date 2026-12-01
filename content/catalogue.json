@@ -719,24 +719,8 @@
       "biography": "The band debuted in September 2018 with the single “너의 한마디”. Their first full-length album, Shining Strike, came out in April 2025.",
       "editorial": {
         "author": "indiek",
-        "updated": "2026-12-01"
-      }
-    },
-    {
-      "id": "hyukoh",
-      "primaryTrackId": "hyukoh-wi-ing-wi-ing",
-      "artist": "HYUKOH",
-      "korean": "혁오",
-      "aliases": "HYUKOH Hyukoh 혁오",
-      "category": "bands",
-      "artistIntro": "HYUKOH’s early songs look at how it feels to come into your twenties and wonder where you fit. On their debut EP, that question turns up in songs about relationships, idle days and the idea of a hometown.",
-      "artistSource": "https://www.genie.co.kr/detail/albumInfo?axnm=80463170",
-      "artistSourceName": "Genie — 20 release notes",
-      "artistSourceLanguage": "Korean",
-      "biography": "Vocalist Oh Hyuk performed solo in Seoul under the name HYUKOH before forming the band with friends his own age. HYUKOH debuted in 2014 with 20 - EP.",
-      "editorial": {
-        "author": "indiek",
-        "updated": "2026-12-01"
+        "updated": "2026-12-01",
+        "published": "2026-12-01"
       }
     },
     {
@@ -753,7 +737,8 @@
       "biography": "ADOY debuted in May 2017 with the EP CATNIP and released its first full-length album, VIVID, in November 2019.",
       "editorial": {
         "author": "indiek",
-        "updated": "2026-12-01"
+        "updated": "2026-12-01",
+        "published": "2026-12-01"
       }
     },
     {
@@ -770,7 +755,8 @@
       "biography": "The band released its first album, Underneath the Dangsan Tree Tonight, in May 2020. The debut lineup was vocalist Chu Da-hye, guitarist Simun, bassist Jaeho Kim and drummer Davin Kim.",
       "editorial": {
         "author": "indiek",
-        "updated": "2026-12-01"
+        "updated": "2026-12-01",
+        "published": "2026-12-01"
       }
     },
     {
@@ -787,7 +773,8 @@
       "biography": "Parannoul began making music in his bedroom in high school, using a free trial of recording software. His first release under the name was Let’s Walk on the Path of a Blue Cat, followed by To See the Next Part of the Dream.",
       "editorial": {
         "author": "indiek",
-        "updated": "2026-12-01"
+        "updated": "2026-12-01",
+        "published": "2026-12-01"
       }
     }
   ],
@@ -3482,99 +3469,6 @@
       ],
       "listeningNote": "“First-Person Narrative” is a title track and the closer on Shining Strike, released in April 2025. The album’s release notes place it at the top of the fictional Soul Village, where a lookout gives visitors a view of the whole village.",
       "credits": "Lyrics by Shin Onyu; music by Shin Onyu, Ha Hyungeon and Moon Junghwan; arranged by Shin Onyu, Ha Hyungeon and Moon Junghwan. Album produced by Shin Onyu, Ha Hyungeon and Moon Junghwan."
-    },
-    {
-      "id": "hyukoh-wi-ing-wi-ing",
-      "artistId": "hyukoh",
-      "slug": "wi-ing-wi-ing",
-      "album": "20",
-      "release": "20 - EP",
-      "year": "2014",
-      "releaseDate": "2014-09-18",
-      "genre": "ROCK",
-      "image": "hyukoh-20.jpg",
-      "track": "Wi Ing Wi Ing",
-      "koreanTitle": "위잉위잉",
-      "duration": "03:32",
-      "provider": "youtube",
-      "videoId": "IUoTjkS242c",
-      "channel": "HYUKOH",
-      "url": "https://www.youtube.com/watch?v=IUoTjkS242c",
-      "videoType": "music-video",
-      "note": "Commuters tap in. The speaker has nowhere to be.",
-      "description": "In “Wi Ing Wi Ing,” the morning commute is a routine the speaker rarely has a reason to join. Even a passing mayfly seems to be laughing at them.",
-      "source": "https://music.apple.com/us/album/20-ep/1450779334",
-      "sourceName": "HYUKOH — 20 - EP on Apple Music",
-      "sourceLanguage": "English",
-      "extraSources": [
-        {
-          "url": "https://www.genie.co.kr/detail/albumInfo?axnm=80463170",
-          "label": "Genie — 20 release notes and EP credits",
-          "language": "Korean"
-        }
-      ],
-      "guideTags": [
-        "guitars-and-bands"
-      ],
-      "listeningNote": "The release notes for 20 - EP trace its lead track to the emptiness and pessimism of leaving the teenage years behind. Vocalist Oh Hyuk wrote the lyrics, composed the music and arranged all six songs on the EP.",
-      "credits": "Lyrics by Oh Hyuk; music by Oh Hyuk; arranged by Oh Hyuk.",
-      "lyricNotes": {
-        "heading": "The world keeps moving",
-        "themes": [
-          "Isolation",
-          "Shame"
-        ],
-        "paragraphs": [
-          "The speaker thinks of commuters tapping their cards at the subway gates while they spend the day lying around at home. Other people have somewhere to go, and the speaker feels ashamed of having so little to do.",
-          "A mayfly flies off, and the speaker takes its movement as mockery. They read the world’s motion the same way. As the refrain returns, the wish to be spared what they hear and see grows into a wish to have been spared life itself. The song then goes back to the unsteady walk it opened with, and another day passes much as before."
-        ],
-        "source": {
-          "url": "https://www.genie.co.kr/detail/songInfo?xgnm=82812257",
-          "label": "Genie — Wi Ing Wi Ing Korean lyrics",
-          "language": "Korean"
-        }
-      }
-    },
-    {
-      "id": "hyukoh-tomboy",
-      "artistId": "hyukoh",
-      "slug": "tomboy",
-      "album": "23",
-      "release": "23",
-      "year": "2017",
-      "releaseDate": "2017-04-24",
-      "genre": "ROCK",
-      "image": "hyukoh-23.jpg",
-      "track": "TOMBOY",
-      "koreanTitle": "톰보이",
-      "duration": "04:08",
-      "provider": "youtube",
-      "videoId": "pC6tPEaAiYU",
-      "channel": "HYUKOH",
-      "url": "https://www.youtube.com/watch?v=pC6tPEaAiYU",
-      "videoType": "music-video",
-      "note": "One of two lead tracks from HYUKOH’s first full-length album.",
-      "description": "“TOMBOY” (톰보이) and “가죽자켓” were the two lead tracks from 23.",
-      "source": "https://music.apple.com/us/album/23/1450778313",
-      "sourceName": "HYUKOH — 23 on Apple Music",
-      "sourceLanguage": "English",
-      "extraSources": [
-        {
-          "url": "https://www.kmib.co.kr/article/20170425500242",
-          "label": "Kukmin Ilbo — 23 release coverage and Korean track title",
-          "language": "Korean"
-        },
-        {
-          "url": "https://music.bugs.co.kr/track/30634408",
-          "label": "Bugs — TOMBOY lyricist, composition and arrangement credits",
-          "language": "Korean"
-        }
-      ],
-      "guideTags": [
-        "guitars-and-bands"
-      ],
-      "listeningNote": "“TOMBOY” appeared on HYUKOH’s 2017 album 23. Kukmin Ilbo reported that HYUKOH premiered the music video through Mnet’s digital channel M2 ahead of the album’s release.",
-      "credits": "Lyrics by Oh Hyuk; music by Car, the garden and Oh Hyuk; arranged by HYUKOH."
     },
     {
       "id": "adoy-simply",

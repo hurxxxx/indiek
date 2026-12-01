@@ -559,18 +559,6 @@
       "altText": "indiek listening notes: Shin In Ryu — Fairy Castor. Typographic card."
     },
     {
-      "id": "hyukoh",
-      "kind": "artist",
-      "title": "HYUKOH — Wi Ing Wi Ing",
-      "path": "/artists/hyukoh/",
-      "description": "In “Wi Ing Wi Ing,” the morning commute is a routine the speaker rarely has a reason to join. Even a passing mayfly seems to be laughing at them.",
-      "artistIds": [
-        "hyukoh"
-      ],
-      "image": "/assets/social/artists-hyukoh.jpg",
-      "altText": "indiek listening notes: HYUKOH — Wi Ing Wi Ing. Typographic card."
-    },
-    {
       "id": "adoy",
       "kind": "artist",
       "title": "ADOY — Simply",
@@ -660,7 +648,6 @@
         "huiwon",
         "leenalchi",
         "shin-in-ryu",
-        "hyukoh",
         "adoy",
         "chudahye-chagis",
         "parannoul",
@@ -736,7 +723,6 @@
         "nell",
         "huiwon",
         "shin-in-ryu",
-        "hyukoh",
         "adoy",
         "chudahye-chagis",
         "parannoul"
