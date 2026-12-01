@@ -571,6 +571,18 @@
       "altText": "indiek listening notes: HYUKOH — Wi Ing Wi Ing. Typographic card."
     },
     {
+      "id": "adoy",
+      "kind": "artist",
+      "title": "ADOY — Simply",
+      "path": "/artists/adoy/",
+      "description": "In “Simply,” being loved makes the speaker imagine feeling like a boy again. That feeling takes the shape of a summer house where someone opens the windows in answer to a wave.",
+      "artistIds": [
+        "adoy"
+      ],
+      "image": "/assets/social/artists-adoy.jpg",
+      "altText": "indiek listening notes: ADOY — Simply. Typographic card."
+    },
+    {
       "id": "yoon-mirae",
       "kind": "artist",
       "title": "Yoon Mirae — Breath",
@@ -625,6 +637,7 @@
         "leenalchi",
         "shin-in-ryu",
         "hyukoh",
+        "adoy",
         "yoon-mirae"
       ],
       "image": "/assets/social/notes-korean-indie-where-to-start.jpg",
@@ -660,7 +673,8 @@
         "soombee",
         "nell",
         "leenalchi",
-        "shin-in-ryu"
+        "shin-in-ryu",
+        "adoy"
       ],
       "image": "/assets/social/notes-on-stage.jpg",
       "altText": "indiek listening guide: On stage. Typographic card."
@@ -695,7 +709,8 @@
         "nell",
         "huiwon",
         "shin-in-ryu",
-        "hyukoh"
+        "hyukoh",
+        "adoy"
       ],
       "image": "/assets/social/notes-guitars-and-bands.jpg",
       "altText": "indiek listening guide: Guitars & bands. Typographic card."

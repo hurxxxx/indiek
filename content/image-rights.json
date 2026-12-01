@@ -629,6 +629,17 @@
       "status": "unconfirmed",
       "checked": "2026-12-01",
       "notes": "Release artwork used to identify the selected recording. No reuse licence established; source credit does not establish permission."
+    },
+    {
+      "file": "adoy-her.jpg",
+      "label": "ADOY — her - EP artwork",
+      "source": "https://music.apple.com/us/album/her-ep/1580332740",
+      "original": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6e/00/5b/6e005b61-fb9b-dbce-89ba-e1bb7b8e9795/196292100082.jpg/1200x1200bb.jpg",
+      "credit": "Apple Music release artwork",
+      "language": "English",
+      "status": "unconfirmed",
+      "checked": "2026-12-01",
+      "notes": "Release artwork used to identify the selected recording. No reuse licence established; source credit does not establish permission."
     }
   ]
 }

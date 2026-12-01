@@ -1327,6 +1327,44 @@
     },
     {
       "pageKind": "artist",
+      "pageId": "adoy",
+      "path": "/artists/adoy/simply/",
+      "description": "In “Simply,” being loved makes the speaker imagine feeling like a boy again. That feeling takes the shape of a summer house where someone opens the windows in answer to a wave. Lyrics meaning in English, credits, background and release details.",
+      "artistIds": [
+        "adoy"
+      ],
+      "title": "ADOY — Simply",
+      "slides": [
+        {
+          "kind": "cover",
+          "image": "/assets/social/carousel/artists-adoy-1.jpg",
+          "altText": "Slide 1 of 4. indiek lyric notes: ADOY — “Simply”. The house the speaker keeps returning to.",
+          "sha256": "0c9177326db15efef5c06cbfe836d5804831a589b0badd6430953994c34f6d35"
+        },
+        {
+          "kind": "text",
+          "image": "/assets/social/carousel/artists-adoy-2.jpg",
+          "altText": "Slide 2 of 4. On the way home, the speaker describes himself as sinking. The image follows a comparison between the other person’s eyes and the ocean, so sinking can also suggest how completely he’s caught up in being loved. Beside this person, he imagines feeling like a boy again.",
+          "text": "On the way home, the speaker describes himself as sinking. The image follows a comparison between the other person’s eyes and the ocean, so sinking can also suggest how completely he’s caught up in being loved. Beside this person, he imagines feeling like a boy again.",
+          "sha256": "3ba6112b737d330c8dc9838d692dc68b8f32cc029feda2a22eb7d020073374cf"
+        },
+        {
+          "kind": "text",
+          "image": "/assets/social/carousel/artists-adoy-3.jpg",
+          "altText": "Slide 3 of 4. The summer house exists in the speaker’s mind, but the exchange there is ordinary and precise. He waves to someone inside, and they open the windows wide. After he asks to stay in paradise, the lyric keeps coming back to that same gesture. The grand wish for paradise comes down to a small moment of being welcomed.",
+          "text": "The summer house exists in the speaker’s mind, but the exchange there is ordinary and precise. He waves to someone inside, and they open the windows wide. After he asks to stay in paradise, the lyric keeps coming back to that same gesture. The grand wish for paradise comes down to a small moment of being welcomed.",
+          "sha256": "be9445578e9021cc9e13444f0a04fdc6a1126a14d5a562bfce5f78fcdbce8fab"
+        },
+        {
+          "kind": "end",
+          "image": "/assets/social/carousel/artists-adoy-4.jpg",
+          "altText": "Slide 4 of 4. Read the full notes and play the official recording at indiek.com/artists/adoy/simply/",
+          "sha256": "ce7a6c79e7023e108f94da67ba9835f92f17b8d5da1c0e040cc1e47d8c93664d"
+        }
+      ]
+    },
+    {
+      "pageKind": "artist",
       "pageId": "yoon-mirae",
       "path": "/artists/yoon-mirae/breath/",
       "description": "In “Breath”, guitar leaves plenty of space around Yoon Mirae’s voice. The song is about the ordinary things that keep bringing back someone who is no longer there. Lyrics meaning in English, credits, background and release details.",

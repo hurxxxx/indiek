@@ -738,6 +738,23 @@
         "author": "indiek",
         "updated": "2026-12-01"
       }
+    },
+    {
+      "id": "adoy",
+      "primaryTrackId": "adoy-simply",
+      "artist": "ADOY",
+      "korean": "아도이",
+      "aliases": "Adoy 아도이",
+      "category": "bands",
+      "artistIntro": "In ADOY’s songwriting, synth player Zee often brings in the outline of a song, and the other members build on it with melody and lyric ideas. The band has called its approach “commercial indie,” pairing the independence of its own label, Angel House, with an ambition to reach a wider audience.",
+      "artistSource": "https://www.yna.co.kr/view/AKR20210817017800005",
+      "artistSourceName": "Yonhap News Agency — ADOY interview and release history",
+      "artistSourceLanguage": "Korean",
+      "biography": "ADOY debuted in May 2017 with the EP CATNIP and released its first full-length album, VIVID, in November 2019.",
+      "editorial": {
+        "author": "indiek",
+        "updated": "2026-12-01"
+      }
     }
   ],
   "tracks": [
@@ -3524,6 +3541,67 @@
       ],
       "listeningNote": "“TOMBOY” appeared on HYUKOH’s 2017 album 23. Kukmin Ilbo reported that HYUKOH premiered the music video through Mnet’s digital channel M2 ahead of the album’s release.",
       "credits": "Lyrics by Oh Hyuk; music by Car, the garden and Oh Hyuk; arranged by HYUKOH."
+    },
+    {
+      "id": "adoy-simply",
+      "artistId": "adoy",
+      "slug": "simply",
+      "album": "her",
+      "release": "her - EP",
+      "year": "2021",
+      "releaseDate": "2021-08-15",
+      "genre": "SYNTHPOP",
+      "image": "adoy-her.jpg",
+      "track": "Simply",
+      "duration": "03:37",
+      "provider": "youtube",
+      "videoId": "4zAeQKeFmI4",
+      "channel": "몽베스트",
+      "url": "https://www.youtube.com/watch?v=4zAeQKeFmI4",
+      "videoType": "live",
+      "note": "A summer house with the windows wide open.",
+      "description": "In “Simply,” being loved makes the speaker imagine feeling like a boy again. That feeling takes the shape of a summer house where someone opens the windows in answer to a wave.",
+      "source": "https://music.apple.com/us/album/her-ep/1580332740",
+      "sourceName": "ADOY — her - EP on Apple Music",
+      "sourceLanguage": "English",
+      "extraSources": [
+        {
+          "url": "https://www.genie.co.kr/detail/songInfo?xgnm=94022477",
+          "label": "Genie — Simply track credits",
+          "language": "Korean"
+        },
+        {
+          "url": "https://www.genie.co.kr/detail/albumInfo?axnm=82185817",
+          "label": "Genie — her release notes and track list",
+          "language": "Korean"
+        },
+        {
+          "url": "https://themixmagazine.com/2021/10/adoy_9.html",
+          "label": "The MIX Magazine — Zee on choosing Simply as the opener",
+          "language": "Korean"
+        }
+      ],
+      "guideTags": [
+        "guitars-and-bands"
+      ],
+      "listeningNote": "“Simply” opens ADOY’s August 2021 EP her. Zee told The MIX Magazine that the band chose it as the opener and lead track because it brought listeners straight into the underwater atmosphere they imagined for the EP.",
+      "credits": "Lyrics by Zee; music by Zee; arranged by Zee.",
+      "lyricNotes": {
+        "heading": "The house the speaker keeps returning to",
+        "themes": [
+          "Feeling young again",
+          "Imagined closeness"
+        ],
+        "paragraphs": [
+          "On the way home, the speaker describes himself as sinking. The image follows a comparison between the other person’s eyes and the ocean, so sinking can also suggest how completely he’s caught up in being loved. Beside this person, he imagines feeling like a boy again.",
+          "The summer house exists in the speaker’s mind, but the exchange there is ordinary and precise. He waves to someone inside, and they open the windows wide. After he asks to stay in paradise, the lyric keeps coming back to that same gesture. The grand wish for paradise comes down to a small moment of being welcomed."
+        ],
+        "source": {
+          "url": "https://music.bugs.co.kr/track/6125688",
+          "label": "Bugs — Simply lyrics",
+          "language": "Korean page, English lyrics"
+        }
+      }
     }
   ],
   "featuredArtists": [

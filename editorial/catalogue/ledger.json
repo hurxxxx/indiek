@@ -413,6 +413,37 @@
           }
         ]
       }
+    },
+    "adoy": {
+      "artistId": "adoy",
+      "batch": "batch-4",
+      "addedAt": "2026-12-01",
+      "candidate": {
+        "score": 15,
+        "rank": 111,
+        "approved": {
+          "date": "2026-11-30",
+          "by": "user"
+        },
+        "signals": [
+          {
+            "type": "scene",
+            "url": "https://busanrockfestival.com/lineup/"
+          },
+          {
+            "type": "recognition",
+            "url": "https://music.apple.com/us/artist/adoy/1245962396"
+          },
+          {
+            "type": "community",
+            "url": "https://www.reddit.com/r/indieheads/comments/dq6fok/"
+          },
+          {
+            "type": "chart",
+            "url": "https://music.apple.com/us/artist/adoy/1245962396"
+          }
+        ]
+      }
     }
   },
   "tracks": {
@@ -4625,6 +4656,172 @@
           {
             "key": "t2",
             "grade": "B",
+            "meets": true,
+            "missing": []
+          }
+        ]
+      },
+      "humanSample": true,
+      "humanReview": {
+        "status": "pending"
+      }
+    },
+    "adoy-simply": {
+      "trackId": "adoy-simply",
+      "artistId": "adoy",
+      "batch": "batch-4",
+      "grade": "A",
+      "role": "primary",
+      "addedAt": "2026-12-01",
+      "contentHash": "577512ff62cc0c948fcf736a164f3f4855fc2a330571919c7d80e8c7780d3095",
+      "skillRevision": "dc16dfda19fca2b823e8083a79fc371d979f8469ed3087c3efc346ac1a009f23",
+      "reviewedAt": "2026-12-01T02:25:15.850Z",
+      "sources": [
+        "https://www.yna.co.kr/view/AKR20210817017800005",
+        "https://www.genie.co.kr/detail/songInfo?xgnm=94022477",
+        "https://www.genie.co.kr/detail/albumInfo?axnm=82185817",
+        "https://themixmagazine.com/2021/10/adoy_9.html",
+        "https://music.bugs.co.kr/track/6125688"
+      ],
+      "release": {
+        "appleMusic": "https://music.apple.com/us/album/her-ep/1580332740",
+        "trackName": "Simply",
+        "releaseDate": "2021-08-15",
+        "checkedAt": "2026-12-01T02:23:48.339Z"
+      },
+      "playback": {
+        "videoId": "4zAeQKeFmI4",
+        "state": "playing",
+        "checkedAt": "2026-12-01T02:23:55.061Z",
+        "advancedSeconds": 3.5,
+        "method": "headless Chrome, youtube-nocookie embed with the site player parameters, muted autoplay",
+        "channel": "몽베스트",
+        "official": "live-series channel on the official-channel list (Hand-reviewed official upload in the catalogue (baek-a-amor))",
+        "tried": [
+          {
+            "videoId": "-IzttB1xCKU",
+            "channel": "I'm LIVE | 아임라이브",
+            "channelURL": "https://www.youtube.com/@imlive3397",
+            "state": "channel not confirmed as official"
+          },
+          {
+            "videoId": "4zAeQKeFmI4",
+            "channel": "몽베스트",
+            "state": "playing"
+          }
+        ],
+        "recheckedAt": "2026-12-01T02:31:15.177Z"
+      },
+      "facts": {
+        "approved": true,
+        "reason": "The exact ADOY artist entry and grade A entry for “Simply” pass fact review. The supplied page text supports the artist history, release details, credits and lyric commentary. The linked live video’s 03:37 duration and the Apple Music release link agree with the pipeline verification. “Bike” appears only in the dossier and has no submitted entry to review.",
+        "checkedURLs": [
+          "https://www.yna.co.kr/view/AKR20210817017800005",
+          "https://www.genie.co.kr/detail/songInfo?xgnm=94022477",
+          "https://www.genie.co.kr/detail/albumInfo?axnm=82185817",
+          "https://themixmagazine.com/2021/10/adoy_9.html",
+          "https://music.bugs.co.kr/track/6125688"
+        ],
+        "supportedClaims": [
+          {
+            "claim": "Yonhap identifies ADOY (아도이) as a synth-pop band.",
+            "sourceURL": "https://www.yna.co.kr/view/AKR20210817017800005",
+            "evidence": "4인조 신스팝 밴드 아도이(ADOY)"
+          },
+          {
+            "claim": "Zee plays synthesizer in ADOY.",
+            "sourceURL": "https://www.yna.co.kr/view/AKR20210817017800005",
+            "evidence": "신시사이저를 맡은 지(ZEE)"
+          },
+          {
+            "claim": "Jeong Da-young described a songwriting process in which Zee brings a song outline and the other members bring melody or lyric ideas.",
+            "sourceURL": "https://www.yna.co.kr/view/AKR20210817017800005",
+            "evidence": "지가 곡의 뼈대를 만들어 오면 나머지 멤버들이 거기에 어울릴 만한 멜로디나 가사 아이디어를 생각해 오는 방식"
+          },
+          {
+            "claim": "ADOY operates its own label, Angel House.",
+            "sourceURL": "https://www.yna.co.kr/view/AKR20210817017800005",
+            "evidence": "이들은 '엔젤하우스'라는 독자 레이블을 직접 운영하며"
+          },
+          {
+            "claim": "ADOY has described its approach as commercial indie.",
+            "sourceURL": "https://www.yna.co.kr/view/AKR20210817017800005",
+            "evidence": "저희가 '커머셜 인디'라는 단어를 진짜 대변하는 밴드가 된 것 같기도 하다"
+          },
+          {
+            "claim": "Zee said the band wanted more people to hear its music.",
+            "sourceURL": "https://www.yna.co.kr/view/AKR20210817017800005",
+            "evidence": "좀 많은 사람이 저희 음악을 들었으면 좋겠다는 바람이 있었어요."
+          },
+          {
+            "claim": "ADOY debuted in May 2017 with the EP CATNIP.",
+            "sourceURL": "https://www.yna.co.kr/view/AKR20210817017800005",
+            "evidence": "2017년 5월 EP(미니앨범) '캣닙'(CATNIP)으로 데뷔한 아도이"
+          },
+          {
+            "claim": "ADOY released its first full-length album, VIVID, in November 2019.",
+            "sourceURL": "https://www.yna.co.kr/view/AKR20210817017800005",
+            "evidence": "2019년 11월에는 첫 정규앨범 '비비드'(VIVID)를 내놨다."
+          },
+          {
+            "claim": "ADOY’s her dates to August 15, 2021.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=82185817",
+            "evidence": "ADOY her ADOY 인디 / 가요 카카오엔터테인먼트 ANGEL HOUSE 2021.08.15"
+          },
+          {
+            "claim": "“Simply” opens her.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=82185817",
+            "evidence": "첫 곡 ‘Simply’는"
+          },
+          {
+            "claim": "Genie credits Zee for lyrics, composition and arrangement and gives the English spelling used in the entry.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=94022477",
+            "evidence": "작사가 지 (Zee) 작곡가 지 (Zee) 편곡자 지 (Zee)"
+          },
+          {
+            "claim": "Zee said the band chose “Simply” as the opener and lead track to introduce the EP’s underwater atmosphere.",
+            "sourceURL": "https://themixmagazine.com/2021/10/adoy_9.html",
+            "evidence": "마치 물속 같은 이번 앨범의 세계관에 빠지는 듯한 기분을, 첫 트랙이자 타이틀곡으로 먼저 들려드리고 싶었어요."
+          },
+          {
+            "claim": "The lyric connects feeling loved to the image of ocean-like eyes.",
+            "sourceURL": "https://music.bugs.co.kr/track/6125688",
+            "evidence": "you loving me I dive into ocean eyes"
+          },
+          {
+            "claim": "The speaker describes sinking on the way home.",
+            "sourceURL": "https://music.bugs.co.kr/track/6125688",
+            "evidence": "a sinking man on my way home"
+          },
+          {
+            "claim": "The speaker imagines feeling like a boy again beside the other person.",
+            "sourceURL": "https://music.bugs.co.kr/track/6125688",
+            "evidence": "a boy again with you by me"
+          },
+          {
+            "claim": "The summer house is an imagined place.",
+            "sourceURL": "https://music.bugs.co.kr/track/6125688",
+            "evidence": "Summer's house Living in my mind"
+          },
+          {
+            "claim": "The speaker waves to the person inside, and the person opens the windows.",
+            "sourceURL": "https://music.bugs.co.kr/track/6125688",
+            "evidence": "I wave at you inside And you open up the windows wide"
+          },
+          {
+            "claim": "The speaker asks to stay in paradise, and the lyrics later return to the house and windows. The repeated gesture supports the commentary’s reading of being welcomed.",
+            "sourceURL": "https://music.bugs.co.kr/track/6125688",
+            "evidence": "paradise and make me stay Cause you make me fantasize the way you sway I'm a sinking man on my way home I'll be a boy again with you by me, oh Summer's house"
+          }
+        ]
+      },
+      "editorial": {
+        "approved": true,
+        "reason": "The artist introduction gives a specific account of how ADOY writes together in two sentences. The song entry leads with the summer-house image and leaves release history for the background field. The lyric notes keep the speaker distinct from the band and use the recurring wave and open windows to explain what being welcomed means in this song. The description shares an opening pattern with some recent entries, but its details are specific to “Simply.” Grade A is met.",
+        "gradeChecks": [
+          {
+            "key": "t1",
+            "grade": "A",
             "meets": true,
             "missing": []
           }
