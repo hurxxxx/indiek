@@ -607,6 +607,28 @@
       "status": "unconfirmed",
       "checked": "2026-12-01",
       "notes": "Release artwork used to identify the selected recording. No reuse licence established; source credit does not establish permission."
+    },
+    {
+      "file": "hyukoh-20.jpg",
+      "label": "HYUKOH — 20 - EP artwork",
+      "source": "https://music.apple.com/us/album/20-ep/1450779334",
+      "original": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/21/d2/d3/21d2d3e3-ea98-140a-ef2d-33beeb06889f/dj.hbgytaml.png/1200x1200bb.jpg",
+      "credit": "Apple Music release artwork",
+      "language": "English",
+      "status": "unconfirmed",
+      "checked": "2026-12-01",
+      "notes": "Release artwork used to identify the selected recording. No reuse licence established; source credit does not establish permission."
+    },
+    {
+      "file": "hyukoh-23.jpg",
+      "label": "HYUKOH — 23 artwork",
+      "source": "https://music.apple.com/us/album/23/1450778313",
+      "original": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/20/de/43/20de43fe-733e-3734-cab9-7bd787411260/Cover_HYUKOH_23.jpg/1200x1200bb.jpg",
+      "credit": "Apple Music release artwork",
+      "language": "English",
+      "status": "unconfirmed",
+      "checked": "2026-12-01",
+      "notes": "Release artwork used to identify the selected recording. No reuse licence established; source credit does not establish permission."
     }
   ]
 }

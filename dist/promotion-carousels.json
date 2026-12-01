@@ -1289,6 +1289,44 @@
     },
     {
       "pageKind": "artist",
+      "pageId": "hyukoh",
+      "path": "/artists/hyukoh/wi-ing-wi-ing/",
+      "description": "In “Wi Ing Wi Ing,” the morning commute is a routine the speaker rarely has a reason to join. Even a passing mayfly seems to be laughing at them. Lyrics meaning in English, credits, background and release details.",
+      "artistIds": [
+        "hyukoh"
+      ],
+      "title": "HYUKOH — Wi Ing Wi Ing",
+      "slides": [
+        {
+          "kind": "cover",
+          "image": "/assets/social/carousel/artists-hyukoh-1.jpg",
+          "altText": "Slide 1 of 4. indiek lyric notes: HYUKOH — “Wi Ing Wi Ing”. The world keeps moving.",
+          "sha256": "7589f6168ca05e98ec7982e67c15cf107d58d0e589c5afb32065039dafb3cdfb"
+        },
+        {
+          "kind": "text",
+          "image": "/assets/social/carousel/artists-hyukoh-2.jpg",
+          "altText": "Slide 2 of 4. The speaker thinks of commuters tapping their cards at the subway gates while they spend the day lying around at home. Other people have somewhere to go, and the speaker feels ashamed of having so little to do.",
+          "text": "The speaker thinks of commuters tapping their cards at the subway gates while they spend the day lying around at home. Other people have somewhere to go, and the speaker feels ashamed of having so little to do.",
+          "sha256": "63618d6c1aa16722703b8a57b8e18ce53d34d5463ce0dc050886fa99cb311bee"
+        },
+        {
+          "kind": "text",
+          "image": "/assets/social/carousel/artists-hyukoh-3.jpg",
+          "altText": "Slide 3 of 4. A mayfly flies off, and the speaker takes its movement as mockery. They read the world’s motion the same way. As the refrain returns, the wish to be spared what they hear and see grows into a wish to have been spared life itself. The song then goes back to the unsteady walk it opened with, and another day passes much as before.",
+          "text": "A mayfly flies off, and the speaker takes its movement as mockery. They read the world’s motion the same way. As the refrain returns, the wish to be spared what they hear and see grows into a wish to have been spared life itself. The song then goes back to the unsteady walk it opened with, and another day passes much as before.",
+          "sha256": "bbc93fcd731ed80c10c836e291db0a2563aa150903a1d8d712d8f4a73c300bfa"
+        },
+        {
+          "kind": "end",
+          "image": "/assets/social/carousel/artists-hyukoh-4.jpg",
+          "altText": "Slide 4 of 4. Read the full notes and play the official recording at indiek.com/artists/hyukoh/wi-ing-wi-ing/",
+          "sha256": "9016f4ef8fa231ffb0401cad44b16b6c8f82ebc4ff32e54e4933d79e226b6040"
+        }
+      ]
+    },
+    {
+      "pageKind": "artist",
       "pageId": "yoon-mirae",
       "path": "/artists/yoon-mirae/breath/",
       "description": "In “Breath”, guitar leaves plenty of space around Yoon Mirae’s voice. The song is about the ordinary things that keep bringing back someone who is no longer there. Lyrics meaning in English, credits, background and release details.",

@@ -382,6 +382,37 @@
           }
         ]
       }
+    },
+    "hyukoh": {
+      "artistId": "hyukoh",
+      "batch": "batch-4",
+      "addedAt": "2026-12-01",
+      "candidate": {
+        "score": 20.7,
+        "rank": 27,
+        "approved": {
+          "date": "2026-11-30",
+          "by": "user"
+        },
+        "signals": [
+          {
+            "type": "community",
+            "url": "https://www.reddit.com/r/kpophelp/comments/17mgoym/"
+          },
+          {
+            "type": "recognition",
+            "url": "https://koreanmusicawards.com/project/혁오hyukoh-사랑으로/"
+          },
+          {
+            "type": "chart",
+            "url": "https://music.apple.com/us/artist/hyukoh/927548906?uo=4"
+          },
+          {
+            "type": "chart",
+            "url": "https://soundcharts.com/en/artists/spotify-monthly-listeners/country/south-korea/genre/others"
+          }
+        ]
+      }
     }
   },
   "tracks": {
@@ -4259,6 +4290,349 @@
             "missing": []
           }
         ]
+      }
+    },
+    "hyukoh-wi-ing-wi-ing": {
+      "trackId": "hyukoh-wi-ing-wi-ing",
+      "artistId": "hyukoh",
+      "batch": "batch-4",
+      "grade": "A",
+      "role": "primary",
+      "addedAt": "2026-12-01",
+      "contentHash": "75d1334ea8f7cdee2c61b07bc85052ba38f64e7746c72253c738d9d1deb55cf0",
+      "skillRevision": "dc16dfda19fca2b823e8083a79fc371d979f8469ed3087c3efc346ac1a009f23",
+      "reviewedAt": "2026-12-01T02:05:48.957Z",
+      "sources": [
+        "https://www.genie.co.kr/detail/albumInfo?axnm=80463170",
+        "https://www.genie.co.kr/detail/songInfo?xgnm=82812257"
+      ],
+      "release": {
+        "appleMusic": "https://music.apple.com/us/album/20-ep/1450779334",
+        "trackName": "Wi Ing Wi Ing",
+        "releaseDate": "2014-09-18",
+        "checkedAt": "2026-12-01T02:03:39.482Z"
+      },
+      "playback": {
+        "videoId": "IUoTjkS242c",
+        "state": "playing",
+        "checkedAt": "2026-12-01T02:03:46.133Z",
+        "advancedSeconds": 3.5,
+        "method": "headless Chrome, youtube-nocookie embed with the site player parameters, muted autoplay",
+        "channel": "HYUKOH",
+        "official": "the artist’s own channel",
+        "tried": [
+          {
+            "videoId": "iGvkq0EcMKc",
+            "channel": "ARIRANG K-POP",
+            "channelURL": "https://www.youtube.com/@arirangworld",
+            "state": "channel not confirmed as official"
+          },
+          {
+            "videoId": "IUoTjkS242c",
+            "channel": "HYUKOH",
+            "state": "playing"
+          }
+        ],
+        "recheckedAt": "2026-12-01T02:06:21.395Z"
+      },
+      "facts": {
+        "approved": true,
+        "reason": "The exact entries pass fact review against the four supplied source captures. The Bugs capture contains the full TOMBOY credit rows, including the arrangement credit, resolving the access gap noted in the dossier. The release links, channel, video types and video durations agree with the supplied pipeline verification. The Wi Ing Wi Ing commentary follows the lyric’s images and progression, with the imagined mockery attributed to the speaker’s perspective.",
+        "checkedURLs": [
+          "https://www.genie.co.kr/detail/albumInfo?axnm=80463170",
+          "https://www.genie.co.kr/detail/songInfo?xgnm=82812257",
+          "https://www.kmib.co.kr/article/20170425500242",
+          "https://music.bugs.co.kr/track/30634408"
+        ],
+        "supportedClaims": [
+          {
+            "claim": "Genie identifies the band as HYUKOH (혁오) and dates 20 to September 18, 2014.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=80463170",
+            "evidence": "20 혁오 (HYUKOH) 락 / 가요 MO records 두루두루 아티스트 컴퍼니 2014.09.18"
+          },
+          {
+            "claim": "20 was HYUKOH’s debut EP.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=80463170",
+            "evidence": "밴드 hyukoh의 데뷔 EP 앨범, 20"
+          },
+          {
+            "claim": "Oh Hyuk performed solo in Seoul as HYUKOH before forming the band with friends his own age.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=80463170",
+            "evidence": "서울에서 살기 시작하면서부터 hyukoh라는 이름으로 홀로 활동해오다가 마음 맞는 동갑내기 친구들과 밴드 hyukoh를 새롭게 시작했다."
+          },
+          {
+            "claim": "The release notes frame the debut around feelings and relationships at the start of one’s twenties.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=80463170",
+            "evidence": "hyukoh는 갓 20대의 감정에 주목한다. 그 중심에는 사람들과 인간관계가 있다."
+          },
+          {
+            "claim": "The debut EP’s concern with belonging and the idea of a hometown is grounded in the notes on I Have No Hometown.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=80463170",
+            "evidence": "그에게는 고향이라 부를만한 것이 존재하지 않는다."
+          },
+          {
+            "claim": "Wi Ing Wi Ing (위잉위잉) was the EP’s lead track. The release notes connect it to emptiness and pessimism at the end of the teenage years.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=80463170",
+            "evidence": "타이틀 곡 '위잉위잉'은 십대가 끝날 때 느낀 허무함과 염세적 기분이 배경이 되는 곡이다."
+          },
+          {
+            "claim": "Vocalist Oh Hyuk wrote the lyrics, composed the music and arranged every track on the EP.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=80463170",
+            "evidence": "전곡의 작사, 작곡, 편곡을 맡은 보컬 오혁"
+          },
+          {
+            "claim": "The debut EP contains six songs.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=80463170",
+            "evidence": "각 시기 당 2곡씩 묶여 총 6곡이 수록되어 있다."
+          },
+          {
+            "claim": "The speaker rarely has occasion to tap a fare card and ride the crowded commuter subway.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=82812257",
+            "evidence": "출근길의 지하철엔 좀처럼 카드찍고 타볼일이 전혀없죠"
+          },
+          {
+            "claim": "The speaker spends time idling at home and apologizes for how wretched they feel.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=82812257",
+            "evidence": "할 일없어 빈둥대는 내 모습 너무 초라해서 정말 죄송하죠"
+          },
+          {
+            "claim": "The speaker reads the departing mayfly and the turning world as if both were mocking them.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=82812257",
+            "evidence": "하루살이도 처량한 나를 비웃듯이 멀리 날아가죠 비잉비잉 돌아가는 세상도 나를 비웃듯이"
+          },
+          {
+            "claim": "The refrain first wishes to have been spared hearing and seeing.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=82812257",
+            "evidence": "차라리 듣지 못한 편이 내겐 좋을거야 Tell me Tell me, Please don't tell 차라리 보지 못한 편이 내겐 좋을거야"
+          },
+          {
+            "claim": "The later refrain intensifies into a wish never to have lived, then the lyric returns to the opening image of an unsteady walk through another aimless day.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=82812257",
+            "evidence": "차라리 살아보지 못한 편이 좋을거야 비틀비틀 걸어가는 나의 다리 오늘도 의미없는 또 하루가 흘러가죠"
+          },
+          {
+            "claim": "Kukmin Ilbo identifies 23 as HYUKOH’s first full-length album.",
+            "sourceURL": "https://www.kmib.co.kr/article/20170425500242",
+            "evidence": "첫 정규앨범 ‘23’이 공개 직후"
+          },
+          {
+            "claim": "The April 25, 2017 report says 23 came out on April 24 and identifies TOMBOY (톰보이) as one of two lead tracks.",
+            "sourceURL": "https://www.kmib.co.kr/article/20170425500242",
+            "evidence": "24일 오후 6시에 발매된 혁오 신보 ‘23’의 더블 타이틀곡 ‘톰보이(Tomboy)’"
+          },
+          {
+            "claim": "The other lead track was 가죽자켓.",
+            "sourceURL": "https://www.kmib.co.kr/article/20170425500242",
+            "evidence": "또 다른 타이틀곡 ‘가죽자켓’도"
+          },
+          {
+            "claim": "Kukmin Ilbo reports that HYUKOH premiered the TOMBOY music video through Mnet’s digital channel M2 ahead of the album release.",
+            "sourceURL": "https://www.kmib.co.kr/article/20170425500242",
+            "evidence": "혁오는 앨범 발매에 앞서 Mnet의 디지털채널 M2 ‘엠넷 프레즌트’를 통해 새 앨범 더블 타이틀곡 라이브 무대와 ‘톰보이’ 뮤직비디오를 최초 공개했다."
+          },
+          {
+            "claim": "Bugs lists TOMBOY on 23 and credits Car, the garden and Oh Hyuk with composition and Oh Hyuk with lyrics.",
+            "sourceURL": "https://music.bugs.co.kr/track/30634408",
+            "evidence": "작곡 카더가든 , 오혁 작사 오혁 전체 보기 앨범 23"
+          },
+          {
+            "claim": "Bugs credits HYUKOH with the TOMBOY arrangement.",
+            "sourceURL": "https://music.bugs.co.kr/track/30634408",
+            "evidence": "편곡 혁오 (HYUKOH)"
+          }
+        ]
+      },
+      "editorial": {
+        "approved": true,
+        "reason": "Both previous findings are resolved. The revised Wi Ing Wi Ing note uses the subway card tap without adding a crowding detail, and TOMBOY now includes 톰보이. The Grade A lyric commentary keeps the speaker distinct from the performer and traces the song’s emotional movement through the commute, the mayfly and the returning opening image. Both entries meet their assigned grades.",
+        "gradeChecks": [
+          {
+            "key": "t1",
+            "grade": "A",
+            "meets": true,
+            "missing": []
+          },
+          {
+            "key": "t2",
+            "grade": "B",
+            "meets": true,
+            "missing": []
+          }
+        ]
+      }
+    },
+    "hyukoh-tomboy": {
+      "trackId": "hyukoh-tomboy",
+      "artistId": "hyukoh",
+      "batch": "batch-4",
+      "grade": "B",
+      "role": "additional",
+      "addedAt": "2026-12-01",
+      "contentHash": "166d8ce47b17a2f6db72abebdfe8bc5fdfca26ddd2cbee3c1947b67cb5d171b5",
+      "skillRevision": "dc16dfda19fca2b823e8083a79fc371d979f8469ed3087c3efc346ac1a009f23",
+      "reviewedAt": "2026-12-01T02:05:48.957Z",
+      "sources": [
+        "https://www.genie.co.kr/detail/albumInfo?axnm=80463170",
+        "https://www.kmib.co.kr/article/20170425500242",
+        "https://music.bugs.co.kr/track/30634408"
+      ],
+      "release": {
+        "appleMusic": "https://music.apple.com/us/album/23/1450778313",
+        "trackName": "TOMBOY",
+        "releaseDate": "2017-04-24",
+        "checkedAt": "2026-12-01T02:03:46.294Z"
+      },
+      "playback": {
+        "videoId": "pC6tPEaAiYU",
+        "state": "playing",
+        "checkedAt": "2026-12-01T02:03:52.967Z",
+        "advancedSeconds": 3.5,
+        "method": "headless Chrome, youtube-nocookie embed with the site player parameters, muted autoplay",
+        "channel": "HYUKOH",
+        "official": "the artist’s own channel",
+        "tried": [
+          {
+            "videoId": "kLogyG2HoAs",
+            "channel": "ARIRANG K-POP",
+            "channelURL": "https://www.youtube.com/@arirangworld",
+            "state": "channel not confirmed as official"
+          },
+          {
+            "videoId": "pC6tPEaAiYU",
+            "channel": "HYUKOH",
+            "state": "playing"
+          }
+        ],
+        "recheckedAt": "2026-12-01T02:06:26.445Z"
+      },
+      "facts": {
+        "approved": true,
+        "reason": "The exact entries pass fact review against the four supplied source captures. The Bugs capture contains the full TOMBOY credit rows, including the arrangement credit, resolving the access gap noted in the dossier. The release links, channel, video types and video durations agree with the supplied pipeline verification. The Wi Ing Wi Ing commentary follows the lyric’s images and progression, with the imagined mockery attributed to the speaker’s perspective.",
+        "checkedURLs": [
+          "https://www.genie.co.kr/detail/albumInfo?axnm=80463170",
+          "https://www.genie.co.kr/detail/songInfo?xgnm=82812257",
+          "https://www.kmib.co.kr/article/20170425500242",
+          "https://music.bugs.co.kr/track/30634408"
+        ],
+        "supportedClaims": [
+          {
+            "claim": "Genie identifies the band as HYUKOH (혁오) and dates 20 to September 18, 2014.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=80463170",
+            "evidence": "20 혁오 (HYUKOH) 락 / 가요 MO records 두루두루 아티스트 컴퍼니 2014.09.18"
+          },
+          {
+            "claim": "20 was HYUKOH’s debut EP.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=80463170",
+            "evidence": "밴드 hyukoh의 데뷔 EP 앨범, 20"
+          },
+          {
+            "claim": "Oh Hyuk performed solo in Seoul as HYUKOH before forming the band with friends his own age.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=80463170",
+            "evidence": "서울에서 살기 시작하면서부터 hyukoh라는 이름으로 홀로 활동해오다가 마음 맞는 동갑내기 친구들과 밴드 hyukoh를 새롭게 시작했다."
+          },
+          {
+            "claim": "The release notes frame the debut around feelings and relationships at the start of one’s twenties.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=80463170",
+            "evidence": "hyukoh는 갓 20대의 감정에 주목한다. 그 중심에는 사람들과 인간관계가 있다."
+          },
+          {
+            "claim": "The debut EP’s concern with belonging and the idea of a hometown is grounded in the notes on I Have No Hometown.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=80463170",
+            "evidence": "그에게는 고향이라 부를만한 것이 존재하지 않는다."
+          },
+          {
+            "claim": "Wi Ing Wi Ing (위잉위잉) was the EP’s lead track. The release notes connect it to emptiness and pessimism at the end of the teenage years.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=80463170",
+            "evidence": "타이틀 곡 '위잉위잉'은 십대가 끝날 때 느낀 허무함과 염세적 기분이 배경이 되는 곡이다."
+          },
+          {
+            "claim": "Vocalist Oh Hyuk wrote the lyrics, composed the music and arranged every track on the EP.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=80463170",
+            "evidence": "전곡의 작사, 작곡, 편곡을 맡은 보컬 오혁"
+          },
+          {
+            "claim": "The debut EP contains six songs.",
+            "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=80463170",
+            "evidence": "각 시기 당 2곡씩 묶여 총 6곡이 수록되어 있다."
+          },
+          {
+            "claim": "The speaker rarely has occasion to tap a fare card and ride the crowded commuter subway.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=82812257",
+            "evidence": "출근길의 지하철엔 좀처럼 카드찍고 타볼일이 전혀없죠"
+          },
+          {
+            "claim": "The speaker spends time idling at home and apologizes for how wretched they feel.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=82812257",
+            "evidence": "할 일없어 빈둥대는 내 모습 너무 초라해서 정말 죄송하죠"
+          },
+          {
+            "claim": "The speaker reads the departing mayfly and the turning world as if both were mocking them.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=82812257",
+            "evidence": "하루살이도 처량한 나를 비웃듯이 멀리 날아가죠 비잉비잉 돌아가는 세상도 나를 비웃듯이"
+          },
+          {
+            "claim": "The refrain first wishes to have been spared hearing and seeing.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=82812257",
+            "evidence": "차라리 듣지 못한 편이 내겐 좋을거야 Tell me Tell me, Please don't tell 차라리 보지 못한 편이 내겐 좋을거야"
+          },
+          {
+            "claim": "The later refrain intensifies into a wish never to have lived, then the lyric returns to the opening image of an unsteady walk through another aimless day.",
+            "sourceURL": "https://www.genie.co.kr/detail/songInfo?xgnm=82812257",
+            "evidence": "차라리 살아보지 못한 편이 좋을거야 비틀비틀 걸어가는 나의 다리 오늘도 의미없는 또 하루가 흘러가죠"
+          },
+          {
+            "claim": "Kukmin Ilbo identifies 23 as HYUKOH’s first full-length album.",
+            "sourceURL": "https://www.kmib.co.kr/article/20170425500242",
+            "evidence": "첫 정규앨범 ‘23’이 공개 직후"
+          },
+          {
+            "claim": "The April 25, 2017 report says 23 came out on April 24 and identifies TOMBOY (톰보이) as one of two lead tracks.",
+            "sourceURL": "https://www.kmib.co.kr/article/20170425500242",
+            "evidence": "24일 오후 6시에 발매된 혁오 신보 ‘23’의 더블 타이틀곡 ‘톰보이(Tomboy)’"
+          },
+          {
+            "claim": "The other lead track was 가죽자켓.",
+            "sourceURL": "https://www.kmib.co.kr/article/20170425500242",
+            "evidence": "또 다른 타이틀곡 ‘가죽자켓’도"
+          },
+          {
+            "claim": "Kukmin Ilbo reports that HYUKOH premiered the TOMBOY music video through Mnet’s digital channel M2 ahead of the album release.",
+            "sourceURL": "https://www.kmib.co.kr/article/20170425500242",
+            "evidence": "혁오는 앨범 발매에 앞서 Mnet의 디지털채널 M2 ‘엠넷 프레즌트’를 통해 새 앨범 더블 타이틀곡 라이브 무대와 ‘톰보이’ 뮤직비디오를 최초 공개했다."
+          },
+          {
+            "claim": "Bugs lists TOMBOY on 23 and credits Car, the garden and Oh Hyuk with composition and Oh Hyuk with lyrics.",
+            "sourceURL": "https://music.bugs.co.kr/track/30634408",
+            "evidence": "작곡 카더가든 , 오혁 작사 오혁 전체 보기 앨범 23"
+          },
+          {
+            "claim": "Bugs credits HYUKOH with the TOMBOY arrangement.",
+            "sourceURL": "https://music.bugs.co.kr/track/30634408",
+            "evidence": "편곡 혁오 (HYUKOH)"
+          }
+        ]
+      },
+      "editorial": {
+        "approved": true,
+        "reason": "Both previous findings are resolved. The revised Wi Ing Wi Ing note uses the subway card tap without adding a crowding detail, and TOMBOY now includes 톰보이. The Grade A lyric commentary keeps the speaker distinct from the performer and traces the song’s emotional movement through the commute, the mayfly and the returning opening image. Both entries meet their assigned grades.",
+        "gradeChecks": [
+          {
+            "key": "t1",
+            "grade": "A",
+            "meets": true,
+            "missing": []
+          },
+          {
+            "key": "t2",
+            "grade": "B",
+            "meets": true,
+            "missing": []
+          }
+        ]
+      },
+      "humanSample": true,
+      "humanReview": {
+        "status": "pending"
       }
     }
   }

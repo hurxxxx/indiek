@@ -11,7 +11,7 @@
     "search": 0.1
   },
   "researchTimeoutSeconds": 1200,
-  "callTimeoutSeconds": 900,
+  "callTimeoutSeconds": 1500,
   "trackConcurrency": 3,
   "maxVersionsPerTrack": 5,
   "maxTracksPerRun": 10,

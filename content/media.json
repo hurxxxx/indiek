@@ -407,6 +407,54 @@
       }
     ]
   },
+  "hyukoh-20.jpg": {
+    "width": 1200,
+    "height": 1200,
+    "variants": [
+      {
+        "src": "/assets/optimized/hyukoh-20-320.webp",
+        "width": 320,
+        "height": 320,
+        "bytes": 26464
+      },
+      {
+        "src": "/assets/optimized/hyukoh-20-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 84356
+      },
+      {
+        "src": "/assets/optimized/hyukoh-20-1000.webp",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 162078
+      }
+    ]
+  },
+  "hyukoh-23.jpg": {
+    "width": 1200,
+    "height": 1200,
+    "variants": [
+      {
+        "src": "/assets/optimized/hyukoh-23-320.webp",
+        "width": 320,
+        "height": 320,
+        "bytes": 26112
+      },
+      {
+        "src": "/assets/optimized/hyukoh-23-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 71986
+      },
+      {
+        "src": "/assets/optimized/hyukoh-23-1000.webp",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 135430
+      }
+    ]
+  },
   "jeongmilla-cheongpa-sonata.jpg": {
     "width": 1200,
     "height": 1200,
