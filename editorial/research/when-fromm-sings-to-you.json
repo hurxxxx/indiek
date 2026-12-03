@@ -1,0 +1,456 @@
+{
+  "checked": "2026-12-03",
+  "storyId": "when-fromm-sings-to-you",
+  "question": "After Sad You, Still Fine, what else does Fromm do with a song addressed to someone?",
+  "answer": "The addressee can answer in a duet, disappear in an acoustic take, lend a memory or a voice to the recording, or turn out to be the speaker. The original single itself became a gift back to listeners on the vinyl edition of Q.E.D.",
+  "outline": [
+    "Start with the gentian and the two refrains of the 2023 single.",
+    "Revisit the arrival in Seoul and the postcard that became the debut album’s closing track.",
+    "Contrast the opening dance and the breakup duet on Moonbow.",
+    "Compare both recordings of Pieces of You and Me, then the audience’s role on Erica.",
+    "Trace Hold Me Like It’s Forever from its studio duet to LCDC’s live ensemble and hear the two senses of place on Midnight Candy.",
+    "Follow the change from running toward a lover to running together in the television theme.",
+    "End with the cherries, the physical Q.E.D edition and the return of the 2023 single at the end of side B."
+  ],
+  "references": [
+    {
+      "id": "fishmans-long-season",
+      "author": "Joshua Minsoo Kim",
+      "publisher": "Pitchfork",
+      "url": "https://pitchfork.com/reviews/albums/fishmans-long-season/",
+      "published": "2024-05-12",
+      "reception": "craft-only",
+      "technique": "Identify the documented recording decision that can be heard in two versions. Here the evidence is Fromm’s description of the parts, the recording and live credits, and the contrast between two voices in the same register and a single voice."
+    }
+  ],
+  "recentFeaturesCompared": [
+    "huiwon-light-and-birth",
+    "wave-to-earth-next",
+    "ydbb-band-writing"
+  ],
+  "sources": [
+    {
+      "id": "single-notes",
+      "label": "Fromm’s note on the gentian and the recording credits",
+      "publisher": "MAXINE via Bugs",
+      "url": "https://music.bugs.co.kr/album/20586597?wl_ref=list_tr_07_tr",
+      "published": "2023-08-22",
+      "checked": "2026-12-03",
+      "language": "Korean",
+      "contribution": "Fromm’s first-person flower anecdote, the Korean title and Kim Chunchu’s arrangement, instruments and shared production/chorus credits. Do not assign a date or an identity to the gift-giver."
+    },
+    {
+      "id": "single-lyric",
+      "label": "슬픈 그대가 좋아 · Korean lyrics",
+      "publisher": "Bugs",
+      "url": "https://music.bugs.co.kr/track/32943184?wl_ref=list_tr_08",
+      "published": "2023-08-22",
+      "checked": "2026-12-03",
+      "language": "Korean",
+      "contribution": "Checks the two versions of the refrain and the untidy room, wind, jealousy and distant seasons. The interpretation distinguishes the speaker from the songwriter."
+    },
+    {
+      "id": "single-recording",
+      "label": "Listen to “Sad You, Still Fine” · official audio",
+      "publisher": "FROMM / MAXINE",
+      "url": "https://www.youtube.com/watch?v=--6xh-6Nh54",
+      "published": "2023-08-22",
+      "checked": "2026-12-03",
+      "language": "Korean / English",
+      "contribution": "Official recording of the single, linked for listening and checked in a site-equivalent player."
+    },
+    {
+      "id": "arrival-interview",
+      "label": "Fromm on coming to Seoul, her voice and the postcard behind “불꽃놀이”",
+      "publisher": "Newsis",
+      "url": "https://mobile.newsis.com/view/NISX20140110_0012650737",
+      "published": "2014-01-13",
+      "checked": "2026-12-03",
+      "language": "Korean",
+      "contribution": "Lee Jae-hoon’s January 13, 2014 Newsis interview distinguishes early compilation work from the official 2012 debut. Covers the move from Busan, Hello Rookie, lower register, production work, Roselund, the late firework postcard and the song nearly omitted. The Britpop description is the interviewer’s."
+    },
+    {
+      "id": "moonbow-interview",
+      "label": "Oh Je-il interviews Fromm about Moonbow",
+      "publisher": "Newsis",
+      "url": "https://www.newsis.com/view/NISX20150403_0013578418",
+      "published": "2015-04-03",
+      "checked": "2026-12-03",
+      "language": "Korean",
+      "contribution": "Oh Je-il’s release-day interview supports the choice of opening track, her exercise image, the dual singles and Minhyun singing opposite Fromm."
+    },
+    {
+      "id": "moonbow-critic",
+      "label": "Selection committee member Cho Won-hee on Moonbow",
+      "publisher": "Korean Music Awards",
+      "url": "https://koreanmusicawards.com/project/%ED%94%84%EB%A1%ACfromm-moonbow/",
+      "published": "2016 award cycle",
+      "checked": "2026-12-03",
+      "language": "Korean",
+      "contribution": "Cho Won-hee’s signed Korean Music Awards selection text describes pizzicato strings, low voice and the emerging beat. It is his hearing of the record. The imagined dancer getting up is indiek’s reading."
+    },
+    {
+      "id": "erica-notes",
+      "label": "Fromm’s track-by-track notes for Erica",
+      "publisher": "Erica release notes via Bugs",
+      "url": "https://music.bugs.co.kr/album/20057140?wl_ref=list_tr_11",
+      "published": "2016-09-26",
+      "checked": "2026-12-03",
+      "language": "Korean",
+      "contribution": "Fromm describes the low male delivery, an acoustic vocal close to speaking, Park Ju-won’s apparent false ending, the fans’ contributions and Jo Jung-chi’s appearance."
+    },
+    {
+      "id": "erica-lyric",
+      "label": "서로의 조각 · Korean lyrics",
+      "publisher": "Genie",
+      "url": "https://www.genie.co.kr/detail/songInfo?xgnm=86621886",
+      "published": "2016-09-26",
+      "checked": "2026-12-03",
+      "language": "Korean",
+      "contribution": "Korean lyric checks the window and shifting first- and second-person address. Comparing those pronouns across the duet and solo takes is editorial interpretation."
+    },
+    {
+      "id": "erica-review",
+      "label": "Lee Gi-seon on the two versions of “Pieces of You and Me”",
+      "publisher": "IZM / Channel YES",
+      "url": "https://ch.yes24.com/article/details/31866",
+      "published": "2016-10-12",
+      "checked": "2026-12-03",
+      "language": "Korean",
+      "contribution": "Lee Gi-seon’s contemporaneous IZM review, republished by Channel YES, compares the voices and guitar in the two arrangements."
+    },
+    {
+      "id": "midnight-interview",
+      "label": "Kim Gwan-myeong talks through Midnight Candy with Fromm",
+      "publisher": "OSEN via Daum",
+      "url": "https://v.daum.net/v/gHaY4hDSR4",
+      "published": "2018-12-07",
+      "checked": "2026-12-03",
+      "language": "Korean",
+      "contribution": "Kim Gwan-myeong’s 2018 interview is the source for the song sung alone before bringing in Car, the garden, overlapping vocal ranges, sleeplessness, the Milan visit, recording at home, reverb and the headlights and guitar riff in Midnight Driver."
+    },
+    {
+      "id": "lcdc",
+      "label": "Watch “영원처럼 안아줘” · LCDC LIVE session and ensemble credits",
+      "publisher": "LCDC MUSIC",
+      "url": "https://www.youtube.com/watch?v=pA73yS7YrKg",
+      "published": "2023-06-29",
+      "checked": "2026-12-03",
+      "language": "Korean / English",
+      "contribution": "The 2023 LCDC MUSIC session identifies the singer and guitar, piano and cello players. The record discussed separately is the 2018 studio duet."
+    },
+    {
+      "id": "stars-notes",
+      "label": "What Comes After Love · soundtrack and credits",
+      "publisher": "MUSIC&NEW",
+      "url": "https://m.its-new.co.kr/music/library_detail.aspx?lang=kr&pageNum=1&seq=2510&type=&year=",
+      "published": "2024-10-10",
+      "checked": "2026-12-03",
+      "language": "Korean",
+      "contribution": "MUSIC&NEW’s complete soundtrack sheet lists the track-specific lyricists, composers, arrangers, piano and strings, as well as the show’s two-character premise."
+    },
+    {
+      "id": "stars-lyric",
+      "label": "“Closer than the Stars” · lyrics and songwriting credits",
+      "publisher": "Genie",
+      "url": "https://www.genie.co.kr/detail/songInfo?xgnm=108012718",
+      "published": "2024-10-10",
+      "checked": "2026-12-03",
+      "language": "English / Korean",
+      "contribution": "English lyric establishes running toward the addressee tonight and together tomorrow. Applying that movement to the two drama characters is an editorial reading."
+    },
+    {
+      "id": "cherry-lyric",
+      "label": "슬픔을 위한 체리 · Korean lyrics",
+      "publisher": "Bugs",
+      "url": "https://music.bugs.co.kr/track/33674073?wl_ref=list_tr_08",
+      "published": "2025-09-16",
+      "checked": "2026-12-03",
+      "language": "Korean",
+      "contribution": "Korean lyric credits the writing to Fromm and describes the purchase for oneself, candle and cola. The cherry is chosen by the song’s speaker."
+    },
+    {
+      "id": "qed-notes",
+      "label": "Fromm’s Q.E.D note, Lee Ju-yeop’s essay and the session credits",
+      "publisher": "MAXINE via Genie",
+      "url": "https://www.genie.co.kr/detail/albumInfo?axnm=86713716",
+      "published": "2025-09-16",
+      "checked": "2026-12-03",
+      "language": "Korean",
+      "contribution": "Separates Fromm’s first-person introduction from the signed liner essay by Lee Ju-yeop. Track 2 credits Fromm for writing and chorus, Andi Roselund for arranging, programming and instruments. The 2025 digital EP has five tracks."
+    },
+    {
+      "id": "vinyl-artist",
+      "label": "Fromm on the bonus track for the vinyl edition",
+      "publisher": "FROMM",
+      "url": "https://www.youtube.com/post/UgkxU43-AfM4gAUQN2JOwqqlAhUBITh2M_ZD",
+      "published": "May 2026",
+      "checked": "2026-12-03",
+      "language": "Korean",
+      "contribution": "Fromm’s first-party community announcement explicitly describes the anniversary single as a bonus for listeners who waited for the vinyl. Post ID verified in the official FROMM channel’s community feed."
+    },
+    {
+      "id": "vinyl-listing",
+      "label": "Q.E.D on vinyl · side A and B, sleeve and disc",
+      "publisher": "SSE RECORD",
+      "url": "https://www.sse-record.com/Vinyl/?idx=227",
+      "published": "May 2026",
+      "checked": "2026-12-03",
+      "language": "Korean",
+      "contribution": "SSE RECORD lists the six-track 45 rpm edition, with Cherries for Sadness at A2 and Sad You, Still Fine at B3. The reverse-sleeve and disc picture is one of the images embedded in the original listing."
+    },
+    {
+      "id": "art-sad",
+      "label": "Sad You, Still Fine · listen and view the original sleeve",
+      "publisher": "Apple Music",
+      "url": "https://music.apple.com/us/album/sad-you-still-fine-single/1703199561",
+      "published": "2023-08-22",
+      "checked": "2026-12-03",
+      "language": "English",
+      "contribution": "US release listing, release title and sequence, artwork and listening link. Release belongs to Fromm, artist ID 722078384."
+    },
+    {
+      "id": "art-arrival",
+      "label": "Arrival · listen and view the original sleeve",
+      "publisher": "Apple Music",
+      "url": "https://music.apple.com/us/album/arrival/1553237275",
+      "published": "2013-10-08",
+      "checked": "2026-12-03",
+      "language": "English",
+      "contribution": "US release listing, release title and sequence, artwork and listening link. Release belongs to Fromm, artist ID 722078384."
+    },
+    {
+      "id": "art-moonbow",
+      "label": "Moonbow · listen and view the original sleeve",
+      "publisher": "Apple Music",
+      "url": "https://music.apple.com/us/album/moonbow/1577463475",
+      "published": "2015-04-03",
+      "checked": "2026-12-03",
+      "language": "English",
+      "contribution": "US release listing, release title and sequence, artwork and listening link. Release belongs to Fromm, artist ID 722078384."
+    },
+    {
+      "id": "art-erica",
+      "label": "Erica · listen and view the original sleeve",
+      "publisher": "Apple Music",
+      "url": "https://music.apple.com/us/album/erica-ep/6786136593",
+      "published": "2016-09-26",
+      "checked": "2026-12-03",
+      "language": "English",
+      "contribution": "US release listing, release title and sequence, artwork and listening link. Release belongs to Fromm, artist ID 722078384."
+    },
+    {
+      "id": "art-midnight",
+      "label": "Midnight Candy · listen and view the original sleeve",
+      "publisher": "Apple Music",
+      "url": "https://music.apple.com/us/album/midnight-candy-ep/1732467801",
+      "published": "2018-11-06",
+      "checked": "2026-12-03",
+      "language": "English",
+      "contribution": "US release listing, release title and sequence, artwork and listening link. Release belongs to Fromm, artist ID 722078384."
+    },
+    {
+      "id": "art-stars",
+      "label": "What Comes After Love · listen and view the original sleeve",
+      "publisher": "Apple Music",
+      "url": "https://music.apple.com/us/album/what-comes-after-love-original-soundtrack-from-the/1772855575",
+      "published": "2024-10-10",
+      "checked": "2026-12-03",
+      "language": "English",
+      "contribution": "US release listing, release title and sequence, artwork and listening link. The soundtrack includes multiple artists. Fromm’s individual track was verified against artist ID 722078384."
+    },
+    {
+      "id": "art-qed",
+      "label": "Q.E.D · listen and view the original sleeve",
+      "publisher": "Apple Music",
+      "url": "https://music.apple.com/us/album/q-e-d-ep/1838901858",
+      "published": "2025-09-16",
+      "checked": "2026-12-03",
+      "language": "English",
+      "contribution": "US release listing, release title and sequence, artwork and listening link. Release belongs to Fromm, artist ID 722078384."
+    }
+  ],
+  "discovery": {
+    "requested": "Namuwiki’s article on the singer 프롬",
+    "original": "https://namu.wiki/w/프롬(가수)",
+    "access": "Direct artist page returned HTTP 403. Consulted a publicly readable mirror of an earlier version, then checked reporting and official release material.",
+    "consultedMirror": "https://seore.org/w/프롬",
+    "leads": [
+      "Early discography, Hongdae-era background and album artwork for Arrival, Moonbow, Erica and Midnight Candy.",
+      "A referenced early press photograph led to an unavailable article. Its authorship and reuse terms could not be established."
+    ]
+  },
+  "artwork": [
+    {
+      "file": "fromm-sad.jpg",
+      "sourceId": "art-sad",
+      "sourcePage": "https://music.apple.com/us/album/sad-you-still-fine-single/1703199561",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/af/39/33/af39337b-4e1b-e46d-4618-aca9e8fc1c09/887928022532.jpg/1000x1000bb.jpg",
+      "dimensions": [
+        1000,
+        1000
+      ],
+      "credit": "Sleeve design by 이재민. Release artwork via Apple Music",
+      "useStatus": "unconfirmed"
+    },
+    {
+      "file": "fromm-arrival.jpg",
+      "sourceId": "art-arrival",
+      "sourcePage": "https://music.apple.com/us/album/arrival/1553237275",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/11/8f/f5/118ff508-272d-11dc-8ddf-7dcfc6ad8436/8809390302679.jpg/1000x1000bb.jpg",
+      "dimensions": [
+        1000,
+        1000
+      ],
+      "credit": "Official release artwork via Apple Music",
+      "useStatus": "unconfirmed"
+    },
+    {
+      "file": "fromm-moonbow.jpg",
+      "sourceId": "art-moonbow",
+      "sourcePage": "https://music.apple.com/us/album/moonbow/1577463475",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a0/af/6c/a0af6c3d-ac66-7d76-8850-1fd14ae7f1bc/8809829783956.jpg/1000x1000bb.jpg",
+      "dimensions": [
+        1000,
+        1000
+      ],
+      "credit": "Official release artwork via Apple Music",
+      "useStatus": "unconfirmed"
+    },
+    {
+      "file": "fromm-erica.jpg",
+      "sourceId": "art-erica",
+      "sourcePage": "https://music.apple.com/us/album/erica-ep/6786136593",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/20/13/64201336-8c22-f7bc-45dd-aa0f1a04619c/602445468270.jpg/1000x1000bb.jpg",
+      "dimensions": [
+        1000,
+        1000
+      ],
+      "credit": "Official release artwork via Apple Music",
+      "useStatus": "unconfirmed"
+    },
+    {
+      "file": "fromm-midnight.jpg",
+      "sourceId": "art-midnight",
+      "sourcePage": "https://music.apple.com/us/album/midnight-candy-ep/1732467801",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/4d/a4/80/4da48007-8a13-d2e4-9355-4b71c36d1e2a/887928024536.jpg/1000x1000bb.jpg",
+      "dimensions": [
+        1000,
+        1000
+      ],
+      "credit": "Official release artwork via Apple Music",
+      "useStatus": "unconfirmed"
+    },
+    {
+      "file": "fromm-stars.jpg",
+      "sourceId": "art-stars",
+      "sourcePage": "https://music.apple.com/us/album/what-comes-after-love-original-soundtrack-from-the/1772855575",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/b5/3b/48b53b2e-c292-2506-1583-dfc932c67216/8800280853196.jpg/1000x1000bb.jpg",
+      "dimensions": [
+        1000,
+        1000
+      ],
+      "credit": "Official release artwork via Apple Music",
+      "useStatus": "unconfirmed"
+    },
+    {
+      "file": "fromm-qed.jpg",
+      "sourceId": "art-qed",
+      "sourcePage": "https://music.apple.com/us/album/q-e-d-ep/1838901858",
+      "imageUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5f/7a/62/5f7a62b0-4d03-19de-f37f-db1f0b45dd2e/887928030896.jpg/1000x1000bb.jpg",
+      "dimensions": [
+        1000,
+        1000
+      ],
+      "credit": "Sleeve design by 이재민. Release artwork via Apple Music",
+      "useStatus": "unconfirmed"
+    },
+    {
+      "file": "fromm-qed-vinyl.jpg",
+      "sourceId": "vinyl-listing",
+      "sourcePage": "https://www.sse-record.com/Vinyl/?idx=227",
+      "imageUrl": "https://cdn.imweb.me/upload/S202603175abb4e0dd90d2/029bc1497a099.jpg",
+      "dimensions": [
+        1920,
+        1553
+      ],
+      "credit": "Product image via SSE RECORD",
+      "useStatus": "unconfirmed"
+    }
+  ],
+  "artworkTerms": "Seven original digital sleeves and the official vinyl product image are identified in the rights register. No grant for republication or promotion was confirmed.",
+  "playback": {
+    "--6xh-6Nh54": {
+      "videoId": "--6xh-6Nh54",
+      "checkedAt": "2026-12-02T23:27:04.296Z",
+      "state": "playing",
+      "playing": true,
+      "duration": 222,
+      "advancedSeconds": 3.5,
+      "method": "headless Chrome, youtube-nocookie embed with the site player parameters, muted autoplay"
+    },
+    "pA73yS7YrKg": {
+      "videoId": "pA73yS7YrKg",
+      "checkedAt": "2026-12-02T23:27:09.341Z",
+      "state": "playing",
+      "playing": true,
+      "duration": 199,
+      "advancedSeconds": 3.5,
+      "method": "headless Chrome, youtube-nocookie embed with the site player parameters, muted autoplay"
+    }
+  },
+  "editorialJudgments": [
+    "The record-to-record comparisons are editorial readings. They do not establish that the artist conceived an overarching series.",
+    "Only the later vinyl edition contains the extra song. The five-track digital Q.E.D does not.",
+    "No lyric excerpts, full translations or interviews conducted by indiek."
+  ],
+  "revision": {
+    "contentHash": "529a9af0445a5645ed0f9bd8af23d8afe068535d2e04e340a5b4d4df98791de5",
+    "checkedAt": "2026-12-02T23:42:25.008573+00:00",
+    "process": "Separate read-only factual and editorial reviews of the full manuscript. Local drafting workflow, independent of the publication scheduler. The last two reviews below refer to the same content hash.",
+    "status": "draft",
+    "earlierCorrections": [
+      "Checked the primary interview date, separated the gentian’s meaning from a physical gift, revised the two Korean refrain paraphrases and the temporal reading of the OST.",
+      "Clarified the three studio/live dates, revised the description of the shared male/female register, and moved the contemporary critic’s observation into the correct recording.",
+      "Removed a phrase that could put the flower in the song’s lyric. Identified the soundtrack’s future action as a promise. Documented the edition-specific closing song from the artist and the manufacturer."
+    ],
+    "independentReviews": {
+      "facts": {
+        "pass": true,
+        "findings": [
+          "Mandatory corrections: none. Both prior fixes hold. “In the song itself, a season has slipped by” marks the move from Fromm’s gentian anecdote in the release notes to the lyric speaker. “Thinking ahead to tomorrow, they promise to run with that person” preserves the soundtrack lyric’s shift from running toward someone tonight to running together tomorrow. [MAXINE single notes](https://music.bugs.co.kr/album/20586597?wl_ref=list_tr_07_tr) · [Soundtrack lyrics](https://www.genie.co.kr/detail/songInfo?xgnm=108012718)",
+          "Optional attribution edit: “Fromm once received the meaning of a flower in place of the flower itself.” Opening with “In the single’s release notes, Fromm recalls receiving…” would identify the source of the anecdote immediately. The closing image of the song becoming a gift in return is supported by Fromm’s account of adding it to the pressing. [MAXINE single notes](https://music.bugs.co.kr/album/20586597?wl_ref=list_tr_07_tr) · [Fromm’s announcement](https://www.youtube.com/post/UgkxU43-AfM4gAUQN2JOwqqlAhUBITh2M_ZD)"
+        ],
+        "assessment": "Approved for the supplied private draft. The chronology correctly distinguishes the 2015 Moonbow duet with Minhyun, the 2018 Midnight Candy studio duet with Car, the garden, and LCDC’s 2023 solo-vocal performance with Lee Chiwon, Lim Junseok and Kim Hansol. The 2012 debut-single wording also agrees with Newsis, which separately documents the 2011 compilation appearance. [2014 Newsis interview](https://mobile.newsis.com/view/NISX20140110_0012650737) · [2015 Newsis interview](https://www.newsis.com/view/NISX20150403_0013578418) · [2018 OSEN interview](https://v.daum.net/v/gHaY4hDSR4) · [LCDC session credits](https://www.youtube.com/watch?v=1MlEpPoEFYU)\n\nThe credits are accurately distributed. Fromm wrote the 2023 single, Kim Chunchu arranged and played on it, and both share production and backing vocals. For “Cherries for Sadness,” the named instruments and programming are Andi Roselund’s, and Fromm has the sole backing-vocal credit. The soundtrack paragraph correctly assigns shared composition and arrangement to Shin Min and Lee Sang-hoon, with piano, string arrangement and conducting credited to Shin Min. The feature’s contribution is to track who gets to answer across these recordings, through a second singer, a guitarist or the listeners themselves. [MAXINE single notes](https://music.bugs.co.kr/album/20586597?wl_ref=list_tr_07_tr) · [Q.E.D credits](https://www.genie.co.kr/detail/albumInfo?axnm=86713716) · [MUSIC&NEW soundtrack credits](https://m.its-new.co.kr/music/library_detail.aspx?lang=kr&pageNum=1&seq=2510&type=&year=)\n\nI relied on the newsroom’s checks for the private artwork files, the full English digital track lists and the vinyl’s Side B sequence. The public search extract from Fromm’s official channel corroborated the gift rationale. [Fromm’s official channel](https://www.youtube.com/channel/UC-gk9cItckvwqt3eYFEGjFA) · [SSE RECORD pressing listing](https://www.sse-record.com/Vinyl/?idx=227)"
+      },
+      "edit": {
+        "pass": true,
+        "findings": [
+          "Mandatory corrections — none. The opening’s “In the song itself” clearly moves from the gentian anecdote in the release notes to the room and the unfamiliar smell in the lyric. The closing returns to the gift of the flower’s message. This check uses the newsroom’s account of the MAXINE notes. [MAXINE single notes](https://music.bugs.co.kr/album/20586597?wl_ref=list_tr_07_tr)",
+          "Mandatory corrections — none on the soundtrack. “Thinking ahead to tomorrow, they promise to run with that person” preserves the future promise. The lyric places running toward the other person in the present and running together in the imagined tomorrow. That change gives the final sentence a concrete basis. [Genie lyrics](https://www.genie.co.kr/detail/songInfo?xgnm=108012718)",
+          "Optional — “Fromm once received the meaning of a flower in place of the flower itself.” Attribute the anecdote in the first sentence and lead with the object. “In the single’s release notes, Fromm recalls someone who wanted to bring her a purple gentian.” That gets the reader to the person and the flower before explaining the message.",
+          "Optional — “A dozen years later, he would be arranging a song of hers about buying cherries.” The advance mention spends some of the surprise of Roselund’s return and makes the Arrival paragraph leave the postcard behind before the reader reaches it. End the paragraph with his work on Arrival and let the Q.E.D section make the connection. [Q.E.D credits](https://www.genie.co.kr/detail/albumInfo?axnm=86713716)",
+          "Optional — “On the EP’s opener, ‘Midnight Driver,’ the guitar riff came first.” Consider moving this sentence and Fromm’s image of the headlights to the start of the soundtrack section. That would put the two roads side by side and let the ‘Milan Blue’ paragraph end on its own observation about recording a memory away from the place it happened."
+        ],
+        "assessment": "The supplied revision passes editorial review. It gives readers a reason to compare recordings by asking who gets to answer. The unanswered address in the opening gains a counterpart in ‘The Aftermath,’ and Erica makes the question especially concrete by giving the same words to a duet and then to a single singer with Park Ju-won’s closing guitar solo. That is the draft’s strongest use of Joshua Minsoo Kim’s technique in ‘Long Season.’ A documented creative choice gives the reader something specific to follow across versions. The gentian and the vinyl gift give the feature a shape of its own. Its attention to objects recalls the Huiwon piece, its return to Roselund recalls the wave to earth piece’s recurring collaborators, and its use of credits alongside artist accounts recalls the YdBB piece. Here those techniques serve a different question about who can respond within a song and who can participate in making it. The review covers the full supplied text. Artwork, physical vinyl details and the artist’s announcement are credited to the newsroom’s checks. [Pitchfork reference](https://pitchfork.com/reviews/albums/fishmans-long-season/) [Newsis on Moonbow](https://www.newsis.com/view/NISX20150403_0013578418) [Channel YES on Erica](https://ch.yes24.com/article/details/31866)"
+      }
+    }
+  },
+  "publication": {
+    "publisherInstruction": "Publish this feature on indiek.",
+    "date": "2026-12-03",
+    "contentHash": "529a9af0445a5645ed0f9bd8af23d8afe068535d2e04e340a5b4d4df98791de5",
+    "checkedAt": "2026-12-03T00:42:49.930Z",
+    "sourceCheck": "The approved fact review includes receipts from all 24 original pages. The KMA original was read in a separate web reader.",
+    "optionalNotes": {
+      "editorial": [
+        "Mandatory story corrections: none.",
+        "Optional prose preference: Attribute the opening gentian anecdote to Fromm’s release notes in the first sentence. The existing transition into the lyric already makes clear where the anecdote ends.",
+        "Optional prose preference: In the Moonbow paragraph, “quiet vocal entrance” would convey Cho’s description more clearly than “low entrance,” which a reader could take as a claim about pitch. [Korean Music Awards selection text](https://koreanmusicawards.com/project/%ED%94%84%EB%A1%ACfromm-moonbow/)",
+        "Optional dossier cleanup: The prior fact review cites a different LCDC video ID from the story source, verified receipt and playback log. Use the logged source ID pA73yS7YrKg in that review citation. The discrepancy is in the supporting record and supplies no factual contradiction in the story."
+      ]
+    },
+    "reviewCitationNote": "The original draft review is archived verbatim. The checked LCDC source is https://www.youtube.com/watch?v=pA73yS7YrKg, as recorded under playback and in the article. The public review’s piano and cello receipts were matched verbatim to this upload and the two URLs corrected to it.",
+    "imageRights": "Official source and credit listed for every image. Reuse permission remains unconfirmed."
+  }
+}

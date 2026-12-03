@@ -383,6 +383,198 @@
       }
     ]
   },
+  "fromm-arrival.jpg": {
+    "width": 1000,
+    "height": 1000,
+    "variants": [
+      {
+        "src": "/assets/optimized/fromm-arrival-320.webp",
+        "width": 320,
+        "height": 320,
+        "bytes": 10190
+      },
+      {
+        "src": "/assets/optimized/fromm-arrival-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 24866
+      },
+      {
+        "src": "/assets/optimized/fromm-arrival-1000.webp",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 44936
+      }
+    ]
+  },
+  "fromm-erica.jpg": {
+    "width": 1000,
+    "height": 1000,
+    "variants": [
+      {
+        "src": "/assets/optimized/fromm-erica-320.webp",
+        "width": 320,
+        "height": 320,
+        "bytes": 16692
+      },
+      {
+        "src": "/assets/optimized/fromm-erica-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 63638
+      },
+      {
+        "src": "/assets/optimized/fromm-erica-1000.webp",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 132682
+      }
+    ]
+  },
+  "fromm-midnight.jpg": {
+    "width": 1000,
+    "height": 1000,
+    "variants": [
+      {
+        "src": "/assets/optimized/fromm-midnight-320.webp",
+        "width": 320,
+        "height": 320,
+        "bytes": 14536
+      },
+      {
+        "src": "/assets/optimized/fromm-midnight-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 73584
+      },
+      {
+        "src": "/assets/optimized/fromm-midnight-1000.webp",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 244744
+      }
+    ]
+  },
+  "fromm-moonbow.jpg": {
+    "width": 1000,
+    "height": 1000,
+    "variants": [
+      {
+        "src": "/assets/optimized/fromm-moonbow-320.webp",
+        "width": 320,
+        "height": 320,
+        "bytes": 21488
+      },
+      {
+        "src": "/assets/optimized/fromm-moonbow-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 61848
+      },
+      {
+        "src": "/assets/optimized/fromm-moonbow-1000.webp",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 114052
+      }
+    ]
+  },
+  "fromm-qed-vinyl.jpg": {
+    "width": 1920,
+    "height": 1553,
+    "variants": [
+      {
+        "src": "/assets/optimized/fromm-qed-vinyl-320.webp",
+        "width": 320,
+        "height": 259,
+        "bytes": 10404
+      },
+      {
+        "src": "/assets/optimized/fromm-qed-vinyl-640.webp",
+        "width": 640,
+        "height": 518,
+        "bytes": 28456
+      },
+      {
+        "src": "/assets/optimized/fromm-qed-vinyl-1000.webp",
+        "width": 1000,
+        "height": 809,
+        "bytes": 53474
+      }
+    ]
+  },
+  "fromm-qed.jpg": {
+    "width": 1000,
+    "height": 1000,
+    "variants": [
+      {
+        "src": "/assets/optimized/fromm-qed-320.webp",
+        "width": 320,
+        "height": 320,
+        "bytes": 16566
+      },
+      {
+        "src": "/assets/optimized/fromm-qed-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 40276
+      },
+      {
+        "src": "/assets/optimized/fromm-qed-1000.webp",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 67500
+      }
+    ]
+  },
+  "fromm-sad.jpg": {
+    "width": 1000,
+    "height": 1000,
+    "variants": [
+      {
+        "src": "/assets/optimized/fromm-sad-320.webp",
+        "width": 320,
+        "height": 320,
+        "bytes": 26782
+      },
+      {
+        "src": "/assets/optimized/fromm-sad-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 97788
+      },
+      {
+        "src": "/assets/optimized/fromm-sad-1000.webp",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 263498
+      }
+    ]
+  },
+  "fromm-stars.jpg": {
+    "width": 1000,
+    "height": 1000,
+    "variants": [
+      {
+        "src": "/assets/optimized/fromm-stars-320.webp",
+        "width": 320,
+        "height": 320,
+        "bytes": 13442
+      },
+      {
+        "src": "/assets/optimized/fromm-stars-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 37924
+      },
+      {
+        "src": "/assets/optimized/fromm-stars-1000.webp",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 75808
+      }
+    ]
+  },
   "gongwon-0.jpg": {
     "width": 1200,
     "height": 1200,

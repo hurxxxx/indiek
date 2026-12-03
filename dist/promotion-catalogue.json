@@ -3,6 +3,18 @@
   "origin": "https://indiek.com",
   "items": [
     {
+      "id": "when-fromm-sings-to-you",
+      "kind": "story",
+      "title": "When Fromm sings to you",
+      "path": "/stories/when-fromm-sings-to-you/",
+      "description": "A flower gives “Sad You, Still Fine” its name. Across seven releases, the Korean singer-songwriter makes room for a duet partner, a guitarist and the people who sing back.",
+      "artistIds": [],
+      "image": "/assets/social/stories-when-fromm-sings-to-you.jpg",
+      "altText": "When Fromm sings to you — indiek. Original typographic article card.",
+      "revision": "529a9af0445a5645ed0f9bd8af23d8afe068535d2e04e340a5b4d4df98791de5",
+      "published": "2026-12-03"
+    },
+    {
       "id": "wave-to-earth-next",
       "kind": "story",
       "title": "Where next after wave to earth? Follow Daniel and John",

@@ -684,6 +684,86 @@
       "status": "unconfirmed",
       "checked": "2026-12-01",
       "notes": "Release artwork used to identify the selected recording. No reuse licence established; source credit does not establish permission."
+    },
+    {
+      "file": "fromm-sad.jpg",
+      "label": "Sad You, Still Fine — release artwork",
+      "source": "https://music.apple.com/us/album/sad-you-still-fine-single/1703199561",
+      "credit": "Sleeve design by 이재민. Release artwork via Apple Music",
+      "language": "English",
+      "status": "unconfirmed",
+      "checked": "2026-12-03",
+      "notes": "Design credit from the release notes (https://music.bugs.co.kr/album/20586597?wl_ref=list_tr_07_tr). Reproduction and promotional reuse permissions have not been confirmed."
+    },
+    {
+      "file": "fromm-arrival.jpg",
+      "label": "Arrival — release artwork",
+      "source": "https://music.apple.com/us/album/arrival/1553237275",
+      "credit": "Official release artwork via Apple Music",
+      "language": "English",
+      "status": "unconfirmed",
+      "checked": "2026-12-03",
+      "notes": "Identifies the recording discussed in the Fromm feature. Reproduction and promotional reuse permissions have not been confirmed."
+    },
+    {
+      "file": "fromm-moonbow.jpg",
+      "label": "Moonbow — release artwork",
+      "source": "https://music.apple.com/us/album/moonbow/1577463475",
+      "credit": "Official release artwork via Apple Music",
+      "language": "English",
+      "status": "unconfirmed",
+      "checked": "2026-12-03",
+      "notes": "Identifies the recording discussed in the Fromm feature. Reproduction and promotional reuse permissions have not been confirmed."
+    },
+    {
+      "file": "fromm-erica.jpg",
+      "label": "Erica — release artwork",
+      "source": "https://music.apple.com/us/album/erica-ep/6786136593",
+      "credit": "Official release artwork via Apple Music",
+      "language": "English",
+      "status": "unconfirmed",
+      "checked": "2026-12-03",
+      "notes": "Identifies the recording discussed in the Fromm feature. Reproduction and promotional reuse permissions have not been confirmed."
+    },
+    {
+      "file": "fromm-midnight.jpg",
+      "label": "Midnight Candy — release artwork",
+      "source": "https://music.apple.com/us/album/midnight-candy-ep/1732467801",
+      "credit": "Official release artwork via Apple Music",
+      "language": "English",
+      "status": "unconfirmed",
+      "checked": "2026-12-03",
+      "notes": "Identifies the recording discussed in the Fromm feature. Reproduction and promotional reuse permissions have not been confirmed."
+    },
+    {
+      "file": "fromm-stars.jpg",
+      "label": "What Comes After Love — release artwork",
+      "source": "https://music.apple.com/us/album/what-comes-after-love-original-soundtrack-from-the/1772855575",
+      "credit": "Official release artwork via Apple Music",
+      "language": "English",
+      "status": "unconfirmed",
+      "checked": "2026-12-03",
+      "notes": "Identifies the recording discussed in the Fromm feature. Reproduction and promotional reuse permissions have not been confirmed."
+    },
+    {
+      "file": "fromm-qed.jpg",
+      "label": "Q.E.D — release artwork",
+      "source": "https://music.apple.com/us/album/q-e-d-ep/1838901858",
+      "credit": "Sleeve design by 이재민. Release artwork via Apple Music",
+      "language": "English",
+      "status": "unconfirmed",
+      "checked": "2026-12-03",
+      "notes": "Design credit from the release notes (https://www.genie.co.kr/detail/albumInfo?axnm=86713716). Reproduction and promotional reuse permissions have not been confirmed."
+    },
+    {
+      "file": "fromm-qed-vinyl.jpg",
+      "label": "Q.E.D vinyl — back sleeve and disc",
+      "source": "https://www.sse-record.com/Vinyl/?idx=227",
+      "credit": "Product image via SSE RECORD",
+      "language": "Korean",
+      "status": "unconfirmed",
+      "checked": "2026-12-03",
+      "notes": "Product image of the vinyl edition. Photographer not identified on the listing. Reproduction and promotional reuse permissions have not been confirmed."
     }
   ]
 }
