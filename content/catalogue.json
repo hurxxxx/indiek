@@ -794,6 +794,23 @@
         "updated": "2026-12-01",
         "published": "2026-12-01"
       }
+    },
+    {
+      "id": "jane",
+      "primaryTrackId": "jane-a-door-of-light",
+      "artist": "JANE",
+      "korean": "제인",
+      "aliases": "Jane 제인 모모랜드 MOMOLAND MOHAJIYEON",
+      "category": "solo",
+      "artistIntro": "JANE is a main dancer in MOMOLAND, a group known for dance hits like “Bboom Bboom” and “BAAM.” For her first solo single, she wrote the lyrics and melody of an indie rock song.",
+      "artistSource": "https://buzzsetter.com/momoland-jane-a-door-of-light-solo-debut-interview/",
+      "artistSourceName": "Buzzsetter — interview on MOMOLAND and JANE’s solo debut",
+      "artistSourceLanguage": "English",
+      "biography": "JANE was one of the seven members chosen through Finding Momoland, the 2016 survival show that formed the group. MOMOLAND disbanded in 2023 and reunited in 2025. Her solo debut, “A Door of Light” (새벽의 문턱), came out on October 17, 2026, with cover art she made herself.",
+      "editorial": {
+        "author": "indiek",
+        "updated": "2026-12-08"
+      }
     }
   ],
   "tracks": [
@@ -3856,6 +3873,84 @@
       ],
       "listeningNote": "“Drawer” opens the Our Beloved Summer soundtrack and came out as its first single on December 7, 2021. The drama’s music director, Nam Hye-seung, co-wrote the music with Jeon Jong-hyeok.",
       "credits": "Lyrics by Nam Hye-seung (남혜승) and Janet Suhh; music by Nam Hye-seung (남혜승) and Jeon Jong-hyeok (전종혁); arranged by Jeon Jong-hyeok (전종혁), Heo Seok (허석), and Lee Jae-u (이재우)."
+    },
+    {
+      "id": "jane-a-door-of-light",
+      "artistId": "jane",
+      "slug": "a-door-of-light",
+      "album": "A Door of Light",
+      "release": "A Door of Light - Single",
+      "year": "2026",
+      "releaseDate": "2026-10-17",
+      "genre": "INDIE ROCK",
+      "image": "jane-a-door-of-light.jpg",
+      "track": "A Door of Light",
+      "koreanTitle": "새벽의 문턱",
+      "duration": "02:48",
+      "provider": "youtube",
+      "videoId": "7wBZVBoHN0Q",
+      "channel": "제인 MOHAJIYEON",
+      "url": "https://www.youtube.com/watch?v=7wBZVBoHN0Q",
+      "videoType": "music-video",
+      "note": "The sun comes up, and someone reaches out a hand.",
+      "description": "In “A Door of Light,” a few reassuring words help someone who feels lost. By the end, the person who asked for help is offering it in return.",
+      "source": "https://music.apple.com/us/album/a-door-of-light-single/6822546862",
+      "sourceName": "JANE — A Door of Light - Single on Apple Music",
+      "sourceLanguage": "English",
+      "extraSources": [
+        {
+          "url": "https://buzzsetter.com/momoland-jane-a-door-of-light-solo-debut-interview/",
+          "label": "Buzzsetter — JANE on writing the song and what prompted it",
+          "language": "English"
+        },
+        {
+          "url": "https://hallyutones.com/2026/10/21/interview-momolands-jane-opens-a-door-of-light-with-her-debut-single/",
+          "label": "HallyuTones — interview with JANE on her debut single",
+          "language": "English and Korean"
+        },
+        {
+          "url": "https://m.etnews.com/20160921000411",
+          "label": "Electronic Times — the seven final members of Finding Momoland (2016)",
+          "language": "Korean"
+        },
+        {
+          "url": "https://www.nme.com/news/music/momoland-break-up-member-letters-3398904",
+          "label": "NME — MOMOLAND confirm their disbandment (2023)",
+          "language": "English"
+        },
+        {
+          "url": "https://www.koreatimes.co.kr/amp/entertainment/k-pop/20230217/7-year-curse-brave-girls-momoland-members-go-their-separate-ways",
+          "label": "The Korea Times — MOMOLAND members go their separate ways",
+          "language": "English"
+        },
+        {
+          "url": "https://music.bugs.co.kr/album/4156554?wl_ref=M_contents_01_04",
+          "label": "Bugs — DAISY MUSIC release notes and credits",
+          "language": "Korean and English"
+        }
+      ],
+      "guideTags": [
+        "guitars-and-bands",
+        "distinct-voices"
+      ],
+      "listeningNote": "JANE says she shared the mood she wanted and a few reference tracks, then wrote the melody and lyrics over the instrumental and kept adjusting them in the studio. Bugs files the single under indie rock, with Seo Sang-dong (서상동) on guitar and Lee Ki-eun (이기은) on drums. She calls its vocal hopeful and high-energy, and hopes to try darker, more restrained songs as she keeps writing.",
+      "credits": "Lyrics by JANE; music by JANE, DANI, SIM2 and Seo Sang-dong (서상동); arranged by SIM2 and Seo Sang-dong (서상동).",
+      "lyricNotes": {
+        "heading": "A hand at daybreak",
+        "themes": [
+          "Reassurance",
+          "Returning care"
+        ],
+        "paragraphs": [
+          "The sun is already rising beyond the horizon while the speaker feels themselves sinking. The image lets daybreak and that feeling happen at the same time. When someone reaches out a hand and offers reassurance, the speaker pictures light slipping into a stretch of time that had seemed to stop.",
+          "Late in the song, the speaker turns a plea to be found and held into a promise to find and hold the other person. The closing lines return to the words that still steady the speaker. They can offer care while still drawing on the care they received."
+        ],
+        "source": {
+          "url": "https://music.bugs.co.kr/track/6512162?wl_ref=list_tr_08_ab",
+          "label": "Bugs — Korean lyrics for “A Door of Light”",
+          "language": "Korean"
+        }
+      }
     }
   ],
   "featuredArtists": [

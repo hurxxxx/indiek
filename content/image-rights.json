@@ -764,6 +764,17 @@
       "status": "unconfirmed",
       "checked": "2026-12-03",
       "notes": "Product image of the vinyl edition. Photographer not identified on the listing. Reproduction and promotional reuse permissions have not been confirmed."
+    },
+    {
+      "file": "jane-a-door-of-light.jpg",
+      "label": "JANE — A Door of Light - Single artwork",
+      "source": "https://music.apple.com/us/album/a-door-of-light-single/6822546862",
+      "original": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/0c/1c/040c1ca5-3186-a0a4-994e-49b89df3e6d6/1200220294022.jpg/1200x1200bb.jpg",
+      "credit": "Apple Music release artwork",
+      "language": "English",
+      "status": "unconfirmed",
+      "checked": "2026-12-08",
+      "notes": "Release artwork used to identify the selected recording. No reuse licence established; source credit does not establish permission."
     }
   ]
 }

@@ -619,6 +619,18 @@
       "altText": "indiek listening notes: 10CM — Spring Snow. Typographic card."
     },
     {
+      "id": "jane",
+      "kind": "artist",
+      "title": "JANE — A Door of Light",
+      "path": "/artists/jane/",
+      "description": "In “A Door of Light,” a few reassuring words help someone who feels lost. By the end, the person who asked for help is offering it in return.",
+      "artistIds": [
+        "jane"
+      ],
+      "image": "/assets/social/artists-jane.jpg",
+      "altText": "indiek listening notes: JANE — A Door of Light. Typographic card."
+    },
+    {
       "id": "yoon-mirae",
       "kind": "artist",
       "title": "Yoon Mirae — Breath",
@@ -676,6 +688,7 @@
         "chudahye-chagis",
         "parannoul",
         "10cm",
+        "jane",
         "yoon-mirae"
       ],
       "image": "/assets/social/notes-korean-indie-where-to-start.jpg",
@@ -751,7 +764,8 @@
         "shin-in-ryu",
         "adoy",
         "chudahye-chagis",
-        "parannoul"
+        "parannoul",
+        "jane"
       ],
       "image": "/assets/social/notes-guitars-and-bands.jpg",
       "altText": "indiek listening guide: Guitars & bands. Typographic card."
@@ -786,7 +800,8 @@
         "soombee",
         "leenalchi",
         "chudahye-chagis",
-        "10cm"
+        "10cm",
+        "jane"
       ],
       "image": "/assets/social/notes-distinct-voices.jpg",
       "altText": "indiek listening guide: Distinct voices. Typographic card."

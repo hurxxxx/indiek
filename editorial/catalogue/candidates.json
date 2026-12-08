@@ -32249,6 +32249,99 @@
       ],
       "rank": 449,
       "notes": []
+    },
+    {
+      "id": "jane",
+      "name": "JANE",
+      "korean": "제인",
+      "aliases": [
+        "Jane",
+        "제인 (모모랜드)",
+        "MOMOLAND Jane"
+      ],
+      "category": "solo",
+      "genres": [
+        "rock",
+        "pop rock"
+      ],
+      "scopes": [
+        "other-adjacent"
+      ],
+      "lenses": [
+        "reader-request"
+      ],
+      "signals": [
+        {
+          "type": "press",
+          "url": "https://hallyutones.com/2026/10/21/interview-momolands-jane-opens-a-door-of-light-with-her-debut-single/",
+          "publisher": "Hallyutones",
+          "detail": "Interview on her solo debut single A Door of Light."
+        },
+        {
+          "type": "press",
+          "url": "https://www.jnmnews.com/news/article.html?no=676389",
+          "publisher": "J&M News",
+          "detail": "Release article for 새벽의 문턱 (A Door of Light)."
+        },
+        {
+          "type": "press",
+          "url": "https://buzzsetter.com/momoland-jane-a-door-of-light-solo-debut-interview/",
+          "publisher": "Buzzsetter",
+          "detail": "Interview: MOMOLAND's main dancer and vocalist; shared reference tracks, wrote the melody and lyrics over the instrumental; MOMOLAND resumed activities over the past year."
+        },
+        {
+          "type": "press",
+          "url": "https://ko.wikipedia.org/wiki/%EC%A0%9C%EC%9D%B8_(1997%EB%85%84)",
+          "publisher": "Korean Wikipedia",
+          "detail": "Profile: MOMOLAND sub-vocalist and main dancer; graduated in practical dance from Hanlim Multi Art School."
+        }
+      ],
+      "tracks": [
+        {
+          "title": "A Door of Light",
+          "korean": "새벽의 문턱",
+          "reason": "Reader request (2026-12-08). Debut solo single, released 2026-10-17; Melon credits lyrics to JANE and composition to JANE, DANI, SIM2 and 서상동."
+        }
+      ],
+      "officialURL": "https://www.youtube.com/channel/UCixRNvSlnpw6Q0nS4lrc54g",
+      "status": "added",
+      "apple": {
+        "name": "JANE",
+        "url": "https://music.apple.com/us/album/a-door-of-light/6822546862"
+      },
+      "checked": "2026-12-08",
+      "search": {
+        "queries": [],
+        "impressions": 0,
+        "clicks": 0
+      },
+      "components": {
+        "streaming": 0,
+        "search": 0,
+        "community": 0,
+        "ost": 0,
+        "scene": 0,
+        "recognition": 0
+      },
+      "score": 0,
+      "blockers": [],
+      "rank": null,
+      "notes": [
+        "2026-12-08: added by the user from a reader request (email to the user's personal address); approved deliberately as an exception to the idol-group exclusion.",
+        "2026-12-08 editorial direction from the user: give the artist entry more history and musical background. Cover (1) her path: chosen through Mnet's 2016 survival show Finding Momoland, MOMOLAND's main dancer, a group known for dance hits such as Bboom Boom and BAAM, the group's pause and its return in 2025; (2) the musical turn: her first solo song is a guitar-and-drums rock track (Melon genre 록/메탈; session guitar 서상동, drums 이기은) that she wrote herself, the reference tracks and instrumental she started from, the hopeful high-energy vocal she describes, and her stated wish to keep writing as a singer-songwriter and try darker, more understated songs (Hallyutones interview Q8–Q9). Namu Wiki (namu.wiki/w/제인(모모랜드)) may guide research but blocks automated fetching, so support every fact with a fetchable page: Hallyutones and Buzzsetter interviews, Korean Wikipedia, press, Bugs. Show the contrast between the dance-pop group and the rock single through these concrete facts rather than praise.",
+        "2026-12-08 user rationale: the song draws many English-language comments on YouTube; JANE wrote and co-composed it herself; adding it can bring some pop attention toward the indie scene, which fits indiek's aim of exposing indie music to a wider audience."
+      ],
+      "batch": "batch-7",
+      "approved": {
+        "date": "2026-12-08",
+        "by": "user"
+      },
+      "added": {
+        "date": "2026-12-08",
+        "trackIds": [
+          "jane-a-door-of-light"
+        ]
+      }
     }
   ]
 }

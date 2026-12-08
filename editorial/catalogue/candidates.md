@@ -47,7 +47,7 @@ Score (0–100) = 0.05 × streaming + 0.15 × community + 0.4 × recognition + 0
 | 39 | `hathaw9y` | hathaw9y (해서웨이) | bands | band-scene | 18.6 | 122 | scene 0.67 |  | proposed |
 | 40 | `isaac-hong` | Isaac Hong (홍이삭) | solo | indie, folk-acoustic | 18 | 2185 | ost 0.33, recognition 0.33 | I Think I Know / I Can | proposed |
 | 41 | `savina-and-drones` | Savina & Drones (사비나앤드론즈) | solo | indie | 18 | 2085 | ost 0.33, recognition 0.33 | Glass Bridge / Nobody Knows | proposed |
-| 42 | `10cm` | 10CM (십센치) | solo | folk-acoustic | 17.7 | 21097 | community 0.25, ost 0.33, scene 0.33 | Spring Snow / Tell Me It's Not a Dream | approved (batch-6) (2026-12-01: batch-4 preparation exhausted repeatedly (unresolved credit and soundtrack-source fact issues); set aside by the user decision to publish the rest.) |
+| 42 | `10cm` | 10CM (십센치) | solo | folk-acoustic | 17.7 | 21097 | community 0.25, ost 0.33, scene 0.33 | Spring Snow / Tell Me It's Not a Dream | added (batch-6) (2026-12-01: batch-4 preparation exhausted repeatedly (unresolved credit and soundtrack-source fact issues); set aside by the user decision to publish the rest.) |
 | 43 | `leebada` | LEEBADA (이바다) | solo | rnb-soul | 17.7 | 1052 | ost 0.33, recognition 0.33 | Dreams / High (feat. PENOMECO) | proposed |
 | 44 | `yaeji` | Yaeji (예지) | solo | other-adjacent | 17.4 | 28867 | recognition 0.33 | For Granted | proposed |
 | 45 | `gemini` | Gemini (제미나이) | solo | rnb-soul | 17.3 | 24229 | recognition 0.33 | Know me / mon amour | proposed |
@@ -455,3 +455,4 @@ Score (0–100) = 0.05 × streaming + 0.15 × community + 0.4 × recognition + 0
 | 447 | `ha-heon-jin` | Ha Heon Jin (하헌진) | solo | other-adjacent | 0 | 0 | – |  | proposed ⚠ outside the indie-centred scope (D1); approve only deliberately |
 | 448 | `malo` | Malo (말로) | solo | jazz | 0 | 11618 | – |  | proposed ⚠ no streaming profile shares a release with the Apple Music discography (possible name clash) |
 | 449 | `qwer` | QWER (큐더블유이알) | bands | band-scene | 0 | 2339 | – | T.B.H / Discord | proposed ⚠ no streaming profile shares a release with the Apple Music discography (possible name clash); excluded from scope (D1): idol-label band |
+| 450 | `jane` | JANE (제인) | solo | other-adjacent | 0 | – | – | A Door of Light | approved (batch-7) (2026-12-08: added by the user from a reader request (email to the user's personal address); approved deliberately as an exception to the idol-group exclusion.) |

@@ -126,6 +126,13 @@
       "kind": "live-series",
       "basis": "CJ Cultural Foundation live series; cjazit.org links youtube.com/user/CJculture",
       "checked": "2026-12-01"
+    },
+    {
+      "channel": "워너뮤직코리아 (Warner Music Korea)",
+      "channelURL": "https://www.youtube.com/@WMK",
+      "kind": "distributor",
+      "basis": "Warner Music Korea distributes JANE's A Door of Light (Melon: 워너뮤직/ADA) and uploaded its official music video",
+      "checked": "2026-12-08"
     }
   ]
 }

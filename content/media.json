@@ -719,6 +719,30 @@
       }
     ]
   },
+  "jane-a-door-of-light.jpg": {
+    "width": 1200,
+    "height": 1200,
+    "variants": [
+      {
+        "src": "/assets/optimized/jane-a-door-of-light-320.webp",
+        "width": 320,
+        "height": 320,
+        "bytes": 7710
+      },
+      {
+        "src": "/assets/optimized/jane-a-door-of-light-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 24240
+      },
+      {
+        "src": "/assets/optimized/jane-a-door-of-light-1000.webp",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 45722
+      }
+    ]
+  },
   "jeongmilla-cheongpa-sonata.jpg": {
     "width": 1200,
     "height": 1200,

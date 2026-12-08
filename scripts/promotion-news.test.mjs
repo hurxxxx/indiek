@@ -55,8 +55,8 @@ test('stale announcements, fabricated publication dates and passed concerts are 
   assert.throws(()=>validateCandidate(candidate({dateBasis:'current-event-listing',publishedAt:'',eventDate:'2026-12-01'}),artists,config,now));
 });
 test('public-source checks fail on private destinations and verify actual source facts and dates',async()=>{
-  for(const address of ['127.0.0.1','10.0.0.2','100.64.0.1','169.254.169.254','172.16.0.1','192.168.1.1','::1','::ffff:127.0.0.1','2001:db8::1'])assert.equal(globalAddress(address),false,address);
-  assert.equal(globalAddress('8.8.8.8'),true);assert.equal(globalAddress('2606:4700:4700::1111'),true);
+  for(const address of ['127.0.0.1','10.0.0.2','100.64.0.1','169.254.169.254','172.16.0.1','192.168.1.1','192.0.0.8','192.0.2.1','::1','::ffff:127.0.0.1','2001:db8::1'])assert.equal(globalAddress(address),false,address);
+  assert.equal(globalAddress('8.8.8.8'),true);assert.equal(globalAddress('192.0.78.24'),true);assert.equal(globalAddress('2606:4700:4700::1111'),true);
   for(const url of ['http://venue.example','https://user:password@venue.example','https://localhost/a','https://venue.local/a'])assert.throws(()=>publicURL(url));
   await assert.rejects(publicRequest('https://venue.example',{lookup:async()=>[{address:'127.0.0.1',family:4}]}),/non-public/);
   await verifyCandidate(candidate(),{request});

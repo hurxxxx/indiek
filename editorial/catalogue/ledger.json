@@ -490,6 +490,37 @@
           }
         ]
       }
+    },
+    "jane": {
+      "artistId": "jane",
+      "batch": "batch-7",
+      "addedAt": "2026-12-08",
+      "candidate": {
+        "score": 0,
+        "rank": null,
+        "approved": {
+          "date": "2026-12-08",
+          "by": "user"
+        },
+        "signals": [
+          {
+            "type": "press",
+            "url": "https://hallyutones.com/2026/10/21/interview-momolands-jane-opens-a-door-of-light-with-her-debut-single/"
+          },
+          {
+            "type": "press",
+            "url": "https://www.jnmnews.com/news/article.html?no=676389"
+          },
+          {
+            "type": "press",
+            "url": "https://buzzsetter.com/momoland-jane-a-door-of-light-solo-debut-interview/"
+          },
+          {
+            "type": "press",
+            "url": "https://ko.wikipedia.org/wiki/%EC%A0%9C%EC%9D%B8_(1997%EB%85%84)"
+          }
+        ]
+      }
     }
   },
   "tracks": {
@@ -5653,6 +5684,181 @@
         "suggestions": [
           "In t1.description, consider leading with the slow arrival of the feeling. The current title-first opening echoes the recent entries for “Simply” and “Heosse!”."
         ]
+      }
+    },
+    "jane-a-door-of-light": {
+      "trackId": "jane-a-door-of-light",
+      "artistId": "jane",
+      "batch": "batch-7",
+      "grade": "A",
+      "role": "primary",
+      "addedAt": "2026-12-08",
+      "contentHash": "5fedf02d6a884e74fc64a309ca0950ac35c89d4753f0bb07243b389f5d5d84ee",
+      "skillRevision": "dc16dfda19fca2b823e8083a79fc371d979f8469ed3087c3efc346ac1a009f23",
+      "reviewedAt": "2026-12-08T00:43:52.297Z",
+      "sources": [
+        "https://buzzsetter.com/momoland-jane-a-door-of-light-solo-debut-interview/",
+        "https://hallyutones.com/2026/10/21/interview-momolands-jane-opens-a-door-of-light-with-her-debut-single/",
+        "https://m.etnews.com/20160921000411",
+        "https://www.nme.com/news/music/momoland-break-up-member-letters-3398904",
+        "https://www.koreatimes.co.kr/amp/entertainment/k-pop/20230217/7-year-curse-brave-girls-momoland-members-go-their-separate-ways",
+        "https://music.bugs.co.kr/album/4156554?wl_ref=M_contents_01_04",
+        "https://music.bugs.co.kr/track/6512162?wl_ref=list_tr_08_ab"
+      ],
+      "release": {
+        "appleMusic": "https://music.apple.com/us/album/a-door-of-light-single/6822546862",
+        "trackName": "A Door of Light",
+        "releaseDate": "2026-10-17",
+        "checkedAt": "2026-12-08T00:37:33.392Z"
+      },
+      "playback": {
+        "videoId": "7wBZVBoHN0Q",
+        "state": "playing",
+        "checkedAt": "2026-12-08T00:42:49.849Z",
+        "advancedSeconds": 3.5,
+        "method": "headless Chrome, youtube-nocookie embed with the site player parameters, muted autoplay",
+        "channel": "제인 MOHAJIYEON",
+        "official": "the artist’s own channel",
+        "tried": [
+          {
+            "videoId": "7wBZVBoHN0Q",
+            "channel": "제인 MOHAJIYEON",
+            "state": "playing"
+          }
+        ],
+        "recheckedAt": "2026-12-08T00:39:31.823Z",
+        "playing": true,
+        "duration": 168
+      },
+      "facts": {
+        "approved": true,
+        "reason": "The cited texts support the artist and release facts, credits, attributed statements, and lyric commentary. The recording and Apple Music fields agree with the supplied pipeline verification.",
+        "checkedURLs": [
+          "https://buzzsetter.com/momoland-jane-a-door-of-light-solo-debut-interview/",
+          "https://hallyutones.com/2026/10/21/interview-momolands-jane-opens-a-door-of-light-with-her-debut-single/",
+          "https://m.etnews.com/20160921000411",
+          "https://www.nme.com/news/music/momoland-break-up-member-letters-3398904",
+          "https://www.koreatimes.co.kr/amp/entertainment/k-pop/20230217/7-year-curse-brave-girls-momoland-members-go-their-separate-ways",
+          "https://music.bugs.co.kr/album/4156554?wl_ref=M_contents_01_04",
+          "https://music.bugs.co.kr/track/6512162?wl_ref=list_tr_08_ab"
+        ],
+        "supportedClaims": [
+          {
+            "claim": "JANE is a main dancer in MOMOLAND.",
+            "sourceURL": "https://buzzsetter.com/momoland-jane-a-door-of-light-solo-debut-interview/",
+            "evidence": "MOMOLAND’s main dancer and vocalist, Jane"
+          },
+          {
+            "claim": "MOMOLAND resumed group activity in 2025 with Rodeo.",
+            "sourceURL": "https://buzzsetter.com/momoland-jane-a-door-of-light-solo-debut-interview/",
+            "evidence": "group comeback with “Rodeo” in 2025"
+          },
+          {
+            "claim": "A Door of Light (새벽의 문턱) was JANE’s debut solo single and came out October 17, 2026.",
+            "sourceURL": "https://buzzsetter.com/momoland-jane-a-door-of-light-solo-debut-interview/",
+            "evidence": "her debut single “A Door of Light” (새벽의 문턱) on October 17, 2026"
+          },
+          {
+            "claim": "BAAM is one of MOMOLAND’s dance hits.",
+            "sourceURL": "https://hallyutones.com/2026/10/21/interview-momolands-jane-opens-a-door-of-light-with-her-debut-single/",
+            "evidence": "viral hit dance songs like ‘ Bboom Boom ’, ‘ BAAM ’"
+          },
+          {
+            "claim": "Bboom Bboom brought MOMOLAND wider recognition.",
+            "sourceURL": "https://www.koreatimes.co.kr/amp/entertainment/k-pop/20230217/7-year-curse-brave-girls-momoland-members-go-their-separate-ways",
+            "evidence": "It was propelled to fame with its 2018 release ”Bboom Bboom”"
+          },
+          {
+            "claim": "Electronic Times covered the seven final MOMOLAND members.",
+            "sourceURL": "https://m.etnews.com/20160921000411",
+            "evidence": "모모랜드 최종 멤버 7인이 직접 쓴"
+          },
+          {
+            "claim": "JANE appears by her Korean stage name in the original lineup profiles.",
+            "sourceURL": "https://m.etnews.com/20160921000411",
+            "evidence": "J A N E 이름 : 제인(성지연)"
+          },
+          {
+            "claim": "Finding MOMOLAND was the 2016 survival show that formed the group.",
+            "sourceURL": "https://www.nme.com/news/music/momoland-break-up-member-letters-3398904",
+            "evidence": "MOMOLAND were formed through 2016 survival show Finding MOMOLAND"
+          },
+          {
+            "claim": "The members confirmed MOMOLAND’s disbandment in February 2023.",
+            "sourceURL": "https://www.nme.com/news/music/momoland-break-up-member-letters-3398904",
+            "evidence": "15th February 2023 Momoland. Credit: MLD Entertainment Add as a preferred source on Google MOMOLAND is breaking up"
+          },
+          {
+            "claim": "Bugs classifies the release as indie rock and dates it October 17, 2026.",
+            "sourceURL": "https://music.bugs.co.kr/album/4156554?wl_ref=M_contents_01_04",
+            "evidence": "스타일 인디 락 발매일 2026.10.17"
+          },
+          {
+            "claim": "JANE is credited for the cover artwork.",
+            "sourceURL": "https://music.bugs.co.kr/album/4156554?wl_ref=M_contents_01_04",
+            "evidence": "Album Artwork by 제인"
+          },
+          {
+            "claim": "Bugs credits JANE for lyrics, JANE, DANI, SIM2 and Seo Sang-dong for composition, and SIM2 and Seo Sang-dong for arrangement.",
+            "sourceURL": "https://music.bugs.co.kr/album/4156554?wl_ref=M_contents_01_04",
+            "evidence": "Lyrics by 제인 Composed by 제인, DANI, SIM2, 서상동 Arranged by SIM2, 서상동"
+          },
+          {
+            "claim": "Bugs credits Seo Sang-dong on guitar and Lee Ki-eun on drums.",
+            "sourceURL": "https://music.bugs.co.kr/album/4156554?wl_ref=M_contents_01_04",
+            "evidence": "Guitar by 서상동 Drum by 이기은"
+          },
+          {
+            "claim": "JANE says she shared the mood and reference tracks before receiving the instrumental.",
+            "sourceURL": "https://hallyutones.com/2026/10/21/interview-momolands-jane-opens-a-door-of-light-with-her-debut-single/",
+            "evidence": "원하는 느낌을 말씀 드리고 레퍼런스들도 보내드린 뒤 트랙을 받았는데"
+          },
+          {
+            "claim": "JANE says she wrote the melody and lyrics and made changes while recording.",
+            "sourceURL": "https://hallyutones.com/2026/10/21/interview-momolands-jane-opens-a-door-of-light-with-her-debut-single/",
+            "evidence": "멜로디와 가사는 100% 제가 작업했는데, 정말 빠르게 완성했어요. 녹음하면 서 실시간으로 수정도 많이 했구요."
+          },
+          {
+            "claim": "JANE describes the vocal style as hopeful and energetic and says she wants to try a more restrained, darker style.",
+            "sourceURL": "https://hallyutones.com/2026/10/21/interview-momolands-jane-opens-a-door-of-light-with-her-debut-single/",
+            "evidence": "희망차고 에너지 있는 보컬스타일의 곡인데 조금 힘을 빼고 어두운 느낌의 곡도 해보고 싶습니다."
+          },
+          {
+            "claim": "The lyric places the rising sun alongside the speaker’s feeling of sinking.",
+            "sourceURL": "https://music.bugs.co.kr/track/6512162?wl_ref=list_tr_08_ab",
+            "evidence": "해는 뜨는데 나는 점점 잠겨가"
+          },
+          {
+            "claim": "The lyric turns the speaker’s request for care into a promise to find and hold the other person.",
+            "sourceURL": "https://music.bugs.co.kr/track/6512162?wl_ref=list_tr_08_ab",
+            "evidence": "널 찾을게 붙잡을게"
+          }
+        ],
+        "notes": [
+          "The lyric notes group recurring images by theme. The line about the sun rising appears after the first hand and light passage. The closing refrain supports the reading that the speaker still draws on the other person’s reassurance.",
+          "The pipeline verified 02:48 for the linked music video. Bugs lists 02:39 for the audio release.",
+          "Both interview excerpts describe JANE writing the melody and lyrics over a supplied instrumental. The formal composition credit also names her collaborators.",
+          "The Korea Times and NME give different group debut years. The entry gives the year of Finding Momoland, which NME identifies as 2016."
+        ]
+      },
+      "editorial": {
+        "approved": true,
+        "reason": "The exact entries meet the catalogue’s editorial requirements. The short introduction connects JANE’s role in MOMOLAND to her songwriting on the solo debut. The lyric notes use daybreak, the outstretched hand, and the shift from asking to offering care to explain the song in measured language while keeping the speaker distinct from JANE. The background attributes JANE’s account of the writing process and cites Bugs for the personnel. No recent entries were supplied for comparison.",
+        "gradeChecks": [
+          {
+            "key": "t1",
+            "grade": "A",
+            "meets": true,
+            "missing": []
+          }
+        ],
+        "suggestions": [
+          "Consider ending the listeningNote with the studio revisions or recording personnel to keep the focus on this single. JANE’s interest in darker, more restrained songs is optional context."
+        ]
+      },
+      "humanSample": true,
+      "humanReview": {
+        "status": "pending"
       }
     }
   }

@@ -239,7 +239,7 @@ export async function reviewExisting({root, config, files, trackId, deps = {}}) 
   const unreadable = own.filter(url => !fetched[url]?.ok);
   if (unreadable.length) throw new Error(`Cited pages cannot be fetched for verification: ${unreadable.join(', ')}`);
   const pages = Object.fromEntries(Object.entries(fetched).filter(([url, page]) => own.includes(url) || page.ok));
-  const recordings = [{key:'t1', recording:{channel:entry.channel, official:record.playback.official, playback:`advanced ${played.advancedSeconds}s in the site's embedded player at ${played.checkedAt}`}, appleMusic:entry.source}];
+  const recordings = [{key:'t1', recording:{channel:entry.channel, official:record.playback.official, playback:`advanced ${played.advancedSeconds}s in the site's embedded player at ${played.checkedAt}`, ...(played.duration ? {duration:`${formatDuration(played.duration)}: length of this linked video reported by the embedded player; the entry's duration field gives the linked recording's length`} : {})}, appleMusic:entry.source}];
   const dossier = {note:'Re-review of an edited entry.', ...(siblings.length ? {artistEvidence:'The artist fields were approved earlier with the artist’s other songs; pages those songs cited are included as evidence for the artist fields only.'} : {})};
   let facts = await ask('facts', prompts.facts({skill, entries:exact, dossier, recordings, pages:pageText(pages)}), schema(root, 'facts'));
   // Every own source needs literal evidence; a sibling page is checked only when the review relied on it.

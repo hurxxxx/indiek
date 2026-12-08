@@ -1441,6 +1441,44 @@
     },
     {
       "pageKind": "artist",
+      "pageId": "jane",
+      "path": "/artists/jane/a-door-of-light/",
+      "description": "In “A Door of Light,” a few reassuring words help someone who feels lost. By the end, the person who asked for help is offering it in return. Lyrics meaning in English, credits, background and release details.",
+      "artistIds": [
+        "jane"
+      ],
+      "title": "JANE — A Door of Light",
+      "slides": [
+        {
+          "kind": "cover",
+          "image": "/assets/social/carousel/artists-jane-1.jpg",
+          "altText": "Slide 1 of 4. indiek lyric notes: JANE — “A Door of Light”. A hand at daybreak.",
+          "sha256": "03291893bc3a70f3d0bc80e5c12bf5374dd981813a84e7897b1f57545720a56c"
+        },
+        {
+          "kind": "text",
+          "image": "/assets/social/carousel/artists-jane-2.jpg",
+          "altText": "Slide 2 of 4. The sun is already rising beyond the horizon while the speaker feels themselves sinking. The image lets daybreak and that feeling happen at the same time. When someone reaches out a hand and offers reassurance, the speaker pictures light slipping into a stretch of time that had seemed to stop.",
+          "text": "The sun is already rising beyond the horizon while the speaker feels themselves sinking. The image lets daybreak and that feeling happen at the same time. When someone reaches out a hand and offers reassurance, the speaker pictures light slipping into a stretch of time that had seemed to stop.",
+          "sha256": "418d3c56f0aaf2080b749d78cd78c4bc517f89fe4d6f0656cead924c815c0a53"
+        },
+        {
+          "kind": "text",
+          "image": "/assets/social/carousel/artists-jane-3.jpg",
+          "altText": "Slide 3 of 4. Late in the song, the speaker turns a plea to be found and held into a promise to find and hold the other person. The closing lines return to the words that still steady the speaker. They can offer care while still drawing on the care they received.",
+          "text": "Late in the song, the speaker turns a plea to be found and held into a promise to find and hold the other person. The closing lines return to the words that still steady the speaker. They can offer care while still drawing on the care they received.",
+          "sha256": "704b566cb70a734b7483ab1a0bcf43c2a2c98d1437eaedff4699a1e0eecc9075"
+        },
+        {
+          "kind": "end",
+          "image": "/assets/social/carousel/artists-jane-4.jpg",
+          "altText": "Slide 4 of 4. Read the full notes and play the official recording at indiek.com/artists/jane/a-door-of-light/",
+          "sha256": "c1b3db7399ad3028189449702c89afe6b4790d59447560cef486ab86d77cd19d"
+        }
+      ]
+    },
+    {
+      "pageKind": "artist",
       "pageId": "yoon-mirae",
       "path": "/artists/yoon-mirae/breath/",
       "description": "In “Breath”, guitar leaves plenty of space around Yoon Mirae’s voice. The song is about the ordinary things that keep bringing back someone who is no longer there. Lyrics meaning in English, credits, background and release details.",
