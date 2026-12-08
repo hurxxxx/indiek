@@ -1,4 +1,28 @@
 {
+  "10cm-cam-profile.jpg": {
+    "width": 1707,
+    "height": 2560,
+    "variants": [
+      {
+        "src": "/assets/optimized/10cm-cam-profile-480.webp",
+        "width": 480,
+        "height": 720,
+        "bytes": 33254
+      },
+      {
+        "src": "/assets/optimized/10cm-cam-profile-960.webp",
+        "width": 960,
+        "height": 1440,
+        "bytes": 139396
+      },
+      {
+        "src": "/assets/optimized/10cm-cam-profile-1600.webp",
+        "width": 1600,
+        "height": 2400,
+        "bytes": 371356
+      }
+    ]
+  },
   "10cm-lovely-runner-original-television-soundtrack-pt-8.jpg": {
     "width": 1200,
     "height": 1200,

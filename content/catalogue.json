@@ -4039,6 +4039,13 @@
       "alt": "youra smiling in a white dress in a black-and-white portrait",
       "position": "50% 32%",
       "kind": "portrait"
+    },
+    {
+      "id": "10cm",
+      "image": "10cm-cam-profile.jpg",
+      "alt": "Black-and-white official portrait of 10CM's Kwon Jung-yeol in round glasses and a dark knit cardigan",
+      "position": "50% 30%",
+      "kind": "portrait"
     }
   ],
   "editorPickTrackId": "yoon-mirae",
