@@ -179,4 +179,4 @@ All SQL is in `api/src/db.rs` and `api/migrations/`, written as standard SQL (`O
 
 Music, photographs and release artwork belong to their respective rights holders. Content sources and image-rights records are maintained in `content/`; source credit is not permission to reuse an asset. Font licences are included in `dist/assets/`.
 
-For corrections, questions or image removal requests, contact [gw@lumejs.com](mailto:gw@lumejs.com).
+For corrections, questions or image removal requests, contact [hello@indiek.com](mailto:hello@indiek.com).
