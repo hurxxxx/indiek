@@ -9,6 +9,7 @@
 | ID | 날짜 | 커뮤니티 | 상태 | 링크 / 후속 조치 |
 | --- | --- | --- | --- | --- |
 | R001 | 2026-10-18 | r/kindie | 게시 확인 | [게시물](https://www.reddit.com/r/kindie/comments/1x94b7d/i_made_a_little_site_to_share_korean_music_in/). 10/19 RSS 답글 제출·고유 주소 재확인. 답글 비로그인 공개 노출은 미확인. |
+| R002 | 2026-12-08 | 이메일 · 독자 제안 후속 답장 | 발송 | 2026-12-08 11:28 hello@indiek.com 발송(영문). 독자가 R001 답장에서 '모모랜드는 해체가 아니라 휴식기'라고 정정 요청 → JANE 이력을 '2022년부터 활동이 뜸했다가 2025년 4월 복귀 발표'로 수정·재검수·배포(27870ef)한 뒤 감사와 수정 안내. |
 | R002 | 2026-10-18 | r/SideProject | 삭제 확인 | [기존 주소](https://www.reddit.com/r/SideProject/comments/1x94e7g/my_side_project_is_a_small_korean_music_fan_site/). 필터 제거 후 사용자 승인에 따라 영구 삭제. |
 | R003 | 2026-10-18 | r/kpoppers | 게시 확인 | [게시물](https://www.reddit.com/r/kpoppers/comments/1x94klf/i_made_an_english_fan_site_for_korean_music_from/). 10/19 백예린 답글 제출·고유 주소 재확인. 답글 비로그인 공개 노출은 미확인. |
 | R004 | 2026-10-19 | r/indieheads · Daily Music Discussion | 제출 확인 · 공개 노출 미확인 | [댓글](https://www.reddit.com/r/indieheads/comments/1x93xfm/comment/phmsctr/). 사용자 홍보 방식 전환 요청 전 제출됨. 추가 게시 중단. |
