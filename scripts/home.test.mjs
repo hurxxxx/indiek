@@ -138,6 +138,16 @@ test('a special feature leads with its own story, so the magazine lead moves to 
   section(data,'special').enabled=true;
   assert.ok(!section(resolveHome(data,{...context,stories}),'discover').features.some(f=>f.image===image));
 });
+test('a hidden special can keep its draft without featuring it elsewhere on the home page',()=>{
+  const {data,stories}=specialFixture();
+  stories.find(story=>story.id==='special-story').status='draft';
+  section(data,'special').enabled=false;
+  const home=resolveHome(data,{...context,stories});
+  assert.equal(section(home,'special'),undefined);
+  assert.equal(section(home,'story').story.id,'latest');
+  section(data,'special').enabled=true;
+  assert.throws(()=>resolveHome(data,{...context,stories}),/unpublished special story/);
+});
 for (const [name,edit,pattern] of [
   ['an unknown special artist',d=>section(d,'special').artistId='missing',/unknown special artist/],
   ['an unpublished special story',d=>section(d,'special').storyId='draft',/unknown or unpublished special story/],

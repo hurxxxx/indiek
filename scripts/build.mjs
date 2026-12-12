@@ -30,7 +30,8 @@ const artists = getArtistRecords(catalogue);
 const playbackRecords = getPlaybackRecords(catalogue);
 const version = '20261110-participation';
 const authors=JSON.parse(read('content/authors.json'));
-const stories=publicStories(loadStories(root));
+const allStories=loadStories(root);
+const stories=publicStories(allStories);
 for(const s of stories) {
   validateStory(s,{authors,tracks:all,approved:true});
   const pictures = [s.cover, ...s.blocks.filter(block => block.type === 'image')].filter(Boolean);
@@ -42,11 +43,14 @@ if(new Set(stories.map(s=>s.slug)).size!==stories.length||new Set(stories.map(s=
 const storyRecordings = stories.flatMap(story => storyListeningRecords(story,all).filter(recording => recording.storyPath));
 getPlaybackRecords({...catalogue,storyRecordings});
 const storyView=storyViews({stories,authors,media,tracks:all,pick,images:rights.images});
-const homeConfig=resolveHome(JSON.parse(read('content/home.json')),{catalogue,stories,media,rights});
+const homeConfig=resolveHome(JSON.parse(read('content/home.json')),{catalogue,stories:allStories,media,rights});
 const polls=validatePolls(JSON.parse(read('content/polls.json')),all);
 const pagePolls=polls.filter(poll=>poll.status!=='draft'||preview);
 const lastmod = lastmodTracker(root);
 rmSync(path.join(root,'dist/stories'),{recursive:true,force:true});
+for (const story of allStories.filter(story => !stories.includes(story))) {
+  rmSync(path.join(root, 'dist', shareImagePath(storyPath(story))), {force:true});
+}
 // Draft polls appear only in local previews; a publication build removes any preview output.
 rmSync(path.join(root,'dist/polls'),{recursive:true,force:true});
 if(!preview)for(const poll of polls.filter(p=>p.status==='draft'))rmSync(path.join(root,'dist',shareImagePath(pollPath(poll))),{force:true});

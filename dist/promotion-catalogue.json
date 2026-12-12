@@ -3,20 +3,6 @@
   "origin": "https://indiek.com",
   "items": [
     {
-      "id": "gayeon-lee-four-songs",
-      "kind": "story",
-      "title": "GaYeon Lee, in four songs",
-      "path": "/stories/gayeon-lee-four-songs/",
-      "description": "The Seoul songwriter’s picks include a ballad that borrows from Dvořák and a song about a gift that never got a thank-you. All four come with lyrics in English.",
-      "artistIds": [
-        "lee-gayeon"
-      ],
-      "image": "/assets/social/stories-gayeon-lee-four-songs.jpg",
-      "altText": "GaYeon Lee, in four songs — indiek. Original typographic article card.",
-      "revision": "b9c714122e9ec5e71f3a8ca0c128e4a16cff19655dd37e81fb0590fd82fa8ea1",
-      "published": "2026-12-13"
-    },
-    {
       "id": "when-fromm-sings-to-you",
       "kind": "story",
       "title": "When Fromm sings to you",

@@ -78,7 +78,8 @@ const sectionTypes = {
       for (const key of ['artistId','storyId','image','alt','position']) text(section[key], `special.${key}`);
       const record = getArtistRecords(context.catalogue).find(record => artistId(record) === section.artistId);
       if (!record) fail(`unknown special artist: ${section.artistId}`);
-      const story = context.stories.find(story => story.id === section.storyId);
+      const stories = section.enabled ? context.stories : context.allStories;
+      const story = stories.find(story => story.id === section.storyId);
       if (!story) fail(`unknown or unpublished special story: ${section.storyId}`);
       if (!story.artistIds?.includes(section.artistId)) fail(`special story ${section.storyId} does not feature ${section.artistId}`);
       if (!Array.isArray(section.trackIds) || !section.trackIds.length || section.trackIds.length > 6 || new Set(section.trackIds).size !== section.trackIds.length) fail('special.trackIds needs one to six distinct songs');
@@ -156,7 +157,7 @@ export function resolveHome(source, context) {
   text(source.title,'title'); text(source.description,'description');
   if (!Array.isArray(source.sections) || !source.sections.length) fail('sections must be a nonempty array');
   const catalogue = context.catalogue;
-  context = {...context, stories:publicStories(context.stories || []), tracks:[...catalogue.records,catalogue.editorPick], guides:getListeningGuides(catalogue),
+  context = {...context, allStories:context.stories || [], stories:publicStories(context.stories || []), tracks:[...catalogue.records,catalogue.editorPick], guides:getListeningGuides(catalogue),
     specialStoryIds:source.sections.filter(section => section?.type === 'special' && section.enabled === true).map(section => section.storyId)};
   const ids = new Set(), types = new Set();
   const sections = source.sections.map(section => {
