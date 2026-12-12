@@ -382,7 +382,7 @@
   "playback": {
     "--6xh-6Nh54": {
       "videoId": "--6xh-6Nh54",
-      "checkedAt": "2026-12-02T23:27:04.296Z",
+      "checkedAt": "2026-12-12T15:36:35.132Z",
       "state": "playing",
       "playing": true,
       "duration": 222,
@@ -452,5 +452,12 @@
     },
     "reviewCitationNote": "The original draft review is archived verbatim. The checked LCDC source is https://www.youtube.com/watch?v=pA73yS7YrKg, as recorded under playback and in the article. The public review’s piano and cello receipts were matched verbatim to this upload and the two URLs corrected to it.",
     "imageRights": "Official source and credit listed for every image. Reuse permission remains unconfirmed."
+  },
+  "listeningUpdate": {
+    "contentHash": "4f2b46d1b983850543f9cc5d43d643b82e9a757d956067b9896088c301b67078",
+    "checkedAt": "2026-12-12T15:37:50.978Z",
+    "sourceId": "single-recording",
+    "channel": "Fromm - Topic",
+    "method": "Separate factual and editorial passes by the editing assistant, using the prior manuscript reviews and source receipts. YouTube metadata and embedded playback were rechecked for this revision."
   }
 }

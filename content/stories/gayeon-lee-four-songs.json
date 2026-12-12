@@ -1,0 +1,595 @@
+{
+  "id": "gayeon-lee-four-songs",
+  "slug": "gayeon-lee-four-songs",
+  "status": "published",
+  "category": "Scenes & people",
+  "title": "GaYeon Lee, in four songs",
+  "description": "The Seoul songwriter’s picks include a ballad that borrows from Dvořák and a song about a gift that never got a thank-you. All four come with lyrics in English.",
+  "authorId": "indiek",
+  "published": "2026-12-13",
+  "updated": "2026-12-13",
+  "artistIds": [
+    "lee-gayeon"
+  ],
+  "keywords": [
+    "GaYeon Lee",
+    "Lee Ga Yeon",
+    "이가연",
+    "I Still",
+    "아직, 너를",
+    "In Case You Call",
+    "연락할까 봐",
+    "Not That Kind",
+    "착해 빠진 게 아냐",
+    "Should Have Known",
+    "그때 알았어야 했는데",
+    "Think About You",
+    "너를 생각해",
+    "Korean singer-songwriter",
+    "lyrics in English"
+  ],
+  "cover": {
+    "file": "lee-gayeon-profile.jpg",
+    "alt": "GaYeon Lee smiling over her shoulder in a grey knit top against a pale grey background",
+    "caption": "GaYeon Lee, in a profile photograph she shared with indiek."
+  },
+  "listening": [
+    {
+      "trackId": "lee-gayeon-i-still"
+    },
+    {
+      "trackId": "lee-gayeon-in-case-you-call"
+    },
+    {
+      "trackId": "lee-gayeon-not-that-kind"
+    },
+    {
+      "trackId": "lee-gayeon-should-have-known"
+    }
+  ],
+  "sources": [
+    {
+      "id": "melon-artist",
+      "url": "https://www.melon.com/artist/detail.htm?artistId=980345",
+      "label": "Melon — 이가연 artist profile",
+      "publisher": "Melon",
+      "language": "Korean",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "official-profile",
+      "url": "https://sites.google.com/view/gayeonleemusic",
+      "label": "GAYEON MUSIC — official profile",
+      "publisher": "GaYeon Lee",
+      "language": "English",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "official-career",
+      "url": "https://sites.google.com/view/gayeonleemusic/career",
+      "label": "GAYEON MUSIC — career, releases and performances",
+      "publisher": "GaYeon Lee",
+      "language": "English",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "official-listen",
+      "url": "https://sites.google.com/view/gayeonleemusic/listen",
+      "label": "GAYEON MUSIC — listen",
+      "publisher": "GaYeon Lee",
+      "language": "English",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "not-that-kind-credits",
+      "url": "https://www.melon.com/song/detail.htm?songId=36694767",
+      "label": "Melon — 착해 빠진 게 아냐 (Not That Kind): lyrics and credits",
+      "publisher": "Melon",
+      "language": "Korean",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "not-that-kind-release",
+      "url": "https://music.apple.com/us/album/not-that-kind-single/1702008960",
+      "label": "Not That Kind - Single on Apple Music",
+      "publisher": "Apple Music",
+      "language": "English",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "think-about-you",
+      "url": "https://music.apple.com/us/album/think-about-you/1815233406",
+      "label": "Think About You on Apple Music",
+      "publisher": "Apple Music",
+      "language": "English",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "think-about-you-tracks",
+      "url": "https://www.melon.com/album/detail.htm?albumId=11812091",
+      "label": "Melon — 너를 생각해 (Think About You): track list and title track",
+      "language": "Korean",
+      "publisher": "Melon",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "i-still-credits",
+      "url": "https://www.melon.com/song/detail.htm?songId=38966100",
+      "label": "Melon — 아직, 너를 (I Still): lyrics and credits",
+      "publisher": "Melon",
+      "language": "Korean",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "in-case-you-call-credits",
+      "url": "https://www.melon.com/song/detail.htm?songId=39574898",
+      "label": "Melon — 연락할까 봐 (In Case You Call): lyrics and credits",
+      "publisher": "Melon",
+      "language": "Korean",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "in-case-you-call-release",
+      "url": "https://music.apple.com/us/album/%EC%97%B0%EB%9D%BD%ED%95%A0%EA%B9%8C-%EB%B4%90-single/1831704185",
+      "label": "연락할까 봐 - Single on Apple Music",
+      "publisher": "Apple Music",
+      "language": "Korean",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "should-have-known-credits",
+      "url": "https://www.melon.com/song/detail.htm?songId=602754845",
+      "label": "Melon — 그때 알았어야 했는데 (Should Have Known): lyrics and credits",
+      "publisher": "Melon",
+      "language": "Korean",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "book-indie",
+      "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=323763835",
+      "label": "인디 가수로 살아남기 (Bookk, 2023)",
+      "publisher": "Aladin",
+      "language": "Korean",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "book-musician",
+      "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=337010560",
+      "label": "저도, 뮤지션입니다 (Bookk, 2024)",
+      "publisher": "Aladin",
+      "language": "Korean",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "book-uk",
+      "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=365990662",
+      "label": "영국에서 찾은 삶의 멜로디 — 실용음악 보컬 유학, 꿈을 향한 기록 (2025)",
+      "publisher": "Aladin",
+      "language": "Korean",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "book-unfamiliar",
+      "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=364598601",
+      "label": "낯설지만 괜찮아 — 영국과 한국, 두 일상의 짧은 글 모음집 (2025)",
+      "publisher": "Aladin",
+      "language": "Korean",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "not-that-kind-note",
+      "url": "https://www.melon.com/album/detail.htm?albumId=11304290",
+      "label": "Melon — 착해 빠진 게 아냐 (Not That Kind): release note and credits",
+      "publisher": "Melon",
+      "language": "Korean",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "in-case-you-call-note",
+      "url": "https://www.melon.com/album/detail.htm?albumId=12017641",
+      "label": "Melon — 연락할까 봐 (In Case You Call): release note and credits",
+      "publisher": "Melon",
+      "language": "Korean",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "should-have-known-note",
+      "url": "https://www.melon.com/album/detail.htm?albumId=14436021",
+      "label": "Melon — 그때 알았어야 했는데 (Should Have Known): release note and credits",
+      "publisher": "Melon",
+      "language": "Korean",
+      "checked": "2026-12-13"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "When GaYeon Lee (이가연) wrote to indiek in December 2026, she picked two ballads and two songs she described as upbeat, melodic indie. Of the four, “I Still” was her favourite.",
+      "sources": []
+    },
+    {
+      "type": "heading",
+      "text": "“I Still” (아직, 너를)",
+      "sources": []
+    },
+    {
+      "type": "paragraph",
+      "text": "“I Still” is the title track of Lee’s first EP, Think About You (너를 생각해, 2025). Park Jin-hee plays piano and Lee Jae-hyeon plays guitar. There’s an acoustic version on the same record.",
+      "sources": [
+        "think-about-you-tracks",
+        "think-about-you"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Early in the song, the speaker says they don’t want to know how the other person is doing. They imagine how their heart might ache if the two met by chance on a walk. The last words are 사랑해 (“I love you”), sung four times.",
+      "sources": [
+        "i-still-credits"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "“In Case You Call” (연락할까 봐)",
+      "sources": []
+    },
+    {
+      "type": "paragraph",
+      "text": "연락할까 봐 can sound like a worry that someone might call. Here the speaker is hoping for exactly that. The single’s release note wonders whether hearing this song might annoy the other person enough to get them to call.",
+      "sources": [
+        "in-case-you-call-credits",
+        "in-case-you-call-note"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "There’s a little Dvořák in the opening. The August 2025 release note identifies the sample as his Humoresque and credits Park Jin-hee with piano and strings.",
+      "sources": [
+        "in-case-you-call-note",
+        "in-case-you-call-release"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "“Not That Kind” (착해 빠진 게 아냐)",
+      "sources": []
+    },
+    {
+      "type": "paragraph",
+      "text": "Lee released this single in 2023 after a gap of more than three years. Its release note describes a bright, bouncy tune. In the verses, someone waits for hours without a word. Then there’s the present they took such care to choose. A thank-you would have been enough.",
+      "sources": [
+        "not-that-kind-release",
+        "not-that-kind-note",
+        "not-that-kind-credits"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "“Should Have Known” (그때 알았어야 했는데)",
+      "sources": []
+    },
+    {
+      "type": "paragraph",
+      "text": "The narrator remembers an excuse she once accepted. The person she was with had told someone else they were at a get-together. In the chorus she thinks of the woman who had a right to know the truth.",
+      "sources": [
+        "should-have-known-credits"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Lee Jae-hyeon arranged the August 2026 single. Its entire release note reads, “Back then, I really didn’t know it was love.”",
+      "sources": [
+        "should-have-known-credits",
+        "should-have-known-note"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "About GaYeon Lee",
+      "sources": []
+    },
+    {
+      "type": "paragraph",
+      "text": "She started the piano at five and writing songs at 15, and released her first single, “Rest In Peace”, in 2016, the year she began studying contemporary vocal music at Baekseok Arts University. In 2023–24 she took a master’s in music performance (vocal) at the University of Southampton. While there she hosted “The K-pop Show” on Voice FM in Southampton, where, she told indiek, she played a lot of Korean indie, ballads and band music. She has kept performing in England since.",
+      "sources": [
+        "melon-artist",
+        "official-profile",
+        "official-career"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "She has also written four books in Korean: 인디 가수로 살아남기 (Survival as an Indie Artist, 2023), 저도, 뮤지션입니다 (roughly “I’m a musician too”, 2024), 영국에서 찾은 삶의 멜로디 (Melodies of Life Found in the UK, 2025), a record of studying vocals abroad, and 낯설지만 괜찮아 (roughly “Unfamiliar, but okay”, 2025), short pieces about everyday life in the UK and Korea.",
+      "sources": [
+        "book-indie",
+        "book-musician",
+        "book-uk",
+        "book-unfamiliar",
+        "official-profile"
+      ]
+    },
+    {
+      "type": "links",
+      "heading": "Read the lyrics in English",
+      "items": [
+        {
+          "label": "“I Still” (아직, 너를)",
+          "url": "/artists/lee-gayeon/i-still/#lyrics",
+          "note": "Translation and notes"
+        },
+        {
+          "label": "“In Case You Call” (연락할까 봐)",
+          "url": "/artists/lee-gayeon/in-case-you-call/#lyrics",
+          "note": "Translation and notes"
+        },
+        {
+          "label": "“Not That Kind” (착해 빠진 게 아냐)",
+          "url": "/artists/lee-gayeon/not-that-kind/#lyrics",
+          "note": "Translation and notes"
+        },
+        {
+          "label": "“Should Have Known” (그때 알았어야 했는데)",
+          "url": "/artists/lee-gayeon/should-have-known/#lyrics",
+          "note": "Translation and notes"
+        }
+      ],
+      "sources": []
+    },
+    {
+      "type": "links",
+      "heading": "The four songs on Spotify and Apple Music",
+      "items": [
+        {
+          "label": "“I Still” on Spotify",
+          "url": "https://open.spotify.com/track/0rKyzlipQq7lZWIVtt9SFd",
+          "note": "Think About You (2025)"
+        },
+        {
+          "label": "“I Still” on Apple Music",
+          "url": "https://music.apple.com/us/album/i-still/1815233406?i=1815233409",
+          "note": "Think About You (2025)"
+        },
+        {
+          "label": "“In Case You Call” on Spotify",
+          "url": "https://open.spotify.com/track/0OmsnvGZGQU82d87Ha5Uv2",
+          "note": "Single (2025)"
+        },
+        {
+          "label": "“In Case You Call” on Apple Music",
+          "url": "https://music.apple.com/us/album/%EC%97%B0%EB%9D%BD%ED%95%A0%EA%B9%8C-%EB%B4%90/1831704185?i=1831704186",
+          "note": "Single (2025)"
+        },
+        {
+          "label": "“Not That Kind” on Spotify",
+          "url": "https://open.spotify.com/track/4zrFYz2s8z7ZRTCBKIY3mq",
+          "note": "Single (2023)"
+        },
+        {
+          "label": "“Not That Kind” on Apple Music",
+          "url": "https://music.apple.com/us/album/not-that-kind/1702008960?i=1702008961",
+          "note": "Single (2023)"
+        },
+        {
+          "label": "“Should Have Known” on Spotify",
+          "url": "https://open.spotify.com/track/7djVqrUdxgvULksF9iFbaw",
+          "note": "Single (2026)"
+        },
+        {
+          "label": "“Should Have Known” on Apple Music",
+          "url": "https://music.apple.com/us/album/%EA%B7%B8%EB%95%8C-%EC%95%8C%EC%95%98%EC%96%B4%EC%95%BC-%ED%96%88%EB%8A%94%EB%8D%B0/6798496812?i=6798496813",
+          "note": "Single (2026)"
+        }
+      ],
+      "sources": []
+    },
+    {
+      "type": "links",
+      "heading": "Follow GaYeon Lee",
+      "items": [
+        {
+          "label": "Spotify",
+          "url": "https://open.spotify.com/artist/6gpS1QJc5RgeLVLYEpTSt0",
+          "note": "All releases"
+        },
+        {
+          "label": "Apple Music",
+          "url": "https://music.apple.com/us/artist/%EC%9D%B4%EA%B0%80%EC%97%B0/1444849229",
+          "note": "All releases"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/@gayeon0811",
+          "note": "Live videos, covers and new songs"
+        },
+        {
+          "label": "Melon",
+          "url": "https://www.melon.com/artist/detail.htm?artistId=980345",
+          "note": "Korean releases and credits"
+        },
+        {
+          "label": "GAYEON MUSIC",
+          "url": "https://sites.google.com/view/gayeonleemusic",
+          "note": "Official website"
+        }
+      ],
+      "sources": []
+    },
+    {
+      "type": "links",
+      "heading": "Her books",
+      "items": [
+        {
+          "label": "인디 가수로 살아남기 (Survival as an Indie Artist)",
+          "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=323763835",
+          "note": "2023"
+        },
+        {
+          "label": "저도, 뮤지션입니다",
+          "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=337010560",
+          "note": "2024"
+        },
+        {
+          "label": "영국에서 찾은 삶의 멜로디 (Melodies of Life Found in the UK)",
+          "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=365990662",
+          "note": "2025"
+        },
+        {
+          "label": "낯설지만 괜찮아",
+          "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=364598601",
+          "note": "2025"
+        }
+      ],
+      "sources": []
+    }
+  ],
+  "review": {
+    "contentHash": "b9c714122e9ec5e71f3a8ca0c128e4a16cff19655dd37e81fb0590fd82fa8ea1",
+    "skillRevision": "39ef06ca3ee2f839687f36b275dcf01060829886993c52200d8607416b0b634d",
+    "checkedAt": "2026-12-12T22:39:48.818Z",
+    "facts": {
+      "approved": true,
+      "issues": [],
+      "reason": "Checked the revised text against the four Melon song pages and release records, the artist’s official pages, Apple Music, the four book listings and the existing correspondence record. The walk is imagined, the four closing repetitions are present in I Still, and the sample and call premise are identified in the In Case You Call release note. The gift and the missing thank-you appear in Not That Kind. Should Have Known attributes the account of a get-together to the other person and the translated release note to the single. The favourite and the radio recollection are attributed to Lee’s contact with indiek. The four existing recording selections, translations and links retain their earlier checks.",
+      "checkedURLs": [
+        "https://www.melon.com/artist/detail.htm?artistId=980345",
+        "https://sites.google.com/view/gayeonleemusic",
+        "https://sites.google.com/view/gayeonleemusic/career",
+        "https://sites.google.com/view/gayeonleemusic/listen",
+        "https://www.melon.com/song/detail.htm?songId=36694767",
+        "https://music.apple.com/us/album/not-that-kind-single/1702008960",
+        "https://music.apple.com/us/album/think-about-you/1815233406",
+        "https://www.melon.com/album/detail.htm?albumId=11812091",
+        "https://www.melon.com/song/detail.htm?songId=38966100",
+        "https://www.melon.com/song/detail.htm?songId=39574898",
+        "https://music.apple.com/us/album/%EC%97%B0%EB%9D%BD%ED%95%A0%EA%B9%8C-%EB%B4%90-single/1831704185",
+        "https://www.melon.com/song/detail.htm?songId=602754845",
+        "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=323763835",
+        "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=337010560",
+        "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=365990662",
+        "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=364598601",
+        "https://www.melon.com/album/detail.htm?albumId=11304290",
+        "https://www.melon.com/album/detail.htm?albumId=12017641",
+        "https://www.melon.com/album/detail.htm?albumId=14436021"
+      ],
+      "supportedClaims": [
+        {
+          "sourceURL": "https://www.melon.com/artist/detail.htm?artistId=980345",
+          "claim": "Debut single Rest In Peace in 2016; Southampton master's",
+          "evidence": "2016년 5월 싱글 [Rest In Peace]로 데뷔하였으며 영국 사우스햄튼 대학교 대학원에서 뮤직 퍼포먼스 보컬 석사 과정을 졸업"
+        },
+        {
+          "sourceURL": "https://sites.google.com/view/gayeonleemusic",
+          "claim": "Piano at 5, songs at 15; four books",
+          "evidence": "She began playing the piano at age 5 and started writing her own songs at 15 ... Published four books"
+        },
+        {
+          "sourceURL": "https://sites.google.com/view/gayeonleemusic/career",
+          "claim": "Voice FM 'The K-pop Show'; performing in England in 2026",
+          "evidence": "Voice FM (103.9FM) Radio 'The K-pop Show' DJ (Southampton) ... 2026 • D. H. Lawrence Music Festival, Music In The City Southampton"
+        },
+        {
+          "sourceURL": "https://sites.google.com/view/gayeonleemusic/listen",
+          "claim": "Official English song titles",
+          "evidence": "I Still (2025) ... Not That Kind (2023) In Case You Call (2025)"
+        },
+        {
+          "sourceURL": "https://www.melon.com/song/detail.htm?songId=36694767",
+          "claim": "The speaker wanted a thank-you.",
+          "evidence": "고맙단 말이면"
+        },
+        {
+          "sourceURL": "https://music.apple.com/us/album/not-that-kind-single/1702008960",
+          "claim": "Not That Kind released August 2023",
+          "evidence": "August 11, 2023"
+        },
+        {
+          "sourceURL": "https://music.apple.com/us/album/think-about-you/1815233406",
+          "claim": "Think About You released 2025",
+          "evidence": "May 20, 2025"
+        },
+        {
+          "sourceURL": "https://www.melon.com/album/detail.htm?albumId=11812091",
+          "claim": "Title track; album note; piano and guitar credits; acoustic version",
+          "evidence": "한 번도 내 사람인 적 없던 너에게, 마음을 담아. ... Piano by 박진희 Guitar by 이재현 ... 아직, 너를 (Acoustic Ver.)"
+        },
+        {
+          "sourceURL": "https://www.melon.com/song/detail.htm?songId=38966100",
+          "claim": "The narrator imagines a chance encounter on a walk.",
+          "evidence": "문득 걷다 너를 마주할 생각만 하여도"
+        },
+        {
+          "sourceURL": "https://www.melon.com/song/detail.htm?songId=39574898",
+          "claim": "In Case You Call pre-chorus and chorus",
+          "evidence": "네가 보고 싶어서 숨이 막힐 것 같아 / 일 년 전 이맘때라 그런 건지 ... 사랑하고 싶어라 어디든 가고 싶어라"
+        },
+        {
+          "sourceURL": "https://music.apple.com/us/album/%EC%97%B0%EB%9D%BD%ED%95%A0%EA%B9%8C-%EB%B4%90-single/1831704185",
+          "claim": "In Case You Call released August 2025",
+          "evidence": "August 11, 2025"
+        },
+        {
+          "sourceURL": "https://www.melon.com/song/detail.htm?songId=602754845",
+          "claim": "The other person said they were at a gathering while with the narrator.",
+          "evidence": "네가 나 만나면서 모임 갔다 말했을 때"
+        },
+        {
+          "sourceURL": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=323763835",
+          "claim": "인디 가수로 살아남기, 2023",
+          "evidence": "이가연 (지은이)부크크(bookk)2023-08-24"
+        },
+        {
+          "sourceURL": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=337010560",
+          "claim": "저도, 뮤지션입니다, 2024",
+          "evidence": "이가연 (지은이)부크크(bookk)2024-03-25"
+        },
+        {
+          "sourceURL": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=365990662",
+          "claim": "영국에서 찾은 삶의 멜로디 (2025)",
+          "evidence": "영국에서 찾은 삶의 멜로디 - 실용음악 보컬 유학, 꿈을 향한 기록"
+        },
+        {
+          "sourceURL": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=364598601",
+          "claim": "낯설지만 괜찮아 (2025)",
+          "evidence": "낯설지만 괜찮아 - 영국과 한국, 두 일상의 짧은 글 모음집"
+        },
+        {
+          "sourceURL": "https://www.melon.com/album/detail.htm?albumId=11304290",
+          "claim": "About 3 years 5 months; bouncy, bright; stinging melody and lyrics",
+          "evidence": "약 3년 5개월 만에 선보이는 신곡으로 통통 튀고 발랄한 느낌 ... 톡 쏘는 듯한 멜로디와 가사로 표현"
+        },
+        {
+          "sourceURL": "https://www.melon.com/album/detail.htm?albumId=12017641",
+          "claim": "Note's premise; Humoresque sample; piano and strings credit",
+          "evidence": "'이런 노래를 부르는 내가 싫을까. 싫어서라도 연락할까?' ... 드보르자크의 '유모레스크'를 샘플링하여 감성적이고 애틋한 분위기를 더했다"
+        },
+        {
+          "sourceURL": "https://www.melon.com/album/detail.htm?albumId=14436021",
+          "claim": "The note in full; arranged by Lee Jae-hyeon",
+          "evidence": "그땐 정말 사랑인 줄 몰랐지."
+        },
+        {
+          "sourceURL": "https://www.melon.com/song/detail.htm?songId=38966100",
+          "claim": "I Still closes with four repetitions of the same words.",
+          "evidence": "사랑해 사랑해 사랑해 사랑해"
+        }
+      ]
+    },
+    "editorial": {
+      "approved": true,
+      "issues": [],
+      "reason": "Read the complete revision, including the deck, four song sections and profile. The opening identifies who chose the songs and names Lee’s favourite. A conditional encounter, a release-note question and an unacknowledged gift each explain a different song. The last song distinguishes the narrator’s memory from the release note. The copy attributes the radio recollection to Lee and leaves further lyric detail to the four linked translations.",
+      "contribution": "An introduction through Lee’s own selection, with one or two details from each song and public credits where they help identify what is on the recording.",
+      "referenceIds": [
+        "himang-korean-indie",
+        "fishmans-long-season",
+        "sunwoojunga-los40"
+      ],
+      "comparisons": [
+        "himang-korean-indie: only the general idea of letting the songwriting define the artist; no shared phrasing or structure.",
+        "fishmans-long-season: the documented-decision-to-listening-detail technique appears only in the Humoresque sentence, which rests on the Melon note.",
+        "sunwoojunga-los40: framing for listeners outside Korea; no shared phrasing.",
+        "Recent indiek stories share no sentences or openings with this piece."
+      ]
+    },
+    "method": "Separate factual and editorial passes by the editing assistant on this revision. The private correspondence details and existing media selections use the prior reviewed record."
+  }
+}

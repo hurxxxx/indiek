@@ -29,10 +29,42 @@
       }
     },
     {
+      "id": "special",
+      "type": "special",
+      "enabled": true,
+      "artistId": "lee-gayeon",
+      "storyId": "gayeon-lee-four-songs",
+      "trackIds": [
+        "lee-gayeon-i-still",
+        "lee-gayeon-in-case-you-call",
+        "lee-gayeon-not-that-kind",
+        "lee-gayeon-should-have-known"
+      ],
+      "image": "lee-gayeon-profile.jpg",
+      "alt": "GaYeon Lee smiling over her shoulder in a grey knit top against a pale grey background",
+      "position": "50% 30%",
+      "copy": {
+        "eyebrow": "SPECIAL FEATURE / SINGER-SONGWRITER",
+        "title": "GaYeon Lee, in four songs.",
+        "deck": "GaYeon Lee picked two ballads and two upbeat songs for indiek. Listen to all four and read their lyrics in English.",
+        "link": "Read the feature",
+        "artistLink": "Meet GaYeon Lee"
+      }
+    },
+    {
       "id": "discover",
       "type": "discover",
       "enabled": true,
       "features": [
+        {
+          "id": "lee-gayeon",
+          "title": "GaYeon Lee’s I Still.",
+          "deck": "Watch <em>I Still</em>, with an English translation of its lyrics.",
+          "image": "lee-gayeon-think-about-you.jpg",
+          "alt": "Cover of GaYeon Lee’s mini album Think About You",
+          "kind": "artwork",
+          "position": "50% 50%"
+        },
         {
           "id": "sondia",
           "title": "Sondia’s voice in My Mister.",

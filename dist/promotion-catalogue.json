@@ -3,6 +3,20 @@
   "origin": "https://indiek.com",
   "items": [
     {
+      "id": "gayeon-lee-four-songs",
+      "kind": "story",
+      "title": "GaYeon Lee, in four songs",
+      "path": "/stories/gayeon-lee-four-songs/",
+      "description": "The Seoul songwriter’s picks include a ballad that borrows from Dvořák and a song about a gift that never got a thank-you. All four come with lyrics in English.",
+      "artistIds": [
+        "lee-gayeon"
+      ],
+      "image": "/assets/social/stories-gayeon-lee-four-songs.jpg",
+      "altText": "GaYeon Lee, in four songs — indiek. Original typographic article card.",
+      "revision": "b9c714122e9ec5e71f3a8ca0c128e4a16cff19655dd37e81fb0590fd82fa8ea1",
+      "published": "2026-12-13"
+    },
+    {
       "id": "when-fromm-sings-to-you",
       "kind": "story",
       "title": "When Fromm sings to you",
@@ -11,7 +25,7 @@
       "artistIds": [],
       "image": "/assets/social/stories-when-fromm-sings-to-you.jpg",
       "altText": "When Fromm sings to you — indiek. Original typographic article card.",
-      "revision": "529a9af0445a5645ed0f9bd8af23d8afe068535d2e04e340a5b4d4df98791de5",
+      "revision": "4f2b46d1b983850543f9cc5d43d643b82e9a757d956067b9896088c301b67078",
       "published": "2026-12-03"
     },
     {
@@ -631,6 +645,18 @@
       "altText": "indiek listening notes: JANE — A Door of Light. Typographic card."
     },
     {
+      "id": "lee-gayeon",
+      "kind": "artist",
+      "title": "GaYeon Lee — I Still",
+      "path": "/artists/lee-gayeon/",
+      "description": "The speaker of “I Still” (아직, 너를) pictures running into the other person on a walk and imagines how much it would hurt. GaYeon Lee’s song follows someone who wants to get on with their life and keep the memory of the person they loved.",
+      "artistIds": [
+        "lee-gayeon"
+      ],
+      "image": "/assets/social/artists-lee-gayeon.jpg",
+      "altText": "indiek listening notes: GaYeon Lee — I Still. Typographic card."
+    },
+    {
       "id": "yoon-mirae",
       "kind": "artist",
       "title": "Yoon Mirae — Breath",
@@ -689,6 +715,7 @@
         "parannoul",
         "10cm",
         "jane",
+        "lee-gayeon",
         "yoon-mirae"
       ],
       "image": "/assets/social/notes-korean-indie-where-to-start.jpg",
@@ -801,7 +828,8 @@
         "leenalchi",
         "chudahye-chagis",
         "10cm",
-        "jane"
+        "jane",
+        "lee-gayeon"
       ],
       "image": "/assets/social/notes-distinct-voices.jpg",
       "altText": "indiek listening guide: Distinct voices. Typographic card."

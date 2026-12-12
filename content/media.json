@@ -983,6 +983,120 @@
       }
     ]
   },
+  "lee-gayeon-in-case-you-call.jpg": {
+    "width": 1200,
+    "height": 1200,
+    "variants": [
+      {
+        "src": "/assets/optimized/lee-gayeon-in-case-you-call-320.webp",
+        "width": 320,
+        "height": 320,
+        "bytes": 13112
+      },
+      {
+        "src": "/assets/optimized/lee-gayeon-in-case-you-call-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 33638
+      },
+      {
+        "src": "/assets/optimized/lee-gayeon-in-case-you-call-1000.webp",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 59258
+      }
+    ]
+  },
+  "lee-gayeon-not-that-kind.jpg": {
+    "width": 1200,
+    "height": 1200,
+    "variants": [
+      {
+        "src": "/assets/optimized/lee-gayeon-not-that-kind-320.webp",
+        "width": 320,
+        "height": 320,
+        "bytes": 23102
+      },
+      {
+        "src": "/assets/optimized/lee-gayeon-not-that-kind-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 58094
+      },
+      {
+        "src": "/assets/optimized/lee-gayeon-not-that-kind-1000.webp",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 105702
+      }
+    ]
+  },
+  "lee-gayeon-profile.jpg": {
+    "width": 600,
+    "height": 600,
+    "variants": [
+      {
+        "src": "/assets/optimized/lee-gayeon-profile-480.webp",
+        "width": 480,
+        "height": 480,
+        "bytes": 31060
+      },
+      {
+        "src": "/assets/optimized/lee-gayeon-profile-600.webp",
+        "width": 600,
+        "height": 600,
+        "bytes": 47906
+      }
+    ]
+  },
+  "lee-gayeon-should-have-known.jpg": {
+    "width": 1200,
+    "height": 1200,
+    "variants": [
+      {
+        "src": "/assets/optimized/lee-gayeon-should-have-known-320.webp",
+        "width": 320,
+        "height": 320,
+        "bytes": 13380
+      },
+      {
+        "src": "/assets/optimized/lee-gayeon-should-have-known-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 31886
+      },
+      {
+        "src": "/assets/optimized/lee-gayeon-should-have-known-1000.webp",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 53834
+      }
+    ]
+  },
+  "lee-gayeon-think-about-you.jpg": {
+    "width": 1200,
+    "height": 1200,
+    "variants": [
+      {
+        "src": "/assets/optimized/lee-gayeon-think-about-you-320.webp",
+        "width": 320,
+        "height": 320,
+        "bytes": 21232
+      },
+      {
+        "src": "/assets/optimized/lee-gayeon-think-about-you-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 76080
+      },
+      {
+        "src": "/assets/optimized/lee-gayeon-think-about-you-1000.webp",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 166596
+      }
+    ]
+  },
   "leenalchi-jeongnyeon-the-star-is-born-pt-1-bird-original-soundtrack.jpg": {
     "width": 1200,
     "height": 1200,

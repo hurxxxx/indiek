@@ -32342,6 +32342,111 @@
           "jane-a-door-of-light"
         ]
       }
+    },
+    {
+      "id": "lee-gayeon",
+      "name": "Lee Ga Yeon",
+      "korean": "이가연",
+      "aliases": [
+        "GaYeon Lee",
+        "Lee Gayeon",
+        "LEE GAYEON",
+        "이가연 GaYeon Lee"
+      ],
+      "category": "solo",
+      "genres": [
+        "ballad",
+        "folk",
+        "indie pop"
+      ],
+      "scopes": [
+        "indie"
+      ],
+      "lenses": [
+        "artist-submission"
+      ],
+      "signals": [
+        {
+          "type": "official",
+          "url": "https://sites.google.com/view/gayeonleemusic",
+          "publisher": "GaYeon Lee (official site)",
+          "detail": "Profile: Seoul-based singer-songwriter; debut single Rest In Peace (2016); Baekseok Arts University contemporary music (vocal); MMus at Southampton; first mini album 2025; 150+ performances in Korea and the UK; four books."
+        },
+        {
+          "type": "official",
+          "url": "https://sites.google.com/view/gayeonleemusic/career",
+          "publisher": "GaYeon Lee (official site)",
+          "detail": "Career: Southampton MMus Music Performance (Vocal) 2023–2024, Global Impact Scholarship; Voice FM 103.9 'The K-pop Show' DJ (2024); discography 2016–2026; festivals and open mics in Korea, UK and Sydney."
+        },
+        {
+          "type": "press",
+          "url": "https://www.southampton.ac.uk/uni-life/international/student-profiles/gayeon-lee.page",
+          "publisher": "University of Southampton",
+          "detail": "Student profile: Gayeon Lee, MMus Music (Performance), South Korea."
+        }
+      ],
+      "tracks": [
+        {
+          "title": "I Still",
+          "korean": "아직, 너를",
+          "reason": "Primary song (artist's own favourite, named in her 2026-12-12 email). Track 2 of her first mini album Think About You (너를 생각해, 2025-05-20). Lyrics/music 이가연; arranged 박진희, 이재현. Official live: youtube nc0ibVE0d8s on her channel 이가연 GaYeon Lee; unofficial MV vi5WWZPbUok."
+        },
+        {
+          "title": "In Case You Call",
+          "korean": "연락할까 봐",
+          "reason": "2025-08-11 single; she says the intro samples Dvořák's Humoresque. Lyrics/music 이가연; arranged 박진희. Topic audio J9a5E9nZTVo."
+        },
+        {
+          "title": "Not That Kind",
+          "korean": "착해 빠진 게 아냐",
+          "reason": "2023-08-11 single, her upbeat side. Lyrics/music 이가연; arranged 오경준. Topic audio legRxIIOkCg."
+        },
+        {
+          "title": "Our Story",
+          "korean": "그런 너라도",
+          "reason": "2025-04-21 single, re-recorded for Think About You. Lyrics/music 이가연; arranged 정영진, 이재현. Official live at Yeosu: -AhfSWPlBjA."
+        }
+      ],
+      "officialURL": "https://www.youtube.com/@gayeon0811",
+      "status": "added",
+      "apple": {
+        "name": "이가연",
+        "url": "https://music.apple.com/us/album/think-about-you/1815233406"
+      },
+      "checked": "2026-12-13",
+      "search": {
+        "queries": [],
+        "impressions": 0,
+        "clicks": 0
+      },
+      "components": {
+        "streaming": 0,
+        "search": 0,
+        "community": 0,
+        "ost": 0,
+        "scene": 0,
+        "recognition": 0
+      },
+      "score": 0,
+      "blockers": [],
+      "rank": null,
+      "notes": [
+        "2026-12-13: the artist emailed hello@indiek.com (2026-12-12) introducing her songs; the user approved her as a special feature and says the artist has permitted use of her profile, books, photos and music links.",
+        "2026-12-13 editorial direction from the user: a special feature with as much background as possible, including Namu Wiki (namu.wiki/w/이가연(가수), blocked to automated fetching: use it only as a lead). Points to cover with fetchable sources: debut single Rest In Peace (2016-05-25) while starting Baekseok Arts University's contemporary music (vocal) course; writes all her own songs (lyrics and music; arrangers vary by release: 하진규, 김효진, 윤하윤, 피아노 스케치, 오경준, 정영진, 이재현, 박진희); MMus Music Performance (Vocal) at the University of Southampton (2023–2024); hosted Voice FM's 'The K-pop Show' in Southampton (2024); performances in Korea, the UK and Sydney; four books of essays (인디 가수로 살아남기, 저도, 뮤지션입니다, 영국에서 찾은 삶의 멜로디, 낯설지만 괜찮아); first mini album Think About You (너를 생각해, 2025). Primary song I Still: prefer her official live video nc0ibVE0d8s.",
+        "Apple Music US lists the songs as I Still / Our Story (2025 Re-record) on Think About You, Not That Kind, Our Story and 연락할까 봐 (Korean title only; her official site lists it as In Case You Call)."
+      ],
+      "batch": "batch-8",
+      "approved": {
+        "date": "2026-12-13",
+        "by": "user"
+      },
+      "added": {
+        "date": "2026-12-13",
+        "trackIds": [
+          "lee-gayeon-i-still",
+          "lee-gayeon-not-that-kind"
+        ]
+      }
     }
   ]
 }

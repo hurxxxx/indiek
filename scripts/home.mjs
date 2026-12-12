@@ -1,4 +1,4 @@
-import {escapeHTML as e, artistId, artistPath, trackPath, trackAnchor, guidePath, getArtistRecords, getFeaturedArtists, getListeningGuides, formatPosition, imageHTML, coverHTML, saveButton, youtubeConsentHTML} from '../site/shared.mjs';
+import {escapeHTML as e, artistId, artistPath, trackPath, trackAnchor, guidePath, getArtistRecords, getFeaturedArtists, getListeningGuides, formatPosition, imageHTML, coverHTML, saveButton, youtubeConsentHTML, videoLabel} from '../site/shared.mjs';
 import {lyricsPath} from './song-pages.mjs';
 import {homeUpdates} from '../site/editorial.mjs';
 import {publicStories, storyPath} from '../site/stories.mjs';
@@ -72,11 +72,33 @@ function spotlightList(section, context) {
 const sectionTypes = {
   masthead: {copy:['label','topLeft','topRight','eyebrow','title','link','bottomLeft','bottomRight'], render:templateSection('masthead')},
   updates: {copy:['eyebrow','title','intro'], render:renderUpdates},
+  special: {
+    fields:['artistId','storyId','trackIds','image','alt','position'], copy:['eyebrow','title','deck','link','artistLink'],
+    resolve(section, context) {
+      for (const key of ['artistId','storyId','image','alt','position']) text(section[key], `special.${key}`);
+      const record = getArtistRecords(context.catalogue).find(record => artistId(record) === section.artistId);
+      if (!record) fail(`unknown special artist: ${section.artistId}`);
+      const story = context.stories.find(story => story.id === section.storyId);
+      if (!story) fail(`unknown or unpublished special story: ${section.storyId}`);
+      if (!story.artistIds?.includes(section.artistId)) fail(`special story ${section.storyId} does not feature ${section.artistId}`);
+      if (!Array.isArray(section.trackIds) || !section.trackIds.length || section.trackIds.length > 6 || new Set(section.trackIds).size !== section.trackIds.length) fail('special.trackIds needs one to six distinct songs');
+      const tracks = section.trackIds.map(id => {
+        const track = context.tracks.find(track => track.id === id);
+        if (!track || artistId(track) !== section.artistId) fail(`special track ${id} is not a song by ${section.artistId}`);
+        return track;
+      });
+      if (!/^\d+(?:\.\d+)?% \d+(?:\.\d+)?%$/.test(section.position)) fail(`invalid image position: ${section.position}`);
+      if (!context.media[section.image] || !context.rights.images.some(image => image.file === section.image)) fail(`uncredited or missing special image: ${section.image}`);
+      return {record,story,tracks};
+    },
+    render:renderSpecial,
+  },
   story: {
     fields:['storyId'], copy:['eyebrow','link','allLink'],
     resolve(section, context) {
       if (section.storyId !== null) text(section.storyId, 'storyId (or use null for latest)');
-      const story = section.storyId === null ? context.stories[0] : context.stories.find(story => story.id === section.storyId);
+      // The newest story already led by an enabled special feature is not repeated as the magazine lead.
+      const story = section.storyId === null ? context.stories.find(story => !context.specialStoryIds.includes(story.id)) : context.stories.find(story => story.id === section.storyId);
       if (section.storyId && !story) fail(`unknown or unpublished story: ${section.storyId}`);
       return {story};
     },
@@ -134,7 +156,8 @@ export function resolveHome(source, context) {
   text(source.title,'title'); text(source.description,'description');
   if (!Array.isArray(source.sections) || !source.sections.length) fail('sections must be a nonempty array');
   const catalogue = context.catalogue;
-  context = {...context, stories:publicStories(context.stories || []), tracks:[...catalogue.records,catalogue.editorPick], guides:getListeningGuides(catalogue)};
+  context = {...context, stories:publicStories(context.stories || []), tracks:[...catalogue.records,catalogue.editorPick], guides:getListeningGuides(catalogue),
+    specialStoryIds:source.sections.filter(section => section?.type === 'special' && section.enabled === true).map(section => section.storyId)};
   const ids = new Set(), types = new Set();
   const sections = source.sections.map(section => {
     const type = Object.hasOwn(sectionTypes,section?.type) && sectionTypes[section.type];
@@ -154,6 +177,8 @@ export function resolveHome(source, context) {
   // Reserve hero photographs first, then story/pick/guide art. Reordering sections
   // never duplicates an image or changes which section owns it.
   const images = new Set();
+  const special = sections.find(s=>s.type==='special');
+  if (special) images.add(special.image);
   for (const feature of sections.find(s=>s.type==='discover')?.features || []) {
     if (images.has(feature.image)) fail(`duplicate hero image ${feature.image}; choose another credited feature image`);
     images.add(feature.image);
@@ -195,7 +220,8 @@ function templateSection(name) {
 export function renderHome(home, context) {
   context = {...context,artists:getArtistRecords(context.catalogue)};
   const lead = home.sections.find(section=>section.type==='story')?.story;
-  context = {...context,excludePaths:lead?[storyPath(lead)]:[]};
+  const special = home.sections.find(section=>section.type==='special')?.story;
+  context = {...context,excludePaths:[lead,special].filter(Boolean).map(storyPath)};
   const html = home.sections.map(section=>sectionTypes[section.type].render(section,context));
   const has = type => home.sections.some(section=>section.type===type);
   if (!has('masthead')) html.unshift('<h1 class="sr-only">indiek</h1>');
@@ -235,4 +261,9 @@ function renderUpdates(section,context) {
   if (!recent.length) return '';
   const {copy} = section;
   return `<section data-home-section="${e(section.id)}" class="latest-section wrap" id="latest" aria-labelledby="latest-title"><div class="section-heading"><div><p class="eyebrow">${e(copy.eyebrow)}</p><h2 id="latest-title">${e(copy.title)}</h2></div><p class="latest-intro">${e(copy.intro)}</p></div><div class="latest-list">${recent.map(item=>`<a href="${e(item.path)}" data-home-update="${e(item.id)}"><span class="latest-meta mono"><span>${e(item.label.toUpperCase())}</span>${item.date?`<time datetime="${item.date}">${item.date}</time>`:''}</span><h3>${e(item.title)}</h3><p>${e(item.description)}</p><span class="latest-arrow" aria-hidden="true">↗</span></a>`).join('')}</div></section>`;
+}
+function renderSpecial(section,context) {
+  const {record:r,story,tracks,copy} = section;
+  const songs = tracks.map((t,i)=>`<li data-special-track="${t.id}"><span class="track-number mono" aria-hidden="true">${formatPosition(i+1)}</span><div class="special-track-title"><a href="${trackPath(t)}"><strong>${e(t.track)}</strong>${t.koreanTitle?` <span lang="ko">${e(t.koreanTitle)}</span>`:''}</a><small>${videoLabel(t)}</small></div><div class="special-track-actions"><button class="underlink" data-load-player="${t.id}" data-js-only hidden>Agree &amp; play</button>${t.id!==context.catalogue.editorPick.id?saveButton(t):''}</div></li>`).join('');
+  return `<section data-home-section="${e(section.id)}" class="special-feature wrap" id="special" aria-labelledby="special-title"><figure class="special-photo"><a href="${storyPath(story)}" aria-label="${e(copy.link)}: ${e(story.title)}">${imageHTML(context.media,section.image,section.alt,{sizes:'(max-width: 760px) calc(100vw - 36px), 44vw',style:`object-position:${section.position}`})}</a><figcaption><span class="mono">${e(r.artist)} / <span lang="ko">${e(r.korean)}</span></span>${context.photoCredit(section.image)}</figcaption></figure><div class="special-copy"><p class="eyebrow">${e(copy.eyebrow)}</p><h2 id="special-title"><a href="${storyPath(story)}">${e(copy.title)}</a></h2><p class="special-deck">${e(copy.deck)}</p><ol class="special-tracks" aria-label="Songs by ${e(r.artist)}">${songs}</ol>${youtubeConsentHTML()}<div class="special-links"><a class="underlink" href="${storyPath(story)}">${e(copy.link)} <span aria-hidden="true">↗</span></a><a class="underlink" href="${artistPath(r)}">${e(copy.artistLink)} <span aria-hidden="true">↗</span></a></div></div></section>`;
 }

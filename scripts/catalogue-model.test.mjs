@@ -138,6 +138,7 @@ for (const [label, edit, error] of [
   ['removed primary song', data => data.tracks.shift(), /primary track/],
   ['removed editor pick', data => data.editorPickTrackId='missing', /editor pick track/],
   ['missing recording format', data => delete data.tracks[0].videoType, /Missing .*\.videoType/],
+  ['empty video label', data => data.tracks[0].videoLabel=' ', /Invalid videoLabel/],
   ['artist data duplicated on songs', data => data.tracks[0].artist='Another name', /Unknown track field/],
   ['unclassified song', data => data.tracks.find(track=>track.id==='hanroro').guideTags=[], /missing from listening guides/],
   ['broken guide reference', data => data.listeningGuides.find(guide=>guide.trackIds).trackIds[0]='missing', /Missing curated track/],

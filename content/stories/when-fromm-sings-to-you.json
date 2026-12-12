@@ -7,7 +7,7 @@
   "description": "A flower gives “Sad You, Still Fine” its name. Across seven releases, the Korean singer-songwriter makes room for a duet partner, a guitarist and the people who sing back.",
   "authorId": "indiek",
   "published": "2026-12-03",
-  "updated": "2026-12-03",
+  "updated": "2026-12-13",
   "artistIds": [],
   "keywords": [
     "Fromm",
@@ -25,6 +25,16 @@
     "alt": "Brown script above a band of blue water on the single sleeve.",
     "caption": "Sad You, Still Fine · 2023 single. Fromm and Kim Chunchu share the production credit."
   },
+  "listening": [
+    {
+      "id": "fromm-sad-you-still-fine",
+      "artist": "Fromm",
+      "track": "Sad You, Still Fine (슬픈 그대가 좋아)",
+      "videoId": "--6xh-6Nh54",
+      "channel": "Fromm - Topic",
+      "videoType": "audio"
+    }
+  ],
   "blocks": [
     {
       "type": "paragraph",
@@ -499,12 +509,12 @@
     }
   ],
   "review": {
-    "contentHash": "529a9af0445a5645ed0f9bd8af23d8afe068535d2e04e340a5b4d4df98791de5",
+    "contentHash": "4f2b46d1b983850543f9cc5d43d643b82e9a757d956067b9896088c301b67078",
     "skillRevision": "39ef06ca3ee2f839687f36b275dcf01060829886993c52200d8607416b0b634d",
-    "checkedAt": "2026-12-03T00:42:49.930Z",
+    "checkedAt": "2026-12-12T15:37:50.978Z",
     "facts": {
       "approved": true,
-      "reason": "Factual approval for the supplied draft of “When Fromm sings to you,” identified in the dossier by content hash 529a9af0445a5645ed0f9bd8af23d8afe068535d2e04e340a5b4d4df98791de5. I reviewed the full text, including the description, captions and alt text, using the prior independent review and the supplied original-source checks. Spot checks confirmed Cho Won-hee’s description of the Moonbow opener, Fromm’s account of the Midnight Candy duet, LCDC’s ensemble credits and the soundtrack lyric’s shift from running toward someone to running with them. The prior review links the full LCDC session and the draft links the individual song upload. LCDC identifies the song in both. The draft’s comparisons about who gets to answer are supported as editorial readings. The artwork is credited and its reuse rights remain unconfirmed. The audio assessment relies on credits and attributed accounts. The draft was left unchanged.",
+      "reason": "Reviewed the full revision against the previously verified manuscript and its source receipts. The listening entry points to the exact YouTube upload cited in source 3. The upload identifies the recording as “Sad You, Still Fine” on Fromm - Topic. The English and Korean titles agree with the opening paragraph and the cited release. The embed advanced 3.5 seconds in the 222-second recording. The original publication date and the sourced article text match the earlier reviewed version.",
       "issues": [],
       "checkedURLs": [
         "https://music.bugs.co.kr/album/20586597?wl_ref=list_tr_07_tr",
@@ -697,7 +707,7 @@
     },
     "editorial": {
       "approved": true,
-      "reason": "Approved on factual, editorial and originality grounds for the exact private draft identified in the dossier by SHA-256 529a9af0445a5645ed0f9bd8af23d8afe068535d2e04e340a5b4d4df98791de5. I reviewed the complete supplied story using the prior full-text reviews, the matched receipts and the originals I could reopen. The title fits the story’s question about who gets to answer, and the description’s seven releases match the route through the catalogue. The single’s release notes support the gentian anecdote and shared production credit, and the lyric discussion keeps the speaker distinct from Fromm. The Arrival interview supports the debut chronology and postcard account, with the Britpop observation credited to Lee Jae-hoon. The Moonbow interview supports the two lead tracks and breakup duet, and the reopened KMA original confirms that Cho Won-hee describes plucked strings, a subdued vocal entrance and the surprise of the beat. The Erica notes, lyrics and contemporary review support the comparison of the duet and acoustic take and the account of fans’ contributions. The OSEN interview and dossier checks distinguish the Midnight Candy studio duet from the LCDC solo-vocal session. MUSIC&NEW’s track credits and Genie’s lyric support the soundtrack passage, including the shift from running toward someone to promising to run with them. The Q.E.D credits, artist announcement and pressing record support Roselund’s role and the single’s return at B3 on vinyl. The dossier records the artwork credits and marks reuse rights unconfirmed. This decision covers the private editorial review.",
+      "reason": "Reviewed the full article with the opening listening entry. The reader can play the single that introduces the gentian and returns on side B at the end. Both titles appear together, and “Official audio” accurately distinguishes this recording from the LCDC performance discussed later. The original prose, attributions and concluding connection match the reviewed manuscript.",
       "issues": [],
       "contribution": "The feature gives the reader a specific way to hear Fromm’s catalogue by following who can respond to an addressed song. The unanswered single sets up Minhyun’s side of a breakup conversation. Erica provides the clearest comparison because the words recur while Giriboy’s second singing voice gives way to one singer and Park Ju-won’s guitar. The Midnight Candy performance comparison extends that question, and the soundtrack makes a related change within the words themselves, from running toward somebody to running with them. The ending extends the idea to the listeners. Fromm receives the meaning of a flower, fans contribute voices and memories to Erica, and she later puts the single on vinyl as a gift to people who waited. That connection across releases is the feature’s own reading, and its specific lyrics, recording choices and edition details make the argument particular to Fromm.",
       "referenceIds": [

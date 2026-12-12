@@ -12,7 +12,8 @@ import {getArtistRecords,getFeaturedArtists,getListeningGuides,readSaved} from '
 const root = fileURLToPath(new URL('../',import.meta.url));
 const read = name => JSON.parse(readFileSync(path.join(root,'content',name),'utf8'));
 // Unit fixtures use their own story list, independent of the production editorial pin.
-const source = () => { const data=read('home.json'); data.sections.find(s=>s.type==='story').storyId=null; return data; };
+// The production special feature references a real story; unit fixtures add their own when needed.
+const source = () => { const data=read('home.json'); data.sections=data.sections.filter(s=>s.type!=='special'); data.sections.find(s=>s.type==='story').storyId=null; return data; };
 const catalogue = loadCatalogue(root);
 const context = {catalogue,media:read('media.json'),rights:read('image-rights.json'),stories:[
   {id:'older',slug:'older',status:'published',published:'2025-01-01'},
@@ -114,6 +115,40 @@ test('artist spotlights use existing content and only published related stories,
   const withoutNotes=structuredClone(catalogue);
   delete withoutNotes.records.find(t=>t.id==='motte').lyricNotes;
   assert.deepEqual(section(resolveHome(data,{...context,catalogue:withoutNotes}),'discover').spotlights[0].links,[{href:'/artists/motte/#listen',label:'Listen & read'}]);
+});
+
+const specialFixture = () => {
+  const data=source(), heroImages=new Set(section(resolveHome(data,context),'discover').features.map(f=>f.image));
+  const track=catalogue.records.find(t=>t.artistId==='gongwon');
+  const image=Object.keys(context.media).find(file=>!heroImages.has(file)&&context.rights.images.some(i=>i.file===file));
+  data.sections.splice(2,0,{id:'special',type:'special',enabled:true,artistId:'gongwon',storyId:'special-story',trackIds:[track.id],image,alt:'Special photo',position:'50% 30%',copy:{eyebrow:'SPECIAL FEATURE',title:'A title',deck:'A deck.',link:'Read the feature',artistLink:'Meet the artist'}});
+  const stories=[...context.stories,{id:'special-story',slug:'special-story',status:'published',published:'2025-03-01',artistIds:['gongwon']}];
+  return {data,stories,track,image};
+};
+test('a special feature leads with its own story, so the magazine lead moves to the next story',()=>{
+  const {data,stories,track,image}=specialFixture();
+  const home=resolveHome(data,{...context,stories});
+  assert.equal(section(home,'special').story.id,'special-story');
+  assert.deepEqual(section(home,'special').tracks.map(t=>t.id),[track.id]);
+  assert.equal(section(home,'story').story.id,'latest');
+  section(data,'story').storyId='special-story';
+  assert.equal(section(resolveHome(data,{...context,stories}),'story').story.id,'special-story');
+  section(data,'special').enabled=false;section(data,'story').storyId=null;
+  assert.equal(section(resolveHome(data,{...context,stories}),'story').story.id,'special-story');
+  section(data,'special').enabled=true;
+  assert.ok(!section(resolveHome(data,{...context,stories}),'discover').features.some(f=>f.image===image));
+});
+for (const [name,edit,pattern] of [
+  ['an unknown special artist',d=>section(d,'special').artistId='missing',/unknown special artist/],
+  ['an unpublished special story',d=>section(d,'special').storyId='draft',/unknown or unpublished special story/],
+  ['a special story about someone else',d=>section(d,'special').storyId='latest',/does not feature/],
+  ['another artist’s song',d=>section(d,'special').trackIds=['black-skirts'],/is not a song by/],
+  ['an empty song list',d=>section(d,'special').trackIds=[],/one to six/],
+  ['an uncredited special photo',d=>section(d,'special').image='missing.jpg',/uncredited or missing special image/],
+  ['a special photo reused in the hero',d=>section(d,'special').image=getFeaturedArtists(catalogue)[0].image,/duplicate hero image/],
+]) test(`home validation rejects ${name}`,()=>{
+  const {data,stories}=specialFixture(); edit(data);
+  assert.throws(()=>resolveHome(data,{...context,stories:stories.map(s=>s.id==='latest'?{...s,artistIds:['motte']}:s)}),pattern);
 });
 
 for (const [name,edit,pattern] of [

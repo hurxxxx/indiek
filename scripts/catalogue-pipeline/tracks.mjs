@@ -227,7 +227,11 @@ export async function reviewExisting({root, config, files, trackId, deps = {}}) 
   if (issues.length) throw new Error(`Lint: ${issues.join('; ')}`);
   const played = (await (deps.playback || verifyPlayback)([entry.videoId], config.playback))[entry.videoId];
   if (!played.playing) throw new Error(`${trackId}: recording no longer plays (${played.error || played.state})`);
-  const exact = {artist:entries.artist, tracks:[{key:'t1', grade:record.grade, entry}]};
+  // An English adaptation the user asked for is checked against its research record (the catalogue
+  // checks require one), not by these reviews, whose rules forbid translations in catalogue prose.
+  // The content hash still covers it, so editing the adaptation calls for a new review.
+  const shown = entry.lyricNotes?.translation ? {...entry, lyricNotes:Object.fromEntries(Object.entries(entry.lyricNotes).filter(([key]) => key !== 'translation'))} : entry;
+  const exact = {artist:entries.artist, tracks:[{key:'t1', grade:record.grade, entry:shown}]};
   // The artist fields were approved with all of the artist's songs, so a song reviewed on its own
   // also gets the pages its sibling songs cited or their fact review relied on (an artist claim can
   // rest on an interview no song cites). Only its own sources must be readable.
@@ -240,7 +244,7 @@ export async function reviewExisting({root, config, files, trackId, deps = {}}) 
   if (unreadable.length) throw new Error(`Cited pages cannot be fetched for verification: ${unreadable.join(', ')}`);
   const pages = Object.fromEntries(Object.entries(fetched).filter(([url, page]) => own.includes(url) || page.ok));
   const recordings = [{key:'t1', recording:{channel:entry.channel, official:record.playback.official, playback:`advanced ${played.advancedSeconds}s in the site's embedded player at ${played.checkedAt}`, ...(played.duration ? {duration:`${formatDuration(played.duration)}: length of this linked video reported by the embedded player; the entry's duration field gives the linked recording's length`} : {})}, appleMusic:entry.source}];
-  const dossier = {note:'Re-review of an edited entry.', ...(siblings.length ? {artistEvidence:'The artist fields were approved earlier with the artist’s other songs; pages those songs cited are included as evidence for the artist fields only.'} : {})};
+  const dossier = {note:'Re-review of an edited entry.', ...(shown !== entry ? {adaptation:'This song also carries an English adaptation of its lyrics that the site owner asked for. It is reviewed separately against its research record and is left out of these entries.'} : {}), ...(siblings.length ? {artistEvidence:'The artist fields were approved earlier with the artist’s other songs; pages those songs cited are included as evidence for the artist fields only.'} : {})};
   let facts = await ask('facts', prompts.facts({skill, entries:exact, dossier, recordings, pages:pageText(pages)}), schema(root, 'facts'));
   // Every own source needs literal evidence; a sibling page is checked only when the review relied on it.
   const relied = new Set((facts.supportedClaims || []).map(c => c.sourceURL));

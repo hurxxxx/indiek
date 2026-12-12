@@ -27,12 +27,13 @@ export function storyListeningRecords(story,tracks) {
       if (!track || !story.artistIds.includes(track.artistId)) throw new Error('Unverified story listening track');
       return track;
     }
-    const {id: recordingId, artistId, track, videoId, channel, videoType} = item;
-    const artist = tracks.find(record => record.artistId === artistId);
-    if (!id(recordingId) || !artist || !story.artistIds.includes(artistId) || typeof track !== 'string' || !track.trim()
+    const {id: recordingId, artistId, track, videoId, channel, videoType, label} = item;
+    const artist = artistId === undefined ? item.artist
+      : story.artistIds.includes(artistId) && tracks.find(record => record.artistId === artistId)?.artist;
+    if (!id(recordingId) || typeof artist !== 'string' || !artist.trim() || typeof track !== 'string' || !track.trim()
       || typeof channel !== 'string' || !channel.trim() || typeof videoId !== 'string' || !/^[\w-]{11}$/.test(videoId)
-      || !['audio','live','music-video','lyric-video'].includes(videoType)) throw new Error('Invalid story recording');
-    return {id:recordingId, artistId, artist:artist.artist, track, videoId, channel, videoType,
+      || !['audio','live','music-video','lyric-video'].includes(videoType) || (label !== undefined && (typeof label !== 'string' || !label.trim()))) throw new Error('Invalid story recording');
+    return {id:recordingId, artistId, artist, track, videoId, channel, videoType, ...(label ? {videoLabel:label} : {}),
       storyPath:`${storyPath(story)}#story-listening`};
   });
   if (new Set(recordings.map(record => record.id)).size !== recordings.length) throw new Error('Duplicate story listening track');
@@ -54,9 +55,18 @@ export function validateStory(s,{authors,tracks,approved=false}={}) {
   storyListeningRecords(s,tracks);
   if(!Array.isArray(s.blocks)||!s.blocks.length)throw new Error('Empty article');
   for(const b of s.blocks) {
-    if(!['paragraph','heading','listen','image'].includes(b.type))throw new Error('Unsupported article block');
+    if(!['paragraph','heading','listen','image','links'].includes(b.type))throw new Error('Unsupported article block');
     if(b.type==='listen') {
       if(!tracks.some(t=>t.id===b.trackId&&!t.externalOnly))throw new Error('Unverified story track');
+    }else if(b.type==='links'){
+      // Outbound listening/official links (streaming services, the artist's own channels and books).
+      if(typeof b.heading!=='string'||!b.heading.trim()||!Array.isArray(b.items)||!b.items.length)throw new Error('Incomplete story links');
+      for(const item of b.items) {
+        if(!item||typeof item.label!=='string'||!item.label.trim()||(item.note!==undefined&&(typeof item.note!=='string'||!item.note.trim())))throw new Error('Incomplete story link');
+        if(typeof item.url==='string'&&/^\/(?!\/)[^\s]*$/.test(item.url))continue; // an indiek page
+        let u;try{u=new URL(item.url);}catch{throw new Error('Invalid story link URL');}
+        if(u.protocol!=='https:'||u.username||u.password)throw new Error('Invalid story link URL');
+      }
     }else if(b.type==='image'){
       if (!/^[a-z0-9][a-z0-9.-]*\.(jpg|png|webp)$/.test(b.file) || !b.alt?.trim() || !b.caption?.trim()) throw new Error('Incomplete story image');
     }else if(typeof b.text!=='string'||!b.text.trim())throw new Error('Empty text block');

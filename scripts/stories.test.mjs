@@ -56,6 +56,39 @@ test('story listening reuses catalogue tracks and only registers extra recording
   assert.match(html,/data-save="song"/);
   assert.doesNotMatch(html,/data-save="story-live"|<iframe/);
 });
+test('a story can play a recording by an artist without a catalogue page',()=>{
+  const s=story();
+  const recording={id:'guest-song',artist:'Guest',track:'A song',videoId:'abcdefghijk',videoType:'audio',channel:'Guest - Topic'};
+  s.listening=[recording];
+  validateStory(s,{authors,tracks:[]});
+  const [resolved]=storyListeningRecords(s,[]);
+  assert.equal(resolved.artist,'Guest');
+  assert.equal(resolved.storyPath,'/stories/a-song/#story-listening');
+  const html=storyViews({stories:[s],authors,media:{},tracks:[]}).article(s);
+  assert.match(html,/data-load-player="guest-song"/);
+  assert.doesNotMatch(html,/data-save="guest-song"|href="\/artists\/guest/);
+  s.listening=[{...recording,artistId:'unknown'}];
+  assert.throws(()=>validateStory(s,{authors,tracks:[]}),/Invalid story recording/);
+});
+test('story link lists open external pages safely and recordings may carry an exact format label',()=>{
+  const s=story();
+  s.artistIds=['artist'];
+  s.blocks.push({type:'links',heading:'Listen elsewhere',items:[{label:'Spotify <artist>',url:'https://open.spotify.com/artist/x',note:'All releases'},{label:'Apple Music',url:'https://music.apple.com/us/artist/x'},{label:'Lyrics in English',url:'/artists/artist/a-song/#lyrics'}],sources:[]});
+  const song={id:'song',artistId:'artist',artist:'Artist',track:'A song',videoId:'abcdefghijk',videoType:'audio'};
+  s.listening=[{trackId:'song'},{id:'story-mv',artistId:'artist',track:'A song',videoId:'ABCDEFGHIJK',videoType:'music-video',channel:'Artist',label:'Unofficial music video (artist’s channel)'}];
+  validateStory(s,{authors,tracks:[song]});
+  const html=storyViews({stories:[s],authors,media:{},tracks:[song]}).article(s);
+  assert.match(html,/<section class="story-links"[^>]*><h2>Listen elsewhere<\/h2>/);
+  assert.match(html,/href="https:\/\/open\.spotify\.com\/artist\/x" target="_blank" rel="noopener noreferrer">Spotify &lt;artist&gt;/);
+  assert.match(html,/<a href="\/artists\/artist\/a-song\/#lyrics">Lyrics in English<\/a>/,'an indiek page opens in place, without the external-link arrow');
+  assert.match(html,/Unofficial music video \(artist’s channel\)/);
+  for (const bad of [{type:'links',heading:'',items:[{label:'A',url:'https://a.example/'}],sources:[]},{type:'links',heading:'H',items:[],sources:[]},{type:'links',heading:'H',items:[{label:'A',url:'http://a.example/'}],sources:[]},{type:'links',heading:'H',items:[{label:'',url:'https://a.example/'}],sources:[]},{type:'links',heading:'H',items:[{label:'A',url:'//a.example/'}],sources:[]}]) {
+    const x=story();x.blocks.push(bad);
+    assert.throws(()=>validateStory(x,{authors,tracks}),/story link/i);
+  }
+  const blank=story();blank.artistIds=['artist'];blank.listening=[{...s.listening[1],label:' '}];
+  assert.throws(()=>validateStory(blank,{authors,tracks:[song]}),/Invalid story recording/);
+});
 test('daily and rolling-week limits include manually released stories and allow next-day deferral',()=>{
   assert.equal(due({},[],config,now),true);
   assert.equal(due({},[{...story(),status:'published'}],config,now),false);

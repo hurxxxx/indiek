@@ -30,6 +30,7 @@ export function storyViews({stories,authors,media,tracks,pick,images=[]}) {
     const body=s.blocks.map(b=>{
       if(b.type==='heading')return `<h2>${e(b.text)}</h2>`;
       if(b.type==='image')return picture(b,false,'story-cover story-artwork',sourceRefs(b));
+      if(b.type==='links')return `<section class="story-links" aria-label="${e(b.heading)}"><h2>${e(b.heading)}</h2><ul>${b.items.map(item=>`<li><a href="${e(item.url)}"${item.url.startsWith('/')?'>'+e(item.label):' target="_blank" rel="noopener noreferrer">'+e(item.label)+' <span aria-hidden="true">↗</span>'}</a>${item.note?`<span>${e(item.note)}</span>`:''}</li>`).join('')}</ul></section>`;
       if(b.type==='listen'){
         const r=tracks.find(t=>t.id===b.trackId);
         return `<aside class="story-listen" aria-label="Listen to ${e(r.track)}"><p class="eyebrow">LISTEN ALONG</p><h2>${e(r.track)}</h2><p>${e(r.artist)} · ${e(r.performance||r.videoType)}</p><div class="story-listen-actions"><button class="underlink" data-load-player="${r.id}" data-js-only hidden>Agree &amp; play</button>${r!==pick?saveButton(r,true):''}<a class="underlink" href="${r.id===r.primaryTrackId?artistPath(r):trackPath(r)}">Meet the artist ↗</a></div>${youtubeConsentHTML()}</aside>`;

@@ -788,6 +788,63 @@
       "showCredit": true,
       "changes": "Resized WebP versions; cropped for display.",
       "notes": "Published on the agency’s official artist roster. No reuse licence was stated; official publication is not reuse permission."
+    },
+    {
+      "file": "lee-gayeon-profile.jpg",
+      "label": "GaYeon Lee (이가연) — profile photograph",
+      "caption": "Profile photograph provided for indiek's feature.",
+      "source": "https://sites.google.com/view/gayeonleemusic",
+      "original": "https://sites.google.com/view/gayeonleemusic",
+      "credit": "GaYeon Lee",
+      "language": "English",
+      "status": "permitted",
+      "showCredit": true,
+      "changes": "Converted from WebP; resized WebP versions; cropped for display.",
+      "notes": "Supplied to indiek on 2026-12-13 with the artist's permission to use her profile, books, photographs and music links for the feature (relayed by the site owner after her 2026-12-12 email)."
+    },
+    {
+      "file": "lee-gayeon-think-about-you.jpg",
+      "label": "GaYeon Lee — Think About You artwork",
+      "source": "https://music.apple.com/us/album/think-about-you/1815233406",
+      "original": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b5/d4/e6/b5d4e66a-e953-0887-dc77-615a8a43b65f/5063740897397.jpg/1200x1200bb.jpg",
+      "credit": "Apple Music release artwork",
+      "language": "English",
+      "status": "unconfirmed",
+      "checked": "2026-12-13",
+      "notes": "Release artwork used to identify the selected recording. No reuse licence established; source credit does not establish permission."
+    },
+    {
+      "file": "lee-gayeon-not-that-kind.jpg",
+      "label": "GaYeon Lee — Not That Kind - Single artwork",
+      "source": "https://music.apple.com/us/album/not-that-kind-single/1702008960",
+      "original": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/96/0b/61/960b61e7-f0e6-fa6e-d704-4bd74c57cf0f/859776719674.jpg/1200x1200bb.jpg",
+      "credit": "Apple Music release artwork",
+      "language": "English",
+      "status": "unconfirmed",
+      "checked": "2026-12-13",
+      "notes": "Release artwork used to identify the selected recording. No reuse licence established; source credit does not establish permission."
+    },
+    {
+      "file": "lee-gayeon-in-case-you-call.jpg",
+      "label": "GaYeon Lee — 연락할까 봐 - Single artwork",
+      "source": "https://music.apple.com/us/album/%EC%97%B0%EB%9D%BD%ED%95%A0%EA%B9%8C-%EB%B4%90-single/1831704185",
+      "original": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/de/cd/db/decddb8a-3253-d61d-2607-4f9c0266977e/5063831379351.jpg/1200x1200bb.jpg",
+      "credit": "Apple Music release artwork",
+      "language": "English",
+      "status": "unconfirmed",
+      "checked": "2026-12-13",
+      "notes": "Release artwork used to identify the selected recording. No reuse licence established; source credit does not establish permission."
+    },
+    {
+      "file": "lee-gayeon-should-have-known.jpg",
+      "label": "GaYeon Lee — 그때 알았어야 했는데 - Single artwork",
+      "source": "https://music.apple.com/us/album/%EA%B7%B8%EB%95%8C-%EC%95%8C%EC%95%98%EC%96%B4%EC%95%BC-%ED%96%88%EB%8A%94%EB%8D%B0-single/6798496812",
+      "original": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/65/d2/b2/65d2b2b4-a4c8-a398-4be9-86f7d88962b2/5064042288333.jpg/1200x1200bb.jpg",
+      "credit": "Apple Music release artwork",
+      "language": "English",
+      "status": "unconfirmed",
+      "checked": "2026-12-13",
+      "notes": "Release artwork used to identify the selected recording. No reuse licence established; source credit does not establish permission."
     }
   ]
 }

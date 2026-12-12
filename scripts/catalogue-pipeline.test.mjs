@@ -449,6 +449,35 @@ test('a song re-reviewed on its own also gets the pages its artist fields were a
   } finally { rmSync(dir, {recursive:true, force:true}); }
 });
 
+test('a requested English adaptation is left out of the re-review prompts but still covered by the content hash', async () => {
+  const catalogue = source();
+  const trackId = Object.keys(ledger.tracks).find(id => catalogue.tracks.find(t => t.id === id)?.lyricNotes?.translation);
+  assert.ok(trackId, 'the ledger has a pipeline song with a requested adaptation');
+  const entry = catalogue.tracks.find(t => t.id === trackId);
+  const dir = mkdtempSync(path.join(tmpdir(), 'indiek-review-'));
+  try {
+    mkdirSync(path.join(dir, 'content'));
+    copyFileSync(path.join(root, 'content/catalogue.json'), path.join(dir, 'content/catalogue.json'));
+    cpSync(path.join(root, 'skills'), path.join(dir, 'skills'), {recursive:true});
+    const files = {ledger:path.join(dir, 'ledger.json')};
+    copyFileSync(path.join(root, 'editorial/catalogue/ledger.json'), files.ledger);
+    const prompts = [];
+    await reviewExisting({root:dir, config:{}, files, trackId, deps:{
+      playback:async ([id]) => ({[id]:{videoId:id, playing:true, state:'playing', advancedSeconds:5, checkedAt:'2026-12-13T00:00:00Z'}}),
+      pages:async urls => Object.fromEntries(urls.map(url => [url, {ok:true, text:`page ${url}`}])),
+      ask:async (stage, prompt) => { prompts.push(prompt); return stage === 'facts' ? {approved:false, reason:'stub', issues:['stub'], checkedURLs:[], supportedClaims:[]} : {approved:false, reason:'stub', issues:['stub'], invented:[], gradeChecks:[]}; },
+    }});
+    assert.equal(prompts.length, 2);
+    const stanza = JSON.stringify(entry.lyricNotes.translation.stanzas[0]).slice(1, 40);
+    for (const prompt of prompts) {
+      assert.ok(!prompt.includes(stanza), 'the adaptation is not shown to the reviewers');
+      assert.ok(prompt.includes(JSON.stringify(entry.lyricNotes.paragraphs[0]).slice(1, 40)), 'the lyric commentary still is');
+    }
+    const {translation, ...rest} = entry.lyricNotes;
+    assert.notEqual(entryHash(null, entry), entryHash(null, {...entry, lyricNotes:rest}), 'the hash covers the adaptation');
+  } finally { rmSync(dir, {recursive:true, force:true}); }
+});
+
 test('a re-review blocks only unresolved findings and hard-rule breaches; new wording preferences become suggestions', async () => {
   const {prompts} = await import('./catalogue-pipeline/tracks.mjs');
   const first = prompts.review({skill:'', entries:{}, recent:[], recordings:[]});

@@ -521,6 +521,33 @@
           }
         ]
       }
+    },
+    "lee-gayeon": {
+      "artistId": "lee-gayeon",
+      "batch": "batch-8",
+      "addedAt": "2026-12-13",
+      "candidate": {
+        "score": 0,
+        "rank": null,
+        "approved": {
+          "date": "2026-12-13",
+          "by": "user"
+        },
+        "signals": [
+          {
+            "type": "official",
+            "url": "https://sites.google.com/view/gayeonleemusic"
+          },
+          {
+            "type": "official",
+            "url": "https://sites.google.com/view/gayeonleemusic/career"
+          },
+          {
+            "type": "press",
+            "url": "https://www.southampton.ac.uk/uni-life/international/student-profiles/gayeon-lee.page"
+          }
+        ]
+      }
     }
   },
   "tracks": {
@@ -5853,6 +5880,885 @@
       "humanSample": true,
       "humanReview": {
         "status": "pending"
+      }
+    },
+    "lee-gayeon-i-still": {
+      "trackId": "lee-gayeon-i-still",
+      "artistId": "lee-gayeon",
+      "batch": "batch-8",
+      "grade": "A",
+      "role": "primary",
+      "addedAt": "2026-12-13",
+      "contentHash": "27ba9b8006ea0bbcff941332584d3d2d1d14b6569beff85582f4e5b817d13b19",
+      "skillRevision": "dc16dfda19fca2b823e8083a79fc371d979f8469ed3087c3efc346ac1a009f23",
+      "reviewedAt": "2026-12-12T22:37:35.849Z",
+      "sources": [
+        "https://sites.google.com/view/gayeonleemusic/profile",
+        "https://www.melon.com/artist/detail.htm?artistId=980345",
+        "https://music.bugs.co.kr/album/20727463?wl_ref=list_tr_11_tr",
+        "https://sites.google.com/view/gayeonleemusic/career",
+        "https://www.southampton.ac.uk/uni-life/international/student-profiles/gayeon-lee.page",
+        "https://www.melon.com/album/detail.htm?albumId=11812091",
+        "https://music.bugs.co.kr/track/33542361"
+      ],
+      "release": {
+        "appleMusic": "https://music.apple.com/us/album/think-about-you/1815233406",
+        "trackName": "I Still",
+        "releaseDate": "2025-05-20",
+        "checkedAt": "2026-12-12T15:28:13.181Z"
+      },
+      "playback": {
+        "videoId": "vi5WWZPbUok",
+        "state": "playing",
+        "checkedAt": "2026-12-12T22:36:19.582Z",
+        "advancedSeconds": 3.5,
+        "method": "headless Chrome, youtube-nocookie embed with the site player parameters, muted autoplay",
+        "channel": "이가연 GaYeon Lee",
+        "official": "the artist’s own channel",
+        "tried": [
+          {
+            "videoId": "nc0ibVE0d8s",
+            "channel": "이가연 GaYeon Lee",
+            "state": "playing"
+          }
+        ],
+        "recheckedAt": "2026-12-12T15:50:10.965Z",
+        "playing": true,
+        "duration": 182
+      },
+      "facts": {
+        "approved": true,
+        "reason": "The supplied sources support the artist biography, release information, credits, album dedication and lyric commentary. No blocking factual errors remain in the reviewed entries.",
+        "checkedURLs": [
+          "https://sites.google.com/view/gayeonleemusic/profile",
+          "https://sites.google.com/view/gayeonleemusic/career",
+          "https://sites.google.com/view/gayeonleemusic/listen",
+          "https://www.melon.com/artist/detail.htm?artistId=980345",
+          "https://music.bugs.co.kr/album/20727463?wl_ref=list_tr_11_tr",
+          "https://www.southampton.ac.uk/uni-life/international/student-profiles/gayeon-lee.page",
+          "https://www.melon.com/album/detail.htm?albumId=11812091",
+          "https://music.bugs.co.kr/track/33542361"
+        ],
+        "supportedClaims": [
+          {
+            "claim": "GaYeon Lee is a Seoul-based Korean indie singer-songwriter.",
+            "sourceURL": "https://sites.google.com/view/gayeonleemusic/profile",
+            "evidence": "GaYeon Lee is a Korean indie singer-songwriter based in Seoul, Korea."
+          },
+          {
+            "claim": "Her repertoire includes ballads.",
+            "sourceURL": "https://sites.google.com/view/gayeonleemusic/profile",
+            "evidence": "Her music can be described as K-Indie and ballad."
+          },
+          {
+            "claim": "Her repertoire also includes brighter indie pop.",
+            "sourceURL": "https://sites.google.com/view/gayeonleemusic/listen",
+            "evidence": "Lively Indie Pop"
+          },
+          {
+            "claim": "She speaks six languages.",
+            "sourceURL": "https://sites.google.com/view/gayeonleemusic/profile",
+            "evidence": "She is a multilingual artist who speaks six languages"
+          },
+          {
+            "claim": "She has performed in South Korea and the UK.",
+            "sourceURL": "https://sites.google.com/view/gayeonleemusic/profile",
+            "evidence": "Since 2016, she has performed over 150 times across South Korea and the UK."
+          },
+          {
+            "claim": "Her performance venues include pubs, cinemas and outdoor festivals.",
+            "sourceURL": "https://sites.google.com/view/gayeonleemusic/profile",
+            "evidence": "from indoor venues such as pubs and cinemas, to large scale outdoor festivals."
+          },
+          {
+            "claim": "Her Korean name is 이가연 and she is a solo artist.",
+            "sourceURL": "https://www.melon.com/artist/detail.htm?artistId=980345",
+            "evidence": "아티스트명 이가연 데뷔 2016.05.25 곡재생 Rest In Peace 생일 1997.08.11 활동유형 솔로"
+          },
+          {
+            "claim": "She debuted in 2016 with the single Rest In Peace.",
+            "sourceURL": "https://www.melon.com/artist/detail.htm?artistId=980345",
+            "evidence": "2016년 5월 싱글 [Rest In Peace]로 데뷔하였으며"
+          },
+          {
+            "claim": "She studied vocal performance at master's level at Southampton in 2023–24.",
+            "sourceURL": "https://sites.google.com/view/gayeonleemusic/career",
+            "evidence": "2023-2024 University of Southampton , Master of Music Performance (Vocal) Graduated"
+          },
+          {
+            "claim": "The University of Southampton identifies her programme as MMus Music (Performance).",
+            "sourceURL": "https://www.southampton.ac.uk/uni-life/international/student-profiles/gayeon-lee.page",
+            "evidence": "Gayeon Lee MMus Music (Performance), South Korea"
+          },
+          {
+            "claim": "Think About You was her first mini album, released in 2025.",
+            "sourceURL": "https://sites.google.com/view/gayeonleemusic/career",
+            "evidence": "2025 1st Mini Album ‘Think About You’"
+          },
+          {
+            "claim": "The Korean title of her first mini album is 너를 생각해.",
+            "sourceURL": "https://www.melon.com/artist/detail.htm?artistId=980345",
+            "evidence": "2025년에는 미니 1집 [너를 생각해]를 발매하였다."
+          },
+          {
+            "claim": "Should Have Known followed as a digital single in 2026.",
+            "sourceURL": "https://sites.google.com/view/gayeonleemusic/career",
+            "evidence": "2026 Digital Single 'Should Have Known'"
+          },
+          {
+            "claim": "The artist lists I Still as a 2025 song.",
+            "sourceURL": "https://sites.google.com/view/gayeonleemusic/listen",
+            "evidence": "I Still (2025)"
+          },
+          {
+            "claim": "The mini album was released on May 20, 2025.",
+            "sourceURL": "https://music.bugs.co.kr/album/20727463?wl_ref=list_tr_11_tr",
+            "evidence": "발매일 2025.05.20"
+          },
+          {
+            "claim": "아직, 너를 is designated the album's title track.",
+            "sourceURL": "https://music.bugs.co.kr/album/20727463?wl_ref=list_tr_11_tr",
+            "evidence": "2 [타이틀곡] 곡정보 아직, 너를 이가연"
+          },
+          {
+            "claim": "Melon independently identifies 아직, 너를 as the title track.",
+            "sourceURL": "https://www.melon.com/album/detail.htm?albumId=11812091",
+            "evidence": "2 위 곡정보 Title 아직, 너를 이가연"
+          },
+          {
+            "claim": "The album includes an acoustic version of I Still.",
+            "sourceURL": "https://music.bugs.co.kr/album/20727463?wl_ref=list_tr_11_tr",
+            "evidence": "5 곡정보 아직, 너를 (Acoustic Ver.) 이가연"
+          },
+          {
+            "claim": "The album note addresses someone who was never the writer's own.",
+            "sourceURL": "https://www.melon.com/album/detail.htm?albumId=11812091",
+            "evidence": "한 번도 내 사람인 적 없던 너에게, 마음을 담아."
+          },
+          {
+            "claim": "GaYeon Lee wrote the lyrics and composed I Still. Park Jin-hee played piano and Lee Jae-hyeon played guitar and arranged the track.",
+            "sourceURL": "https://music.bugs.co.kr/album/20727463?wl_ref=list_tr_11_tr",
+            "evidence": "2. 아직, 너를 Lyrics by 이가연 Composed by 이가연 Piano by 박진희 Guitar by 이재현 Arranged by 이재현"
+          },
+          {
+            "claim": "The track page confirms the vocalist, composer, lyricist and arranger.",
+            "sourceURL": "https://music.bugs.co.kr/track/33542361",
+            "evidence": "보컬 이가연 작곡 이가연 작사 이가연 편곡 이재현"
+          },
+          {
+            "claim": "The song belongs to 너를 생각해 and its listed duration is 03:02.",
+            "sourceURL": "https://music.bugs.co.kr/track/33542361",
+            "evidence": "앨범 너를 생각해 재생 시간 03:02"
+          },
+          {
+            "claim": "The speaker initially says they do not want to know how the other person is doing.",
+            "sourceURL": "https://music.bugs.co.kr/track/33542361",
+            "evidence": "네가 어떻게 지내는지 알고 싶지 않다 말하지만"
+          },
+          {
+            "claim": "Imagining an encounter while walking brings anticipated physical pain.",
+            "sourceURL": "https://music.bugs.co.kr/track/33542361",
+            "evidence": "문득 걷다 너를 마주할 생각만 하여도 심장이 아플 것만 같아"
+          },
+          {
+            "claim": "The repeated image of advancing step by step supports the reading of moving forward despite hurt.",
+            "sourceURL": "https://music.bugs.co.kr/track/33542361",
+            "evidence": "한 걸음 한 걸음 나아가고 있어"
+          },
+          {
+            "claim": "The speaker intends to preserve the memory of having loved the other person.",
+            "sourceURL": "https://music.bugs.co.kr/track/33542361",
+            "evidence": "잊으려 하진 않을 거야 사랑했던 그대로 기억해"
+          },
+          {
+            "claim": "The speaker explicitly connects continuing love with an inability to forget.",
+            "sourceURL": "https://music.bugs.co.kr/track/33542361",
+            "evidence": "아직 너를 사랑해서 잊을 수가 없는 거야"
+          },
+          {
+            "claim": "The ending repeats a direct declaration of love.",
+            "sourceURL": "https://music.bugs.co.kr/track/33542361",
+            "evidence": "사랑해 사랑해 사랑해 사랑해"
+          }
+        ],
+        "notes": [
+          "The Korean designation 타이틀곡 supports the listening note. “Lead track” could avoid the English implication that the song shares the album’s name.",
+          "The album dedication is a faithful English rendering of the Korean note.",
+          "The credited Korean names match the sources. Park Jin-hee is a conventional rendering of 박진희, although the supplied credits establish no preferred English spelling.",
+          "The lyric commentary reasonably connects the imagined encounter, repeated steps and final declaration without inventing relationship history. The Korean describes forward movement already underway, which is slightly stronger than “wants to keep going.”",
+          "The artist’s own channel and embedded playback were accepted from the supplied pipeline verification. The English adaptation was outside this review."
+        ]
+      },
+      "editorial": {
+        "approved": true,
+        "reason": "The introduction is concise and artist-specific. The song description leads with an imagined encounter, and the commentary connects that encounter to the recurring steps and final declaration of love. These details are grounded in the [Bugs lyrics](https://music.bugs.co.kr/track/33542361?wl_ref=list_tr_08_ar). The writing preserves the speaker’s uncertainty and distinguishes them from the performer. All grade A requirements are present. No recent entries were supplied for comparison.",
+        "gradeChecks": [
+          {
+            "key": "t1",
+            "grade": "A",
+            "meets": true,
+            "missing": []
+          }
+        ],
+        "suggestions": [
+          "In lyricNotes.paragraphs[1], consider changing “wants to keep going” to “is already moving forward” to capture the ongoing action in the Korean lyric more precisely."
+        ]
+      }
+    },
+    "lee-gayeon-not-that-kind": {
+      "trackId": "lee-gayeon-not-that-kind",
+      "artistId": "lee-gayeon",
+      "batch": "batch-8",
+      "grade": "A",
+      "role": "additional",
+      "addedAt": "2026-12-13",
+      "contentHash": "562f87e0fe0df6f1936d2d651d9608deb211a4b7f4615fd11e962c721f8ad865",
+      "skillRevision": "dc16dfda19fca2b823e8083a79fc371d979f8469ed3087c3efc346ac1a009f23",
+      "reviewedAt": "2026-12-12T22:39:49.905Z",
+      "sources": [
+        "https://sites.google.com/view/gayeonleemusic/profile",
+        "https://music.bugs.co.kr/album/20584132",
+        "https://sites.google.com/view/gayeonleemusic/career",
+        "https://www.melon.com/album/detail.htm?albumId=11304290",
+        "https://www.melon.com/song/detail.htm?songId=36694767"
+      ],
+      "release": {
+        "appleMusic": "https://music.apple.com/us/album/not-that-kind-single/1702008960",
+        "trackName": "Not That Kind",
+        "releaseDate": "2023-08-11",
+        "checkedAt": "2026-12-12T15:28:20.503Z"
+      },
+      "playback": {
+        "videoId": "legRxIIOkCg",
+        "state": "playing",
+        "checkedAt": "2026-12-12T22:38:51.937Z",
+        "advancedSeconds": 3.5,
+        "method": "headless Chrome, youtube-nocookie embed with the site player parameters, muted autoplay",
+        "channel": "이가연 GaYeon Lee",
+        "official": "the artist’s own channel",
+        "tried": [
+          {
+            "videoId": "FXLcwyRIXCQ",
+            "channel": "이가연 GaYeon Lee",
+            "state": "playing"
+          }
+        ],
+        "recheckedAt": "2026-12-12T15:50:16.008Z",
+        "playing": true,
+        "duration": 123
+      },
+      "facts": {
+        "approved": true,
+        "reason": "The supplied sources support the artist biography, release history, credits, attributed description and lyric commentary. No blocking factual errors were found.",
+        "checkedURLs": [
+          "https://sites.google.com/view/gayeonleemusic/profile",
+          "https://sites.google.com/view/gayeonleemusic/career",
+          "https://sites.google.com/view/gayeonleemusic/listen",
+          "https://www.melon.com/artist/detail.htm?artistId=980345",
+          "https://www.southampton.ac.uk/uni-life/international/student-profiles/gayeon-lee.page",
+          "https://music.bugs.co.kr/album/20727463?wl_ref=list_tr_11_tr",
+          "https://www.melon.com/album/detail.htm?albumId=14436021",
+          "https://music.bugs.co.kr/album/20584132",
+          "https://www.melon.com/album/detail.htm?albumId=11304290",
+          "https://www.melon.com/song/detail.htm?songId=36694767"
+        ],
+        "supportedClaims": [
+          {
+            "claim": "GaYeon Lee is a Seoul-based Korean indie singer-songwriter.",
+            "sourceURL": "https://sites.google.com/view/gayeonleemusic/profile",
+            "evidence": "GaYeon Lee is a Korean indie singer-songwriter based in Seoul, Korea."
+          },
+          {
+            "claim": "She speaks six languages.",
+            "sourceURL": "https://sites.google.com/view/gayeonleemusic/profile",
+            "evidence": "She is a multilingual artist who speaks six languages"
+          },
+          {
+            "claim": "She has performed in South Korea and the UK.",
+            "sourceURL": "https://sites.google.com/view/gayeonleemusic/profile",
+            "evidence": "she has performed over 150 times across South Korea and the UK."
+          },
+          {
+            "claim": "Her performance venues include pubs, cinemas and outdoor festivals.",
+            "sourceURL": "https://sites.google.com/view/gayeonleemusic/profile",
+            "evidence": "from indoor venues such as pubs and cinemas, to large scale outdoor festivals."
+          },
+          {
+            "claim": "Her repertoire includes ballads and lively indie pop.",
+            "sourceURL": "https://sites.google.com/view/gayeonleemusic/listen",
+            "evidence": "Emotional Ballad/Soft Pop I Still (2025) In Case You Call (2025) Lively Indie Pop"
+          },
+          {
+            "claim": "Her Korean name is 이가연 and she debuted in 2016 with Rest In Peace.",
+            "sourceURL": "https://www.melon.com/artist/detail.htm?artistId=980345",
+            "evidence": "아티스트명 이가연 데뷔 2016.05.25 곡재생 Rest In Peace"
+          },
+          {
+            "claim": "She is a solo artist.",
+            "sourceURL": "https://www.melon.com/artist/detail.htm?artistId=980345",
+            "evidence": "활동유형 솔로 공유하기"
+          },
+          {
+            "claim": "She studied vocal performance at Southampton in 2023–24.",
+            "sourceURL": "https://sites.google.com/view/gayeonleemusic/career",
+            "evidence": "2023-2024 University of Southampton , Master of Music Performance (Vocal) Graduated"
+          },
+          {
+            "claim": "The university independently identifies her music performance master's programme.",
+            "sourceURL": "https://www.southampton.ac.uk/uni-life/international/student-profiles/gayeon-lee.page",
+            "evidence": "Gayeon Lee MMus Music (Performance), South Korea"
+          },
+          {
+            "claim": "Think About You was her first mini album in 2025, followed by Should Have Known in 2026.",
+            "sourceURL": "https://sites.google.com/view/gayeonleemusic/career",
+            "evidence": "2026 Digital Single 'Should Have Known' 2025 1st Mini Album ‘Think About You’"
+          },
+          {
+            "claim": "The first mini album's Korean title is 너를 생각해.",
+            "sourceURL": "https://www.melon.com/artist/detail.htm?artistId=980345",
+            "evidence": "2025년에는 미니 1집 [너를 생각해]를 발매하였다."
+          },
+          {
+            "claim": "The Korean mini album was released in 2025.",
+            "sourceURL": "https://music.bugs.co.kr/album/20727463?wl_ref=list_tr_11_tr",
+            "evidence": "발매일 2025.05.20"
+          },
+          {
+            "claim": "The subsequent Korean single was released in 2026.",
+            "sourceURL": "https://www.melon.com/album/detail.htm?albumId=14436021",
+            "evidence": "앨범명 그때 알았어야 했는데 이가연 발매일 2026.08.11"
+          },
+          {
+            "claim": "The artist lists Not That Kind as a 2023 digital single.",
+            "sourceURL": "https://sites.google.com/view/gayeonleemusic/career",
+            "evidence": "2023 Digital Single 'Not That Kind’"
+          },
+          {
+            "claim": "The Korean title, artist and August 11, 2023 release date are correct.",
+            "sourceURL": "https://www.melon.com/album/detail.htm?albumId=11304290",
+            "evidence": "앨범명 착해 빠진 게 아냐 이가연 발매일 2023.08.11"
+          },
+          {
+            "claim": "Bugs classifies the single as indie folk.",
+            "sourceURL": "https://music.bugs.co.kr/album/20584132",
+            "evidence": "스타일 인디포크 발매일 2023.08.11"
+          },
+          {
+            "claim": "The release followed the preceding single by approximately three years and five months.",
+            "sourceURL": "https://music.bugs.co.kr/album/20584132",
+            "evidence": "지난 싱글 ‘내 잘못이야’ 발매 이후 약 3년 5개월 만에 선보이는 신곡으로"
+          },
+          {
+            "claim": "The release notes describe the song as bouncy and bright.",
+            "sourceURL": "https://www.melon.com/album/detail.htm?albumId=11304290",
+            "evidence": "통통 튀고 발랄한 느낌이 특징이다."
+          },
+          {
+            "claim": "The release notes describe hurt at being undervalued, expressed through pointed melody and lyrics.",
+            "sourceURL": "https://music.bugs.co.kr/album/20584132",
+            "evidence": "자신을 중요시하지 않는 상대에 대해 속상하고 서운한 감정을 톡 쏘는 듯한 멜로디와 가사로 표현한 곡이다."
+          },
+          {
+            "claim": "GaYeon Lee wrote the lyrics and music, and 오경준 arranged the song.",
+            "sourceURL": "https://music.bugs.co.kr/album/20584132",
+            "evidence": "Lyrics by 이가연 Composed by 이가연 Arranged by 오경준"
+          },
+          {
+            "claim": "Melon independently confirms the three credited roles.",
+            "sourceURL": "https://www.melon.com/album/detail.htm?albumId=11304290",
+            "evidence": "Lyrics by 이가연 Composed by 이가연 Arranged by 오경준"
+          },
+          {
+            "claim": "The speaker describes unanswered calls and hours of waiting.",
+            "sourceURL": "https://www.melon.com/song/detail.htm?songId=36694767",
+            "evidence": "내가 먼저 전활 걸면 넌 받을 리 없고 몇 시간씩 기다리게 하곤 말도 없네"
+          },
+          {
+            "claim": "The speaker wanted a simple thank-you for a carefully chosen gift.",
+            "sourceURL": "https://www.melon.com/song/detail.htm?songId=36694767",
+            "evidence": "애써 고른 선물에 난 한마디면 됐어 더 바라는 것도 없지 고맙단 말이면"
+          },
+          {
+            "claim": "Getting angry has come to seem strange.",
+            "sourceURL": "https://www.melon.com/song/detail.htm?songId=36694767",
+            "evidence": "화내는 게 더 이상해진"
+          },
+          {
+            "claim": "The speaker has smiled and agreed while feeling disregarded.",
+            "sourceURL": "https://www.melon.com/song/detail.htm?songId=36694767",
+            "evidence": "실실 웃다 맞장구쳐 줬더니 남의 속은 생각 안 하나 봐"
+          },
+          {
+            "claim": "The recurring title rejects the assumption that the speaker is excessively accommodating.",
+            "sourceURL": "https://www.melon.com/song/detail.htm?songId=36694767",
+            "evidence": "착해 빠진 게 아냐"
+          },
+          {
+            "claim": "The speaker acknowledges that anyone can make small mistakes and that a word would have sufficed.",
+            "sourceURL": "https://www.melon.com/song/detail.htm?songId=36694767",
+            "evidence": "그깟 잘못쯤 사소한 실수쯤 누구나 할 수 있잖아 그걸 모르는 게 아닌데 말 한마디면 됐어"
+          },
+          {
+            "claim": "The closing passage expresses exhaustion at being hurt by discourteous speech.",
+            "sourceURL": "https://www.melon.com/song/detail.htm?songId=36694767",
+            "evidence": "매너 없는 너의 말투에 상처받는 것도 이젠 지쳤어"
+          }
+        ],
+        "notes": [
+          "The English title allows some ambiguity. Reading it as a refusal to be taken for granted is well supported by the Korean refrain and surrounding lyrics.",
+          "The lyric page does not explicitly label a bridge, although the distinct passage before the final refrain supports that structural reading.",
+          "O Gyeong-jun is an acceptable transliteration of the credited 오경준. The supplied credits do not establish a preferred English spelling.",
+          "The recording, duration and Apple Music metadata were accepted from the supplied pipeline verification. The separately reviewed English adaptation was outside this review."
+        ]
+      },
+      "editorial": {
+        "approved": true,
+        "reason": "The entry gives readers a specific way into the song through the Korean title and the small acts of disregard that prompt the speaker’s reply. The lyric commentary preserves the modest scale of the demand for courtesy and keeps the speaker distinct from GaYeon Lee. The description of the music is attributed to the release note. All grade A components are present, and the supplied recording verification satisfies the recording requirement. No recent entries were supplied for comparison.",
+        "gradeChecks": [
+          {
+            "key": "t1",
+            "grade": "A",
+            "meets": true,
+            "missing": []
+          }
+        ],
+        "suggestions": [
+          "In artistIntro, consider giving the performance settings more prominence and moving the language count to the biography. The venues offer a more immediate introduction to her work as a musician.",
+          "In lyricNotes.paragraphs[1], consider explaining the double meaning of “kind” in the English title. That would add something to the explanation of the Korean title already given in the description."
+        ]
+      },
+      "humanSample": true,
+      "humanReview": {
+        "status": "pending"
+      }
+    },
+    "lee-gayeon-in-case-you-call": {
+      "trackId": "lee-gayeon-in-case-you-call",
+      "artistId": "lee-gayeon",
+      "batch": "batch-8",
+      "grade": "A",
+      "role": "additional",
+      "addedAt": "2026-12-13",
+      "contentHash": "4abc83fa015285303ed3d00592af0882ef549f9cc3454c04ba242c55a60ccd1b",
+      "skillRevision": "dc16dfda19fca2b823e8083a79fc371d979f8469ed3087c3efc346ac1a009f23",
+      "reviewedAt": "2026-12-12T16:31:32.253Z",
+      "sources": [
+        "https://sites.google.com/view/gayeonleemusic/profile",
+        "https://www.melon.com/song/detail.htm?songId=39574898",
+        "https://sites.google.com/view/gayeonleemusic/listen",
+        "https://www.melon.com/album/detail.htm?albumId=12017641"
+      ],
+      "release": {
+        "appleMusic": "https://music.apple.com/us/album/%EC%97%B0%EB%9D%BD%ED%95%A0%EA%B9%8C-%EB%B4%90-single/1831704185",
+        "trackName": "연락할까 봐",
+        "releaseDate": "2025-08-11",
+        "checkedAt": "2026-12-13T00:00:00.000Z"
+      },
+      "playback": {
+        "videoId": "J9a5E9nZTVo",
+        "state": "playing",
+        "checkedAt": "2026-12-12T16:30:21.886Z",
+        "method": "headless Chrome, youtube-nocookie embed with the site player parameters, muted autoplay",
+        "channel": "이가연 - Topic",
+        "official": "the artist’s YouTube Topic channel (official audio)",
+        "tried": [
+          {
+            "videoId": "J9a5E9nZTVo",
+            "channel": "이가연 - Topic",
+            "state": "playing"
+          }
+        ],
+        "playing": true,
+        "duration": 182,
+        "advancedSeconds": 3.5
+      },
+      "addedBy": "Added by hand at the user’s request (2026-12-13): one of the four songs the artist introduced; reviewed with npm run catalogue -- review.",
+      "facts": {
+        "approved": true,
+        "reason": "The supplied sources support the artist biography, release details, credits, attributed background and lyric commentary. No blocking factual issues remain.",
+        "checkedURLs": [
+          "https://sites.google.com/view/gayeonleemusic/profile",
+          "https://sites.google.com/view/gayeonleemusic/career",
+          "https://sites.google.com/view/gayeonleemusic/listen",
+          "https://www.melon.com/artist/detail.htm?artistId=980345",
+          "https://www.southampton.ac.uk/uni-life/international/student-profiles/gayeon-lee.page",
+          "https://www.melon.com/album/detail.htm?albumId=11812091",
+          "https://www.melon.com/song/detail.htm?songId=602754845",
+          "https://www.melon.com/album/detail.htm?albumId=12017641",
+          "https://www.melon.com/song/detail.htm?songId=39574898"
+        ],
+        "supportedClaims": [
+          {
+            "claim": "GaYeon Lee is a Seoul-based Korean indie singer-songwriter.",
+            "sourceURL": "https://sites.google.com/view/gayeonleemusic/profile",
+            "evidence": "GaYeon Lee is a Korean indie singer-songwriter based in Seoul, Korea."
+          },
+          {
+            "claim": "Her repertoire includes ballads.",
+            "sourceURL": "https://sites.google.com/view/gayeonleemusic/profile",
+            "evidence": "Her music can be described as K-Indie and ballad."
+          },
+          {
+            "claim": "Her official profile describes a brighter side to her repertoire.",
+            "sourceURL": "https://sites.google.com/view/gayeonleemusic/profile",
+            "evidence": "Tracks like 'Not That Kind' and 'Not a Friend' highlight her bright, lively energy"
+          },
+          {
+            "claim": "She speaks six languages.",
+            "sourceURL": "https://sites.google.com/view/gayeonleemusic/profile",
+            "evidence": "She is a multilingual artist who speaks six languages"
+          },
+          {
+            "claim": "She has performed in Korea and the UK.",
+            "sourceURL": "https://sites.google.com/view/gayeonleemusic/profile",
+            "evidence": "she has performed over 150 times across South Korea and the UK."
+          },
+          {
+            "claim": "Her performance venues have included pubs, cinemas and outdoor festivals.",
+            "sourceURL": "https://sites.google.com/view/gayeonleemusic/profile",
+            "evidence": "from indoor venues such as pubs and cinemas, to large scale outdoor festivals."
+          },
+          {
+            "claim": "Her Korean name is 이가연 and she is a solo artist.",
+            "sourceURL": "https://www.melon.com/artist/detail.htm?artistId=980345",
+            "evidence": "아티스트명 이가연 데뷔 2016.05.25 곡재생 Rest In Peace 생일 1997.08.11 활동유형 솔로"
+          },
+          {
+            "claim": "She debuted in 2016 with the single Rest In Peace.",
+            "sourceURL": "https://www.melon.com/artist/detail.htm?artistId=980345",
+            "evidence": "2016년 5월 싱글 [Rest In Peace]로 데뷔하였으며"
+          },
+          {
+            "claim": "She studied vocal performance at master's level at the University of Southampton in 2023–24.",
+            "sourceURL": "https://sites.google.com/view/gayeonleemusic/career",
+            "evidence": "2023-2024 University of Southampton , Master of Music Performance (Vocal) Graduated"
+          },
+          {
+            "claim": "The university independently identifies Lee as an MMus performance student.",
+            "sourceURL": "https://www.southampton.ac.uk/uni-life/international/student-profiles/gayeon-lee.page",
+            "evidence": "Gayeon Lee MMus Music (Performance), South Korea"
+          },
+          {
+            "claim": "Her first mini album was 너를 생각해, released in 2025.",
+            "sourceURL": "https://www.melon.com/artist/detail.htm?artistId=980345",
+            "evidence": "2025년에는 미니 1집 [너를 생각해]를 발매하였다."
+          },
+          {
+            "claim": "Melon lists 너를 생각해 as a May 2025 EP.",
+            "sourceURL": "https://www.melon.com/album/detail.htm?albumId=11812091",
+            "evidence": "[EP] 앨범명 너를 생각해 이가연 발매일 2025.05.20"
+          },
+          {
+            "claim": "The artist lists Think About You as her first mini album and Should Have Known as a 2026 single.",
+            "sourceURL": "https://sites.google.com/view/gayeonleemusic/career",
+            "evidence": "2026 Digital Single 'Should Have Known' 2025 1st Mini Album ‘Think About You’"
+          },
+          {
+            "claim": "Melon confirms the 2026 release of 그때 알았어야 했는데.",
+            "sourceURL": "https://www.melon.com/song/detail.htm?songId=602754845",
+            "evidence": "곡명 그때 알았어야 했는데 이가연 앨범 그때 알았어야 했는데 발매일 2026.08.11"
+          },
+          {
+            "claim": "The artist uses the English title In Case You Call for a 2025 release.",
+            "sourceURL": "https://sites.google.com/view/gayeonleemusic/listen",
+            "evidence": "In Case You Call (2025)"
+          },
+          {
+            "claim": "The artist identifies In Case You Call as a digital single.",
+            "sourceURL": "https://sites.google.com/view/gayeonleemusic/career",
+            "evidence": "Digital Single ‘In Case You Call’, ‘Farewell’"
+          },
+          {
+            "claim": "이가연 released 연락할까 봐 as a single on August 11, 2025.",
+            "sourceURL": "https://www.melon.com/album/detail.htm?albumId=12017641",
+            "evidence": "[싱글] 앨범명 연락할까 봐 이가연 발매일 2025.08.11"
+          },
+          {
+            "claim": "The release note identifies a sample of Dvořák’s Humoresque in the introduction and attributes an emotionally tender atmosphere to it.",
+            "sourceURL": "https://www.melon.com/album/detail.htm?albumId=12017641",
+            "evidence": "전주는 드보르자크의 '유모레스크'를 샘플링하여 감성적이고 애틋한 분위기를 더했다."
+          },
+          {
+            "claim": "Park Jin-hee (박진희) is credited with piano and strings.",
+            "sourceURL": "https://www.melon.com/album/detail.htm?albumId=12017641",
+            "evidence": "Piano by 박진희 Strings by 박진희"
+          },
+          {
+            "claim": "GaYeon Lee wrote the lyrics and music, and 박진희 arranged the song.",
+            "sourceURL": "https://www.melon.com/song/detail.htm?songId=39574898",
+            "evidence": "이가연 작사 이가연 작곡 박진희 편곡"
+          },
+          {
+            "claim": "The release note supports the reading that the speaker hopes even dislike might prompt contact.",
+            "sourceURL": "https://www.melon.com/album/detail.htm?albumId=12017641",
+            "evidence": "싫어서라도 연락할까?"
+          },
+          {
+            "claim": "The speaker imagines contact prompted by anger.",
+            "sourceURL": "https://www.melon.com/song/detail.htm?songId=39574898",
+            "evidence": "화가 나서라도 연락할까 봐"
+          },
+          {
+            "claim": "The imagined response includes disapproval of the speaker's behaviour.",
+            "sourceURL": "https://www.melon.com/song/detail.htm?songId=39574898",
+            "evidence": "너 이러는 거 진짜 싫다고"
+          },
+          {
+            "claim": "The speaker imagines the other person appearing out of irritation and curiosity.",
+            "sourceURL": "https://www.melon.com/song/detail.htm?songId=39574898",
+            "evidence": "짜증 나서라도 나타날까 봐 대체 왜 이러는지 궁금해서"
+          },
+          {
+            "claim": "The speaker refers to the same time a year earlier.",
+            "sourceURL": "https://www.melon.com/song/detail.htm?songId=39574898",
+            "evidence": "일 년 전 이맘때라 그런 건지"
+          },
+          {
+            "claim": "Singing songs about the other person has not brought the speaker to their side.",
+            "sourceURL": "https://www.melon.com/song/detail.htm?songId=39574898",
+            "evidence": "아무리 널 담은 노래를 불러도 네 옆으로 갈 순 없는 건가 봐"
+          },
+          {
+            "claim": "The speaker imagines a possible way to forget and greatly increased pain.",
+            "sourceURL": "https://www.melon.com/song/detail.htm?songId=39574898",
+            "evidence": "널 잊게 되는 방법이 생기더라도 수백수천 배의 아픔이 있더라도"
+          },
+          {
+            "claim": "The speaker still wants to meet and love the other person.",
+            "sourceURL": "https://www.melon.com/song/detail.htm?songId=39574898",
+            "evidence": "널 만나서 사랑하고 싶어라"
+          },
+          {
+            "claim": "The speaker imagines that nothing else would matter with the other person present.",
+            "sourceURL": "https://www.melon.com/song/detail.htm?songId=39574898",
+            "evidence": "너만 있다면 모든 것이 다 상관없어질 테니"
+          }
+        ],
+        "notes": [
+          "The Korean 연락하다 allows contact by several means. The reference to a call is reasonable given the artist’s official English title.",
+          "The lyric leaves the significance of the previous year unspecified. The commentary appropriately avoids inventing an anniversary or breakup.",
+          "The closing lyric adds the possibility of loving everything. The commentary selectively discusses the preceding sentiment, which is supported.",
+          "Park Jin-hee is an acceptable transliteration of the credited 박진희. The sources do not establish a preferred English spelling.",
+          "The recording and Apple Music checks were accepted from the supplied pipeline record. The separately reviewed English adaptation was outside this review."
+        ]
+      },
+      "editorial": {
+        "approved": true,
+        "reason": "The entry meets grade A requirements. The song introduction gives a concrete reason for the speaker’s longing, and the commentary develops it through specific imagined encounters and the choice to risk greater hurt. The speaker remains distinct from the artist. The musical description is attributed to the release note, and the artist introduction includes individual details. No recent entries were supplied for comparison.",
+        "gradeChecks": [
+          {
+            "key": "t1",
+            "grade": "A",
+            "meets": true,
+            "missing": []
+          }
+        ],
+        "suggestions": [
+          "t1.lyricNotes.paragraphs[1] — “a year on from something, around the same time of year” is awkwardly vague. Consider “A year has passed, and the same season has come round again.” This preserves the uncertainty about what happened.",
+          "t1.listeningNote — Consider dropping “her official site lists it as ‘In Case You Call’.” The title is already visible, and its source is recorded in extraSources.",
+          "t1.description and lyricNotes.paragraphs[0] — Both introduce the speaker’s willingness to accept any reply. Consider opening the commentary directly with the imagined angry response to reduce repetition."
+        ]
+      }
+    },
+    "lee-gayeon-should-have-known": {
+      "trackId": "lee-gayeon-should-have-known",
+      "artistId": "lee-gayeon",
+      "batch": "batch-8",
+      "grade": "A",
+      "role": "additional",
+      "addedAt": "2026-12-13",
+      "contentHash": "6a63af5cd949c631a28ec545d371adf36cf7638a02b99d1d01f76d90e7a85bdf",
+      "skillRevision": "dc16dfda19fca2b823e8083a79fc371d979f8469ed3087c3efc346ac1a009f23",
+      "reviewedAt": "2026-12-12T16:32:32.982Z",
+      "sources": [
+        "https://sites.google.com/view/gayeonleemusic/profile",
+        "https://www.melon.com/song/detail.htm?songId=602754845",
+        "https://sites.google.com/view/gayeonleemusic/career",
+        "https://www.melon.com/album/detail.htm?albumId=14436021"
+      ],
+      "release": {
+        "appleMusic": "https://music.apple.com/us/album/%EA%B7%B8%EB%95%8C-%EC%95%8C%EC%95%98%EC%96%B4%EC%95%BC-%ED%96%88%EB%8A%94%EB%8D%B0-single/6798496812",
+        "trackName": "그때 알았어야 했는데",
+        "releaseDate": "2026-08-11",
+        "checkedAt": "2026-12-13T00:00:00.000Z"
+      },
+      "playback": {
+        "videoId": "s8xMmXPDdiQ",
+        "state": "playing",
+        "checkedAt": "2026-12-12T16:31:38.764Z",
+        "method": "headless Chrome, youtube-nocookie embed with the site player parameters, muted autoplay",
+        "channel": "이가연 - Topic",
+        "official": "the artist’s YouTube Topic channel (official audio)",
+        "tried": [
+          {
+            "videoId": "s8xMmXPDdiQ",
+            "channel": "이가연 - Topic",
+            "state": "playing"
+          }
+        ],
+        "playing": true,
+        "duration": 146,
+        "advancedSeconds": 3.5
+      },
+      "addedBy": "Added by hand at the user’s request (2026-12-13): one of the four songs the artist introduced; reviewed with npm run catalogue -- review.",
+      "facts": {
+        "approved": true,
+        "reason": "The supplied sources support the artist biography, release details, credits, translated release note and lyric commentary. No unresolved factual issue warrants rejection.",
+        "checkedURLs": [
+          "https://sites.google.com/view/gayeonleemusic/profile",
+          "https://sites.google.com/view/gayeonleemusic/career",
+          "https://www.melon.com/song/detail.htm?songId=602754845",
+          "https://www.melon.com/album/detail.htm?albumId=14436021",
+          "https://www.melon.com/artist/detail.htm?artistId=980345",
+          "https://www.southampton.ac.uk/uni-life/international/student-profiles/gayeon-lee.page",
+          "https://music.bugs.co.kr/album/20727463?wl_ref=list_tr_11_tr",
+          "https://music.bugs.co.kr/album/20584132"
+        ],
+        "supportedClaims": [
+          {
+            "claim": "GaYeon Lee is a Seoul-based Korean indie singer-songwriter.",
+            "sourceURL": "https://sites.google.com/view/gayeonleemusic/profile",
+            "evidence": "GaYeon Lee is a Korean indie singer-songwriter based in Seoul, Korea."
+          },
+          {
+            "claim": "Her repertoire includes ballads.",
+            "sourceURL": "https://sites.google.com/view/gayeonleemusic/profile",
+            "evidence": "Her music can be described as K-Indie and ballad."
+          },
+          {
+            "claim": "Her repertoire also includes brighter songs.",
+            "sourceURL": "https://music.bugs.co.kr/album/20584132",
+            "evidence": "통통 튀고 발랄한 느낌이 특징이다."
+          },
+          {
+            "claim": "She speaks six languages.",
+            "sourceURL": "https://sites.google.com/view/gayeonleemusic/profile",
+            "evidence": "speaks six languages"
+          },
+          {
+            "claim": "She has performed in South Korea and the UK.",
+            "sourceURL": "https://sites.google.com/view/gayeonleemusic/profile",
+            "evidence": "across South Korea and the UK"
+          },
+          {
+            "claim": "Her performance venues include pubs, cinemas and outdoor festivals.",
+            "sourceURL": "https://sites.google.com/view/gayeonleemusic/profile",
+            "evidence": "pubs and cinemas, to large scale outdoor festivals"
+          },
+          {
+            "claim": "Her Korean name is 이가연 and her debut single was Rest In Peace in 2016.",
+            "sourceURL": "https://www.melon.com/artist/detail.htm?artistId=980345",
+            "evidence": "아티스트명 이가연 데뷔 2016.05.25 곡재생 Rest In Peace"
+          },
+          {
+            "claim": "She is a solo artist.",
+            "sourceURL": "https://www.melon.com/artist/detail.htm?artistId=980345",
+            "evidence": "유형 솔로 | 여성"
+          },
+          {
+            "claim": "She studied vocal performance at master's level at Southampton in 2023–24.",
+            "sourceURL": "https://sites.google.com/view/gayeonleemusic/career",
+            "evidence": "2023-2024 University of Southampton , Master of Music Performance (Vocal) Graduated"
+          },
+          {
+            "claim": "The university independently identifies her performance degree.",
+            "sourceURL": "https://www.southampton.ac.uk/uni-life/international/student-profiles/gayeon-lee.page",
+            "evidence": "Gayeon Lee MMus Music (Performance), South Korea"
+          },
+          {
+            "claim": "Her first mini album was Think About You in 2025, followed by Should Have Known in 2026.",
+            "sourceURL": "https://sites.google.com/view/gayeonleemusic/career",
+            "evidence": "2026 Digital Single 'Should Have Known' 2025 1st Mini Album ‘Think About You’"
+          },
+          {
+            "claim": "The Korean title of her first mini album is 너를 생각해.",
+            "sourceURL": "https://www.melon.com/artist/detail.htm?artistId=980345",
+            "evidence": "2025년에는 미니 1집 [너를 생각해]를 발매하였다."
+          },
+          {
+            "claim": "Bugs confirms the Korean album title and artist.",
+            "sourceURL": "https://music.bugs.co.kr/album/20727463?wl_ref=list_tr_11_tr",
+            "evidence": "너를 생각해/이가연 - 벅스"
+          },
+          {
+            "claim": "그때 알았어야 했는데 is a single by 이가연 released on August 11, 2026.",
+            "sourceURL": "https://www.melon.com/album/detail.htm?albumId=14436021",
+            "evidence": "[싱글] 앨범명 그때 알았어야 했는데 이가연 발매일 2026.08.11"
+          },
+          {
+            "claim": "Lee wrote the lyrics and music, and 이재현 arranged the song.",
+            "sourceURL": "https://www.melon.com/album/detail.htm?albumId=14436021",
+            "evidence": "Lyrics by 이가연 Composed by 이가연 Arranged by 이재현"
+          },
+          {
+            "claim": "The English release-note quotation faithfully conveys the original Korean sentence.",
+            "sourceURL": "https://www.melon.com/album/detail.htm?albumId=14436021",
+            "evidence": "그땐 정말 사랑인 줄 몰랐지."
+          },
+          {
+            "claim": "The speaker recalls the other person claiming to have attended a gathering while meeting her, immediately followed by the title line.",
+            "sourceURL": "https://www.melon.com/song/detail.htm?songId=602754845",
+            "evidence": "네가 나 만나면서 모임 갔다 말했을 때 그때 알았어야 했는데"
+          },
+          {
+            "claim": "The speaker initially accepted the other person's explanation.",
+            "sourceURL": "https://www.melon.com/song/detail.htm?songId=602754845",
+            "evidence": "그 말이 맞는 줄만 알았어"
+          },
+          {
+            "claim": "The title line returns after the speaker recalls apologising in response to anger.",
+            "sourceURL": "https://www.melon.com/song/detail.htm?songId=602754845",
+            "evidence": "네가 화를 내기에 잘못했다고 말했을 때 그때 알았어야 했는데"
+          },
+          {
+            "claim": "The other person said they could not see the speaker as a woman.",
+            "sourceURL": "https://www.melon.com/song/detail.htm?songId=602754845",
+            "evidence": "네가 날 여자로 볼 순 없다던 게"
+          },
+          {
+            "claim": "The speaker had not understood her own involvement in the wrongdoing.",
+            "sourceURL": "https://www.melon.com/song/detail.htm?songId=602754845",
+            "evidence": "나는 몰랐어 나도 잘못인 줄"
+          },
+          {
+            "claim": "The speaker describes her responsibility in deliberately contradictory terms.",
+            "sourceURL": "https://www.melon.com/song/detail.htm?songId=602754845",
+            "evidence": "내 잘못이기도 아니기도 한 걸"
+          },
+          {
+            "claim": "The other person owed someone honesty.",
+            "sourceURL": "https://www.melon.com/song/detail.htm?songId=602754845",
+            "evidence": "넌 진실해야 할 사람이 있으니까"
+          },
+          {
+            "claim": "The lyrics explicitly refer to deception and another woman's reason to know the truth.",
+            "sourceURL": "https://www.melon.com/song/detail.htm?songId=602754845",
+            "evidence": "어떤 이유로 속이든 간에 그녀는 너의 진실을 알 이유가 너무나 있었으니까"
+          }
+        ],
+        "notes": [
+          "The suggestion that the other person's explanation made their time together seem harmless is a reasonable reading of the surrounding lyrics. The precise causal connection remains interpretive.",
+          "The closing observation about unresolved responsibility preserves the lyric's explicit contradiction.",
+          "Lee Jae-hyeon (이재현) is an acceptable transliteration of the credited arranger's name.",
+          "The debut and single releases are ten calendar years apart. The wording does not claim an exact anniversary.",
+          "The review used the supplied fetched originals and accepted the pipeline's recording and Apple Music verification as instructed. The separate English adaptation was outside scope."
+        ]
+      },
+      "editorial": {
+        "approved": true,
+        "reason": "The introduction is brief and artist-specific. The song description leads with the speaker’s predicament, and the commentary uses concrete lyrical details to explain her uncertainty about responsibility. It distinguishes the speaker from the performer and preserves the unresolved tension. All grade A components are present. Factual verification remains with the separate fact review.",
+        "gradeChecks": [
+          {
+            "key": "t1",
+            "grade": "A",
+            "meets": true,
+            "missing": []
+          }
+        ],
+        "suggestions": [
+          "In lyricNotes.paragraphs[0], simplify “their saying they couldn’t see the speaker as a woman was what made the time together seem harmless” to “When they said they couldn’t see her as a woman, their time together seemed harmless.”",
+          "In lyricNotes.paragraphs[1], consider splitting the long sentence beginning “There was another woman” to make the three people’s roles easier to follow."
+        ]
       }
     }
   }

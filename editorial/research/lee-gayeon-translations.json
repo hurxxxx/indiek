@@ -1,0 +1,61 @@
+{
+  "checked": "2026-12-13",
+  "status": "reviewed-local",
+  "artistId": "lee-gayeon",
+  "trackIds": [
+    "lee-gayeon-i-still",
+    "lee-gayeon-in-case-you-call",
+    "lee-gayeon-not-that-kind",
+    "lee-gayeon-should-have-known"
+  ],
+  "readerQuestion": "Read the four songs GaYeon Lee introduced to indiek in English, alongside the lyric notes on each song page.",
+  "scope": "indiek's own English translations of the complete lyrics of four songs, shown in the lyric section of each song page next to the commentary. No Korean lyrics are republished.",
+  "request": "The site owner asked on 2026-12-13 for all four songs the artist introduced to be translated and published with their lyrics, after the artist, writing to hello@indiek.com on 2026-12-12, allowed indiek to use her songs, profile, photographs, books and links. The artist wrote every lyric; the permission was relayed by the site owner and is recorded here, not as a written licence.",
+  "referenceChoices": [
+    {
+      "source": "skills/indiek-editorial/references/editing.md lyric translation criteria",
+      "technique": "Line-by-line translation in plain conversational English, every stanza and repeat kept in order, Korean pronoun omissions left gender-neutral unless the lyrics establish them."
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.melon.com/song/detail.htm?songId=38966100",
+      "publisher": "Melon",
+      "checked": "2026-12-13",
+      "supports": ["Korean lyrics of 아직, 너를 (I Still)", "Lyrics and music by 이가연, arranged by 이재현"],
+      "method": "Original lyrics read for translation; the Korean text is not stored in the repository."
+    },
+    {
+      "url": "https://www.melon.com/song/detail.htm?songId=39574898",
+      "publisher": "Melon",
+      "checked": "2026-12-13",
+      "supports": ["Korean lyrics of 연락할까 봐 (In Case You Call)", "Lyrics and music by 이가연, arranged by 박진희"],
+      "method": "Original lyrics read for translation; the Korean text is not stored in the repository."
+    },
+    {
+      "url": "https://www.melon.com/song/detail.htm?songId=36694767",
+      "publisher": "Melon",
+      "checked": "2026-12-13",
+      "supports": ["Korean lyrics of 착해 빠진 게 아냐 (Not That Kind)", "Lyrics and music by 이가연, arranged by 오경준"],
+      "method": "Original lyrics read for translation; the Korean text is not stored in the repository."
+    },
+    {
+      "url": "https://www.melon.com/song/detail.htm?songId=602754845",
+      "publisher": "Melon",
+      "checked": "2026-12-13",
+      "supports": ["Korean lyrics of 그때 알았어야 했는데 (Should Have Known)", "Lyrics and music by 이가연, arranged by 이재현", "The line 네가 날 여자로 볼 순 없다던 establishes the speaker as a woman"],
+      "method": "Original lyrics read for translation; the Korean text is not stored in the repository."
+    },
+    {
+      "url": "https://sites.google.com/view/gayeonleemusic/listen",
+      "publisher": "GAYEON MUSIC (official site)",
+      "checked": "2026-12-13",
+      "supports": ["Official English song titles used for the four songs"]
+    }
+  ],
+  "sourceLedger": {
+    "translation": "Written for indiek and labelled “English translation by indiek” on each song page.",
+    "review": "Each translation was checked stanza by stanza against the Melon lyrics by a separate reviewer; the catalogue re-review covers the commentary, and its content hash covers the translation, so any later edit needs a new review.",
+    "permission": "Use relayed by the site owner from the artist's email; not represented as a written licence."
+  }
+}

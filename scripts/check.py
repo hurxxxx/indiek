@@ -313,8 +313,10 @@ runtime=json.loads((dist/'catalogue.js').read_text().removeprefix('export defaul
 story_index=[{**{k:s[k] for k in ['id','slug','title','description','category','published','artistIds','keywords']},'path':f"/stories/{s['slug']}/"} for s in stories]
 artist_names={artist['artistId']:artist['artist'] for artist in artists}
 story_recordings=[
-    {**{key:item[key] for key in ['id','artistId','track','videoId','channel','videoType']},
-     'artist':artist_names[item['artistId']], 'storyPath':f"/stories/{story['slug']}/#story-listening"}
+    {**{key:item[key] for key in ['id','track','videoId','channel','videoType']},
+     **({'artistId':item['artistId'], 'artist':artist_names[item['artistId']]} if 'artistId' in item else {'artist':item['artist']}),
+     **({'videoLabel':item['label']} if item.get('label') else {}),
+     'storyPath':f"/stories/{story['slug']}/#story-listening"}
     for story in stories for item in story.get('listening', []) if 'trackId' not in item
 ]
 if runtime!={**catalogue,'listeningGuides':[g for g in catalogue['listeningGuides'] if g.get('status')!='draft'],'media':media,'stories':story_index,'storyRecordings':story_recordings,'polls':[{'id':poll['id'],'path':f"/polls/{poll['id']}/"} for poll in public_polls]}: errors.append('Stale catalogue; run npm run build')

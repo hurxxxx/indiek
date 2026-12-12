@@ -812,6 +812,24 @@
         "updated": "2026-12-08",
         "published": "2026-12-08"
       }
+    },
+    {
+      "id": "lee-gayeon",
+      "primaryTrackId": "lee-gayeon-i-still",
+      "artist": "GaYeon Lee",
+      "korean": "이가연",
+      "aliases": "이가연 GaYeon Lee Lee Ga Yeon Lee Gayeon Ga Yeon Lee GAYEON MUSIC",
+      "category": "solo",
+      "artistIntro": "GaYeon Lee (이가연) is a Seoul-based indie singer-songwriter of ballads and brighter pop songs. She speaks six languages and has played everywhere from pubs and cinemas to outdoor festivals in Korea and the UK.",
+      "artistSource": "https://sites.google.com/view/gayeonleemusic/profile",
+      "artistSourceName": "GAYEON MUSIC — official artist profile",
+      "artistSourceLanguage": "English",
+      "biography": "She debuted in 2016 with the single “Rest In Peace” and studied music performance (vocal) for a master’s at the University of Southampton in 2023–24. Her first mini album, Think About You (너를 생각해), came out in 2025, and the single “Should Have Known” followed in 2026.",
+      "editorial": {
+        "author": "indiek",
+        "updated": "2026-12-13",
+        "published": "2026-12-13"
+      }
     }
   ],
   "tracks": [
@@ -3947,6 +3965,315 @@
           "language": "Korean"
         }
       }
+    },
+    {
+      "id": "lee-gayeon-i-still",
+      "artistId": "lee-gayeon",
+      "slug": "i-still",
+      "album": "Think About You",
+      "release": "Think About You",
+      "year": "2025",
+      "releaseDate": "2025-05-20",
+      "genre": "INDIE POP",
+      "image": "lee-gayeon-think-about-you.jpg",
+      "track": "I Still",
+      "koreanTitle": "아직, 너를",
+      "duration": "03:02",
+      "provider": "youtube",
+      "videoId": "vi5WWZPbUok",
+      "channel": "이가연 GaYeon Lee",
+      "url": "https://www.youtube.com/watch?v=vi5WWZPbUok",
+      "videoType": "music-video",
+      "videoLabel": "Unofficial music video",
+      "note": "Still in love while getting on with life.",
+      "description": "The speaker of “I Still” (아직, 너를) pictures running into the other person on a walk and imagines how much it would hurt. GaYeon Lee’s song follows someone who wants to get on with their life and keep the memory of the person they loved.",
+      "source": "https://music.apple.com/us/album/think-about-you/1815233406",
+      "sourceName": "GaYeon Lee — Think About You on Apple Music",
+      "sourceLanguage": "English",
+      "extraSources": [
+        {
+          "url": "https://www.melon.com/artist/detail.htm?artistId=980345",
+          "label": "Melon — artist profile (debut and self-written releases)",
+          "language": "Korean"
+        },
+        {
+          "url": "https://music.bugs.co.kr/album/20727463?wl_ref=list_tr_11_tr",
+          "label": "Bugs — mini-album track list, release date and credits",
+          "language": "Korean"
+        },
+        {
+          "url": "https://sites.google.com/view/gayeonleemusic/career",
+          "label": "GAYEON MUSIC — official discography",
+          "language": "English"
+        },
+        {
+          "url": "https://www.southampton.ac.uk/uni-life/international/student-profiles/gayeon-lee.page",
+          "label": "University of Southampton — student profile, MMus Music (Performance)",
+          "language": "English"
+        },
+        {
+          "url": "https://www.melon.com/album/detail.htm?albumId=11812091",
+          "label": "Melon — Think About You (너를 생각해): album note and credits",
+          "language": "Korean"
+        }
+      ],
+      "guideTags": [
+        "distinct-voices"
+      ],
+      "listeningNote": "“I Still” is the title track of Think About You, released on May 20, 2025, with Park Jin-hee on piano and Lee Jae-hyeon on guitar. The album’s note addresses the record “to you, who was never mine”, and it also includes an acoustic version of the song.",
+      "credits": "Lyrics by GaYeon Lee; music by GaYeon Lee; arranged by Lee Jae-hyeon (이재현).",
+      "lyricNotes": {
+        "heading": "The thought of running into you",
+        "themes": [
+          "Lingering affection",
+          "Moving forward"
+        ],
+        "paragraphs": [
+          "The speaker begins by saying they have no wish to know how the other person is doing. Then they picture bumping into them on a walk, and the thought alone feels like an ache in the chest. An ordinary outing is enough to show how close that feeling still is.",
+          "The song keeps coming back to the image of taking one step at a time. The speaker wants to keep going and sees a place in that future for the memory of having loved this person. By the final repetitions, love is something the speaker can say directly. The hurt and the wish to carry on are both still there."
+        ],
+        "source": {
+          "url": "https://music.bugs.co.kr/track/33542361",
+          "label": "Bugs — lyrics for “I Still”",
+          "language": "Korean"
+        },
+        "translation": {
+          "label": "English translation by indiek",
+          "stanzas": [
+            "I say I don’t want to know\nhow you’ve been,\nbut just the thought of running into you while I’m out walking\nmakes me feel like my heart would ache",
+            "But leaving behind the hurt you gave me,\nI’m moving forward, one step at a time",
+            "Even if, inside me,\nI still can’t forget you,\nI won’t let it trample me\nand make me stop",
+            "I still want to see you,\njust once, someday\nI won’t try to forget you\nI’ll remember you just the way I loved you",
+            "But leaving behind the hurt you gave me,\nI’m moving forward, one step at a time",
+            "Even if, inside me,\nI still can’t forget you,\nI won’t let it trample me\nand make me stop",
+            "I still want to see you,\njust once, someday\nI won’t try to forget you,\njust the way I loved you",
+            "I can’t forget you\nbecause I still love you\nand it hurts me\nso much I can’t stop",
+            "I still want to see you,\njust once, someday\nI won’t try to forget you,\njust the way I loved you\nI love you, I love you, I love you\nI love you"
+          ]
+        }
+      }
+    },
+    {
+      "id": "lee-gayeon-not-that-kind",
+      "artistId": "lee-gayeon",
+      "slug": "not-that-kind",
+      "album": "Not That Kind",
+      "release": "Not That Kind - Single",
+      "year": "2023",
+      "releaseDate": "2023-08-11",
+      "genre": "INDIE FOLK",
+      "image": "lee-gayeon-not-that-kind.jpg",
+      "track": "Not That Kind",
+      "koreanTitle": "착해 빠진 게 아냐",
+      "duration": "02:03",
+      "provider": "youtube",
+      "videoId": "legRxIIOkCg",
+      "channel": "이가연 - Topic",
+      "url": "https://www.youtube.com/watch?v=legRxIIOkCg",
+      "videoType": "audio",
+      "note": "A retort to the idea of being too nice.",
+      "description": "In the Korean title of “Not That Kind” (착해 빠진 게 아냐), the speaker pushes back against the idea that they’re nice to a fault. The release notes on Bugs describe the hurt behind that reply as the disappointment of being taken for granted.",
+      "source": "https://music.apple.com/us/album/not-that-kind-single/1702008960",
+      "sourceName": "GaYeon Lee — Not That Kind - Single on Apple Music",
+      "sourceLanguage": "English",
+      "extraSources": [
+        {
+          "url": "https://music.bugs.co.kr/album/20584132",
+          "label": "Bugs — single release notes, track list and credits",
+          "language": "Korean"
+        },
+        {
+          "url": "https://sites.google.com/view/gayeonleemusic/career",
+          "label": "GAYEON MUSIC — official discography",
+          "language": "English"
+        },
+        {
+          "url": "https://www.melon.com/album/detail.htm?albumId=11304290",
+          "label": "Melon — 착해 빠진 게 아냐: release note and credits",
+          "language": "Korean"
+        }
+      ],
+      "guideTags": [
+        "distinct-voices"
+      ],
+      "listeningNote": "The release note describes a bouncy, bright song whose melody and lyrics carry a little sting. The single came out on August 11, 2023, her first in about three years and five months.",
+      "credits": "Lyrics by GaYeon Lee; music by GaYeon Lee; arranged by O Gyeong-jun (오경준).",
+      "lyricNotes": {
+        "heading": "Nice, not a pushover",
+        "themes": [
+          "Self-respect",
+          "Frustration"
+        ],
+        "paragraphs": [
+          "“Not That Kind” lists small slights: calls that go unanswered, hours of waiting, a gift chosen with care that never gets a thank-you. The speaker has kept smiling and agreeing, and now finds that getting angry is treated as the strange thing to do.",
+          "The chorus line, 착해 빠진 게 아냐, says the speaker is not simply nice to a fault; the official English title, “Not That Kind”, makes the same point. The bridge keeps the demand modest. Anyone makes small mistakes, and one word would have been enough. The song ends tired of being hurt by careless words, asking for no more than ordinary courtesy."
+        ],
+        "source": {
+          "url": "https://www.melon.com/song/detail.htm?songId=36694767",
+          "label": "Original lyrics and credits on Melon",
+          "language": "Korean"
+        },
+        "translation": {
+          "label": "English translation by indiek",
+          "stanzas": [
+            "When I call first, you never pick up\nYou keep me waiting for hours and don’t say a word\nFor the gift I took such care to choose, one word would have done\nI don’t want anything more, just a thank-you",
+            "Now you’ve made getting angry seem like the strange thing\nYou’re so frustrating, what am I supposed to do?\nIs it because I’m easy to push around, or are you just\nsomeone who says things like that easily?",
+            "I kept smiling and agreeing with you,\nand I guess you never think about how anyone else feels\nYou can’t do that, you’ll be sorry\nI’m not nice to a fault",
+            "Never thinking that I was waiting for you to answer me,\nyou’re busy saying only what you want to say to my face\nYou stab me with words that hurt,\nand if I hold it in, then finally say one thing, you’ll ask what’s wrong with me",
+            "Now you’ve made getting angry seem like the strange thing\nYou’re so frustrating, what am I supposed to do?\nIs it because I’m easy to push around, or are you just\nsomeone who says things like that easily?",
+            "I kept smiling and agreeing with you,\nand I guess you never think about how anyone else feels\nYou can’t do that, you’ll be sorry\nI’m not nice to a fault",
+            "A little wrong like that, a small mistake,\nanyone can make one\nIt’s not that I don’t know that\nOne word would have been enough",
+            "I’m tired now of being hurt\nby the rude way you talk\nI suppose I looked kind, looked gentle,\nso you just spat those words out",
+            "I kept smiling and agreeing with you,\nand I guess you never think about how anyone else feels\nYou can’t do that, you’ll be sorry\nI’m not nice to a fault"
+          ]
+        }
+      }
+    },
+    {
+      "id": "lee-gayeon-in-case-you-call",
+      "artistId": "lee-gayeon",
+      "slug": "in-case-you-call",
+      "album": "연락할까 봐",
+      "release": "연락할까 봐 - Single",
+      "year": "2025",
+      "releaseDate": "2025-08-11",
+      "genre": "BALLAD",
+      "image": "lee-gayeon-in-case-you-call.jpg",
+      "track": "In Case You Call",
+      "koreanTitle": "연락할까 봐",
+      "duration": "03:02",
+      "provider": "youtube",
+      "videoId": "J9a5E9nZTVo",
+      "channel": "이가연 - Topic",
+      "url": "https://www.youtube.com/watch?v=J9a5E9nZTVo",
+      "videoType": "audio",
+      "note": "Hoping for a reply, even an angry one.",
+      "description": "The speaker of “In Case You Call” (연락할까 봐) would take any reply at all, even a call made in anger.",
+      "source": "https://music.apple.com/us/album/%EC%97%B0%EB%9D%BD%ED%95%A0%EA%B9%8C-%EB%B4%90-single/1831704185",
+      "sourceName": "GaYeon Lee — 연락할까 봐 - Single on Apple Music",
+      "sourceLanguage": "English",
+      "extraSources": [
+        {
+          "url": "https://www.melon.com/song/detail.htm?songId=39574898",
+          "label": "Melon — lyrics and credits",
+          "language": "Korean"
+        },
+        {
+          "url": "https://sites.google.com/view/gayeonleemusic/listen",
+          "label": "GAYEON MUSIC — official English song titles",
+          "language": "English"
+        },
+        {
+          "url": "https://www.melon.com/album/detail.htm?albumId=12017641",
+          "label": "Melon — 연락할까 봐: release note and credits",
+          "language": "Korean"
+        }
+      ],
+      "guideTags": [
+        "distinct-voices"
+      ],
+      "listeningNote": "The introduction samples Dvořák’s Humoresque, which the release note says gives the song its wistful, tender air; Park Jin-hee plays the piano and strings. The single came out on August 11, 2025, and her official site lists it as “In Case You Call”.",
+      "credits": "Lyrics by GaYeon Lee; music by GaYeon Lee; arranged by Park Jin-hee (박진희).",
+      "lyricNotes": {
+        "heading": "Any reply at all",
+        "themes": [
+          "Longing",
+          "Waiting"
+        ],
+        "paragraphs": [
+          "The speaker of “In Case You Call” would settle for any reply. They imagine the other person getting in touch only to say how much they hate what the speaker is doing, or turning up out of irritation, wanting to know why. Even an angry call would mean contact.",
+          "The verses place the song a year on from something, around the same time of year. The speaker keeps singing songs about the person and still cannot reach them. The last section turns to what they would accept: even if a way to forget appeared, and even if meeting again hurt far more, they would still choose to see the person, because with them nothing else would matter."
+        ],
+        "source": {
+          "url": "https://www.melon.com/song/detail.htm?songId=39574898",
+          "label": "Original lyrics and credits on Melon",
+          "language": "Korean"
+        },
+        "translation": {
+          "label": "English translation by indiek",
+          "stanzas": [
+            "Maybe you’ll call, even just because you’re angry,\nto tell me you really hate it when I do this\nMaybe you’ll show up, even just because you’re annoyed,\nwondering why on earth I’m like this",
+            "I miss you so much I feel like I can’t breathe\nMaybe it’s because it’s this time of year, a year on\nHowever many songs about you I sing,\nI guess I still can’t get to your side",
+            "Even if a way to forget you came along,\neven if it hurt hundreds, thousands of times more, I’d want to meet you,\nto love you, to go anywhere\nAs long as I had you, nothing else would matter",
+            "Maybe you’ll call, even just because you’re angry,\nto tell me you really hate it when I do this\nMaybe you’ll show up, even just because you’re annoyed,\nwondering why on earth I’m like this",
+            "I miss you so much I feel like I can’t breathe\nMaybe it’s because it’s this time of year, a year on\nHowever many songs about you I sing,\nI guess I still can’t get to your side",
+            "Even if a way to forget you came along,\neven if it hurt hundreds, thousands of times more, I’d want to meet you,\nto love you, to go anywhere\nAs long as I had you, nothing else would matter\nAs long as I had you, I could love everything"
+          ]
+        }
+      }
+    },
+    {
+      "id": "lee-gayeon-should-have-known",
+      "artistId": "lee-gayeon",
+      "slug": "should-have-known",
+      "album": "그때 알았어야 했는데",
+      "release": "그때 알았어야 했는데 - Single",
+      "year": "2026",
+      "releaseDate": "2026-08-11",
+      "genre": "INDIE FOLK",
+      "image": "lee-gayeon-should-have-known.jpg",
+      "track": "Should Have Known",
+      "koreanTitle": "그때 알았어야 했는데",
+      "duration": "02:26",
+      "provider": "youtube",
+      "videoId": "s8xMmXPDdiQ",
+      "channel": "이가연 - Topic",
+      "url": "https://www.youtube.com/watch?v=s8xMmXPDdiQ",
+      "videoType": "audio",
+      "note": "Seeing too late what the excuses were for.",
+      "description": "The speaker of “Should Have Known” (그때 알았어야 했는데) goes back over the excuses she accepted and realises that someone else was being deceived, and that she had a part in it.",
+      "source": "https://music.apple.com/us/album/%EA%B7%B8%EB%95%8C-%EC%95%8C%EC%95%98%EC%96%B4%EC%95%BC-%ED%96%88%EB%8A%94%EB%8D%B0-single/6798496812",
+      "sourceName": "GaYeon Lee — 그때 알았어야 했는데 - Single on Apple Music",
+      "sourceLanguage": "English",
+      "extraSources": [
+        {
+          "url": "https://www.melon.com/song/detail.htm?songId=602754845",
+          "label": "Melon — lyrics and credits",
+          "language": "Korean"
+        },
+        {
+          "url": "https://sites.google.com/view/gayeonleemusic/career",
+          "label": "GAYEON MUSIC — official discography (“Should Have Known”, 2026)",
+          "language": "English"
+        },
+        {
+          "url": "https://www.melon.com/album/detail.htm?albumId=14436021",
+          "label": "Melon — 그때 알았어야 했는데: release note and credits",
+          "language": "Korean"
+        }
+      ],
+      "guideTags": [
+        "distinct-voices"
+      ],
+      "listeningNote": "The single came out on August 11, 2026, ten years after her debut single. Its release note is one line: “Back then, I really didn’t know it was love.”",
+      "credits": "Lyrics by GaYeon Lee; music by GaYeon Lee; arranged by Lee Jae-hyeon (이재현).",
+      "lyricNotes": {
+        "heading": "Looking back at the signs",
+        "themes": [
+          "Deception",
+          "Hindsight"
+        ],
+        "paragraphs": [
+          "“Should Have Known” goes back over explanations the speaker once accepted from the other person. Hindsight changes what they meant: they said they were at a get-together when they were with the speaker, and their saying they couldn’t see the speaker as a woman was what made the time together seem harmless. The title line comes after the get-together and again after the time the speaker apologised because they were angry.",
+          "The chorus is where the speaker sees her own part. There was another woman, a “she” the other person needed to be honest with and who had every reason to know the truth, and the speaker had gone along with the excuses without knowing she was in the wrong too. She calls it her fault and not her fault. The song sets her not knowing beside the other person’s deception and does not settle which weighs more."
+        ],
+        "source": {
+          "url": "https://www.melon.com/song/detail.htm?songId=602754845",
+          "label": "Original lyrics and credits on Melon",
+          "language": "Korean"
+        },
+        "translation": {
+          "label": "English translation by indiek",
+          "stanzas": [
+            "When you were with me but said you’d gone to a get-together,\nI should have known then\nYou said it wasn’t a lie, just something you couldn’t help,\nand I just believed you were right",
+            "You said that with trust on both sides, things like this didn’t matter,\nthat bringing it up would only make things a hassle\nWhatever anyone said, it was “you’re right, you’re right,”\nso again I just believed it",
+            "I didn’t know I was in the wrong too\nYou said it was so, so I believed it\nIt was my fault and not my fault,\nbecause you have someone you should be honest with\nI didn’t know you were in the wrong, either\nWhatever the reason you deceived her,\nshe had every reason\nto know the truth about you",
+            "When you got angry and I said I was sorry,\nI should have known then\nIt became the biggest reason\nthat made me cry and hurt, every time",
+            "You said that with trust on both sides, things like this didn’t matter,\nthat you couldn’t see me as a woman\nWhatever anyone said, it was “you’re right, you’re right,”\nso again I just believed it",
+            "I didn’t know I was in the wrong too\nYou said it was so, so I believed it\nIt was my fault and not my fault,\nbecause you have someone you should be honest with\nI didn’t know you were in the wrong, either\nWhatever the reason you deceived her,\nshe had every reason\nto know the truth about you"
+          ]
+        }
+      }
     }
   ],
   "featuredArtists": [
@@ -4039,6 +4366,13 @@
       "id": "10cm",
       "image": "10cm-cam-profile.jpg",
       "alt": "Black-and-white official portrait of 10CM's Kwon Jung-yeol in round glasses and a dark knit cardigan",
+      "position": "50% 30%",
+      "kind": "portrait"
+    },
+    {
+      "id": "lee-gayeon",
+      "image": "lee-gayeon-profile.jpg",
+      "alt": "GaYeon Lee smiling over her shoulder in a grey knit top against a pale grey background",
       "position": "50% 30%",
       "kind": "portrait"
     }
