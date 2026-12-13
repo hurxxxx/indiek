@@ -5,7 +5,7 @@
   "unlisted": true,
   "category": "Scenes & people",
   "title": "Singer-Songwriter GaYeon Lee, in Four Songs",
-  "description": "The Seoul-based singer-songwriter’s picks include a ballad sampling Dvořák’s Humoresque and a song about unrequited love. English translations of the lyrics are available for all four songs.",
+  "description": "The Seoul-based singer-songwriter’s picks include a ballad sampling Dvořák’s Humoresque and a song about unrequited love.",
   "authorId": "indiek",
   "published": "2026-12-13",
   "updated": "2026-12-13",
@@ -440,12 +440,12 @@
     }
   ],
   "review": {
-    "contentHash": "7b20d6657dc0d86d6699ecacda7a55d01bea87ac6a7a57ec72bc1a9bc35997e3",
+    "contentHash": "985cf3534c9866bbb8814c65b2fef9cc55e602852bb98bebe2881793d01c2fd4",
     "skillRevision": "39ef06ca3ee2f839687f36b275dcf01060829886993c52200d8607416b0b634d",
-    "checkedAt": "2026-12-13T13:26:04.769Z",
+    "checkedAt": "2026-12-13T14:17:58.123Z",
     "facts": {
       "approved": true,
-      "reason": "The supplied public texts and the artist’s direct revisions support the article’s material claims. The song interpretations are consistent with the Korean lyrics and the songwriter’s account. The release dates, musical credits, education, performances and four books are corroborated. The artist’s correspondence supports the personal recollections and translation collaboration. Approval applies to the current unlisted feature only. Public listing remains unapproved.",
+      "reason": "Reviewed the complete shortened feature against the source evidence and the artist’s documented contributions. The release note identifies the Humoresque sample and the song sections support the description of unrequited love. The factual claims and source attributions in the body remain supported.",
       "issues": [],
       "checkedURLs": [
         "https://www.melon.com/artist/detail.htm?artistId=980345",
@@ -708,19 +708,19 @@
     },
     "editorial": {
       "approved": true,
-      "reason": "Approved for the supplied unlisted revision dated 2026-12-13. The opening accurately acknowledges Lee’s selections, favourite and revision of the English prose. The supplied correspondence establishes the provenance of her contribution. Her [official career record](https://sites.google.com/view/gayeonleemusic/career) supports the release chronology, Southampton degree, radio work and subsequent English performances. [Melon](https://www.melon.com/artist/detail.htm?artistId=980345) corroborates her debut and first mini-album. Several individual Melon records were inaccessible during this review, limiting independent verification of detailed credits and quotations. No substantive contradiction or evidence of imitation emerged. Approval does not authorize public listing.",
+      "reason": "The revised deck is accurate and concise. The opening credits Lee’s selection and English revisions, and the body clearly attributes release-note observations. The intentional lyrics links remain useful. Editorial approval applies only to this unlisted revision. Public listing remains pending artist approval.",
       "issues": [],
-      "contribution": "Lee’s own four selections give unfamiliar readers a personal introduction to her catalogue. The explanation of the double meaning in 연락할까 봐, the modest expectation of thanks in “Not That Kind” and the changing understanding of responsibility in “Should Have Known” give each selection a distinct purpose. Her radio recollection adds firsthand context unavailable from release metadata alone.",
+      "contribution": "Lee’s own four-song selection gives newcomers a listening route, with specific insights into the ambiguity of 연락할까 봐, the Dvořák sample and the modest wish for a thank-you in “Not That Kind.”",
       "referenceIds": [
         "nick-parannoul",
-        "fishmans-long-season"
+        "fishmans-long-season",
+        "himang-korean-indie"
       ],
       "comparisons": [
-        "[Nick Caceres’s Parannoul interview](https://nicholasc2002271.wixsite.com/nickc/copy-of-interview-w-matt-cruz-from-lr) demonstrates the value of record-specific artist testimony. Lee’s selections and recollections serve that purpose independently. The feature borrows neither the interviewer’s voice nor his encounters.",
-        "[Joshua Minsoo Kim’s Long Season retrospective](https://pitchfork.com/reviews/albums/fishmans-long-season/) connects documented creative decisions with musical details. The Dvořák passage similarly identifies a specific compositional choice while crediting the release note. No distinctive imagery or narrative sequence carries over.",
-        "[When Fromm sings to you](https://indiek.com/stories/when-fromm-sings-to-you/) and [Huiwon, from a flash to a spark](https://indiek.com/stories/huiwon-light-and-birth/) share indiek’s practice of placing lyric details beside recording credits. Lee’s artist-selected sequence, disclosed collaboration and concluding profile give this feature a distinct structure. No material phrasing overlap was identified."
+        "The artist-led selection and concrete musical details reflect the supplied references’ techniques without apparent borrowing.",
+        "The correspondence-led opening differs from the supplied Fromm, YdBB, Yerin Baek and youra openings. Each song earns its place through a distinct detail."
       ]
     },
-    "method": "Separate factual and editorial reviews of the revised feature. The songwriter supplied the English revision, performance photograph and TikTok account directly. Published source evidence was checked against fresh copies."
+    "method": "Fact review of the complete revision, including fresh verification of its cited evidence, and a separate editorial review after the translation availability sentence was removed from the deck."
   }
 }
