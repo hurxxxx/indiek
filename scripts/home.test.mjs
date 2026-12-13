@@ -138,6 +138,24 @@ test('a special feature leads with its own story, so the magazine lead moves to 
   section(data,'special').enabled=true;
   assert.ok(!section(resolveHome(data,{...context,stories}),'discover').features.some(f=>f.image===image));
 });
+test('an unlisted, paused feature also holds its artist from automatic home placements',()=>{
+  const {data,stories}=specialFixture();
+  const feature=section(data,'special');
+  feature.enabled=false;
+  const story=stories.find(s=>s.id===feature.storyId);
+  story.unlisted=true;
+  section(data,'discover').spotlightArtistIds=[feature.artistId];
+  const held=resolveHome(data,{...context,stories});
+  const discover=section(held,'discover');
+  assert.equal(held.heldArtistPath,'/artists/gongwon/');
+  assert.ok(!discover.features.some(f=>f.id===feature.artistId));
+  assert.ok(!discover.tracks.some(t=>t.artistId===feature.artistId));
+  assert.deepEqual(discover.spotlights,[]);
+  story.unlisted=false;
+  const restored=resolveHome(data,{...context,stories});
+  assert.ok(section(restored,'discover').features.some(f=>f.id===feature.artistId));
+  assert.equal(restored.heldArtistPath,undefined);
+});
 test('a hidden special can keep its draft without featuring it elsewhere on the home page',()=>{
   const {data,stories}=specialFixture();
   stories.find(story=>story.id==='special-story').status='draft';

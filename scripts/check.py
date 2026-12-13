@@ -241,11 +241,15 @@ directory=pages.get((dist/'artists/index.html').resolve())
 artist_ids=[r['artistId'] for r in artists]
 discover=home_sections.get('discover')
 expected_hero=list(dict.fromkeys([f['id'] for f in discover['features']]+[f['id'] for f in catalogue['featuredArtists']]+artist_ids)) if discover else []
+held_artists={s['artistId'] for s in home_source['sections'] if s['type']=='special' and not s['enabled'] and f"/stories/{s['storyId']}/" in unlisted_paths}
+expected_hero=[id for id in expected_hero if id not in held_artists]
+if any(urlsplit(ref).path.startswith(f'/artists/{id}/') for ref in home.refs for id in held_artists):
+    errors.append('Home links to the artist of a paused, unlisted special')
 if home.hero_artists!=expected_hero: errors.append('Home hero must include all artists in configured order')
 if not directory or sorted(directory.directory_artists)!=sorted(artist_ids): errors.append('Artist directory must include each artist and editor pick exactly once')
 if f'Browse all {len(artist_ids)} artists' not in (dist/'index.html').read_text(): errors.append('Home directory link count does not match all artists')
 room_ids=list(dict.fromkeys(discover['trackOrder']+[r['id'] for r in tracks])) if discover else []
-expected_room=[(id,track_path(by_id[id])) for id in room_ids]
+expected_room=[(id,track_path(by_id[id])) for id in room_ids if by_id[id]['artistId'] not in held_artists]
 if home.room_tracks!=expected_room: errors.append('Listening room does not match the complete catalogue')
 if home.room_count!=(len(expected_room) if discover else None): errors.append('Listening room count does not match its tracks')
 if 'undefined' in (dist/'index.html').read_text(): errors.append('Undefined content on the homepage')

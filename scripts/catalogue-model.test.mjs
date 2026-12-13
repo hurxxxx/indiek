@@ -173,6 +173,11 @@ test('an isolated build renders multiple songs, unique anchors and artist counts
     cpSync(path.join(root,'dist/assets'),path.join(dir,'dist/assets'),{recursive:true});
     cpSync(path.join(root,'dist/favicon.svg'),path.join(dir,'dist/favicon.svg'));
     const data = withSecondSong();
+    // This fixture exercises the complete home catalogue outside an artist review.
+    const homeFile = path.join(dir,'content/home.json');
+    const homeConfig = JSON.parse(readFileSync(homeFile,'utf8'));
+    homeConfig.sections = homeConfig.sections.filter(section=>section.type!=='special');
+    writeFileSync(homeFile,JSON.stringify(homeConfig));
     data.artists.find(artist=>artist.id==='gongwon').primaryTrackId = 'gongwon-test-track';
     data.tracks.find(track=>track.id==='gongwon').featuredArtistIds = ['yebit'];
     // The added song has no background yet, so its page must stay out of search.

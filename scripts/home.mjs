@@ -160,7 +160,7 @@ export function resolveHome(source, context) {
   context = {...context, allStories:context.stories || [], stories:publicStories(context.stories || []), tracks:[...catalogue.records,catalogue.editorPick], guides:getListeningGuides(catalogue),
     specialStoryIds:source.sections.filter(section => section?.type === 'special' && section.enabled === true).map(section => section.storyId)};
   const ids = new Set(), types = new Set();
-  const sections = source.sections.map(section => {
+  const configured = source.sections.map(section => {
     const type = Object.hasOwn(sectionTypes,section?.type) && sectionTypes[section.type];
     if (!type) fail(`unknown section type: ${section?.type}`);
     object(section,['id','type','enabled','copy',...(type.fields || [])],'section');
@@ -173,7 +173,16 @@ export function resolveHome(source, context) {
     for (const key of type.optionalCopy || []) if (key in section.copy) text(section.copy[key],`${section.id}.copy.${key}`);
     // Validate references even while hidden, so re-enabling cannot expose stale content.
     return {...section,...type.resolve?.(section,context)};
-  }).filter(section => section.enabled);
+  });
+  const sections = configured.filter(section => section.enabled);
+  const heldSpecial = configured.find(section => section.type === 'special' && !section.enabled && section.story.unlisted);
+  const discover = sections.find(section => section.type === 'discover');
+  if (heldSpecial && discover) {
+    const id = heldSpecial.artistId;
+    discover.features = discover.features.filter(feature => feature.id !== id);
+    discover.tracks = discover.tracks.filter(track => artistId(track) !== id);
+    discover.spotlights = discover.spotlights.filter(spotlight => artistId(spotlight.record) !== id);
+  }
 
   // Reserve hero photographs first, then story/pick/guide art. Reordering sections
   // never duplicates an image or changes which section owns it.
@@ -204,7 +213,7 @@ export function resolveHome(source, context) {
       return {...guide,cardArtwork:artwork};
     });
   }
-  return {title:source.title,description:source.description,sections};
+  return {title:source.title,description:source.description,sections,heldArtistPath:heldSpecial && artistPath(heldSpecial.record)};
 }
 
 function templateSection(name) {
@@ -223,6 +232,10 @@ export function renderHome(home, context) {
   const lead = home.sections.find(section=>section.type==='story')?.story;
   const special = home.sections.find(section=>section.type==='special')?.story;
   context = {...context,excludePaths:[lead,special].filter(Boolean).map(storyPath)};
+  if (home.heldArtistPath) {
+    context.entries = context.entries.filter(entry => !entry.path.startsWith(home.heldArtistPath));
+    context.updates = context.updates.filter(update => !update.path?.startsWith(home.heldArtistPath));
+  }
   const html = home.sections.map(section=>sectionTypes[section.type].render(section,context));
   const has = type => home.sections.some(section=>section.type===type);
   if (!has('masthead')) html.unshift('<h1 class="sr-only">indiek</h1>');
