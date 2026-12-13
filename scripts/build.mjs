@@ -2,7 +2,7 @@ import {readFileSync, writeFileSync, mkdirSync, copyFileSync,rmSync} from 'node:
 import {fileURLToPath} from 'node:url';
 import path from 'node:path';
 import {loadStories,storyListeningRecords,validateStory} from './editorial/content.mjs';
-import {publicStories,storyIndex,storyPath} from '../site/stories.mjs';
+import {publishedStories,storyIndex,storyPath} from '../site/stories.mjs';
 import {storyViews,storyPromotion} from './story-pages.mjs';
 import {spawnSync} from 'node:child_process';
 import {loadCatalogue} from './catalogue.mjs';
@@ -31,16 +31,17 @@ const playbackRecords = getPlaybackRecords(catalogue);
 const version = '20261110-participation';
 const authors=JSON.parse(read('content/authors.json'));
 const allStories=loadStories(root);
-const stories=publicStories(allStories);
-for(const s of stories) {
+const pageStories=publishedStories(allStories);
+const stories=pageStories.filter(story => !story.unlisted);
+for(const s of pageStories) {
   validateStory(s,{authors,tracks:all,approved:true});
   const pictures = [s.cover, ...s.blocks.filter(block => block.type === 'image')].filter(Boolean);
   for (const picture of pictures) {
     if (!media[picture.file] || !rights.images.some(image => image.file === picture.file)) throw new Error(`Uncredited story image: ${s.id}/${picture.file}`);
   }
 }
-if(new Set(stories.map(s=>s.slug)).size!==stories.length||new Set(stories.map(s=>s.id)).size!==stories.length)throw new Error('Duplicate story identity');
-const storyRecordings = stories.flatMap(story => storyListeningRecords(story,all).filter(recording => recording.storyPath));
+if(new Set(pageStories.map(s=>s.slug)).size!==pageStories.length||new Set(pageStories.map(s=>s.id)).size!==pageStories.length)throw new Error('Duplicate story identity');
+const storyRecordings = pageStories.flatMap(story => storyListeningRecords(story,all).filter(recording => recording.storyPath));
 getPlaybackRecords({...catalogue,storyRecordings});
 const storyView=storyViews({stories,authors,media,tracks:all,pick,images:rights.images});
 const homeConfig=resolveHome(JSON.parse(read('content/home.json')),{catalogue,stories:allStories,media,rights});
@@ -48,7 +49,7 @@ const polls=validatePolls(JSON.parse(read('content/polls.json')),all);
 const pagePolls=polls.filter(poll=>poll.status!=='draft'||preview);
 const lastmod = lastmodTracker(root);
 rmSync(path.join(root,'dist/stories'),{recursive:true,force:true});
-for (const story of allStories.filter(story => !stories.includes(story))) {
+for (const story of allStories.filter(story => !pageStories.includes(story))) {
   rmSync(path.join(root, 'dist', shareImagePath(storyPath(story))), {force:true});
 }
 // Draft polls appear only in local previews; a publication build removes any preview output.
@@ -378,10 +379,10 @@ function pollMain(poll) {
 const home = renderHome(homeConfig,{catalogue,media,entries,updates,preview,photoCredit,guideCards,storyHome:storyView.home,template:name=>read(`site/templates/${name}`)});
 page('/',homeConfig.title,homeConfig.description,home,'home-page');
 page('/stories/','Stories | indiek','Stories about Korean music: the choices behind a song, the people around it, and where to listen next.',storyView.index);
-for(const s of stories){
+for(const s of pageStories){
   const author=authors.find(a=>a.id===s.authorId);
-  page(storyPath(s),`${s.title} | indiek`,s.description,storyView.article(s),'story-detail',{author:author.name,authorType:author.type,authorURL:author.url,published:s.published,updated:s.updated});
-  promotionItems.push(storyPromotion(s));
+  page(storyPath(s),`${s.title} | indiek`,s.description,storyView.article(s),'story-detail',{author:author.name,authorType:author.type,authorURL:author.url,published:s.published,updated:s.updated},{noindex:s.unlisted});
+  if(!s.unlisted) promotionItems.push(storyPromotion(s));
 }
 
 page('/artists/','Korean artists A–Z | indiek','Browse Korean bands and solo artists, find a song and get to know the people behind it. Artist stories and official recordings, with more to come.',`<main id="main" class="wrap artist-directory" data-artist-directory>

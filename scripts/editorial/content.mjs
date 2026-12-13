@@ -5,7 +5,7 @@ import {storyPath} from '../../site/stories.mjs';
 
 export const digest = value => createHash('sha256').update(typeof value === 'string' ? value : JSON.stringify(value)).digest('hex');
 export function storyDigest(story) {
-  const {review,status,...content} = story;
+  const {review,status,unlisted,...content} = story;
   return digest(content);
 }
 export function skillRevision(root) {
@@ -42,6 +42,7 @@ export function storyListeningRecords(story,tracks) {
 
 export function validateStory(s,{authors,tracks,approved=false}={}) {
   if(!s||!id(s.id)||s.slug!==s.id||!['draft','published'].includes(s.status))throw new Error('Invalid story identity or state');
+  if(s.unlisted!==undefined && typeof s.unlisted!=='boolean')throw new Error('Invalid story visibility');
   if(!['Song stories','Listening paths','Scenes & people'].includes(s.category))throw new Error('Unknown story category');
   if(!date(s.published)||!date(s.updated)||s.updated<s.published)throw new Error('Invalid story dates');
   for(const k of ['title','description','authorId'])if(typeof s[k]!=='string'||!s[k].trim())throw new Error(`Missing story ${k}`);

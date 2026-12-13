@@ -18,7 +18,7 @@ export async function prepareStory({root,config,store,catalogue,recentPosts=[],n
   if(!request&&store.posts.some(p=>p.kind==='story'&&active(p)&&koreanDay(new Date(p.scheduledAt))===day))return {status:'story-already-prepared',day};
   const item=request?catalogue.items.find(i=>i.kind==='story'&&i.id===request.storyId):storyCandidate(catalogue.items,store.posts,recentPosts);
   if(!item)return null;
-  const story=loadStories(root).find(s=>s.id===item.id&&s.status==='published');
+  const story=loadStories(root).find(s=>s.id===item.id&&s.status==='published'&&!s.unlisted);
   if(!story||storyDigest(story)!==item.revision)throw new Error('Published story differs from this checkout; sync before preparing its social post');
   const brief=request?.brief,media=brief?.media;
   const photo=media&&!ask?await verifyStoryPhoto(media,fetch,{cacheDirectory:path.join(root,'promotion/state/media')}):null;

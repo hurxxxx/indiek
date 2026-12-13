@@ -150,6 +150,7 @@ export async function verifyLive(post,fetcher=fetch) {
   const response=await fetcher(url,{redirect:'error',signal:AbortSignal.timeout(15000)});
   if(!response.ok||!response.headers.get('content-type')?.includes('text/html'))throw new Error('Source page is not public.');
   const html=await response.text();
+  if(post.kind==='story'&&html.includes('<meta name="robots" content="noindex">'))throw new Error('Article is unlisted; hold this post.');
   if(post.kind==='story'&&!html.includes(`data-story-revision="${post.storyRevision}"`))throw new Error('Article changed after caption review; prepare a new reviewed caption');
   if(!html.includes(`href="${url.href}"`)||!html.includes(post.sourceDescription.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))))throw new Error('Published source differs from the prepared selection.');
   let imageReceipt;

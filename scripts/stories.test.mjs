@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {publicStories,storyIndex,searchStories} from '../site/stories.mjs';
+import {publishedStories,publicStories,storyIndex,searchStories} from '../site/stories.mjs';
 import {getPlaybackRecords,navigationSection} from '../site/shared.mjs';
 import {validateStory,storyDigest,skillRevision,storyListeningRecords} from './editorial/content.mjs';
 import {due,prepareIssue,approval} from './editorial/workflow.mjs';
@@ -25,6 +25,18 @@ test('drafts and future publications do not enter public discovery, but publishe
   const visible=publicStories([story(),a,b],now);
   assert.equal(visible.length,1);assert.equal(searchStories(storyIndex(visible),'선우정아')[0].id,a.id);
   assert.equal(navigationSection('/stories/a-song/'),'stories');
+});
+test('an unlisted story keeps its public URL and review while staying out of discovery',()=>{
+  const s={...story(),status:'published'},g=good();
+  s.review=approval(g.facts,g.editorial,s,'revision',now);
+  s.unlisted=true;
+  validateStory(s,{authors,tracks,approved:true});
+  assert.deepEqual(publishedStories([s],now),[s]);
+  assert.deepEqual(publicStories([s],now),[]);
+  assert.deepEqual(publishedStories([{...s,published:'2099-01-01'}],now),[]);
+  delete s.unlisted;
+  validateStory(s,{authors,tracks,approved:true});
+  assert.deepEqual(publicStories([s],now),[s]);
 });
 test('every material article edit invalidates reviews; publication status alone does not',()=>{
   const s=story(),g=good();s.review=approval(g.facts,g.editorial,s,'revision',now);
@@ -123,6 +135,7 @@ test('caption approval cannot be reused after article or caption changes',async(
   const config={origin:'https://indiek.com',platforms:['threads']},s=story();
   const p={id:'T-2026-10-21-1000-story',platform:'threads',scheduledAt:'2026-10-21T01:00:00Z',kind:'story',storyId:s.id,storyRevision:storyDigest(s),artistIds:[],url:'https://indiek.com/stories/a-song/?from=threads',imageUrl:'https://indiek.com/assets/social/stories-a-song.jpg',altText:'Original type card',sourceDescription:'A & B',copy:'A specific story\n\nhttps://indiek.com/stories/a-song/?from=threads',review:{approved:true,issues:[],reason:'Verified exact copy'}};
   p.review.copy=p.copy;p.payloadHash=hash(payloadParts(p));validatePost(p,config);
+  await assert.rejects(verifyLive(p,async()=>new Response(`<meta name="robots" content="noindex"><main data-story-revision="${p.storyRevision}">`,{headers:{'content-type':'text/html'}})),/unlisted/);
   p.copy+='!';assert.throws(()=>validatePost(p,config),/review/);
   await assert.rejects(verifyLive(p,async()=>({ok:true,headers:new Headers({'content-type':'text/html'}),text:async()=>'<main>other version</main>'})),/changed/);
 });

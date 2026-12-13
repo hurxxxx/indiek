@@ -30,7 +30,10 @@ errors = []
 today = datetime.now(timezone(timedelta(hours=9))).date().isoformat()
 polls = json.loads((root/'content/polls.json').read_text())['polls']
 public_polls = [poll for poll in polls if poll['status']!='draft']
-stories = sorted([s for file in (root/'content/stories').glob('*.json') for s in [json.loads(file.read_text())] if s['status']=='published' and s['published']<=today], key=lambda s: (-int(s['published'].replace('-','')),s['id']))
+page_stories = sorted([s for file in (root/'content/stories').glob('*.json') for s in [json.loads(file.read_text())] if s['status']=='published' and s['published']<=today], key=lambda s: (-int(s['published'].replace('-','')),s['id']))
+
+stories = [s for s in page_stories if not s.get('unlisted')]
+unlisted_paths = {f"/stories/{s['slug']}/" for s in page_stories if s.get('unlisted')}
 
 class Page(HTMLParser):
     def __init__(self, path):
@@ -81,6 +84,7 @@ for path in dist.rglob('*.html'):
     page=Page(path.relative_to(dist)); text=path.read_text(); page.feed(text); pages[path.resolve()]=page
     relative=path.relative_to(dist).as_posix().removesuffix('index.html')
     expected=site['url']+'/'+relative
+    if '/'+relative in unlisted_paths and page.meta.get('robots')!='noindex': errors.append(f'{path}: unlisted story needs noindex')
     if page.canonical!=[expected] or page.meta.get('og:url')!=expected: errors.append(f'{path}: incorrect canonical or og:url')
     for key in ['description','og:title','og:description','og:image','twitter:card','twitter:image']:
         if not page.meta.get(key): errors.append(f'{path}: missing {key}')
@@ -128,6 +132,7 @@ for path,page in pages.items():
         target=(dist/unquote(url.path).lstrip('/')) if url.path.startswith('/') else path.parent/unquote(url.path) if url.path else path
         if target.is_dir(): target=target/'index.html'
         target=target.resolve()
+        if url.path in unlisted_paths and target!=path.resolve(): errors.append(f'{path}: link to unlisted story {url.path}')
         if not target.is_file(): errors.append(f'{page.path}: missing target {ref}'); continue
         if url.fragment and target in pages and unquote(url.fragment) not in pages[target].ids:
             errors.append(f'{page.path}: missing anchor {ref}')
@@ -295,7 +300,7 @@ if not privacy or 'participation' not in privacy.ids: errors.append('Privacy not
 for t in tracks:
     if f"/request/?artist={t['artistId']}" not in pages[(dist/artist_path(t).lstrip('/')/'index.html').resolve()].refs: errors.append('Missing request link: '+artist_path(t))
     if f"/request/?track={t['id']}" not in pages[(dist/song_path(t).lstrip('/')/'index.html').resolve()].refs: errors.append('Missing request link: '+song_path(t))
-expected_count=len(artists)+len(tracks)+7+len(guide_ids)+len(stories)+len(public_polls)
+expected_count=len(artists)+len(tracks)+7+len(guide_ids)+len(page_stories)+len(public_polls)
 if len(pages)!=expected_count: errors.append(f'Expected {expected_count} pages, found {len(pages)}')
 if site['url']+'/sitemap.xml' not in (dist/'robots.txt').read_text(): errors.append('Missing robots sitemap')
 # IndexNow ownership file: exactly the key at the root. Any other root .txt is a leftover key and must be removed.
@@ -304,6 +309,7 @@ if index_now_key and (not (dist/f'{index_now_key}.txt').is_file() or (dist/f'{in
 for stray in sorted(p.name for p in dist.glob('*.txt') if p.name not in {'robots.txt', f'{index_now_key}.txt'}): errors.append('Unexpected root text file (old IndexNow key?): '+stray)
 # The social publisher reads its artist list from this manifest, so every artist page must be in it.
 promotion=json.loads((dist/'promotion-catalogue.json').read_text())
+if unlisted_paths.intersection(item['path'] for item in promotion['items']): errors.append('Unlisted story in promotion catalogue')
 promoted={i['path'] for i in promotion['items'] if i['kind']=='artist'}
 for record in artists:
     if artist_path(record) not in promoted: errors.append('Promotion catalogue misses artist '+record['artistId'])
@@ -317,7 +323,7 @@ story_recordings=[
      **({'artistId':item['artistId'], 'artist':artist_names[item['artistId']]} if 'artistId' in item else {'artist':item['artist']}),
      **({'videoLabel':item['label']} if item.get('label') else {}),
      'storyPath':f"/stories/{story['slug']}/#story-listening"}
-    for story in stories for item in story.get('listening', []) if 'trackId' not in item
+    for story in page_stories for item in story.get('listening', []) if 'trackId' not in item
 ]
 if runtime!={**catalogue,'listeningGuides':[g for g in catalogue['listeningGuides'] if g.get('status')!='draft'],'media':media,'stories':story_index,'storyRecordings':story_recordings,'polls':[{'id':poll['id'],'path':f"/polls/{poll['id']}/"} for poll in public_polls]}: errors.append('Stale catalogue; run npm run build')
 if json.loads((root/'.openai/hosting.json').read_text())['static']['directory']!='dist': errors.append('Unexpected static directory')
