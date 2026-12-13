@@ -791,16 +791,16 @@
     },
     {
       "file": "lee-gayeon-profile.jpg",
-      "label": "GaYeon Lee (이가연) — profile photograph",
-      "caption": "Profile photograph provided for indiek's feature.",
+      "label": "GaYeon Lee (이가연) — performance photograph",
+      "caption": "GaYeon Lee performing in a blue dress.",
       "source": "https://sites.google.com/view/gayeonleemusic",
-      "original": "https://sites.google.com/view/gayeonleemusic",
-      "credit": "GaYeon Lee",
+      "original": "/assets/lee-gayeon-profile.jpg",
+      "credit": "Courtesy of GaYeon Lee",
       "language": "English",
       "status": "permitted",
       "showCredit": true,
-      "changes": "Converted from WebP; resized WebP versions; cropped for display.",
-      "notes": "Supplied to indiek on 2026-12-13 with the artist's permission to use her profile, books, photographs and music links for the feature (relayed by the site owner after her 2026-12-12 email)."
+      "changes": "Resized WebP variants and display crops.",
+      "notes": "Supplied directly by GaYeon Lee on 2026-12-13 as the replacement photograph for her indiek feature. The source link is her official website."
     },
     {
       "file": "lee-gayeon-think-about-you.jpg",

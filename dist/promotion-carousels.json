@@ -1481,7 +1481,7 @@
       "pageKind": "artist",
       "pageId": "lee-gayeon",
       "path": "/artists/lee-gayeon/i-still/",
-      "description": "The speaker of “I Still” (아직, 너를) pictures running into the other person on a walk and imagines how much it would hurt. GaYeon Lee’s song follows someone who wants to get on with their life and keep the memory of the person they loved. Lyrics meaning in English, credits, background and release details.",
+      "description": "The speaker of “I Still” (아직, 너를) pictures running into the person while out for a walk and imagines how much it would hurt. GaYeon Lee’s song follows a woman who wants to get on with her life and keep the memory of the person she loved. Lyrics meaning in English, credits, background and release details.",
       "artistIds": [
         "lee-gayeon"
       ],
@@ -1490,22 +1490,22 @@
         {
           "kind": "cover",
           "image": "/assets/social/carousel/artists-lee-gayeon-1.jpg",
-          "altText": "Slide 1 of 4. indiek lyric notes: GaYeon Lee — “I Still”. The thought of running into you.",
-          "sha256": "aae354f7ba68ddda3149a967de5c6f5eec35ab852ad2dc3106a86fe99794eb03"
+          "altText": "Slide 1 of 4. indiek lyric notes: GaYeon Lee — “I Still”. A Love She Won’t Forget.",
+          "sha256": "748c0e4ec66635ebcacc995a5fa26802fce0f4e2c3e37093e3fdc11b11e29499"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-lee-gayeon-2.jpg",
-          "altText": "Slide 2 of 4. The speaker begins by saying they have no wish to know how the other person is doing. Then they picture bumping into them on a walk, and the thought alone feels like an ache in the chest. An ordinary outing is enough to show how close that feeling still is.",
-          "text": "The speaker begins by saying they have no wish to know how the other person is doing. Then they picture bumping into them on a walk, and the thought alone feels like an ache in the chest. An ordinary outing is enough to show how close that feeling still is.",
-          "sha256": "1839cdca1b3de52aaad29fb3efd7bb58abefeb1eb43cbb68048cbbc42fe0eb4f"
+          "altText": "Slide 2 of 4. The speaker says she doesn’t want to know how he’s doing, though she seems to wish she knew. Then she imagines bumping into him while out for a walk, and even the thought brings an ache to her chest.",
+          "text": "The speaker says she doesn’t want to know how he’s doing, though she seems to wish she knew. Then she imagines bumping into him while out for a walk, and even the thought brings an ache to her chest.",
+          "sha256": "ccd9ce00d2d5bcf2dec43292cf14ca4b47d51f4471ab98fb3bda4c0f1deda90f"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-lee-gayeon-3.jpg",
-          "altText": "Slide 3 of 4. The song keeps coming back to the image of taking one step at a time. The speaker wants to keep going and sees a place in that future for the memory of having loved this person. By the final repetitions, love is something the speaker can say directly. The hurt and the wish to carry on are both still there.",
-          "text": "The song keeps coming back to the image of taking one step at a time. The speaker wants to keep going and sees a place in that future for the memory of having loved this person. By the final repetitions, love is something the speaker can say directly. The hurt and the wish to carry on are both still there.",
-          "sha256": "4d1a97ae7bd48c9473231a33da1c18f5f2881ddab48f83729f343bb5cccaab32"
+          "altText": "Slide 3 of 4. The song keeps coming back to the image of taking one step at a time. She wants to keep going while holding on to the memory of having loved this person. By the final repetitions, she says “I love you” directly. The hurt and the wish to carry on are both still there.",
+          "text": "The song keeps coming back to the image of taking one step at a time. She wants to keep going while holding on to the memory of having loved this person. By the final repetitions, she says “I love you” directly. The hurt and the wish to carry on are both still there.",
+          "sha256": "3ea4a6aa567d6b242ee0c8591b5fb92532fe1396d0358e51ede6b4e4e5f6b9ea"
         },
         {
           "kind": "end",

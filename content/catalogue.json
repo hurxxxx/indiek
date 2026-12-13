@@ -824,7 +824,7 @@
       "artistSource": "https://sites.google.com/view/gayeonleemusic/profile",
       "artistSourceName": "GAYEON MUSIC — official artist profile",
       "artistSourceLanguage": "English",
-      "biography": "She debuted in 2016 with the single “Rest In Peace” and studied music performance (vocal) for a master’s at the University of Southampton in 2023–24. Her first mini album, Think About You (너를 생각해), came out in 2025, and the single “Should Have Known” followed in 2026.",
+      "biography": "She debuted in 2016 with the single “Rest In Peace” and completed a master’s degree in Music Performance (Vocal) at the University of Southampton in 2024. Her first mini album, Think About You (너를 생각해), came out in 2025, and the single “Should Have Known” followed in 2026.",
       "editorial": {
         "author": "indiek",
         "updated": "2026-12-13",
@@ -3986,7 +3986,7 @@
       "videoType": "music-video",
       "videoLabel": "Unofficial music video",
       "note": "Still in love while getting on with life.",
-      "description": "The speaker of “I Still” (아직, 너를) pictures running into the other person on a walk and imagines how much it would hurt. GaYeon Lee’s song follows someone who wants to get on with their life and keep the memory of the person they loved.",
+      "description": "The speaker of “I Still” (아직, 너를) pictures running into the person while out for a walk and imagines how much it would hurt. GaYeon Lee’s song follows a woman who wants to get on with her life and keep the memory of the person she loved.",
       "source": "https://music.apple.com/us/album/think-about-you/1815233406",
       "sourceName": "GaYeon Lee — Think About You on Apple Music",
       "sourceLanguage": "English",
@@ -4023,14 +4023,14 @@
       "listeningNote": "“I Still” is the title track of Think About You, released on May 20, 2025, with Park Jin-hee on piano and Lee Jae-hyeon on guitar. The album’s note addresses the record “to you, who was never mine”, and it also includes an acoustic version of the song.",
       "credits": "Lyrics by GaYeon Lee; music by GaYeon Lee; arranged by Lee Jae-hyeon (이재현).",
       "lyricNotes": {
-        "heading": "The thought of running into you",
+        "heading": "A Love She Won’t Forget",
         "themes": [
           "Lingering affection",
           "Moving forward"
         ],
         "paragraphs": [
-          "The speaker begins by saying they have no wish to know how the other person is doing. Then they picture bumping into them on a walk, and the thought alone feels like an ache in the chest. An ordinary outing is enough to show how close that feeling still is.",
-          "The song keeps coming back to the image of taking one step at a time. The speaker wants to keep going and sees a place in that future for the memory of having loved this person. By the final repetitions, love is something the speaker can say directly. The hurt and the wish to carry on are both still there."
+          "The speaker says she doesn’t want to know how he’s doing, though she seems to wish she knew. Then she imagines bumping into him while out for a walk, and even the thought brings an ache to her chest.",
+          "The song keeps coming back to the image of taking one step at a time. She wants to keep going while holding on to the memory of having loved this person. By the final repetitions, she says “I love you” directly. The hurt and the wish to carry on are both still there."
         ],
         "source": {
           "url": "https://music.bugs.co.kr/track/33542361",
@@ -4038,17 +4038,17 @@
           "language": "Korean"
         },
         "translation": {
-          "label": "English translation by indiek",
+          "label": "English translation by indiek, revised by GaYeon Lee",
           "stanzas": [
-            "I say I don’t want to know\nhow you’ve been,\nbut just the thought of running into you while I’m out walking\nmakes me feel like my heart would ache",
-            "But leaving behind the hurt you gave me,\nI’m moving forward, one step at a time",
-            "Even if, inside me,\nI still can’t forget you,\nI won’t let it trample me\nand make me stop",
-            "I still want to see you,\njust once, someday\nI won’t try to forget you\nI’ll remember you just the way I loved you",
-            "But leaving behind the hurt you gave me,\nI’m moving forward, one step at a time",
-            "Even if, inside me,\nI still can’t forget you,\nI won’t let it trample me\nand make me stop",
-            "I still want to see you,\njust once, someday\nI won’t try to forget you,\njust the way I loved you",
-            "I can’t forget you\nbecause I still love you\nand it hurts me\nso much I can’t stop",
-            "I still want to see you,\njust once, someday\nI won’t try to forget you,\njust the way I loved you\nI love you, I love you, I love you\nI love you"
+            "I say I don’t want to know\nhow you’ve been,\nbut just the thought of running into you while I’m out for a walk\nmakes my heart ache.",
+            "But leaving behind the hurt you gave me,\nI’m moving forward, one step at a time.",
+            "Even if, deep inside,\nI still can’t forget you,\nI won’t let it trample me\nand make me stop.",
+            "I still want to see you,\njust once, someday.\nI won’t try to forget you.\nI’ll remember you just the way I loved you.",
+            "But leaving behind the hurt you gave me,\nI’m moving forward, one step at a time.",
+            "Even if, deep inside,\nI still can’t forget you,\nI won’t let it trample me\nand make me stop.",
+            "I still want to see you,\njust once, someday.\nI won’t try to forget you,\njust the way I loved you.",
+            "I can’t forget you\nbecause I still love you,\nand it hurts so much\nthat I can’t stop.",
+            "I still want to see you,\njust once, someday.\nI won’t try to forget you,\njust the way I loved you.\nI love you, I love you, I love you.\nI love you."
           ]
         }
       }
@@ -4072,7 +4072,7 @@
       "url": "https://www.youtube.com/watch?v=legRxIIOkCg",
       "videoType": "audio",
       "note": "A retort to the idea of being too nice.",
-      "description": "In the Korean title of “Not That Kind” (착해 빠진 게 아냐), the speaker pushes back against the idea that they’re nice to a fault. The release notes on Bugs describe the hurt behind that reply as the disappointment of being taken for granted.",
+      "description": "In the Korean title of “Not That Kind” (착해 빠진 게 아냐), she says she’s not so nice that she’ll let someone treat her that way. The release notes describe the hurt behind that response as the disappointment of being taken for granted.",
       "source": "https://music.apple.com/us/album/not-that-kind-single/1702008960",
       "sourceName": "GaYeon Lee — Not That Kind - Single on Apple Music",
       "sourceLanguage": "English",
@@ -4105,8 +4105,8 @@
           "Frustration"
         ],
         "paragraphs": [
-          "“Not That Kind” lists small slights: calls that go unanswered, hours of waiting, a gift chosen with care that never gets a thank-you. The speaker has kept smiling and agreeing, and now finds that getting angry is treated as the strange thing to do.",
-          "The chorus line, 착해 빠진 게 아냐, says the speaker is not simply nice to a fault; the official English title, “Not That Kind”, makes the same point. The bridge keeps the demand modest. Anyone makes small mistakes, and one word would have been enough. The song ends tired of being hurt by careless words, asking for no more than ordinary courtesy."
+          "“Not That Kind” lists small slights: calls that go unanswered, hours of waiting, and a carefully chosen gift that never gets a thank-you. She has kept smiling and agreeing, and now finds that getting angry is treated as the strange thing to do.",
+          "The chorus line, 착해 빠진 게 아냐, says she is not so nice that she’ll let someone treat her that way. The English title, “Not That Kind”, makes the same point. In the bridge, she acknowledges that everyone makes small mistakes, and that one word of thanks would have been enough. The song ends with her tired of being hurt by the other person’s careless words. She had seemed kind and gentle, so he felt free to speak to her that way."
         ],
         "source": {
           "url": "https://www.melon.com/song/detail.htm?songId=36694767",
@@ -4172,7 +4172,7 @@
       "guideTags": [
         "distinct-voices"
       ],
-      "listeningNote": "The introduction samples Dvořák’s Humoresque, which the release note says gives the song its wistful, tender air; Park Jin-hee plays the piano and strings. The single came out on August 11, 2025, and her official site lists it as “In Case You Call”.",
+      "listeningNote": "The introduction samples Dvořák’s Humoresque, which, according to the release note, gives the song its wistful, tender air. Park Jin-hee plays the piano and strings. The single came out on August 11, 2025, on her birthday.",
       "credits": "Lyrics by GaYeon Lee; music by GaYeon Lee; arranged by Park Jin-hee (박진희).",
       "lyricNotes": {
         "heading": "Any reply at all",
@@ -4181,8 +4181,8 @@
           "Waiting"
         ],
         "paragraphs": [
-          "The speaker of “In Case You Call” would settle for any reply. They imagine the other person getting in touch only to say how much they hate what the speaker is doing, or turning up out of irritation, wanting to know why. Even an angry call would mean contact.",
-          "The verses place the song a year on from something, around the same time of year. The speaker keeps singing songs about the person and still cannot reach them. The last section turns to what they would accept: even if a way to forget appeared, and even if meeting again hurt far more, they would still choose to see the person, because with them nothing else would matter."
+          "The speaker of “In Case You Call” would settle for any reply. She imagines the other person getting in touch just to tell her how much he hates what she is doing, or showing up out of irritation, wondering why she is like this. Even an angry call would mean contact to her.",
+          "The verses take her back to this time a year ago. She misses him so much she feels like she can't breathe. However many songs about him she sings, she still can't reach him. The last section turns to what she would accept: even if there were a way to forget him, and even if it meant hundreds or thousands of times more pain, she would still want to meet him, love him and go anywhere with him. As long as she had him, nothing else would matter."
         ],
         "source": {
           "url": "https://www.melon.com/song/detail.htm?songId=39574898",
@@ -4221,7 +4221,7 @@
       "url": "https://www.youtube.com/watch?v=s8xMmXPDdiQ",
       "videoType": "audio",
       "note": "Seeing too late what the excuses were for.",
-      "description": "The speaker of “Should Have Known” (그때 알았어야 했는데) goes back over the excuses she accepted and realises that someone else was being deceived, and that she had a part in it.",
+      "description": "The speaker of ‘Should Have Known’ (그때 알았어야 했는데) goes back over the excuses she accepted and realises that someone else was being lied to, and that she had a part in it.",
       "source": "https://music.apple.com/us/album/%EA%B7%B8%EB%95%8C-%EC%95%8C%EC%95%98%EC%96%B4%EC%95%BC-%ED%96%88%EB%8A%94%EB%8D%B0-single/6798496812",
       "sourceName": "GaYeon Lee — 그때 알았어야 했는데 - Single on Apple Music",
       "sourceLanguage": "English",
@@ -4248,14 +4248,14 @@
       "listeningNote": "The single came out on August 11, 2026, ten years after her debut single. Its release note is one line: “Back then, I really didn’t know it was love.”",
       "credits": "Lyrics by GaYeon Lee; music by GaYeon Lee; arranged by Lee Jae-hyeon (이재현).",
       "lyricNotes": {
-        "heading": "Looking back at the signs",
+        "heading": "The Signs I Should Have Seen",
         "themes": [
           "Deception",
           "Hindsight"
         ],
         "paragraphs": [
-          "“Should Have Known” goes back over explanations the speaker once accepted from the other person. Hindsight changes what they meant: they said they were at a get-together when they were with the speaker, and their saying they couldn’t see the speaker as a woman was what made the time together seem harmless. The title line comes after the get-together and again after the time the speaker apologised because they were angry.",
-          "The chorus is where the speaker sees her own part. There was another woman, a “she” the other person needed to be honest with and who had every reason to know the truth, and the speaker had gone along with the excuses without knowing she was in the wrong too. She calls it her fault and not her fault. The song sets her not knowing beside the other person’s deception and does not settle which weighs more."
+          "“Should Have Known” looks back on the excuses the speaker once accepted without question. He said he was at a gathering with other people when he was actually alone with her. He also insisted that he would never see her as a woman. She also remembers apologising to him because he was angry. The title line, “I Should Have Known”, makes sense as she looks back on these moments.",
+          "In the chorus, she also reflects on her own responsibility. There was another woman, someone he should have been honest with and who had every right to know the truth. She had gone along with his excuses, believing they were true because he said so. She realises that she, too, was in the wrong without knowing it at the time."
         ],
         "source": {
           "url": "https://www.melon.com/song/detail.htm?songId=602754845",
@@ -4263,14 +4263,15 @@
           "language": "Korean"
         },
         "translation": {
-          "label": "English translation by indiek",
+          "label": "English translation by indiek, revised by GaYeon Lee",
           "stanzas": [
-            "When you were with me but said you’d gone to a get-together,\nI should have known then\nYou said it wasn’t a lie, just something you couldn’t help,\nand I just believed you were right",
-            "You said that with trust on both sides, things like this didn’t matter,\nthat bringing it up would only make things a hassle\nWhatever anyone said, it was “you’re right, you’re right,”\nso again I just believed it",
-            "I didn’t know I was in the wrong too\nYou said it was so, so I believed it\nIt was my fault and not my fault,\nbecause you have someone you should be honest with\nI didn’t know you were in the wrong, either\nWhatever the reason you deceived her,\nshe had every reason\nto know the truth about you",
-            "When you got angry and I said I was sorry,\nI should have known then\nIt became the biggest reason\nthat made me cry and hurt, every time",
-            "You said that with trust on both sides, things like this didn’t matter,\nthat you couldn’t see me as a woman\nWhatever anyone said, it was “you’re right, you’re right,”\nso again I just believed it",
-            "I didn’t know I was in the wrong too\nYou said it was so, so I believed it\nIt was my fault and not my fault,\nbecause you have someone you should be honest with\nI didn’t know you were in the wrong, either\nWhatever the reason you deceived her,\nshe had every reason\nto know the truth about you"
+            "When you were with me but said you’d gone to a gathering",
+            "I should have known then.\nYou said it wasn’t a lie, just something you couldn’t help,\nand I just believed everything you said was right.",
+            "You said that because we trusted each other, things like this didn’t matter,\nthat bringing it up would only make things a hassle.\nWhatever anyone said, it was always “you’re right, you’re right,”\nso I just believed that was how things were",
+            "I didn’t know I was in the wrong too.\nYou said it was so, so I believed it.\nIt was my fault and not my fault,\nbecause you had someone you should be honest with.\nI didn’t know you were in the wrong, either.\nWhatever the reason you deceived her,\nshe had every reason\nto know the truth.",
+            "When you got angry and I said I was sorry,\nI should have known then.\nIt became the biggest reason\nI cried and felt hurt, time and time again.",
+            "You said that with trust on both sides, things like this didn’t matter,\nthat you couldn’t see me as a woman.\nWhatever anyone said, it was “you’re right, you’re right,”\nso I just believed that was how things were",
+            "I didn’t know I was in the wrong too.\nYou said it was so, so I believed it.\nIt was my fault and not my fault,\nbecause you had someone you should be honest with.\nI didn’t know you were in the wrong, either.\nWhatever the reason you deceived her,\nshe had every reason\nto know the truth."
           ]
         }
       }
@@ -4372,8 +4373,8 @@
     {
       "id": "lee-gayeon",
       "image": "lee-gayeon-profile.jpg",
-      "alt": "GaYeon Lee smiling over her shoulder in a grey knit top against a pale grey background",
-      "position": "50% 30%",
+      "alt": "GaYeon Lee singing into a handheld microphone onstage in a blue dress",
+      "position": "50% 45%",
       "kind": "portrait"
     }
   ],

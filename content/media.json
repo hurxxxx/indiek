@@ -1032,20 +1032,26 @@
     ]
   },
   "lee-gayeon-profile.jpg": {
-    "width": 600,
-    "height": 600,
+    "width": 972,
+    "height": 1345,
     "variants": [
       {
         "src": "/assets/optimized/lee-gayeon-profile-480.webp",
         "width": 480,
-        "height": 480,
-        "bytes": 31060
+        "height": 664,
+        "bytes": 22274
       },
       {
-        "src": "/assets/optimized/lee-gayeon-profile-600.webp",
-        "width": 600,
-        "height": 600,
-        "bytes": 47906
+        "src": "/assets/optimized/lee-gayeon-profile-960.webp",
+        "width": 960,
+        "height": 1328,
+        "bytes": 55232
+      },
+      {
+        "src": "/assets/optimized/lee-gayeon-profile-972.webp",
+        "width": 972,
+        "height": 1345,
+        "bytes": 58026
       }
     ]
   },
