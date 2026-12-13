@@ -40,6 +40,18 @@ Use this mode only when the user explicitly requests an English translation. Pre
 
 Review against the original for omissions, additions, voice, imagery and emotional intensity. Then read the English alone for natural phrasing and rhythm. Record consequential translation choices and unresolved ambiguities; apply the existing exact-revision review requirement. Literary criticism can inform attention to detail, but its metaphors and emotional conclusions must not enter the translated lyric.
 
+## Music writing and page copy
+
+Read the title, deck, opening, song notes, captions, closing and home teaser as music writing. For each sentence, ask what a reader learns about this particular song, person, performance or scene. Would it still belong in a printed review with the player, links and buttons removed?
+
+- Cut announcements of available translations, playable tracks, links, sources or upcoming sections. For example, delete “English translations of the lyrics are available for all four songs.” One clear heading at the lyric links is enough. A songwriter explaining why she changed a lyric in translation is a story worth telling.
+- Keep pitches, email exchanges, file delivery, proofreading and verification in the research record. Retain necessary image and translation credits in their own fields. Use an attributed remark in the prose only when it adds something about the music and is cleared for use.
+- Identify who recommended the songs and who decided to feature them. A recommendation, a photo or a correction from an artist does not establish that they curated the piece, commissioned it or wrote it. Reserve “the artist’s picks” and similar wording for a confirmed artist selection intended for publication. Otherwise open with the music and leave the submission history out.
+- Compare prose with the surrounding headings and lists. Cut repeated link notes, catalogue inventories and sentences that merely restate a title or announce the next paragraph. Preserve dates, credits and distinctions between recordings when they identify or explain the music.
+- After a cut, stop if the thought is complete. If a transition needs substance, use a verified musical or lyrical detail. Never fill the gap with a generic compliment, an invented reaction or a stronger interpretation.
+
+During review, flag each remaining intrusion with its field, exact passage and a specific cut or replacement. Withhold approval until the revised copy reads naturally on its own. Judge the sentence in context. Functional link labels, accurate credits and disclosures have a place on the page.
+
 ## Editorial review
 
 Judge these questions with passages and reasons, not a numerical “human” score:

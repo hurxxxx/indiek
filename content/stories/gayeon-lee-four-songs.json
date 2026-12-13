@@ -5,7 +5,7 @@
   "unlisted": true,
   "category": "Scenes & people",
   "title": "Singer-Songwriter GaYeon Lee, in Four Songs",
-  "description": "The Seoul-based singer-songwriter’s picks include a ballad sampling Dvořák’s Humoresque and a song about unrequited love.",
+  "description": "GaYeon Lee (이가연) sings about a love she can’t forget in “I Still” and borrows a little Dvořák for the opening of “In Case You Call”.",
   "authorId": "indiek",
   "published": "2026-12-13",
   "updated": "2026-12-13",
@@ -32,7 +32,7 @@
   "cover": {
     "file": "lee-gayeon-profile.jpg",
     "alt": "GaYeon Lee singing into a handheld microphone onstage in a blue dress",
-    "caption": "GaYeon Lee onstage. Photograph courtesy of the artist."
+    "caption": "GaYeon Lee onstage."
   },
   "listening": [
     {
@@ -204,14 +204,16 @@
   ],
   "blocks": [
     {
-      "type": "paragraph",
-      "text": "When GaYeon Lee (이가연) wrote to indiek in December 2026, she picked two ballads and two songs she described as upbeat, melodic indie. Of the four, “I Still” was her favourite. She also revised the English text of this post.",
-      "sources": []
-    },
-    {
       "type": "heading",
       "text": "“I Still” (아직, 너를)",
       "sources": []
+    },
+    {
+      "type": "paragraph",
+      "text": "Early in the song, the speaker wonders how he’s doing, even as she says she doesn’t want to know. She also imagines how much it would hurt if she happened to run into him while out for a walk. The song ends with “사랑해” (“I love you”), repeated four times.",
+      "sources": [
+        "i-still-credits"
+      ]
     },
     {
       "type": "paragraph",
@@ -222,20 +224,13 @@
       ]
     },
     {
-      "type": "paragraph",
-      "text": "Early in the song, the speaker wonders how he’s doing, even as she says she doesn’t want to know. She also imagines how much it would hurt if she happened to run into him while out for a walk. The song ends with “사랑해” (“I love you”), repeated four times.",
-      "sources": [
-        "i-still-credits"
-      ]
-    },
-    {
       "type": "heading",
       "text": "“In Case You Call” (연락할까 봐)",
       "sources": []
     },
     {
       "type": "paragraph",
-      "text": "연락할까 봐 can sound like worrying that someone might call. Here, she is hoping for exactly that. The single’s release note wonders whether hearing this song might annoy the other person enough to make them call.",
+      "text": "연락할까 봐 can sound like worrying that someone might call. Here, she is hoping for exactly that. The single’s release note asks whether he might dislike her for singing a song like this, and whether that alone might prompt him to call.",
       "sources": [
         "in-case-you-call-credits",
         "in-case-you-call-note"
@@ -243,7 +238,7 @@
     },
     {
       "type": "paragraph",
-      "text": "There’s a little Dvořák in the opening. The release note identifies the sample as his Humoresque and credits Park Jin-hee with piano and strings.",
+      "text": "The opening samples Dvořák’s Humoresque. Park Jin-hee is credited with piano and strings.",
       "sources": [
         "in-case-you-call-note",
         "in-case-you-call-release"
@@ -256,7 +251,7 @@
     },
     {
       "type": "paragraph",
-      "text": "GaYeon released this single in 2023, after a break of more than three years. The release note describes it as a bright, bouncy track. In the verses, she waits for hours without hearing a word from the other person. Then there's the gift she carefully chose. All she wanted in return was a simple thank-you.",
+      "text": "She waits for hours without hearing a word. Then there’s the gift she chose so carefully. All she wanted in return was a simple thank-you. The release notes describe the tune as bright and bouncy. “Not That Kind” came out in 2023, more than three years after GaYeon’s previous single.",
       "sources": [
         "not-that-kind-release",
         "not-that-kind-note",
@@ -270,7 +265,7 @@
     },
     {
       "type": "paragraph",
-      "text": "She looks back on an excuse she once believed. He lies to someone else right in front of her. In the chorus, she thinks about the woman who deserved to know the truth. Lee Jae-hyeon arranged this track, and the release note reads, “Back then, I really didn’t know it was love.”",
+      "text": "He told someone he was at a gathering when he was with her. At the time, she believed him when he said he had no choice. In the chorus, she thinks about the woman who deserved to know the truth. Lee Jae-hyeon arranged the single. Its release note reads, “Back then, I really didn’t know it was love.”",
       "sources": [
         "should-have-known-credits",
         "should-have-known-note"
@@ -283,7 +278,7 @@
     },
     {
       "type": "paragraph",
-      "text": "She started learning the piano at five and writing songs at 15, and released her first single, “Rest In Peace”, in 2016, the year she began studying Contemporary Music (Vocal) at Baekseok Arts University. In 2024, she completed a master’s degree in Music Performance (Vocal) at the University of Southampton. While there, she hosted “The K-pop Show” on Voice FM in Southampton, where, she told indiek, she played a lot of Korean indie, ballads and band music. She has continued performing in England since.",
+      "text": "GaYeon Lee is a singer-songwriter based in Seoul. She started playing piano at five and writing songs at 15. She released her first single, “Rest In Peace”, in 2016. After studying Contemporary Music (Vocal) at Baekseok Arts University, she completed a master’s degree in Music Performance (Vocal) at the University of Southampton in 2024. While in Southampton, she hosted “The K-pop Show” on Voice FM. She has continued performing in England since.",
       "sources": [
         "melon-artist",
         "official-profile",
@@ -292,7 +287,7 @@
     },
     {
       "type": "paragraph",
-      "text": "She has also written four books in Korean: 인디 가수로 살아남기 (Survival as an Indie Artist, 2023), 저도, 뮤지션입니다 (“I’m a Musician Too”, 2024), 영국에서 찾은 삶의 멜로디 (Melodies of Life Found in the UK, 2025), a record of her experience studying vocals abroad, and 낯설지만 괜찮아 (“Unfamiliar, but Okay”, 2025), a collection of essays about everyday life in the UK and Korea.",
+      "text": "Lee has written four books in Korean. In Melodies of Life Found in the UK, she writes about studying voice abroad. Unfamiliar, but Okay collects her essays about everyday life in the UK and Korea.",
       "sources": [
         "book-indie",
         "book-musician",
@@ -307,23 +302,19 @@
       "items": [
         {
           "label": "“I Still” (아직, 너를)",
-          "url": "/artists/lee-gayeon/i-still/#lyrics",
-          "note": "Translation and notes"
+          "url": "/artists/lee-gayeon/i-still/#lyrics"
         },
         {
           "label": "“In Case You Call” (연락할까 봐)",
-          "url": "/artists/lee-gayeon/in-case-you-call/#lyrics",
-          "note": "Translation and notes"
+          "url": "/artists/lee-gayeon/in-case-you-call/#lyrics"
         },
         {
           "label": "“Not That Kind” (착해 빠진 게 아냐)",
-          "url": "/artists/lee-gayeon/not-that-kind/#lyrics",
-          "note": "Translation and notes"
+          "url": "/artists/lee-gayeon/not-that-kind/#lyrics"
         },
         {
           "label": "“Should Have Known” (그때 알았어야 했는데)",
-          "url": "/artists/lee-gayeon/should-have-known/#lyrics",
-          "note": "Translation and notes"
+          "url": "/artists/lee-gayeon/should-have-known/#lyrics"
         }
       ],
       "sources": []
@@ -381,13 +372,11 @@
       "items": [
         {
           "label": "Spotify",
-          "url": "https://open.spotify.com/artist/6gpS1QJc5RgeLVLYEpTSt0",
-          "note": "All releases"
+          "url": "https://open.spotify.com/artist/6gpS1QJc5RgeLVLYEpTSt0"
         },
         {
           "label": "Apple Music",
-          "url": "https://music.apple.com/us/artist/%EC%9D%B4%EA%B0%80%EC%97%B0/1444849229",
-          "note": "All releases"
+          "url": "https://music.apple.com/us/artist/%EC%9D%B4%EA%B0%80%EC%97%B0/1444849229"
         },
         {
           "label": "YouTube",
@@ -440,12 +429,12 @@
     }
   ],
   "review": {
-    "contentHash": "985cf3534c9866bbb8814c65b2fef9cc55e602852bb98bebe2881793d01c2fd4",
-    "skillRevision": "39ef06ca3ee2f839687f36b275dcf01060829886993c52200d8607416b0b634d",
-    "checkedAt": "2026-12-13T14:17:58.123Z",
+    "contentHash": "792d722df2b9cfa9b7879bbe2dc04a27bb761a2681cde9c07e2e86d30a90d333",
+    "skillRevision": "60dcae0cc77e6521c064bbf1b30cf47fdec135ddce0369d632f609b53b6bfed8",
+    "checkedAt": "2026-12-13T14:31:16.784Z",
     "facts": {
       "approved": true,
-      "reason": "Reviewed the complete shortened feature against the source evidence and the artist’s documented contributions. The release note identifies the Humoresque sample and the song sections support the description of unrequited love. The factual claims and source attributions in the body remain supported.",
+      "reason": "The title, deck, full feature and both home teasers are consistent with the supplied Korean evidence and personal attestations. The lyric interpretations preserve the speakers’ perspectives, and the release dates, credits, biographical details and translated quotation are supported. No material factual issues found.",
       "issues": [],
       "checkedURLs": [
         "https://www.melon.com/artist/detail.htm?artistId=980345",
@@ -708,19 +697,22 @@
     },
     "editorial": {
       "approved": true,
-      "reason": "The revised deck is accurate and concise. The opening credits Lee’s selection and English revisions, and the body clearly attributes release-note observations. The intentional lyrics links remain useful. Editorial approval applies only to this unlisted revision. Public listing remains pending artist approval.",
+      "reason": "The full feature and both home teasers pass editorial and imitation review. The supplied evidence supports the song commentary, credits, biography and musical descriptions. The prose keeps editorial selection and private correspondence out of the narrative. Functional link headings and labels belong on the page. No material corrections are required.",
       "issues": [],
-      "contribution": "Lee’s own four-song selection gives newcomers a listening route, with specific insights into the ambiguity of 연락할까 봐, the Dvořák sample and the modest wish for a thank-you in “Not That Kind.”",
+      "contribution": "The feature introduces Lee through four distinct lyrical situations. Its strongest original insight is how the apparent apprehension in 연락할까 봐 becomes a hope that even anger might prompt a call. The other selections give that reading context through an imagined encounter, an unacknowledged gift and a belated recognition of another woman’s position.",
       "referenceIds": [
-        "nick-parannoul",
         "fishmans-long-season",
-        "himang-korean-indie"
+        "himang-korean-indie",
+        "seoul-electronic"
       ],
       "comparisons": [
-        "The artist-led selection and concrete musical details reflect the supplied references’ techniques without apparent borrowing.",
-        "The correspondence-led opening differs from the supplied Fromm, YdBB, Yerin Baek and youra openings. Each song earns its place through a distinct detail."
+        "The Dvořák sample and instrumental credits use the documented musical specificity valued in fishmans-long-season without borrowing its imagery or claiming firsthand listening.",
+        "The song-specific readings preserve the attention to individual songwriting choices found in himang-korean-indie. The feature makes no claim to an interview or artist-curated selection.",
+        "The four-song listening route offers an accessible introduction consistent with seoul-electronic while retaining an independent structure and vocabulary.",
+        "The opening shares Huiwon’s attention to a small lyrical detail, but its contradiction and imagined encounter are particular to “I Still”. It does not reproduce Fromm’s circular gift narrative, the wave to earth project connections or YdBB’s collaborative arrangement argument.",
+        "Both teasers offer concrete, supported details. The first pairs the Dvořák sample with the hoped-for angry call. The second preserves the distinction between an imagined encounter and an actual meeting. Neither introduces production notices or misleading attribution."
       ]
     },
-    "method": "Fact review of the complete revision, including fresh verification of its cited evidence, and a separate editorial review after the translation availability sentence was removed from the deck."
+    "method": "Separate factual and editorial reviews of the feature and both home introductions. Claim evidence was matched against the cited pages. The editor confirmed that indiek chose to cover all four songs after listening."
   }
 }

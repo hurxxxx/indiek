@@ -23,6 +23,7 @@ Build a source dossier: original URLs, publisher/author, publication and checkin
 
 ## Drafting
 
+- Apply [Music writing and page copy](references/editing.md#music-writing-and-page-copy) to every draft and revision, including artist-supplied edits. Read the title, deck, body and any home teaser alongside the actual player, credits and links. Cut sentences whose only purpose is to describe the page or how the post was made.
 - Work from the dossier and your outline, not by rewriting a reference paragraph by paragraph. Add a connection, explanation or answer that the sources do not provide in one place.
 - Be exact about whose observation is being reported. No invented listening timestamps, instrument descriptions, interviews, attendance, memories or emotional reactions. First-person criticism requires actual supplied listening notes. A reported feature can explain verified context without claiming firsthand access.
 - Give the unfamiliar reader enough context to follow the point. Explain a Korean term when it matters; avoid treating a whole country as one taste or personality.
