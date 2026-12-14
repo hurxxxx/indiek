@@ -25,19 +25,19 @@
       "artistIds": [],
       "image": "/assets/social/stories-when-fromm-sings-to-you.jpg",
       "altText": "When Fromm sings to you — indiek. Original typographic article card.",
-      "revision": "4f2b46d1b983850543f9cc5d43d643b82e9a757d956067b9896088c301b67078",
+      "revision": "7c6af435b5733fec4a6cc1863de0588d6c8619227cd82d8849c8149c91644d4f",
       "published": "2026-12-03"
     },
     {
       "id": "wave-to-earth-next",
       "kind": "story",
-      "title": "Where next after wave to earth? Follow Daniel and John",
+      "title": "Daniel Kim and John Cha beyond wave to earth",
       "path": "/stories/wave-to-earth-next/",
-      "description": "The Poles and Potatoi offer two routes through familiar musicians: Daniel Kim’s work in another trio and John Cha’s ambitions beyond bass.",
+      "description": "Daniel sings and plays guitar in The Poles. John makes solo records as Potatoi. On “Lift”, their names turn up together again.",
       "artistIds": [],
       "image": "/assets/social/stories-wave-to-earth-next.jpg",
-      "altText": "Where next after wave to earth? Follow Daniel and John — indiek. Original typographic article card.",
-      "revision": "c811819ee5e1411406dd38de941885e91c6b08494cbe4fa0aef68b18037d9112",
+      "altText": "Daniel Kim and John Cha beyond wave to earth — indiek. Original typographic article card.",
+      "revision": "7b8385e97cce575165e90e3056d98b98f2b1c15c293c0f33f7ff224676851ede",
       "published": "2026-12-01"
     },
     {
@@ -45,13 +45,13 @@
       "kind": "story",
       "title": "Huiwon, from a flash to a spark",
       "path": "/stories/huiwon-light-and-birth/",
-      "description": "On a four-song EP, singer-songwriter Huiwon moves from keys to bass and drums to guitar, all while making room for a smile beside slightly dirty wallpaper or a flower just beginning to open.",
+      "description": "Huiwon played keyboards on “2008” and guitar on “light.” In one song, a smile brings back the wallpaper behind it. In the other, a flower needs time to open.",
       "artistIds": [
         "huiwon"
       ],
       "image": "/assets/social/stories-huiwon-light-and-birth.jpg",
       "altText": "Huiwon, from a flash to a spark — indiek. Original typographic article card.",
-      "revision": "51fc257d9fb13bb7e0895a38bc437b2202a2d1677c769e2e2f34b0ad2c3f4490",
+      "revision": "5e6429184c176646d21c9c439f61a4877fe30af84522e06f1d53579fd30ed812",
       "published": "2026-11-23"
     },
     {
@@ -59,13 +59,13 @@
       "kind": "story",
       "title": "How YdBB’s members shape a song together",
       "path": "/stories/ydbb-band-writing/",
-      "description": "“LETTER” and “Voyage” reveal the work behind a shared arrangement credit, from fitting a guitar solo to a melody to directing and editing vocals.",
+      "description": "On “LETTER”, Lee Junhyung shaped a guitar solo around Yu Dabin’s vocal melody. On “Voyage”, Cho Youngyun left gaps in the bass line for his bandmates to fill.",
       "artistIds": [
         "ydbb"
       ],
       "image": "/assets/social/stories-ydbb-band-writing.jpg",
       "altText": "How YdBB’s members shape a song together — indiek. Original typographic article card.",
-      "revision": "015ab102720846dbedabd5d499a4ba8b426d069394f37aa426e2337ff70bf21a",
+      "revision": "c15dce7f0acdd55bfc283664ac869b1562e5697d3398b3f8e8168540aec0dc02",
       "published": "2026-11-23"
     },
     {
@@ -73,13 +73,13 @@
       "kind": "story",
       "title": "Why Choi Yu Ree turns to nature in “Forest”",
       "path": "/stories/choi-yuree-forest/",
-      "description": "Choi explains how natural imagery lets her approach painful relationships indirectly, giving feelings of inadequacy the shape of a smaller tree.",
+      "description": "In “Forest”, the trees that make the speaker feel small are the very ones she wants to grow beside.",
       "artistIds": [
         "choi-yu-ree"
       ],
       "image": "/assets/social/stories-choi-yuree-forest.jpg",
       "altText": "Why Choi Yu Ree turns to nature in “Forest” — indiek. Original typographic article card.",
-      "revision": "c0a59d22e677da7d2ed00066c4bfd76245dbc8fbbe91970f568791dfb816f90c",
+      "revision": "63821e8b525e13c583f5e216e91b8d62cf9b998b5ccb356486edb71014e79034",
       "published": "2026-11-15"
     },
     {
@@ -87,13 +87,13 @@
       "kind": "story",
       "title": "“EVERYTHING”: The Black Skirts’ album ending and Japanese introduction",
       "path": "/stories/black-skirts-everything/",
-      "description": "Announced as a closing track in 2016, “EVERYTHING” took its place on TEAM BABY before Jo Hyu-il chose it for his Japanese debut.",
+      "description": "More than a year before TEAM BABY came out, listeners already knew how it would end.",
       "artistIds": [
         "black-skirts"
       ],
       "image": "/assets/social/stories-black-skirts-everything.jpg",
       "altText": "“EVERYTHING”: The Black Skirts’ album ending and Japanese introduction — indiek. Original typographic article card.",
-      "revision": "cf5e1b9429842a2fcfe2b2f82ebdd6992afe9e6769caf4570377c2db57136a87",
+      "revision": "dc987b820a188273cbf93670a6bd148611fa85d379e56376e20304e66f9550a0",
       "published": "2026-11-09"
     },
     {
@@ -101,11 +101,11 @@
       "kind": "story",
       "title": "Sharing the work: one circle in Korean shoegaze",
       "path": "/stories/korean-shoegaze/",
-      "description": "Five years after Downfall of the Neon Youth, credits and concert accounts trace shared production, guest vocals and organising—with a connection to Brazil.",
+      "description": "Parannoul and Asian Glow shared a record with São Paulo’s sonhos tomam conta. For Seoul’s Digital Dawn concert, six acts took turns covering each other’s songs.",
       "artistIds": [],
       "image": "/assets/social/stories-korean-shoegaze.jpg",
       "altText": "Sharing the work: one circle in Korean shoegaze — indiek. Original typographic article card.",
-      "revision": "02b926ddcc4f0db4ef8f8883533b438965e9f0f1aec79f8fe40b94b10a895c5a",
+      "revision": "01d556b3daedd13c8dea6b64c095311445580353a20cd56502a1e93ef045ea0f",
       "published": "2026-11-05"
     },
     {
@@ -113,13 +113,13 @@
       "kind": "story",
       "title": "What spring means in HANRORO’s “Let Me Love My Youth”",
       "path": "/stories/hanroro-writing/",
-      "description": "Her debut’s dedication and a later concert theme connect personal flowering with other people’s beginnings.",
+      "description": "HANRORO pictured people as new shoots when she made her debut. The image returned in a letter she read aloud at a January concert.",
       "artistIds": [
         "hanroro"
       ],
       "image": "/assets/social/stories-hanroro-writing.jpg",
       "altText": "What spring means in HANRORO’s “Let Me Love My Youth” — indiek. Original typographic article card.",
-      "revision": "c9cc20413d1f368431744b799348e82d86549513af0791e5b519900cb8f41d1b",
+      "revision": "fc111026400983545eb4cdf698e2c23c4cd036864f76a74c075a845d8132953e",
       "published": "2026-10-27"
     },
     {
@@ -127,13 +127,13 @@
       "kind": "story",
       "title": "The private worlds of youra",
       "path": "/stories/youra-private-worlds/",
-      "description": "From “Flicker” to “MIMI” and “Motif”, three songs follow youra’s personal writing through a changing circle of collaborators.",
+      "description": "The voice in “Flicker” asks to stay hidden. In “MIMI”, the plea is for a friend to come looking.",
       "artistIds": [
         "youra"
       ],
       "image": "/assets/social/stories-youra-private-worlds.jpg",
       "altText": "The private worlds of youra — indiek. Original typographic article card.",
-      "revision": "4bb5a0dd30a93d4bad90ac33863246a4aaabc41710879cdfd55673b55a92f547",
+      "revision": "63234c29c8b20e16fc6ca4e93765b0c4f636f215a0423d3d0f5e8adeb79125cc",
       "published": "2026-10-27"
     },
     {
@@ -141,13 +141,13 @@
       "kind": "story",
       "title": "Inside sunwoojunga’s “Run with Me”",
       "path": "/stories/sunwoojunga-run-with-me/",
-      "description": "A trip taken alone became an offer to go together. The story behind “도망가자”, and the expectations that followed it onto the stage.",
+      "description": "The invitation in “도망가자” was meant for her husband. Onstage, sunwoojunga can feel a whole room waiting for it.",
       "artistIds": [
         "sunwoojunga"
       ],
       "image": "/assets/social/stories-sunwoojunga-run-with-me.jpg",
       "altText": "Inside sunwoojunga’s “Run with Me” — indiek. Original typographic article card.",
-      "revision": "e6ca86461a23587e1cae6997f7cfba25266fc60c77f9822fc1c063808355c830",
+      "revision": "3075bd3f7d49d5f2488fbb3dc0564f95a7ac5b2622876a9e6f06e7c960c26e75",
       "published": "2026-10-20"
     },
     {
@@ -155,13 +155,13 @@
       "kind": "story",
       "title": "Where to go after Yerin Baek’s “0310”",
       "path": "/stories/yerin-0310/",
-      "description": "The writing process behind tellusboutyourself offers a route from “0310” to her next album.",
+      "description": "Yerin Baek played electric guitar on “0310”. By the time she made tellusboutyourself, she was often choosing a beat before she had a melody.",
       "artistIds": [
         "yerin-baek"
       ],
       "image": "/assets/social/stories-yerin-0310.jpg",
       "altText": "Where to go after Yerin Baek’s “0310” — indiek. Original typographic article card.",
-      "revision": "2ea72a484a5e84fc9fd2a2e9278fb6891fbfb0e097a4d1ce15bfff28199a3d9c",
+      "revision": "123bf415679574869b28c999ee68261bfc3d321ec4d533f1de1e981601e8e586",
       "published": "2026-10-20"
     },
     {

@@ -4,10 +4,10 @@
   "status": "published",
   "category": "Song stories",
   "title": "Why Choi Yu Ree turns to nature in “Forest”",
-  "description": "Choi explains how natural imagery lets her approach painful relationships indirectly, giving feelings of inadequacy the shape of a smaller tree.",
+  "description": "In “Forest”, the trees that make the speaker feel small are the very ones she wants to grow beside.",
   "authorId": "indiek",
   "published": "2026-11-15",
-  "updated": "2026-11-15",
+  "updated": "2026-12-14",
   "artistIds": [
     "choi-yu-ree"
   ],
@@ -23,73 +23,72 @@
     {
       "id": "donga-daum-interview",
       "url": "https://v.daum.net/v/20240920030416504?s=print_news",
-      "label": "Sa Ji-won — interview with Choi Yu Ree, “내가 어쩔 수 없는 것들, 자연 빌려 曲 만들고 노래해요”",
-      "publisher": "Dong-A Ilbo, syndicated on Daum",
+      "label": "Sa Ji-won interviews Choi Yu Ree about writing with images from nature",
+      "publisher": "Dong-A Ilbo via Daum",
       "published": "2024-09-20 03:04; updated 2024-11-14 01:53, as displayed by Daum",
-      "checked": "2026-11-14",
-      "language": "ko"
+      "checked": "2026-12-14",
+      "language": "Korean"
     },
     {
       "id": "genie-release-credits",
       "url": "https://www.genie.co.kr/detail/albumInfo?axnm=82923028",
-      "label": "유영 — official release metadata, song notes and credits; no individual prose byline",
-      "publisher": "Genie Music; release identifies SHOFAR Entertainment and distributor NHN Bugs",
+      "label": "유영 — notes and credits for “Forest” and “바다”",
+      "publisher": "Genie Music",
       "published": "Release date: 2022-08-24; webpage publication date unspecified",
-      "checked": "2026-11-14",
-      "language": "ko"
-    },
-    {
-      "id": "sunwoojunga-kraze",
-      "url": "https://thekrazemag.com/latest-updates/2024/3/9/interview-sunwoojunga-on-her-love-for-hugs-and-bjrk-the-need-for-black-coffee-and-how-music-can-be-like-kimchi",
-      "label": "Angelica Vianello — Sunwoojunga interview; craft reference",
-      "publisher": "The Kraze",
-      "published": "2024-03-09",
-      "checked": "2026-11-14",
-      "language": "en"
+      "checked": "2026-12-14",
+      "language": "Korean"
     }
   ],
   "blocks": [
     {
       "type": "paragraph",
-      "text": "The release note for Choi Yu Ree’s “Forest” begins with a difference in height: a small tree stands among people imagined as taller trees, their lives seemingly going well. That comparison gives feeling inadequate a visible shape. [Release notes on Genie](https://www.genie.co.kr/detail/albumInfo?axnm=82923028).",
+      "text": "In the release notes for Choi Yu Ree’s “Forest”, a small tree cries. Its tears have so little distance to fall that they reach its feet almost at once. It feels like standing in the sea.",
       "sources": [
         "genie-release-credits"
       ]
     },
     {
       "type": "paragraph",
-      "text": "In Sa Ji-won’s September 2024 interview for Dong-A Ilbo, Choi connected the song to feelings of inadequacy around others during university. Asked about writing “Forest”, she explained that she borrows from nature to address things beyond her control, including human relationships. Speaking directly about relationships hurts, she said, so she approaches them indirectly. Her explanation gives a specific purpose to the trees: they let her speak about a difficult experience through an image. [Sa Ji-won’s interview, syndicated on Daum](https://v.daum.net/v/20240920030416504?s=print_news).",
+      "text": "Choi told Sa Ji-won of Dong-A Ilbo that “Forest” (숲) grew out of how she felt at university. The people around her seemed to be doing so well. Beside them, she felt like a little tree among tall ones.",
+      "sources": [
+        "donga-daum-interview",
+        "genie-release-credits"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "There are things she can’t control, Choi explained, and her relationships with other people are among them. Talking about those relationships directly hurts. That’s when she borrows an image from nature.",
       "sources": [
         "donga-daum-interview"
       ]
     },
     {
       "type": "paragraph",
-      "text": "“Forest” (숲) appeared on 유영, released on August 24, 2022. Choi wrote the lyrics and composed the song, sharing the arrangement credit with Moon Ji-hyuk (문지혁). [Release record and credits](https://www.genie.co.kr/detail/albumInfo?axnm=82923028).",
+      "text": "Choi wrote the words and music for “Forest” and arranged it with Moon Ji-hyuk (문지혁). The single 유영 came out on August 24, 2022, with “Forest” first. The sea at the little tree’s feet turns up in the title of the second song, “바다”.",
       "sources": [
-        "genie-release-credits"
+        "genie-release-credits",
+        "donga-daum-interview"
       ]
     },
     {
       "type": "paragraph",
-      "text": "The release note also expresses a wish to grow and live among the other trees. The people who make the small tree feel inadequate are the very people it wants to join. Belonging remains a desire here: the image holds both the painful comparison and the wish for company. [Release notes on Genie](https://www.genie.co.kr/detail/albumInfo?axnm=82923028).",
+      "text": "The little tree wants to grow taller. It wants company, too. It takes all those other trees to make a forest.",
       "sources": [
         "genie-release-credits"
       ]
     }
   ],
   "review": {
-    "contentHash": "c0a59d22e677da7d2ed00066c4bfd76245dbc8fbbe91970f568791dfb816f90c",
-    "skillRevision": "39ef06ca3ee2f839687f36b275dcf01060829886993c52200d8607416b0b634d",
-    "checkedAt": "2026-11-14T18:38:02.971Z",
+    "contentHash": "63821e8b525e13c583f5e216e91b8d62cf9b998b5ccb356486edb71014e79034",
+    "skillRevision": "60dcae0cc77e6521c064bbf1b30cf47fdec135ddce0369d632f609b53b6bfed8",
+    "checkedAt": "2026-12-14T04:09:11.364Z",
     "facts": {
       "approved": true,
-      "reason": "No unresolved blocking factual errors found. Applied the supplied editorial skill, performed live search and opened all three listed originals. The title, deck, four paragraphs, credits and source metadata are supported. Personal context remains attributed; the closing interpretation reasonably preserves belonging as a wish. November 15 is scheduled draft metadata. This is factual approval of the supplied text only, without hash certification or publication authorization. No audio or video was heard.",
+      "reason": "Sa Ji-won’s interview supports the university setting, comparison with others and Choi’s reason for using images from nature. The tree and the sea come from the note for 숲. The link to the next title is an editorial observation. The date and joint arrangement credit agree with the release.",
       "issues": [],
       "checkedURLs": [
         "https://v.daum.net/v/20240920030416504?s=print_news",
-        "https://www.genie.co.kr/detail/albumInfo?axnm=82923028",
-        "https://thekrazemag.com/latest-updates/2024/3/9/interview-sunwoojunga-on-her-love-for-hugs-and-bjrk-the-need-for-black-coffee-and-how-music-can-be-like-kimchi"
+        "https://www.genie.co.kr/detail/albumInfo?axnm=82923028"
       ],
       "supportedClaims": [
         {
@@ -113,50 +112,40 @@
           "evidence": "2022.08.24"
         },
         {
-          "claim": "The Forest note presents its speaker as a small tree.",
-          "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=82923028",
-          "evidence": "나는 고작 키 작은 나무에 불과했다."
-        },
-        {
           "claim": "The release note expresses a wish to live among others, supporting the closing interpretation of desired belonging.",
           "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=82923028",
           "evidence": "그 속에서 어울려 살아가고 싶다."
         },
         {
-          "claim": "Choi receives lyrics and composition credits, and shares arrangement credit with 문지혁.",
+          "claim": "Choi and Moon Ji-hyuk arranged the song together.",
           "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=82923028",
-          "evidence": "작사 : 최유리 / 작곡 : 최유리 / 편곡 : 최유리, 문지혁"
+          "evidence": "편곡 : 최유리, 문지혁"
         },
         {
-          "claim": "The craft reference credits Angelica Vianello.",
-          "sourceURL": "https://thekrazemag.com/latest-updates/2024/3/9/interview-sunwoojunga-on-her-love-for-hugs-and-bjrk-the-need-for-black-coffee-and-how-music-can-be-like-kimchi",
-          "evidence": "Angelica Vianello"
+          "claim": "The tree’s height makes the tears reach its feet quickly and seem like a sea.",
+          "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=82923028",
+          "evidence": "금방 내 발에 닿아 꼭 바다처럼 느껴졌다."
         },
         {
-          "claim": "The craft reference’s displayed publication date matches the source metadata.",
-          "sourceURL": "https://thekrazemag.com/latest-updates/2024/3/9/interview-sunwoojunga-on-her-love-for-hugs-and-bjrk-the-need-for-black-coffee-and-how-music-can-be-like-kimchi",
-          "evidence": "March 9, 2024"
+          "claim": "The second song is titled 바다.",
+          "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=82923028",
+          "evidence": "02. 바다 모든 물은"
         }
       ]
     },
     "editorial": {
       "approved": true,
-      "reason": "The exact draft answers its title’s question with a useful, modest explanation of how indirect expression and the desire to belong coexist in the tree image. Freshly opened sources support that reading. Comparison with the craft reference and all five supplied recent stories found no substantive imitation, padding or invented experience. This is editorial approval of the supplied text only; no content hash was computed or skill revision independently certified. No audio or video was heard.",
+      "reason": "The distance the tears travel makes the tree’s height tangible. The artist answers the title question in her interview. The last lines keep the wish for company open. The credits and the neighbouring song belong together.",
       "issues": [],
-      "contribution": "Connects Choi’s stated reason for using nature with the release note’s particular relationship: the surrounding trees represent both uncomfortable comparison and desired company. This is explanatory synthesis, not newly discovered reporting. The ending appropriately preserves belonging as a wish.",
+      "contribution": "The sea under the little tree links the notes for the first song to the title of the second. The tree needs its intimidating neighbours to make the forest it wants.",
       "referenceIds": [
-        "sunwoojunga-kraze"
+        "himang-korean-indie"
       ],
       "comparisons": [
-        "Reader question: Why does Choi use nature in Forest? Paragraph two supplies her attributed answer; the opening and ending explain its application. The title and description accurately promise this limited account.",
-        "The opened [Sa Ji-won interview](https://v.daum.net/v/20240920030416504?s=print_news) supports the university context, inadequacy and indirect treatment of painful relationships. It already connects the small tree with wanting to form a forest, so the draft should not be presented as discovering that connection. Its added value is the clear explanation of comparison and belonging within the same image. It omits the reporter’s interview scene, physical portrait, career progression and promotional framing.",
-        "The opened [Genie release record](https://www.genie.co.kr/detail/albumInfo?axnm=82923028) supports the opening image, wish to live among others, date and credits. The tree metaphor is explicitly attributed source material, not an appropriated critical invention. The draft selectively summarizes the note without reconstructing its full sequence or its intervening tears-and-sea image. It correctly avoids assigning the unsigned prose to Choi.",
-        "The opened [Angelica Vianello interview](https://thekrazemag.com/latest-updates/2024/3/9/interview-sunwoojunga-on-her-love-for-hugs-and-bjrk-the-need-for-black-coffee-and-how-music-can-be-like-kimchi) supplies the relevant technique of letting an artist explain a specific creative choice. The draft borrows neither its catalogue-map opening, metaphors, interview encounters nor career sequence. Its distinction between attributed account and editorial explanation is useful here. This remains a craft-only reference.",
-        "Compared with the supplied HANRORO story, both use growth imagery, interview context, release credits and a closing synthesis. That resemblance merits attention, but the imagery belongs to the respective sources and the arguments differ: HANRORO connects a dedication with a later concert; Forest examines comparison and desired belonging within one image. The openings and conclusions are not interchangeable.",
-        "Compared with the supplied EVERYTHING, Korean shoegaze, youra and sunwoojunga stories, this draft uses neither release-history continuity, a network of collaborators, a studio anecdote nor a reconstructed departure. Its final sentence shares the site's recurring habit of holding two feelings together, but the preceding small-tree relationship gives that formulation specific evidence.",
-        "All four paragraphs earn their place. The short credits paragraph establishes authorship and release context. The closing explanation of wanting to join the people involved in the comparison is more specific than generic reassurance. No unsupported sonic description, firsthand interview access or personal emotional reaction appears.",
-        "Source ledger: approximately 130–170 words derive from Genie, including relevant title/deck framing; approximately 110–150 derive from the interview, including shared synthesis. Each remains below the retrieved 200-word allowance. The craft reference contributes no article facts. There are no substantive direct quotations, reproduced lyrics or translated verses. Two factual sources are proportionate to this short explanatory story."
+        "The Himang interview makes room for a writer to explain a choice of her own. Choi’s reason for approaching relationships indirectly remains hers.",
+        "HANRORO also writes about growth. Height, proximity and wanting to belong distinguish this reading from the concert letter."
       ]
-    }
+    },
+    "method": "Separate fact and editorial passes by the editing assistant on the full revision. Evidence checked against the cited originals."
   }
 }

@@ -4,10 +4,10 @@
   "status": "published",
   "category": "Song stories",
   "title": "Huiwon, from a flash to a spark",
-  "description": "On a four-song EP, singer-songwriter Huiwon moves from keys to bass and drums to guitar, all while making room for a smile beside slightly dirty wallpaper or a flower just beginning to open.",
+  "description": "Huiwon played keyboards on “2008” and guitar on “light.” In one song, a smile brings back the wallpaper behind it. In the other, a flower needs time to open.",
   "authorId": "indiek",
   "published": "2026-11-23",
-  "updated": "2026-11-23",
+  "updated": "2026-12-14",
   "artistIds": [
     "huiwon"
   ],
@@ -35,7 +35,7 @@
       "label": "反骨商會 — release note, track list and credits",
       "publisher": "POCLANOS",
       "published": "Release date 2025-05-20",
-      "checked": "2026-11-23",
+      "checked": "2026-12-14",
       "language": "Korean"
     },
     {
@@ -44,7 +44,7 @@
       "label": "섬광 (“light”) — lyrics and credits",
       "publisher": "Bugs",
       "published": "Page publication date unstated",
-      "checked": "2026-11-23",
+      "checked": "2026-12-14",
       "language": "Korean"
     },
     {
@@ -53,7 +53,7 @@
       "label": "태동… (“Birth…”) — release note and credits",
       "publisher": "POCLANOS",
       "published": "Release date 2026-07-08",
-      "checked": "2026-11-23",
+      "checked": "2026-12-14",
       "language": "Korean"
     },
     {
@@ -62,7 +62,7 @@
       "label": "태동… (“Birth…”) — lyrics and credits",
       "publisher": "Bugs",
       "published": "Page publication date unstated",
-      "checked": "2026-11-23",
+      "checked": "2026-12-14",
       "language": "Korean"
     },
     {
@@ -71,7 +71,7 @@
       "label": "파운드 앤 로스트 (“Found and Lost”) — lyrics and credits",
       "publisher": "Bugs",
       "published": "Page publication date unstated",
-      "checked": "2026-11-23",
+      "checked": "2026-12-14",
       "language": "Korean"
     },
     {
@@ -80,7 +80,7 @@
       "label": "Heewon Cheon — 反骨商會, reviewed by Chris P",
       "publisher": "Korean Indie",
       "published": "2025-07-17",
-      "checked": "2026-11-23",
+      "checked": "2026-12-14",
       "language": "English"
     },
     {
@@ -89,7 +89,7 @@
       "label": "태동 (胎動) — literal and figurative meanings",
       "publisher": "National Institute of Korean Language, Korean Basic Dictionary",
       "published": "Entry date unstated",
-      "checked": "2026-11-23",
+      "checked": "2026-12-14",
       "language": "Korean and Japanese"
     },
     {
@@ -98,7 +98,7 @@
       "label": "“2008” — lyrics and credits",
       "publisher": "Bugs",
       "published": "Page publication date unstated",
-      "checked": "2026-11-23",
+      "checked": "2026-12-14",
       "language": "Korean"
     },
     {
@@ -107,7 +107,7 @@
       "label": "소울트랩.exe (“soultrap.exe”) — lyrics and credits",
       "publisher": "Bugs",
       "published": "Page publication date unstated",
-      "checked": "2026-11-23",
+      "checked": "2026-12-14",
       "language": "Korean"
     },
     {
@@ -116,7 +116,7 @@
       "label": "“2008” — live clip on Huiwon’s channel",
       "publisher": "Huiwon on YouTube",
       "published": "2025-08-19",
-      "checked": "2026-11-23",
+      "checked": "2026-12-14",
       "language": "Korean"
     },
     {
@@ -125,7 +125,7 @@
       "label": "섬광 (“light”) — live clip on Huiwon’s channel",
       "publisher": "Huiwon on YouTube",
       "published": "2025-09-29",
-      "checked": "2026-11-23",
+      "checked": "2026-12-14",
       "language": "Korean"
     },
     {
@@ -134,7 +134,7 @@
       "label": "反骨商會 — official release artwork",
       "publisher": "Apple Music",
       "published": "Release date 2025-05-20",
-      "checked": "2026-11-23",
+      "checked": "2026-12-14",
       "language": "English"
     },
     {
@@ -143,7 +143,7 @@
       "label": "Birth… — official release artwork",
       "publisher": "Apple Music",
       "published": "Release date 2026-07-08",
-      "checked": "2026-11-23",
+      "checked": "2026-12-14",
       "language": "English"
     }
   ],
@@ -166,11 +166,8 @@
     },
     {
       "type": "paragraph",
-      "text": "“It’s been a long time since I’ve come across someone who feels this naturally musical,” says indiek’s publisher. The EP gives that feeling something to point to. Huiwon can write a song around an ordinary little detail and arrange it and play several of the parts.",
-      "sources": [
-        "ep-credits",
-        "2008-lyrics"
-      ]
+      "text": "“It’s been a long time since I’ve come across someone who feels this naturally musical,” says indiek’s publisher.",
+      "sources": []
     },
     {
       "type": "heading",
@@ -181,7 +178,7 @@
       "type": "image",
       "file": "huiwon-.jpg",
       "alt": "Official cover of Huiwon’s 反骨商會 EP",
-      "caption": "反骨商會 · Official EP artwork via Apple Music.",
+      "caption": "反骨商會 (반골상회) · May 2025.",
       "sources": [
         "ep-artwork"
       ]
@@ -231,12 +228,10 @@
     },
     {
       "type": "paragraph",
-      "text": "Chris P, reviewing the EP for Korean Indie, hears “light” open with a voice and sparse electric guitar before it grows into a fuller rock arrangement. A voice with so little beside it is an apt setting for a plea to stay. The studio credits put Huiwon on bass and MIDI and alongside Jo Yu-ik (조유익) on guitar. Yeo Jin-woo is back on drums. Huiwon has also shared live versions of “2008” and “light,” the two ends of the EP.",
+      "text": "Chris P, reviewing the EP for Korean Indie, hears “light” open with a voice and sparse electric guitar before it grows into a fuller rock arrangement. A voice with so little beside it is an apt setting for a plea to stay. The studio credits put Huiwon on bass and MIDI and alongside Jo Yu-ik (조유익) on guitar. Yeo Jin-woo is back on drums.",
       "sources": [
         "ep-credits",
-        "korean-indie-review",
-        "live-2008",
-        "live-light"
+        "korean-indie-review"
       ]
     },
     {
@@ -248,7 +243,7 @@
       "type": "image",
       "file": "huiwon-birth.jpg",
       "alt": "Official cover of Huiwon’s Birth… single",
-      "caption": "Birth… · Official single artwork via Apple Music.",
+      "caption": "Birth… (태동…) · July 2026.",
       "sources": [
         "birth-artwork"
       ]
@@ -330,12 +325,12 @@
     }
   ],
   "review": {
-    "contentHash": "51fc257d9fb13bb7e0895a38bc437b2202a2d1677c769e2e2f34b0ad2c3f4490",
-    "skillRevision": "39ef06ca3ee2f839687f36b275dcf01060829886993c52200d8607416b0b634d",
-    "checkedAt": "2026-11-22T23:53:51.649Z",
+    "contentHash": "5e6429184c176646d21c9c439f61a4877fe30af84522e06f1d53579fd30ed812",
+    "skillRevision": "60dcae0cc77e6521c064bbf1b30cf47fdec135ddce0369d632f609b53b6bfed8",
+    "checkedAt": "2026-12-14T04:09:11.366Z",
     "facts": {
       "approved": true,
-      "reason": "Approved for factual and source accuracy for the exact version 5 manuscript supplied, identified by dossier hash 737218eb3a64a0a52db9118f17b32f8b7ea63a8687549425cc268fd4ae223bed. The reopened POCLANOS credits confirm that Huiwon wrote all four EP songs, arranged three, and shares the guitar credit on light with Jo Yu-ik. Yeo Jin-woo’s return on light and Lee Seo-hyeong’s appearance on both 2008 and Birth… follow from the track credits. The Bugs originals support the lyric details, including the unsteady gaze in soultrap.exe and the hear, stop, hear progression in light. The flash and flower comparison, the change in what fire signifies, and the reading of the closing ellipsis are grounded editorial interpretations. The arrangement observation stays attributed to Chris P, and the publisher’s supplied judgment is clearly personal. The feature’s original contribution is to read the recurring images alongside the changing musician credits. Its structure and imagery are distinct from the Pitchfork reference and the Korean Indie review. I used the supplied originals for Bugs and the supplied verification for playback, uploader metadata and local image provenance. The Apple Music EP record reopened through its canonical link. Recent indiek stories were inaccessible for comparison. This was a review only. The draft was neither edited nor published.",
+      "reason": "The EP credits support the instrumental contrast in the introduction. The sleeve dates match the two releases. The smile, flower, fire and embers in the story and home announcement are lyric readings. Chris P remains the source of the arrangement description. The publisher’s comment comes from the supplied note in the Huiwon research file.",
       "issues": [],
       "checkedURLs": [
         "https://poclanos.com/album/%EB%B0%98%EA%B3%A8%EC%83%81%ED%9A%8C/",
@@ -350,9 +345,7 @@
         "https://www.youtube.com/watch?v=jqkoKexwVzc",
         "https://www.youtube.com/watch?v=6BoIvJ-7nwE",
         "https://music.apple.com/us/album/ep/1814078888",
-        "https://music.apple.com/us/album/%E5%8F%8D%E9%AA%A8%E5%95%86%E6%9C%83-ep/1814078888",
-        "https://music.apple.com/us/album/birth-single/6785444995",
-        "https://pitchfork.com/reviews/albums/fishmans-long-season/"
+        "https://music.apple.com/us/album/birth-single/6785444995"
       ],
       "supportedClaims": [
         {
@@ -439,23 +432,42 @@
           "claim": "Apple Music lists July 8, 2026 as the release date for the one-song single Birth….",
           "sourceURL": "https://music.apple.com/us/album/birth-single/6785444995",
           "evidence": "July 8, 2026 1 song"
+        },
+        {
+          "claim": "The first track has Huiwon on keyboards.",
+          "sourceURL": "https://poclanos.com/album/%EB%B0%98%EA%B3%A8%EC%83%81%ED%9A%8C/",
+          "evidence": "Midi programming, Keyboards by 천희원"
+        },
+        {
+          "claim": "The second track has Huiwon on drums and bass as well as keys.",
+          "sourceURL": "https://poclanos.com/album/%EB%B0%98%EA%B3%A8%EC%83%81%ED%9A%8C/",
+          "evidence": "Midi, Keyboards, Drum, Bass by 천희원"
+        },
+        {
+          "claim": "Apple Music dates the EP to May 2025.",
+          "sourceURL": "https://music.apple.com/us/album/ep/1814078888",
+          "evidence": "May 20, 2025"
+        },
+        {
+          "claim": "The single credits the guitar, drums and bass separately.",
+          "sourceURL": "https://poclanos.com/album/%ED%83%9C%EB%8F%99/",
+          "evidence": "Drum 신지민 Guitar 송주원 Bass 이서형"
         }
       ]
     },
     "editorial": {
       "approved": true,
-      "reason": "Editorial and factual review approve the exact supplied version 5, identified by the dossier hash 737218eb3a64a0a52db9118f17b32f8b7ea63a8687549425cc268fd4ae223bed. The wallpaper gives the opening a concrete point of view, and the next paragraph establishes Huiwon as songwriter, arranger and multi-instrumentalist. The publisher’s attributed opinion adds warmth, and the surrounding credits make clear what prompted it. The closing returns to the speaker’s request to delay regret, which gives the title’s ellipsis a specific purpose. I checked the release dates, track order and credits against both POCLANOS originals and used the supplied Bugs excerpts for the lyric review. The arrangement description stays attributed to Chris P. The playback, uploader and artwork checks come from the supplied verification record. This was a review only. [EP credits](https://poclanos.com/album/%EB%B0%98%EA%B3%A8%EC%83%81%ED%9A%8C/) · [Single credits](https://poclanos.com/album/%ED%83%9C%EB%8F%99/)",
+      "reason": "The publisher’s supplied impression remains attributed once. The wallpaper and flower give the opening two distinct images, and the home update connects the two uses of fire. Dates identify the sleeves. Live takes are identified in the recording list.",
       "issues": [],
-      "contribution": "The feature gives readers two ways into the same songs. It follows Huiwon’s changing studio roles and names the players who share the work. It also follows what the speakers ask for, from recovering a voice in “2008” to having a heartbeat heard in “light” and asking for more time before regret in “Birth…”. The strongest connection is the change in what fire means across releases. In “Found and Lost,” burning is a risk the speaker accepts. In “Birth…,” spreading the embers is something the speaker asks for.",
+      "contribution": "Huiwon’s changes of instrument sit alongside a shift from facing fire to wanting an ember to spread.",
       "referenceIds": [
         "fishmans-long-season"
       ],
       "comparisons": [
-        "Joshua Minsoo Kim’s “Long Season” makes individual contributions legible within a collective recording. The Huiwon feature uses that technique through track credits, with its own structure built around lyric details and a comparison across releases. The review found no borrowed wording, imagery or narrative sequence. [Pitchfork](https://pitchfork.com/reviews/albums/fishmans-long-season/)",
-        "“How YdBB’s members shape a song together” frames its question through a compilation and closes on documented feedback among bandmates. The Huiwon feature starts inside a lyric and uses credits to trace one songwriter’s changing roles before returning to the voice of a song.",
-        "“Why Choi Yu Ree turns to nature in ‘Forest’” follows one release-note image through to a reading of belonging. The Huiwon feature takes several lyric images through different songs, and its closing thought grows from a request about regret.",
-        "“The private worlds of youra” opens on a specific studio encounter and closes with the artist’s account of a flute part. The Huiwon feature’s opening and ending come from the lyrics, with the publisher’s personal response and the collaborators’ credits establishing a different kind of intimacy."
+        "The Long Season review links concrete credits to musical choices. The sound of light is expressly Chris P’s description. The reading of fire across songs is separate.",
+        "The heartbeat and the wish to delay regret give this feature its own ending, distinct from Fromm’s return to a gift."
       ]
-    }
+    },
+    "method": "Separate fact and editorial passes by the editing assistant on the full revision. Evidence checked against the cited originals. The publisher’s supplied comment is recorded in editorial/research/huiwon-light-and-birth.json."
   }
 }

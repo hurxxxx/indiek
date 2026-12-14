@@ -4,10 +4,10 @@
   "status": "published",
   "category": "Song stories",
   "title": "“EVERYTHING”: The Black Skirts’ album ending and Japanese introduction",
-  "description": "Announced as a closing track in 2016, “EVERYTHING” took its place on TEAM BABY before Jo Hyu-il chose it for his Japanese debut.",
+  "description": "More than a year before TEAM BABY came out, listeners already knew how it would end.",
   "authorId": "indiek",
   "published": "2026-11-09",
-  "updated": "2026-11-09",
+  "updated": "2026-12-14",
   "artistIds": [
     "black-skirts"
   ],
@@ -23,62 +23,53 @@
     {
       "id": "everything-release",
       "url": "https://www.genie.co.kr/detail/albumInfo?axnm=80780854",
-      "label": "EVERYTHING — release metadata, introduction and songwriting credits",
-      "publisher": "Genie; release-copy author unnamed",
+      "label": "“EVERYTHING” — single notes and credits",
+      "publisher": "Genie",
       "published": "Page publication date unstated; release dated 2016-01-29",
-      "checked": "2026-11-08",
-      "language": "ko"
+      "checked": "2026-12-14",
+      "language": "Korean"
     },
     {
       "id": "melon-release-story",
       "url": "https://m.melon.com/cds/musicstory/mobile2/musicstory_view.htm?mstorySeq=3227",
-      "label": "일했다, 조휴일! 검정치마 'EVERYTHING' 뮤직비디오 제작기 — contemporaneous promotional feature",
-      "publisher": "Melon Music Story; individual author not identified",
+      "label": "The making of the “EVERYTHING” video",
+      "publisher": "Melon Music Story",
       "published": "2016-01-29",
-      "checked": "2026-11-08",
-      "language": "ko"
+      "checked": "2026-12-14",
+      "language": "Korean"
     },
     {
       "id": "team-baby-release",
       "url": "https://www.genie.co.kr/detail/albumInfo?axnm=80951471",
-      "label": "TEAM BABY — release date and ten-track sequence",
+      "label": "TEAM BABY — track list and release date",
       "publisher": "Genie",
       "published": "Page publication date unstated; release dated 2017-05-30",
-      "checked": "2026-11-08",
-      "language": "ko"
+      "checked": "2026-12-14",
+      "language": "Korean"
     },
     {
       "id": "japanese-single",
       "url": "https://sensa.jp/news/20210630-tbs.html",
-      "label": "Japanese debut announcement, release details and attributed artist statement",
-      "publisher": "SENSA; unsigned news item containing statements from The Black Skirts and Margt",
+      "label": "Jo Hyu-il on singing “EVERYTHING” in Japanese",
+      "publisher": "SENSA",
       "published": "2021-06-30",
-      "checked": "2026-11-08",
-      "language": "ja"
+      "checked": "2026-12-14",
+      "language": "Japanese"
     },
     {
       "id": "kstyle-interview",
       "url": "https://news.livedoor.com/article/detail/20961774/",
-      "label": "The Black Skirts、日本デビューを決めた最大の理由は？アルバム「TEAM BABY」をリリース",
-      "publisher": "Kstyle, syndicated by Livedoor; interview cooperation credited to Bside; individual interviewer unnamed",
+      "label": "The Black Skirts on the Japanese edition of TEAM BABY",
+      "publisher": "Kstyle via Livedoor",
       "published": "2021-10-02",
-      "checked": "2026-11-08",
-      "language": "ja"
-    },
-    {
-      "id": "sunwoojunga-kraze",
-      "url": "https://thekrazemag.com/latest-updates/2024/3/9/interview-sunwoojunga-on-her-love-for-hugs-and-bjrk-the-need-for-black-coffee-and-how-music-can-be-like-kimchi",
-      "label": "INTERVIEW: Sunwoojunga on Her Love for Hugs and Björk, the Need for Black Coffee, and How Music Can Be Like Kimchi — technique reference only",
-      "publisher": "The Kraze; Angelica Vianello",
-      "published": "2024-03-09",
-      "checked": "2026-11-08",
-      "language": "en"
+      "checked": "2026-12-14",
+      "language": "Japanese"
     }
   ],
   "blocks": [
     {
       "type": "paragraph",
-      "text": "Listeners heard the planned ending of The Black Skirts’ third album more than a year before the album arrived. Released on January 29, 2016, “EVERYTHING” was explicitly introduced as an advance single intended for the record’s final slot. Its place in the sequence was already part of its public story. [Original release notes](https://www.genie.co.kr/detail/albumInfo?axnm=80780854); [TEAM BABY release record](https://www.genie.co.kr/detail/albumInfo?axnm=80951471).",
+      "text": "On January 29, 2016, The Black Skirts released “EVERYTHING”. The single came with an unusually precise promise about the third album. This was the song that would close it.",
       "sources": [
         "everything-release",
         "team-baby-release"
@@ -86,7 +77,7 @@
     },
     {
       "type": "paragraph",
-      "text": "The Black Skirts is songwriter Jo Hyu-il’s solo project, and the single credits him with lyrics, composition and arrangement. It was also his first release after joining HIGHGRND. The promotional notes anticipated a third album that year; TEAM BABY eventually appeared on May 30, 2017, with “EVERYTHING” tenth and last. The timetable had changed, but the intended position held. [Contemporaneous Melon feature](https://m.melon.com/cds/musicstory/mobile2/musicstory_view.htm?mstorySeq=3227); [single notes and credits](https://www.genie.co.kr/detail/albumInfo?axnm=80780854); [album sequence](https://www.genie.co.kr/detail/albumInfo?axnm=80951471).",
+      "text": "The Black Skirts is the solo project of Jo Hyu-il, who wrote and arranged “EVERYTHING”. It was his first release after joining HIGHGRND. The album was expected that year. It arrived on May 30, 2017, with “EVERYTHING” tenth and last.",
       "sources": [
         "melon-release-story",
         "everything-release",
@@ -95,50 +86,49 @@
     },
     {
       "type": "paragraph",
-      "text": "Jo later described TEAM BABY to Kstyle as a soft-rock album about love, with enough variety that he hoped any listener could find a song they liked. For someone arriving through “EVERYTHING”, his description offers a reason to explore the surrounding record: the album approaches that shared subject through several genres. [Kstyle interview, syndicated by Livedoor](https://news.livedoor.com/article/detail/20961774/).",
+      "text": "Jo described TEAM BABY to Kstyle as a soft rock album about love. He’d tried enough different styles, he hoped, for everyone to find at least one song they liked.",
       "sources": [
         "kstyle-interview"
       ]
     },
     {
       "type": "paragraph",
-      "text": "On June 30, 2021, “EVERYTHING (Japanese Ver.)” became his Japanese debut single. Asked by Kstyle why he chose it, Jo said it was his most-loved song and one he personally liked. In his account, listeners’ affection and his own attachment made an established song the choice for a new introduction. [Japanese release announcement](https://sensa.jp/news/20210630-tbs.html); [Kstyle interview](https://news.livedoor.com/article/detail/20961774/).",
+      "text": "When it came time to make his Japanese debut, he picked “EVERYTHING”. It was his best-loved song, he told Kstyle, and one he was fond of himself.",
       "sources": [
-        "japanese-single",
-        "kstyle-interview"
+        "kstyle-interview",
+        "japanese-single"
       ]
     },
     {
       "type": "paragraph",
-      "text": "The familiar song nevertheless presented an unfamiliar task. In his release-day statement, Jo said this was his first time singing in Japanese. Pronunciation initially felt awkward, and he took particular care to make the emotional expression feel natural. His account locates the work of returning to “EVERYTHING” in how he could convey it in another language. [Artist statement published by SENSA](https://sensa.jp/news/20210630-tbs.html).",
+      "text": "Jo had written songs in Korean and English. Singing in Japanese was new to him. When the new version came out on June 30, 2021, Jo recalled how awkward the pronunciation had felt at first. He took particular care, he said, to make the emotion sound natural.",
       "sources": [
         "japanese-single"
       ]
     },
     {
       "type": "paragraph",
-      "text": "The Japanese-language TEAM BABY followed on September 29, 2021, retaining “EVERYTHING” as its tenth and final track. Both release sequences therefore offered the same possible route: encounter the song on its own, then return to it at the album’s end. Its role as an introduction coexisted with the closing position announced back in 2016. [Japanese album details](https://news.livedoor.com/article/detail/20961774/); [original single notes](https://www.genie.co.kr/detail/albumInfo?axnm=80780854).",
+      "text": "On September 29, the Japanese edition of TEAM BABY followed. Anyone who had met The Black Skirts through that single would come across it again at the very end of the album.",
       "sources": [
         "kstyle-interview",
-        "everything-release"
+        "japanese-single"
       ]
     }
   ],
   "review": {
-    "contentHash": "cf5e1b9429842a2fcfe2b2f82ebdd6992afe9e6769caf4570377c2db57136a87",
-    "skillRevision": "096364c5a2ccaf903dd1c9e294cf1ac3c0d96a8f0a32ef5a64bc6fee9436abcf",
-    "checkedAt": "2026-11-08T18:25:21.291Z",
+    "contentHash": "dc987b820a188273cbf93670a6bd148611fa85d379e56376e20304e66f9550a0",
+    "skillRevision": "60dcae0cc77e6521c064bbf1b30cf47fdec135ddce0369d632f609b53b6bfed8",
+    "checkedAt": "2026-12-14T04:09:11.363Z",
     "facts": {
       "approved": true,
-      "reason": "Applied the supplied skill and freshly opened all six listed sources. No unresolved blocking factual errors found in the exact title, deck, source metadata or six paragraphs. Dates, credits and translated accounts are supported. Popularity and recording priorities remain attributed to Jo; the closing listening route is appropriately qualified interpretation. November 9 is scheduled draft metadata. This is factual approval only, not publication authorization or content-hash certification. No audio or video was independently heard.",
+      "reason": "The single was explicitly announced as the third album’s closing track. The 2017 and 2021 track lists both place it tenth. Jo’s account in Kstyle supports his choice of song, and SENSA carries his separate account of singing in Japanese for the first time.",
       "issues": [],
       "checkedURLs": [
         "https://www.genie.co.kr/detail/albumInfo?axnm=80780854",
         "https://m.melon.com/cds/musicstory/mobile2/musicstory_view.htm?mstorySeq=3227",
         "https://www.genie.co.kr/detail/albumInfo?axnm=80951471",
         "https://sensa.jp/news/20210630-tbs.html",
-        "https://news.livedoor.com/article/detail/20961774/",
-        "https://thekrazemag.com/latest-updates/2024/3/9/interview-sunwoojunga-on-her-love-for-hugs-and-bjrk-the-need-for-black-coffee-and-how-music-can-be-like-kimchi"
+        "https://news.livedoor.com/article/detail/20961774/"
       ],
       "supportedClaims": [
         {
@@ -217,11 +207,6 @@
           "evidence": "感情表現に違和感がないようたくさん気を使って"
         },
         {
-          "claim": "The syndicated Kstyle interview was published on October 2, 2021.",
-          "sourceURL": "https://news.livedoor.com/article/detail/20961774/",
-          "evidence": "2021年10月2日"
-        },
-        {
           "claim": "Jo described TEAM BABY as a soft-rock album.",
           "sourceURL": "https://news.livedoor.com/article/detail/20961774/",
           "evidence": "SOFT ROCKアルバムです"
@@ -257,41 +242,25 @@
           "evidence": "10. EVERYTHING"
         },
         {
-          "claim": "The interview credits Bside for interview cooperation.",
-          "sourceURL": "https://news.livedoor.com/article/detail/20961774/",
-          "evidence": "インタビュー協力：Bside"
-        },
-        {
-          "claim": "The technique reference credits Angelica Vianello.",
-          "sourceURL": "https://thekrazemag.com/latest-updates/2024/3/9/interview-sunwoojunga-on-her-love-for-hugs-and-bjrk-the-need-for-black-coffee-and-how-music-can-be-like-kimchi",
-          "evidence": "Angelica Vianello"
-        },
-        {
-          "claim": "The technique reference's publication date matches the article's source metadata.",
-          "sourceURL": "https://thekrazemag.com/latest-updates/2024/3/9/interview-sunwoojunga-on-her-love-for-hugs-and-bjrk-the-need-for-black-coffee-and-how-music-can-be-like-kimchi",
-          "evidence": "March 9, 2024"
+          "claim": "Jo had also written music in English before recording his first song in Japanese.",
+          "sourceURL": "https://sensa.jp/news/20210630-tbs.html",
+          "evidence": "韓国語以外に英語でも曲をよく作りました"
         }
       ]
     },
     "editorial": {
       "approved": true,
-      "reason": "The exact draft makes a useful, supported connection between the song’s planned closing position and its later selection as a Japanese debut. Comparison with the opened sources, technique reference and all five supplied recent articles found no substantive imitation or unresolved editorial defect. This is editorial approval of the supplied text only; no content hash was computed and no audio or video was heard.",
+      "reason": "The deck promises a known ending. The two release sequences make sense of that promise, and Jo’s account of unfamiliar pronunciation earns the return to the Japanese recording. The endnotes now carry only the pertinent sources.",
       "issues": [],
-      "contribution": "Connects two release campaigns to show how the same song could introduce an album while remaining its ending. Jo’s attributed selection reasons and account of singing in Japanese explain the later decision without inventing an artistic rationale for the original closing position.",
+      "contribution": "A song issued in advance of an album twice became the last thing a listener would hear on that album. Jo’s second recording also marked his first experience singing in Japanese.",
       "referenceIds": [
-        "sunwoojunga-kraze"
+        "fishmans-long-season"
       ],
       "comparisons": [
-        "Reader question: How did EVERYTHING function within the catalogue and become the Japanese introduction? The title and deck accurately promise the release-history answer delivered. The closing phrase ‘same possible route’ describes an available listening sequence, without claiming documented audience behaviour.",
-        "The opened [Angelica Vianello interview](https://thekrazemag.com/latest-updates/2024/3/9/interview-sunwoojunga-on-her-love-for-hugs-and-bjrk-the-need-for-black-coffee-and-how-music-can-be-like-kimchi) supplies a relevant technique: use the musician’s explanation to examine an established song’s subsequent role. The draft does not borrow its catalogue-map opening, interview scene, metaphors, question sequence or future-facing ending. This remains a craft-only reference; no reception claim is made.",
-        "The [2016 single notes](https://www.genie.co.kr/detail/albumInfo?axnm=80780854) and [2017 album record](https://www.genie.co.kr/detail/albumInfo?axnm=80951471) support the opening’s intended-versus-realised sequence. The draft avoids their promotional imagery, sonic descriptions and extended career narrative. ‘The timetable had changed, but the intended position held’ adds a useful comparison across records.",
-        "The [Melon feature](https://m.melon.com/cds/musicstory/mobile2/musicstory_view.htm?mstorySeq=3227) supplies concise identity and release context. The draft omits its fan-reaction narrative, jokes and biographical progression. Melon repeats the single’s promotional copy, so those overlapping passages are one evidence lineage, not independent corroboration.",
-        "The [Kstyle interview via Livedoor](https://news.livedoor.com/article/detail/20961774/) supports the attributed album description, selection reasons and Japanese album sequence. The draft rearranges selected answers around its own release-history question; it does not reconstruct the interview. ‘Most-loved’ remains Jo’s assessment. Paragraph three is the most transferable passage, but its attributed album description gives unfamiliar readers relevant context rather than generic praise.",
-        "The [SENSA announcement](https://sensa.jp/news/20210630-tbs.html) supports the Japanese single date and Jo’s stated pronunciation and expression concerns. Paragraph five adds a concrete task involved in revisiting the song. It does not present his account as independently heard performance quality.",
-        "Compared with all five supplied history articles, the opening differs from the shoegaze anniversary, HANRORO’s concert question, youra’s studio anecdote, sunwoojunga’s personal departure and Yerin Baek’s credits. The closing continuity resembles HANRORO’s broad method of connecting earlier and later settings, but establishes a different, specific relationship. It repeats neither the other stories’ emotional conclusions nor their listening itineraries.",
-        "Source contribution ledger for the article, including relevant title/deck language and shared synthesis: approximately 150–190 words attributable to Kstyle, 150–190 to the original single material, under 130 to the 2017 record, under 100 to SENSA, and substantially less to Melon’s distinct reporting. Each fits the retrieved 200-word allowance; duplicated promotional material is not treated as extra budget. No substantive quotations, lyrics or translated verses are reproduced.",
-        "All six paragraphs supply evidence, context or a distinct connection. Some concluding sentences restate their paragraphs’ implications, but the article is short and they clarify the argument. No invented listening, attendance, interview access or personal experience appears. The supplied organization byline and process notice truthfully identify automated involvement."
+        "The Long Season review links a familiar single to a later recording decision. Here the evidence is the position of a track on two albums and Jo’s own account of the language change. No listening imagery carries over.",
+        "Fromm’s ending also returns to a single, but a change of market and language gives this ending its particular point."
       ]
-    }
+    },
+    "method": "Separate fact and editorial passes by the editing assistant on the full revision. Evidence checked against the cited originals."
   }
 }

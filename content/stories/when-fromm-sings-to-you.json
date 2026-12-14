@@ -7,7 +7,7 @@
   "description": "A flower gives “Sad You, Still Fine” its name. Across seven releases, the Korean singer-songwriter makes room for a duet partner, a guitarist and the people who sing back.",
   "authorId": "indiek",
   "published": "2026-12-03",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "artistIds": [],
   "keywords": [
     "Fromm",
@@ -101,7 +101,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Fromm told Newsis in 2015 that she likes the first track on an album to point in the direction she wants to go. Her choice for Moonbow was “Moonlight Dancing” (달밤댄싱), a song she likened to doing exercises in the moonlight. Korean Music Awards committee member Cho Won-hee singles out the plucked strings and low entrance of the voice, and the surprise of the clear beat that follows. That little delay before the rhythm asserts itself gives the imagined dancer a moment to get up.",
+      "text": "Fromm told Newsis in 2015 that she likes the first track on an album to point in the direction she wants to go. Her choice for Moonbow was “Moonlight Dancing” (달밤댄싱), a song she likened to doing exercises in the moonlight. Korean Music Awards committee member Cho Won-hee singles out the plucked strings, the quiet way Fromm’s voice comes in and the surprise of the clear beat that follows. That little delay before the rhythm asserts itself gives the imagined dancer a moment to get up.",
       "sources": [
         "moonbow-interview",
         "moonbow-critic",
@@ -120,7 +120,7 @@
     },
     {
       "type": "paragraph",
-      "text": "The album’s other lead song, “The Aftermath” (후유증), places Minhyun of NU’EST opposite her. Two people who have broken up ask how the other has been. What changes when you hear it alongside “Sad You, Still Fine” is who gets to answer. The 2023 single’s question about a loved one far away can hang in the air. Here a second singer has to face the small, uncomfortable courtesy of being asked how things are.",
+      "text": "The album’s other lead song, “The Aftermath” (후유증), places Minhyun of NU’EST opposite her. Two people who have broken up ask how the other has been. In “Sad You, Still Fine,” a question about a loved one far away can hang in the air. In “The Aftermath,” a second singer has to face the small, uncomfortable courtesy of being asked how things are.",
       "sources": [
         "moonbow-interview",
         "single-lyric",
@@ -274,14 +274,14 @@
       "type": "image",
       "file": "fromm-qed-vinyl.jpg",
       "alt": "An orange-and-pink splattered record peeks out beside a grey back sleeve with a floral still life.",
-      "caption": "The Q.E.D vinyl edition, shown from the back. “Sad You, Still Fine” is the last track on side B.",
+      "caption": "Q.E.D on vinyl · Back cover and track list.",
       "sources": [
         "vinyl-listing"
       ]
     },
     {
       "type": "paragraph",
-      "text": "There’s one more song on the vinyl edition of Q.E.D. Turn the record over and, at the end of side B, there’s “Sad You, Still Fine” again. In announcing the pressing, Fromm said she’d added the single as a gift to the people who had waited for the record. The song that began with a gift she received became one she could give back.",
+      "text": "The last song on side B of the Q.E.D vinyl edition is “Sad You, Still Fine.” Fromm said she’d added the single as a gift to the people who had waited for the record. The song that began with a gift she received became one she could give back.",
       "sources": [
         "vinyl-artist",
         "vinyl-listing",
@@ -297,7 +297,7 @@
       "publisher": "MAXINE via Bugs",
       "url": "https://music.bugs.co.kr/album/20586597?wl_ref=list_tr_07_tr",
       "published": "2023-08-22",
-      "checked": "2026-12-03",
+      "checked": "2026-12-14",
       "language": "Korean"
     },
     {
@@ -306,16 +306,16 @@
       "publisher": "Bugs",
       "url": "https://music.bugs.co.kr/track/32943184?wl_ref=list_tr_08",
       "published": "2023-08-22",
-      "checked": "2026-12-03",
+      "checked": "2026-12-14",
       "language": "Korean"
     },
     {
       "id": "single-recording",
-      "label": "Listen to “Sad You, Still Fine” · official audio",
+      "label": "“Sad You, Still Fine” — official audio",
       "publisher": "FROMM / MAXINE",
       "url": "https://www.youtube.com/watch?v=--6xh-6Nh54",
       "published": "2023-08-22",
-      "checked": "2026-12-03",
+      "checked": "2026-12-14",
       "language": "Korean / English"
     },
     {
@@ -324,7 +324,7 @@
       "publisher": "Newsis",
       "url": "https://mobile.newsis.com/view/NISX20140110_0012650737",
       "published": "2014-01-13",
-      "checked": "2026-12-03",
+      "checked": "2026-12-14",
       "language": "Korean"
     },
     {
@@ -333,7 +333,7 @@
       "publisher": "Newsis",
       "url": "https://www.newsis.com/view/NISX20150403_0013578418",
       "published": "2015-04-03",
-      "checked": "2026-12-03",
+      "checked": "2026-12-14",
       "language": "Korean"
     },
     {
@@ -342,7 +342,7 @@
       "publisher": "Korean Music Awards",
       "url": "https://koreanmusicawards.com/project/%ED%94%84%EB%A1%ACfromm-moonbow/",
       "published": "2016 award cycle",
-      "checked": "2026-12-03",
+      "checked": "2026-12-14",
       "language": "Korean"
     },
     {
@@ -351,7 +351,7 @@
       "publisher": "Erica release notes via Bugs",
       "url": "https://music.bugs.co.kr/album/20057140?wl_ref=list_tr_11",
       "published": "2016-09-26",
-      "checked": "2026-12-03",
+      "checked": "2026-12-14",
       "language": "Korean"
     },
     {
@@ -360,7 +360,7 @@
       "publisher": "Genie",
       "url": "https://www.genie.co.kr/detail/songInfo?xgnm=86621886",
       "published": "2016-09-26",
-      "checked": "2026-12-03",
+      "checked": "2026-12-14",
       "language": "Korean"
     },
     {
@@ -369,7 +369,7 @@
       "publisher": "IZM / Channel YES",
       "url": "https://ch.yes24.com/article/details/31866",
       "published": "2016-10-12",
-      "checked": "2026-12-03",
+      "checked": "2026-12-14",
       "language": "Korean"
     },
     {
@@ -378,16 +378,16 @@
       "publisher": "OSEN via Daum",
       "url": "https://v.daum.net/v/gHaY4hDSR4",
       "published": "2018-12-07",
-      "checked": "2026-12-03",
+      "checked": "2026-12-14",
       "language": "Korean"
     },
     {
       "id": "lcdc",
-      "label": "Watch “영원처럼 안아줘” · LCDC LIVE session and ensemble credits",
+      "label": "“Hold Me Like It’s Forever” (영원처럼 안아줘) — LCDC LIVE session and credits",
       "publisher": "LCDC MUSIC",
       "url": "https://www.youtube.com/watch?v=pA73yS7YrKg",
       "published": "2023-06-29",
-      "checked": "2026-12-03",
+      "checked": "2026-12-14",
       "language": "Korean / English"
     },
     {
@@ -396,7 +396,7 @@
       "publisher": "MUSIC&NEW",
       "url": "https://m.its-new.co.kr/music/library_detail.aspx?lang=kr&pageNum=1&seq=2510&type=&year=",
       "published": "2024-10-10",
-      "checked": "2026-12-03",
+      "checked": "2026-12-14",
       "language": "Korean"
     },
     {
@@ -405,7 +405,7 @@
       "publisher": "Genie",
       "url": "https://www.genie.co.kr/detail/songInfo?xgnm=108012718",
       "published": "2024-10-10",
-      "checked": "2026-12-03",
+      "checked": "2026-12-14",
       "language": "English / Korean"
     },
     {
@@ -414,7 +414,7 @@
       "publisher": "Bugs",
       "url": "https://music.bugs.co.kr/track/33674073?wl_ref=list_tr_08",
       "published": "2025-09-16",
-      "checked": "2026-12-03",
+      "checked": "2026-12-14",
       "language": "Korean"
     },
     {
@@ -423,7 +423,7 @@
       "publisher": "MAXINE via Genie",
       "url": "https://www.genie.co.kr/detail/albumInfo?axnm=86713716",
       "published": "2025-09-16",
-      "checked": "2026-12-03",
+      "checked": "2026-12-14",
       "language": "Korean"
     },
     {
@@ -432,7 +432,7 @@
       "publisher": "FROMM",
       "url": "https://www.youtube.com/post/UgkxU43-AfM4gAUQN2JOwqqlAhUBITh2M_ZD",
       "published": "May 2026",
-      "checked": "2026-12-03",
+      "checked": "2026-12-14",
       "language": "Korean"
     },
     {
@@ -441,80 +441,80 @@
       "publisher": "SSE RECORD",
       "url": "https://www.sse-record.com/Vinyl/?idx=227",
       "published": "May 2026",
-      "checked": "2026-12-03",
+      "checked": "2026-12-14",
       "language": "Korean"
     },
     {
       "id": "art-sad",
-      "label": "Sad You, Still Fine · listen and view the original sleeve",
+      "label": "Sad You, Still Fine",
       "publisher": "Apple Music",
       "url": "https://music.apple.com/us/album/sad-you-still-fine-single/1703199561",
       "published": "2023-08-22",
-      "checked": "2026-12-03",
+      "checked": "2026-12-14",
       "language": "English"
     },
     {
       "id": "art-arrival",
-      "label": "Arrival · listen and view the original sleeve",
+      "label": "Arrival",
       "publisher": "Apple Music",
       "url": "https://music.apple.com/us/album/arrival/1553237275",
       "published": "2013-10-08",
-      "checked": "2026-12-03",
+      "checked": "2026-12-14",
       "language": "English"
     },
     {
       "id": "art-moonbow",
-      "label": "Moonbow · listen and view the original sleeve",
+      "label": "Moonbow",
       "publisher": "Apple Music",
       "url": "https://music.apple.com/us/album/moonbow/1577463475",
       "published": "2015-04-03",
-      "checked": "2026-12-03",
+      "checked": "2026-12-14",
       "language": "English"
     },
     {
       "id": "art-erica",
-      "label": "Erica · listen and view the original sleeve",
+      "label": "Erica",
       "publisher": "Apple Music",
       "url": "https://music.apple.com/us/album/erica-ep/6786136593",
       "published": "2016-09-26",
-      "checked": "2026-12-03",
+      "checked": "2026-12-14",
       "language": "English"
     },
     {
       "id": "art-midnight",
-      "label": "Midnight Candy · listen and view the original sleeve",
+      "label": "Midnight Candy",
       "publisher": "Apple Music",
       "url": "https://music.apple.com/us/album/midnight-candy-ep/1732467801",
       "published": "2018-11-06",
-      "checked": "2026-12-03",
+      "checked": "2026-12-14",
       "language": "English"
     },
     {
       "id": "art-stars",
-      "label": "What Comes After Love · listen and view the original sleeve",
+      "label": "What Comes After Love",
       "publisher": "Apple Music",
       "url": "https://music.apple.com/us/album/what-comes-after-love-original-soundtrack-from-the/1772855575",
       "published": "2024-10-10",
-      "checked": "2026-12-03",
+      "checked": "2026-12-14",
       "language": "English"
     },
     {
       "id": "art-qed",
-      "label": "Q.E.D · listen and view the original sleeve",
+      "label": "Q.E.D",
       "publisher": "Apple Music",
       "url": "https://music.apple.com/us/album/q-e-d-ep/1838901858",
       "published": "2025-09-16",
-      "checked": "2026-12-03",
+      "checked": "2026-12-14",
       "language": "English"
     }
   ],
   "review": {
-    "contentHash": "4f2b46d1b983850543f9cc5d43d643b82e9a757d956067b9896088c301b67078",
-    "skillRevision": "39ef06ca3ee2f839687f36b275dcf01060829886993c52200d8607416b0b634d",
-    "checkedAt": "2026-12-12T15:37:50.978Z",
+    "contentHash": "7c6af435b5733fec4a6cc1863de0588d6c8619227cd82d8849c8149c91644d4f",
+    "skillRevision": "60dcae0cc77e6521c064bbf1b30cf47fdec135ddce0369d632f609b53b6bfed8",
+    "checkedAt": "2026-12-14T04:09:11.368Z",
     "facts": {
       "approved": true,
-      "reason": "Reviewed the full revision against the previously verified manuscript and its source receipts. The listening entry points to the exact YouTube upload cited in source 3. The upload identifies the recording as “Sad You, Still Fine” on Fromm - Topic. The English and Korean titles agree with the opening paragraph and the cited release. The embed advanced 3.5 seconds in the 222-second recording. The original publication date and the sourced article text match the earlier reviewed version.",
+      "reason": "The interviews, release notes and track lists support the sequence from Arrival to Q.E.D. The contrast between the unanswered question and the duet is interpretation. The Korean Music Awards entry supports the attributed description of Moonbow. LCDC’s video description identifies its three instrumentalists. The sleeve listing and Fromm’s announcement confirm the placement and purpose of the bonus track.",
       "issues": [],
       "checkedURLs": [
         "https://music.bugs.co.kr/album/20586597?wl_ref=list_tr_07_tr",
@@ -579,7 +579,7 @@
           "evidence": "이별한 두 사람이 서로의 안부를 묻는"
         },
         {
-          "claim": "Cho Won-hee describes a low vocal entrance alongside pizzicato strings.",
+          "claim": "Cho Won-hee describes the quiet entrance of the voice over pizzicato strings.",
           "sourceURL": "https://koreanmusicawards.com/project/%ED%94%84%EB%A1%ACfromm-moonbow/",
           "evidence": "피치카토 스트링 사운드와 함께 나지막이 등장하는 보컬"
         },
@@ -702,23 +702,52 @@
           "claim": "Apple Music lists Q.E.D as an EP by Fromm.",
           "sourceURL": "https://music.apple.com/us/album/q-e-d-ep/1838901858",
           "evidence": "Q.E.D - EP - Album by Fromm"
+        },
+        {
+          "claim": "The two producers also share the backing voices.",
+          "sourceURL": "https://music.bugs.co.kr/album/20586597?wl_ref=list_tr_07_tr",
+          "evidence": "Chorus 프롬, 김춘추"
+        },
+        {
+          "claim": "Minhyun of NU’EST sings the duet with Fromm.",
+          "sourceURL": "https://www.newsis.com/view/NISX20150403_0013578418",
+          "evidence": "뉴이스트' 멤버 민현과 나눠 불렀다."
+        },
+        {
+          "claim": "Andi Roselund contributed to the arrangements.",
+          "sourceURL": "https://mobile.newsis.com/view/NISX20140110_0012650737",
+          "evidence": "앤디 로젤룬드가 편곡에 힘을 실어줬다."
+        },
+        {
+          "claim": "Fromm singles out the return of Park Ju-won’s guitar.",
+          "sourceURL": "https://music.bugs.co.kr/album/20057140?wl_ref=list_tr_11",
+          "evidence": "다시 시작되는 마지막 박주원의 기타솔로부분"
+        },
+        {
+          "claim": "Shin Min plays piano and arranges and conducts the strings on track 14.",
+          "sourceURL": "https://m.its-new.co.kr/music/library_detail.aspx?lang=kr&pageNum=1&seq=2510&type=&year=",
+          "evidence": "Piano, String Arranged & Conducted by 신민"
+        },
+        {
+          "claim": "Fromm recorded two tracks at home.",
+          "sourceURL": "https://v.daum.net/v/gHaY4hDSR4",
+          "evidence": "‘밀란 블루’와 ‘서울밤’은 집에서 녹음했다."
         }
       ]
     },
     "editorial": {
       "approved": true,
-      "reason": "Reviewed the full article with the opening listening entry. The reader can play the single that introduces the gentian and returns on side B at the end. Both titles appear together, and “Official audio” accurately distinguishes this recording from the LCDC performance discussed later. The original prose, attributions and concluding connection match the reviewed manuscript.",
+      "reason": "The contrast between an unanswered address and a second singer comes through without instructions to the reader. The sleeve and closing paragraph now divide the visual detail and the reason for the bonus track. Source labels identify the releases once.",
       "issues": [],
-      "contribution": "The feature gives the reader a specific way to hear Fromm’s catalogue by following who can respond to an addressed song. The unanswered single sets up Minhyun’s side of a breakup conversation. Erica provides the clearest comparison because the words recur while Giriboy’s second singing voice gives way to one singer and Park Ju-won’s guitar. The Midnight Candy performance comparison extends that question, and the soundtrack makes a related change within the words themselves, from running toward somebody to running with them. The ending extends the idea to the listeners. Fromm receives the meaning of a flower, fans contribute voices and memories to Erica, and she later puts the single on vinyl as a gift to people who waited. That connection across releases is the feature’s own reading, and its specific lyrics, recording choices and edition details make the argument particular to Fromm.",
+      "contribution": "The singer, guest guitarist, fans and listener can each be the person who answers. The gift of a flower’s meaning finds a counterpart in the gift of the single on vinyl.",
       "referenceIds": [
         "fishmans-long-season"
       ],
       "comparisons": [
-        "fishmans-long-season. Joshua Minsoo Kim connects Fishmans’ decision to expand “Season” into an album-length piece with details a reader can follow in the finished record. The Fromm article applies that technique most clearly to Erica and Midnight Candy, where documented choices about personnel and delivery give the reader a reason to compare versions. Its gentian opening, recording sequence and vinyl ending are distinct from Kim’s account. I found no borrowed phrasing, imagery or narrative sequence. The benchmark is evidence of craft. [Long Season](https://pitchfork.com/reviews/albums/fishmans-long-season/)",
-        "Huiwon, from a flash to a spark. Both openings give a small detail room to work. Huiwon’s wallpaper brings a remembered room back into view. Fromm’s gentian starts in an artist’s account of a gift, and that gift returns at the end through the vinyl bonus track. The supplied excerpts show distinct uses of the opening detail and distinct endings.",
-        "Where next after wave to earth? Follow Daniel and John. Both features let credits bring a collaborator back into view. The wave to earth feature uses that return to navigate related projects. Roselund’s return connects two points in Fromm’s own catalogue and gives the final section a concrete link back to Arrival.",
-        "How YdBB’s members shape a song together. Both features read credits alongside participants’ accounts. YdBB uses them to explain how a band divides and discusses its work. Fromm’s story uses them to track what changes when a singer, guitarist or listener is given a part. The supplied comparisons show recurring editorial methods with distinct questions and conclusions."
+        "The Long Season review suggested comparing creative decisions across recordings. The two Erica arrangements and the return to the gentian supply independent evidence and structure.",
+        "The tender detail in a Huiwon lyric serves memory. Here the gentian has a documented history and returns as a gift in the artist’s account of the pressing."
       ]
-    }
+    },
+    "method": "Separate fact and editorial passes by the editing assistant on the full revision. Evidence checked against the cited originals. Korean Music Awards entries checked in the web reader. The LCDC ensemble was checked in the upload description."
   }
 }

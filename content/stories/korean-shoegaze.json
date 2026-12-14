@@ -4,10 +4,10 @@
   "status": "published",
   "category": "Scenes & people",
   "title": "Sharing the work: one circle in Korean shoegaze",
-  "description": "Five years after Downfall of the Neon Youth, credits and concert accounts trace shared production, guest vocals and organising—with a connection to Brazil.",
+  "description": "Parannoul and Asian Glow shared a record with São Paulo’s sonhos tomam conta. For Seoul’s Digital Dawn concert, six acts took turns covering each other’s songs.",
   "authorId": "indiek",
   "published": "2026-11-05",
-  "updated": "2026-11-05",
+  "updated": "2026-12-14",
   "artistIds": [],
   "keywords": [
     "Korean shoegaze",
@@ -24,89 +24,88 @@
     {
       "id": "downfall",
       "url": "https://longinusrecordings.bandcamp.com/album/downfall-of-the-neon-youth",
-      "label": "Downfall of the Neon Youth — original label release and credits",
-      "publisher": "Longinus Recordings; institutional release notes",
+      "label": "Downfall of the Neon Youth — album credits",
+      "publisher": "Longinus Recordings",
       "published": "2021-10-22 (release date; page publication date unspecified)",
-      "checked": "2026-11-04",
-      "language": "English; multilingual lyrics not used"
+      "checked": "2026-12-14",
+      "language": "English"
     },
     {
       "id": "longinus",
       "url": "https://longinusrecordings.com/pages/news",
-      "label": "Artist profiles and Digital Dawn account",
-      "publisher": "Longinus Recordings; label participant account, no individual byline",
+      "label": "Digital Dawn and the musicians on Longinus Recordings",
+      "publisher": "Longinus Recordings",
       "published": "Undated; mutable page",
-      "checked": "2026-11-04",
+      "checked": "2026-12-14",
       "language": "English"
     },
     {
       "id": "gui",
       "url": "https://pitchfork.com/features/article/parannoul-and-the-new-generation-of-korean-indie/",
-      "label": "Parannoul and the New Generation of Korean Indie",
-      "publisher": "Pitchfork; James Gui, named reporter with original interviews and attendance reporting",
+      "label": "James Gui — Parannoul and the New Generation of Korean Indie",
+      "publisher": "Pitchfork",
       "published": "2024-03-28",
-      "checked": "2026-11-04",
+      "checked": "2026-12-14",
       "language": "English"
     },
     {
       "id": "lua-profile",
       "url": "https://linktr.ee/sonhostomamconta",
-      "label": "Lua Viana — artist-controlled profile identifying projects",
-      "publisher": "Lua Viana / Linktree",
+      "label": "Lua Viana’s projects",
+      "publisher": "Lua Viana on Linktree",
       "published": "Undated",
-      "checked": "2026-11-04",
+      "checked": "2026-12-14",
       "language": "English and Portuguese"
     },
     {
       "id": "pesadelos",
       "url": "https://sonhostomamconta.bandcamp.com/album/pesadelos",
-      "label": "pesadelos — release page and artist location",
-      "publisher": "Lua Viana / sonhos tomam conta",
+      "label": "pesadelos — sonhos tomam conta",
+      "publisher": "Lua Viana on Bandcamp",
       "published": "2020-04-07 (release date; profile update date unspecified)",
-      "checked": "2026-11-04",
+      "checked": "2026-12-14",
       "language": "Portuguese and English"
     },
     {
       "id": "paraglow",
       "url": "https://paraglow.bandcamp.com/album/paraglow",
-      "label": "Paraglow — artist release credits",
+      "label": "Paraglow — production, mixing and artwork",
       "publisher": "Parannoul & Asian Glow",
       "published": "2022-09-21 (listed release date)",
-      "checked": "2026-11-04",
+      "checked": "2026-12-14",
       "language": "English and Korean"
     },
     {
       "id": "paraglow-distributor",
       "url": "https://poclanos.com/album/paraglow/",
-      "label": "Paraglow — distributor release record",
+      "label": "Paraglow — release notes",
       "publisher": "POCLANOS",
       "published": "2022-10-13 (listed release date)",
-      "checked": "2026-11-04",
+      "checked": "2026-12-14",
       "language": "Korean and English"
     },
     {
       "id": "nebulous",
       "url": "https://dellazyr.bandcamp.com/album/nebulous-you",
-      "label": "Nebulous You — artist credits and acknowledgments",
+      "label": "Nebulous You — credits and acknowledgments",
       "publisher": "Della Zyr",
       "published": "2022-12-15 (release date)",
-      "checked": "2026-11-04",
+      "checked": "2026-12-14",
       "language": "English and Korean"
-    },
-    {
-      "id": "seoul-electronic",
-      "url": "https://daily.bandcamp.com/scene-report/seoul-experimental-electronic-list",
-      "label": "A Guide to Seoul’s Experimental Electronic Scene — craft reference",
-      "publisher": "Bandcamp Daily; Henry Ivry, named writer with attributed original conversations",
-      "published": "2022-04-13",
-      "checked": "2026-11-04",
-      "language": "English"
     }
   ],
   "blocks": [
     {
       "type": "paragraph",
-      "text": "Downfall of the Neon Youth turned five on October 22, 2026. The split album brings together contributions from three projects: Parannoul, Asian Glow and sonhos tomam conta. That last name belongs to Lua Viana, whose artist profile lists São Paulo, Brazil. This starting point for exploring a circle around Korean shoegaze already reaches beyond Korea. [Original release](https://longinusrecordings.bandcamp.com/album/downfall-of-the-neon-youth); [Longinus artist profiles](https://longinusrecordings.com/pages/news); [Viana’s projects](https://linktr.ee/sonhostomamconta) and [Bandcamp profile](https://sonhostomamconta.bandcamp.com/album/pesadelos).",
+      "text": "Digital Dawn started as a joke, according to James Gui’s account in Pitchfork. Shin Gyungwon of Asian Glow suggested to Yang Jihoon of Wapddi that they put on a show for their solo projects. Many of the musicians knew one another through messages and comments online. Yang took him up on it.",
+      "sources": [
+        "gui",
+        "longinus"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "By then, Asian Glow and Parannoul had already shared an album with a musician halfway around the world. Downfall of the Neon Youth, released on October 22, 2021, brought the two together with sonhos tomam conta, the project of São Paulo musician Lua Viana.",
       "sources": [
         "downfall",
         "longinus",
@@ -116,43 +115,36 @@
     },
     {
       "type": "paragraph",
-      "text": "The credits show the billed musicians taking several roles. Music and mixing are credited to Parannoul, Gyungwon Shin and Lua Viana. Shin is Asian Glow, identified as Shin Gyungwon in James Gui’s reporting for Pitchfork; Viana also mastered the record. These album-level credits do not explain each song’s division of labour. Sharing a split release does not, by itself, mean that every song was jointly written. [Downfall credits](https://longinusrecordings.bandcamp.com/album/downfall-of-the-neon-youth); [Gui’s reporting](https://pitchfork.com/features/article/parannoul-and-the-new-generation-of-korean-indie/).",
+      "text": "The split album credits all three for music and mixing. Viana also mastered it. Parannoul and Asian Glow went on to produce and mix the 2022 EP Paraglow together. Ian Lim made the cover.",
       "sources": [
         "downfall",
-        "gui"
-      ]
-    },
-    {
-      "type": "paragraph",
-      "text": "On the 2022 joint project Paraglow, Parannoul and Asian Glow—the two musicians who appeared alongside sonhos tomam conta on the split—share production and mixing credits. Here, their names sit together against responsibility for producing the record, although the credits do not specify who played each part or how they exchanged ideas. [Paraglow credits](https://paraglow.bandcamp.com/album/paraglow).",
-      "sources": [
         "paraglow",
-        "downfall"
+        "paraglow-distributor"
       ]
     },
     {
       "type": "paragraph",
-      "text": "On Della Zyr’s Nebulous You, released in December 2022, Parannoul takes a guest role, contributing vocals to tracks one, two and four. A separate acknowledgment thanks Ian Lim, Wapddi, BrokenTeeth and Asian Glow for “moral support & quality assurance”. It does not describe what that support involved. [Nebulous You credits](https://dellazyr.bandcamp.com/album/nebulous-you).",
+      "text": "Lim’s name turns up again in the thank-yous on Della Zyr’s December 2022 album Nebulous You, alongside Wapddi, BrokenTeeth and Asian Glow. Della Zyr credits them with “moral support & quality assurance”. Parannoul sings on tracks one, two and four.",
       "sources": [
         "nebulous"
       ]
     },
     {
       "type": "paragraph",
-      "text": "The same circle also shared the work of putting on a concert. In his 2024 Pitchfork report, James Gui describes Asian Glow suggesting a showcase for their solo projects to Wapddi’s Yang Jihoon, who pursued the idea. According to Longinus Recordings’ participant account, Digital Dawn took place in Seoul on August 14, 2022. The label credits Wapddi with organising it, helped by the performing artists and, to a lesser extent, Longinus itself. [Gui’s scene report](https://pitchfork.com/features/article/parannoul-and-the-new-generation-of-korean-indie/); [Longinus’s Digital Dawn account](https://longinusrecordings.com/pages/news).",
+      "text": "Gui reports that Parannoul turned down Yang’s invitation twice before agreeing to play Digital Dawn. The concert took place in Seoul on August 14, 2022. Longinus Recordings, which helped Wapddi and the performers put it on, describes a compilation made for the occasion. Each artist took a turn at someone else’s song.",
       "sources": [
-        "gui",
-        "longinus"
+        "longinus",
+        "gui"
       ]
     }
   ],
   "review": {
-    "contentHash": "02b926ddcc4f0db4ef8f8883533b438965e9f0f1aec79f8fe40b94b10a895c5a",
-    "skillRevision": "096364c5a2ccaf903dd1c9e294cf1ac3c0d96a8f0a32ef5a64bc6fee9436abcf",
-    "checkedAt": "2026-11-04T18:14:07.776Z",
+    "contentHash": "01d556b3daedd13c8dea6b64c095311445580353a20cd56502a1e93ef045ea0f",
+    "skillRevision": "60dcae0cc77e6521c064bbf1b30cf47fdec135ddce0369d632f609b53b6bfed8",
+    "checkedAt": "2026-12-14T04:09:11.366Z",
     "facts": {
       "approved": true,
-      "reason": "Applied the supplied skill and freshly opened all nine listed originals. No unresolved blocking factual errors found in the exact article, including its title and deck. Credits support the distinctions between shared production, guest vocals and acknowledged support. Concert accounts remain attributed. The conflicting Paraglow dates both support the draft’s use of 2022. November 5 is scheduled draft metadata. This is factual approval only; no audio or video was independently heard.",
+      "reason": "Gui reports the joke, the online acquaintances and the invitations. Longinus confirms the six acts in Seoul and their compilation. Downfall credits are described at album level. The artist and distributor give different 2022 release dates for Paraglow, so the copy uses only the year. Della Zyr lists the guest vocals separately from the thanks.",
       "issues": [],
       "checkedURLs": [
         "https://longinusrecordings.bandcamp.com/album/downfall-of-the-neon-youth",
@@ -162,12 +154,11 @@
         "https://sonhostomamconta.bandcamp.com/album/pesadelos",
         "https://paraglow.bandcamp.com/album/paraglow",
         "https://poclanos.com/album/paraglow/",
-        "https://dellazyr.bandcamp.com/album/nebulous-you",
-        "https://daily.bandcamp.com/scene-report/seoul-experimental-electronic-list"
+        "https://dellazyr.bandcamp.com/album/nebulous-you"
       ],
       "supportedClaims": [
         {
-          "claim": "Downfall’s release date supports its fifth anniversary on October 22, 2026.",
+          "claim": "The split was released on October 22, 2021.",
           "sourceURL": "https://longinusrecordings.bandcamp.com/album/downfall-of-the-neon-youth",
           "evidence": "released October 22, 2021"
         },
@@ -187,11 +178,6 @@
           "evidence": "3-artist split"
         },
         {
-          "claim": "The label places Digital Dawn in Seoul.",
-          "sourceURL": "https://longinusrecordings.com/pages/news",
-          "evidence": "Digital Dawn was a concert held in Seoul"
-        },
-        {
           "claim": "The label dates the concert to August 14, 2022.",
           "sourceURL": "https://longinusrecordings.com/pages/news",
           "evidence": "August 14th, 2022"
@@ -200,6 +186,16 @@
           "claim": "The participant account identifies Wapddi as organiser.",
           "sourceURL": "https://longinusrecordings.com/pages/news",
           "evidence": "The event was organized by 왑띠 (Wapddi)"
+        },
+        {
+          "claim": "Longinus counts six acts at Digital Dawn.",
+          "sourceURL": "https://longinusrecordings.com/pages/news",
+          "evidence": "6 artists in total performed"
+        },
+        {
+          "claim": "Each artist covered another musician’s song for the concert compilation.",
+          "sourceURL": "https://longinusrecordings.com/pages/news",
+          "evidence": "each artist reinterpreting a song"
         },
         {
           "claim": "Gui identifies Asian Glow as Shin Gyungwon.",
@@ -217,9 +213,9 @@
           "evidence": "Shin joked to Yang of Wapddi"
         },
         {
-          "claim": "Gui reports that Yang pursued the suggestion.",
+          "claim": "Parannoul initially declined twice, then accepted Yang’s next invitation.",
           "sourceURL": "https://pitchfork.com/features/article/parannoul-and-the-new-generation-of-korean-indie/",
-          "evidence": "Yang took the idea seriously."
+          "evidence": "turned down Yang’s offer to perform at Digital Dawn twice"
         },
         {
           "claim": "Lua Viana’s profile includes sonhos tomam conta among their projects.",
@@ -232,11 +228,6 @@
           "evidence": "Lua Viana (Antropoceno) São Paulo, Brazil"
         },
         {
-          "claim": "The pesadelos source metadata correctly identifies its release date.",
-          "sourceURL": "https://sonhostomamconta.bandcamp.com/album/pesadelos",
-          "evidence": "released April 7, 2020"
-        },
-        {
           "claim": "Paraglow’s artist page dates the release to 2022.",
           "sourceURL": "https://paraglow.bandcamp.com/album/paraglow",
           "evidence": "released September 21, 2022"
@@ -245,6 +236,11 @@
           "claim": "Parannoul and Asian Glow share production and mixing credits.",
           "sourceURL": "https://paraglow.bandcamp.com/album/paraglow",
           "evidence": "Produced, Mixed by Parannoul, Asian Glow"
+        },
+        {
+          "claim": "Ian Lim designed the Paraglow cover.",
+          "sourceURL": "https://paraglow.bandcamp.com/album/paraglow",
+          "evidence": "Album art by Ian Lim"
         },
         {
           "claim": "POCLANOS lists a different Paraglow release date, also in 2022.",
@@ -270,38 +266,22 @@
           "claim": "The separate acknowledgment names the four musicians and describes their support as quoted in the draft.",
           "sourceURL": "https://dellazyr.bandcamp.com/album/nebulous-you",
           "evidence": "Ian Lim, Wapddi, BrokenTeeth, & Asian Glow for moral support & quality assurance"
-        },
-        {
-          "claim": "The craft reference identifies Henry Ivry as its author.",
-          "sourceURL": "https://daily.bandcamp.com/scene-report/seoul-experimental-electronic-list",
-          "evidence": "Henry Ivry"
-        },
-        {
-          "claim": "The craft reference’s publication date matches the supplied source metadata.",
-          "sourceURL": "https://daily.bandcamp.com/scene-report/seoul-experimental-electronic-list",
-          "evidence": "April 13, 2022"
         }
       ]
     },
     "editorial": {
       "approved": true,
-      "reason": "The exact draft makes a modest, useful connection between distinct forms of collaboration. Comparison with opened originals and the supplied recent stories found no substantive editorial defect, imitation or invented experience. This is editorial approval of the supplied text only, not publication authorization or a computed content-hash certification.",
+      "reason": "The concert gives the names on the records a setting. The split, EP, guest vocals and thanks identify different contributions without assigning composition track by track. The closing covers give the group a musical exchange of its own.",
       "issues": [],
-      "contribution": "Connects a split release, joint production, guest vocals, acknowledged support and concert organising within one documented circle. The distinctions explain what shared credits establish without inventing a recording workflow, while the Brazilian connection prevents an exclusively national framing.",
+      "contribution": "Ian Lim’s cover credit leads into Della Zyr’s acknowledgments. The Digital Dawn compilation lets the musicians exchange songs as well as production roles.",
       "referenceIds": [
         "seoul-electronic"
       ],
       "comparisons": [
-        "Reader promise: ‘one circle’ accurately limits the title. The article answers which kinds of work these musicians shared; it does not promise a comprehensive scene history or a detailed account of studio methods.",
-        "The opened [Henry Ivry scene report](https://daily.bandcamp.com/scene-report/seoul-experimental-electronic-list) connects people and institutions before discussing releases. That technique is relevant here. The draft borrows neither its curry metaphor, listening descriptions nor interview scenes. Its progression through types of work differs from Ivry’s community introduction followed by six release assessments. The reference remains craft-only; no reception claim was verified.",
-        "Against [James Gui’s reporting](https://pitchfork.com/features/article/parannoul-and-the-new-generation-of-korean-indie/), the draft retains explicit attribution and uses only identity and organising context. Although both end with Digital Dawn, this short account does not reproduce Gui’s opening scene, biographical progression or personal-transformation conclusion. The shared event alone does not establish imitation.",
-        "The [Downfall credits](https://longinusrecordings.bandcamp.com/album/downfall-of-the-neon-youth) and [Paraglow credits](https://paraglow.bandcamp.com/album/paraglow) support the distinction between appearing on a split and sharing production credit. ‘These album-level credits do not explain each song’s division of labour’ supplies a useful limit. The Paraglow paragraph slightly restates its production credit, but its qualification prevents a substantive overclaim.",
-        "The [Nebulous You credits](https://dellazyr.bandcamp.com/album/nebulous-you) distinguish a vocal contribution from an acknowledgment. The paragraph preserves that distinction without inventing what support involved. The closing [Longinus account](https://longinusrecordings.com/pages/news) adds organising responsibility and preserves the label’s qualification about its own smaller role.",
-        "Each paragraph contains specific relationships, credits or responsibilities; replacing names alone would leave those particulars needing replacement too. The anniversary supplies a legitimate retrospective occasion. There is no biography padding, unsupported sonic judgment, claimed listening, attendance or interview access.",
-        "Compared with all four supplied history articles: the anniversary opening differs from HANRORO’s interview question, youra’s studio anecdote, sunwoojunga’s departure story and Yerin Baek’s credits-led opening. Collaboration overlaps thematically with youra and Yerin Baek, but this article distinguishes roles across a network. Its organising-account ending repeats neither their listening recommendations nor the other stories’ emotional synthesis.",
-        "Source ledger, apportioned by supported clauses rather than charging unrelated material in shared paragraphs: Gui contributes approximately 50–60 words, below its 100-word allowance. Downfall, Longinus, Paraglow and Nebulous You each contribute fewer than 200 words, including relevant framing; the artist profiles contribute substantially less. The sole substantive quotation is the five-token acknowledgment phrase, below 25 words. No lyrics or extended interview answers are reproduced.",
-        "The opened [artist profile](https://linktr.ee/sonhostomamconta) and [Bandcamp profile](https://sonhostomamconta.bandcamp.com/album/pesadelos) support the opening’s project identification and Brazilian connection. The organization byline and supplied editorial-process notice describe automated involvement without inventing a contributor."
+        "Henry Ivry locates a scene through working relationships. The order here follows a concert invitation and an artwork credit, independent of his venues, anecdotes and metaphors.",
+        "Gui is credited for the invitation story. The path through Viana’s mastering, Lim’s art and the compilation draws on separate original releases. The John Cha piece follows a single mystery credit instead."
       ]
-    }
+    },
+    "method": "Separate fact and editorial passes by the editing assistant on the full revision. Evidence checked against the cited originals."
   }
 }
