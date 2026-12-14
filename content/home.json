@@ -31,7 +31,7 @@
     {
       "id": "special",
       "type": "special",
-      "enabled": false,
+      "enabled": true,
       "artistId": "lee-gayeon",
       "storyId": "gayeon-lee-four-songs",
       "trackIds": [

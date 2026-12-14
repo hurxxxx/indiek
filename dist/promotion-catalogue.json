@@ -3,6 +3,20 @@
   "origin": "https://indiek.com",
   "items": [
     {
+      "id": "gayeon-lee-four-songs",
+      "kind": "story",
+      "title": "Singer-Songwriter GaYeon Lee, in Four Songs",
+      "path": "/stories/gayeon-lee-four-songs/",
+      "description": "GaYeon Lee (이가연) sings about a love she can’t forget in “I Still” and borrows a little Dvořák for the opening of “In Case You Call”.",
+      "artistIds": [
+        "lee-gayeon"
+      ],
+      "image": "/assets/social/stories-gayeon-lee-four-songs.jpg",
+      "altText": "Singer-Songwriter GaYeon Lee, in Four Songs — indiek. Original typographic article card.",
+      "revision": "792d722df2b9cfa9b7879bbe2dc04a27bb761a2681cde9c07e2e86d30a90d333",
+      "published": "2026-12-13"
+    },
+    {
       "id": "when-fromm-sings-to-you",
       "kind": "story",
       "title": "When Fromm sings to you",
