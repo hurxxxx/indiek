@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "title": "indiek — Music from Korea, worth sharing",
-  "description": "Hear Korean bands and solo artists through recordings and live performances, with stories about the music and the people who make it.",
+  "title": "indiek — Korean indie music, bands and solo artists",
+  "description": "Korean indie music and more: bands and solo artists in official recordings and live performances, with English lyric notes and the stories behind the songs.",
   "sections": [
     {
       "id": "masthead",
@@ -10,7 +10,7 @@
       "copy": {
         "label": "Music from Korea, worth sharing",
         "topLeft": "MUSIC FROM KOREA, WORTH SHARING",
-        "topRight": "AN INDEPENDENT MUSIC MAGAZINE",
+        "topRight": "A KOREAN INDIE MUSIC MAGAZINE",
         "eyebrow": "LOCAL ROOTS. OPEN EARS.",
         "title": "Good music\ntravels.",
         "link": "Find your next favorite",
@@ -215,7 +215,7 @@
         "eyebrow": "LISTENING GUIDES",
         "title": "Follow the sound.",
         "link": "All listening guides",
-        "introBefore": "New to Korean music?",
+        "introBefore": "New to Korean indie music?",
         "introLink": "A few places to start ↗",
         "introAfter": "Or browse live performances, bands and voices."
       },

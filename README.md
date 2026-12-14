@@ -87,7 +87,7 @@ Grade A songs meet the song-page index rule; grade B songs (credits, sourced bac
 
 ### Home composition
 
-`content/home.json` is the home editing source (`schemaVersion: 1`). The site still builds static HTML; no backend stack is needed. `title` and `description` supply home metadata. The ordered `sections` array controls placement; each entry has a stable `id`, a registered `type`, `enabled` and `copy`. Change copy, reorder entries or set `enabled: false` without editing templates. Counts and content facts come from the catalogue, not hand-maintained copy.
+`content/home.json` is the home editing source (`schemaVersion: 1`). The site still builds static HTML; no backend stack is needed. `title` and `description` supply home metadata and the home page’s `WebSite` structured data. The ordered `sections` array controls placement; each entry has a stable `id`, a registered `type`, `enabled` and `copy`. Change copy, reorder entries or set `enabled: false` without editing templates. Counts and content facts come from the catalogue, not hand-maintained copy.
 
 | Section type | Selection and editing |
 | --- | --- |

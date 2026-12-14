@@ -253,6 +253,9 @@ expected_room=[(id,track_path(by_id[id])) for id in room_ids if by_id[id]['artis
 if home.room_tracks!=expected_room: errors.append('Listening room does not match the complete catalogue')
 if home.room_count!=(len(expected_room) if discover else None): errors.append('Listening room count does not match its tracks')
 if 'undefined' in (dist/'index.html').read_text(): errors.append('Undefined content on the homepage')
+home_ld=re.search(r'<script type="application/ld\+json">(.*?)</script>',(dist/'index.html').read_text(),re.S)
+home_site=json.loads(home_ld.group(1)) if home_ld else {}
+if home_site.get('@type')!='WebSite' or home_site.get('name')!=site['name'] or home_site.get('url')!=site['url']+'/' or home_site.get('description')!=home_source['description']: errors.append('Home WebSite structured data must match the site name, address and home description')
 guide_ids=[g['id'] for g in sorted(catalogue['listeningGuides'],key=lambda g:g.get('selection')!='curated') if g.get('status')!='draft']
 guide_counts={}
 covered=set()

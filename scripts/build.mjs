@@ -377,7 +377,8 @@ function pollMain(poll) {
   <a class="underlink back-to-shelf" href="/artists/">All artists <span aria-hidden="true">↗</span></a></main>`;
 }
 const home = renderHome(homeConfig,{catalogue,media,entries,updates,preview,photoCredit,guideCards,storyHome:storyView.home,template:name=>read(`site/templates/${name}`)});
-page('/',homeConfig.title,homeConfig.description,home,'home-page');
+// WebSite data gives search engines the site name and the same description as the home metadata.
+page('/',homeConfig.title,homeConfig.description,home,'home-page',null,{structured:[{'@type':'WebSite','@id':`${site.url}/#website`,name:site.name,url:`${site.url}/`,description:homeConfig.description,inLanguage:'en'}]});
 page('/stories/','Stories | indiek','Stories about Korean music: the choices behind a song, the people around it, and where to listen next.',storyView.index);
 for(const s of pageStories){
   const author=authors.find(a=>a.id===s.authorId);
