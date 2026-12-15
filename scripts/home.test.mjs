@@ -55,6 +55,15 @@ test('lead story defaults to latest public content, supports a pin and may be hi
   assert.equal(section(resolveHome(data,{...context,stories:[]}),'story').story,undefined);
 });
 
+test('a listener story can be pinned but leaves the automatic magazine cover in place',()=>{
+  const data=source();
+  const guest={id:'guest',slug:'guest',status:'published',published:'2025-03-15',category:'Listener Stories'};
+  const withGuest={...context,stories:[...context.stories,guest]};
+  assert.equal(section(resolveHome(data,withGuest),'story').story.id,'latest');
+  section(data,'story').storyId=guest.id;
+  assert.equal(section(resolveHome(data,withGuest),'story').story.id,guest.id);
+});
+
 test('image ownership is stable when sections move; a hidden hero frees a pick cover',()=>{
   const data=source();
   section(data,'pick').trackId='black-skirts';

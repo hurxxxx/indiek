@@ -3,6 +3,20 @@
   "origin": "https://indiek.com",
   "items": [
     {
+      "id": "rescene-kara-pretty-girl",
+      "kind": "story",
+      "title": "Watching RESCENE Remake KARA’s “Pretty Girl” (and Bring Back the Rubber Gloves)",
+      "path": "/stories/rescene-kara-pretty-girl/",
+      "description": "KARA got KPOP STUDENT into K-pop. Years later, a joke about a Korean city led back to the group’s 2008 hit and an unlikely piece of fan gear.",
+      "artistIds": [
+        "broccoli-you-too"
+      ],
+      "image": "/assets/social/stories-rescene-kara-pretty-girl.jpg",
+      "altText": "Watching RESCENE Remake KARA’s “Pretty Girl” (and Bring Back the Rubber Gloves) — indiek. Original typographic article card.",
+      "revision": "ad1bae0773f68d692829c51ad458b76835579b1673ae0a4d092025c151d51a0e",
+      "published": "2026-12-15"
+    },
+    {
       "id": "gayeon-lee-four-songs",
       "kind": "story",
       "title": "Singer-Songwriter GaYeon Lee, in Four Songs",
@@ -657,6 +671,18 @@
       "altText": "indiek listening notes: GaYeon Lee — I Still. Typographic card."
     },
     {
+      "id": "broccoli-you-too",
+      "kind": "artist",
+      "title": "Broccoli, you too? — Song Is Universal",
+      "path": "/artists/broccoli-you-too/",
+      "description": "A song can slip by as easily as two strangers passing in the street. What if just a little of the feeling came back with it?",
+      "artistIds": [
+        "broccoli-you-too"
+      ],
+      "image": "/assets/social/artists-broccoli-you-too.jpg",
+      "altText": "indiek listening notes: Broccoli, you too? — Song Is Universal. Typographic card."
+    },
+    {
       "id": "yoon-mirae",
       "kind": "artist",
       "title": "Yoon Mirae — Breath",
@@ -716,6 +742,7 @@
         "10cm",
         "jane",
         "lee-gayeon",
+        "broccoli-you-too",
         "yoon-mirae"
       ],
       "image": "/assets/social/notes-korean-indie-where-to-start.jpg",
@@ -754,7 +781,8 @@
         "shin-in-ryu",
         "adoy",
         "chudahye-chagis",
-        "10cm"
+        "10cm",
+        "broccoli-you-too"
       ],
       "image": "/assets/social/notes-on-stage.jpg",
       "altText": "indiek listening guide: On stage. Typographic card."
@@ -792,7 +820,8 @@
         "adoy",
         "chudahye-chagis",
         "parannoul",
-        "jane"
+        "jane",
+        "broccoli-you-too"
       ],
       "image": "/assets/social/notes-guitars-and-bands.jpg",
       "altText": "indiek listening guide: Guitars & bands. Typographic card."

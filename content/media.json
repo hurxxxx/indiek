@@ -215,6 +215,30 @@
       }
     ]
   },
+  "broccoli-you-too-no-more-encore.jpg": {
+    "width": 1200,
+    "height": 1200,
+    "variants": [
+      {
+        "src": "/assets/optimized/broccoli-you-too-no-more-encore-320.webp",
+        "width": 320,
+        "height": 320,
+        "bytes": 39358
+      },
+      {
+        "src": "/assets/optimized/broccoli-you-too-no-more-encore-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 143702
+      },
+      {
+        "src": "/assets/optimized/broccoli-you-too-no-more-encore-1000.webp",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 297040
+      }
+    ]
+  },
   "car-the-garden-cam-profile.jpg": {
     "width": 1778,
     "height": 1186,
@@ -1388,6 +1412,30 @@
         "width": 1000,
         "height": 1000,
         "bytes": 128096
+      }
+    ]
+  },
+  "pretty-girl-pink-gloves.png": {
+    "width": 1536,
+    "height": 1024,
+    "variants": [
+      {
+        "src": "/assets/optimized/pretty-girl-pink-gloves-320.webp",
+        "width": 320,
+        "height": 213,
+        "bytes": 16320
+      },
+      {
+        "src": "/assets/optimized/pretty-girl-pink-gloves-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 60950
+      },
+      {
+        "src": "/assets/optimized/pretty-girl-pink-gloves-1000.webp",
+        "width": 1000,
+        "height": 667,
+        "bytes": 158072
       }
     ]
   },

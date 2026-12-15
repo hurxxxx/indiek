@@ -548,6 +548,25 @@
           }
         ]
       }
+    },
+    "broccoli-you-too": {
+      "artistId": "broccoli-you-too",
+      "batch": "listener-stories-01",
+      "addedAt": "2026-12-15",
+      "candidate": {
+        "score": 14.8,
+        "rank": 127,
+        "approved": {
+          "date": "2026-12-15",
+          "by": "user"
+        },
+        "signals": [
+          {
+            "type": "recognition",
+            "url": "https://busanrockfestival.com/lineup/"
+          }
+        ]
+      }
     }
   },
   "tracks": {
@@ -6718,6 +6737,145 @@
           "In lyricNotes.paragraphs[0], consider dropping the second “also” and tightening the final sentence about the title. The preceding examples already make the speaker’s hindsight clear.",
           "In lyricNotes.paragraphs[1], consider opening with “In the chorus, she reflects on her own responsibility.” This would make the change in perspective more direct."
         ]
+      }
+    },
+    "broccoli-you-too-song-is-universal": {
+      "trackId": "broccoli-you-too-song-is-universal",
+      "artistId": "broccoli-you-too",
+      "batch": "listener-stories-01",
+      "grade": "A",
+      "role": "primary",
+      "addedAt": "2026-12-15",
+      "contentHash": "b68dcff6cef3a33e2ef794575a561c35b84175a58935d73b3f6214f5a6c836c3",
+      "skillRevision": "1b177d4eb23ad13e27ac56c3926c121b0b54a5f611be547fe019b716432bbef7",
+      "reviewedAt": "2026-12-15T05:55:46.924Z",
+      "sources": [
+        "https://www.melon.com/artist/detail.htm?artistId=230490",
+        "https://music.bugs.co.kr/album/172856",
+        "https://www.etnews.com/201206260182",
+        "https://music.bugs.co.kr/album/333151",
+        "https://www.youtube.com/watch?v=zrXHySXfdhk",
+        "https://music.bugs.co.kr/track/2690753"
+      ],
+      "release": {
+        "appleMusic": "https://music.apple.com/us/album/no-more-encore/1770513601",
+        "trackName": "Song Is Universal",
+        "releaseDate": "2012-06-22",
+        "checkedAt": "2026-12-15T04:21:39.794Z"
+      },
+      "playback": {
+        "videoId": "LQ6WVNqa4uo",
+        "checkedAt": "2026-12-15T05:54:36.795Z",
+        "state": "playing",
+        "playing": true,
+        "duration": 430,
+        "advancedSeconds": 3.5,
+        "method": "headless Chrome, youtube-nocookie embed with the site player parameters, muted autoplay",
+        "title": "[LIVE] 브로콜리너마저 (Broccoli, you too?) - 보편적인 노래 (Song Is Universal)",
+        "channel": "브로콜리너마저",
+        "channelURL": "https://www.youtube.com/@VIDEOBROCCOLIYOUTOO",
+        "videoType": "live",
+        "official": "the artist’s own channel",
+        "recheckedAt": "2026-12-15T04:26:57.484Z"
+      },
+      "facts": {
+        "approved": true,
+        "reason": "The cited sources support the biography, release history, recording method, track placement and credits. The lyric commentary offers a measured reading grounded in the Korean lyrics. No blocking factual issues remain.",
+        "checkedURLs": [
+          "https://www.melon.com/artist/detail.htm?artistId=230490",
+          "https://music.bugs.co.kr/album/172856",
+          "https://www.etnews.com/201206260182",
+          "https://music.bugs.co.kr/album/333151",
+          "https://www.youtube.com/watch?v=zrXHySXfdhk",
+          "https://music.bugs.co.kr/track/2690753"
+        ],
+        "supportedClaims": [
+          {
+            "claim": "브로콜리너마저 is a Korean band.",
+            "sourceURL": "https://www.melon.com/artist/detail.htm?artistId=230490",
+            "evidence": "대한민국의 4인조 밴드다."
+          },
+          {
+            "claim": "The band released 앵콜요청금지 in 2007 and its first full-length album 보편적인 노래 in 2008.",
+            "sourceURL": "https://www.melon.com/artist/detail.htm?artistId=230490",
+            "evidence": "2007년 EP [앵콜요청금지]가 히트하면서 대중들에게 알려지기 시작해 2008년 1집 [보편적인 노래]"
+          },
+          {
+            "claim": "보편적인 노래 won Best Modern Rock Song at the 2010 Korean Music Awards.",
+            "sourceURL": "https://www.melon.com/artist/detail.htm?artistId=230490",
+            "evidence": "1집 수록곡 \"보편적인 노래\"로 2010년 제7회 한국대중음악상 시상식에서 '최우수 모던 록 노래' 상을 수상했다."
+          },
+          {
+            "claim": "The original album was released on December 9, 2008.",
+            "sourceURL": "https://music.bugs.co.kr/album/172856",
+            "evidence": "발매일 2008.12.09"
+          },
+          {
+            "claim": "The original album includes the song sharing its Korean title.",
+            "sourceURL": "https://music.bugs.co.kr/album/172856",
+            "evidence": "11 곡정보 [권리없는 곡] 보편적인 노래 브로콜리너마저"
+          },
+          {
+            "claim": "The band rerecorded early material using a one-take method.",
+            "sourceURL": "https://www.etnews.com/201206260182",
+            "evidence": "밴드 초기의 히트곡들을 가능한 한 모두 자체적인 원테이크 방식으로 녹음했다."
+          },
+          {
+            "claim": "The rerecorded collection was released on June 22, 2012.",
+            "sourceURL": "https://music.bugs.co.kr/album/333151",
+            "evidence": "발매일 2012.06.22"
+          },
+          {
+            "claim": "보편적인 노래 is track nine on the collection.",
+            "sourceURL": "https://music.bugs.co.kr/album/333151",
+            "evidence": "9 곡정보 보편적인 노래 브로콜리너마저"
+          },
+          {
+            "claim": "The band's official credit source identifies the recording as track nine on the first disc.",
+            "sourceURL": "https://www.youtube.com/watch?v=zrXHySXfdhk",
+            "evidence": "브로콜리너마저 골든-힛트 모음집 [앵콜요청금지.] CD1-9번 트랙"
+          },
+          {
+            "claim": "윤덕원 wrote the lyrics and music, and 브로콜리너마저 arranged the song.",
+            "sourceURL": "https://www.youtube.com/watch?v=zrXHySXfdhk",
+            "evidence": "작사/곡 : 윤덕원 편곡 : 브로콜리너마저"
+          },
+          {
+            "claim": "The lyric source identifies the 2012 collection.",
+            "sourceURL": "https://music.bugs.co.kr/track/2690753",
+            "evidence": "앨범 골든-힛트 모음집 [앵콜요청금지.]"
+          },
+          {
+            "claim": "The chance encounter and passing-strangers comparison support the description.",
+            "sourceURL": "https://music.bugs.co.kr/track/2690753",
+            "evidence": "서로 모른 채 지나치는 사람들처럼"
+          }
+        ],
+        "notes": [
+          "Melon's retrospective biography gives July 2012 for the collection. Bugs provides the precise June 22 release date, consistent with Electronic Times reporting its release on June 26. The entry's date is supported.",
+          "The 07:10 duration belongs to the verified live video. Bugs lists 07:02 for the album recording. The entry correctly distinguishes the performances.",
+          "Yun Deok-won (윤덕원) matches the songwriter's credited Hangul. The supplied evidence does not establish a preferred English spelling.",
+          "The commentary's distinction between the speaker's vivid recollection and the other person's uncertain memory is a plausible reading of the lyrics."
+        ]
+      },
+      "editorial": {
+        "approved": true,
+        "reason": "The introduction gives the reader a specific reason to hear the song before introducing its release history. The commentary traces how ordinary things blur together and a particular memory returns, while leaving the other person’s response unresolved. The writing is warm, restrained and distinctive to this lyric. All grade A components are present. The [Bugs lyric page](https://music.bugs.co.kr/track/2690753) was available through indexed text but could not be opened directly, so independent source verification remains with the separate fact review. No recent entries were supplied for comparison.",
+        "gradeChecks": [
+          {
+            "key": "t1",
+            "grade": "A",
+            "meets": true,
+            "missing": []
+          }
+        ],
+        "suggestions": [
+          "In lyricNotes.paragraphs[0], consider replacing “the little feelings that went with it have already slipped away too” with “the other person may no longer remember how they felt then.” This makes the distinction between forgetting a feeling and losing it slightly clearer."
+        ]
+      },
+      "humanSample": true,
+      "humanReview": {
+        "status": "pending"
       }
     }
   }

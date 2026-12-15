@@ -5,5 +5,12 @@
     "type": "Organization",
     "bio": "Stories and listening guides about music from Korea. Read about our sources, editing process and use of automation.",
     "url": "/about/#editorial"
+  },
+  {
+    "id": "kpop-student",
+    "name": "KPOP STUDENT",
+    "type": "Person",
+    "bio": "KPOP STUDENT writes about learning Korean through K-pop.",
+    "url": "https://kpopstudent.com/"
   }
 ]

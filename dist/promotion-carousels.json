@@ -1517,6 +1517,44 @@
     },
     {
       "pageKind": "artist",
+      "pageId": "broccoli-you-too",
+      "path": "/artists/broccoli-you-too/song-is-universal/",
+      "description": "A song can slip by as easily as two strangers passing in the street. What if just a little of the feeling came back with it? Lyrics meaning in English, credits, background and release details.",
+      "artistIds": [
+        "broccoli-you-too"
+      ],
+      "title": "Broccoli, you too? — Song Is Universal",
+      "slides": [
+        {
+          "kind": "cover",
+          "image": "/assets/social/carousel/artists-broccoli-you-too-1.jpg",
+          "altText": "Slide 1 of 4. indiek lyric notes: Broccoli, you too? — “Song Is Universal”. A song for anyone, a memory for two.",
+          "sha256": "b43eb3575ea673eb6fee8cc2d5f79729497da5e120dc5ed390ae228b968d398c"
+        },
+        {
+          "kind": "text",
+          "image": "/assets/social/carousel/artists-broccoli-you-too-2.jpg",
+          "altText": "Slide 2 of 4. The speaker wants to give someone a song so ordinary that they might barely notice it if they heard it again. The thought makes the speaker sad. If the song can slip by that easily, perhaps the little feelings that went with it have already slipped away too.",
+          "text": "The speaker wants to give someone a song so ordinary that they might barely notice it if they heard it again. The thought makes the speaker sad. If the song can slip by that easily, perhaps the little feelings that went with it have already slipped away too.",
+          "sha256": "9df82b587eeeb8cca09c5e966ee50b7ac57d160015b96956ef3028f96aa4aaf1"
+        },
+        {
+          "kind": "text",
+          "image": "/assets/social/carousel/artists-broccoli-you-too-3.jpg",
+          "altText": "Slide 3 of 4. As the words for ordinary things pile up, the details of their time together start to blur. Then an ordinary love song or breakup song brings a particular moment sharply into focus. The speaker can remember it. Whether the same thing happens to the other person is still an open question.",
+          "text": "As the words for ordinary things pile up, the details of their time together start to blur. Then an ordinary love song or breakup song brings a particular moment sharply into focus. The speaker can remember it. Whether the same thing happens to the other person is still an open question.",
+          "sha256": "453674dd445682266bc566820cc59f70a950a5f96e3646443c665fd9218bdaa9"
+        },
+        {
+          "kind": "end",
+          "image": "/assets/social/carousel/artists-broccoli-you-too-4.jpg",
+          "altText": "Slide 4 of 4. Read the full notes and play the official recording at indiek.com/artists/broccoli-you-too/song-is-universal/",
+          "sha256": "d34db39ada68a62ae4695467bbeb4fde870dc229f9b7237efef821f17710ab76"
+        }
+      ]
+    },
+    {
+      "pageKind": "artist",
       "pageId": "yoon-mirae",
       "path": "/artists/yoon-mirae/breath/",
       "description": "In “Breath”, guitar leaves plenty of space around Yoon Mirae’s voice. The song is about the ordinary things that keep bringing back someone who is no longer there. Lyrics meaning in English, credits, background and release details.",

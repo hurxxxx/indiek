@@ -98,8 +98,10 @@ const sectionTypes = {
     fields:['storyId'], copy:['eyebrow','link','allLink'],
     resolve(section, context) {
       if (section.storyId !== null) text(section.storyId, 'storyId (or use null for latest)');
-      // The newest story already led by an enabled special feature is not repeated as the magazine lead.
-      const story = section.storyId === null ? context.stories.find(story => !context.specialStoryIds.includes(story.id)) : context.stories.find(story => story.id === section.storyId);
+      // Keep listener submissions in New on indiek unless the editor pins one as the cover.
+      const story = section.storyId === null
+        ? context.stories.find(story => story.category !== 'Listener Stories' && !context.specialStoryIds.includes(story.id))
+        : context.stories.find(story => story.id === section.storyId);
       if (section.storyId && !story) fail(`unknown or unpublished story: ${section.storyId}`);
       return {story};
     },

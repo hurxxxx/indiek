@@ -43,10 +43,11 @@ export function storyListeningRecords(story,tracks) {
 export function validateStory(s,{authors,tracks,approved=false}={}) {
   if(!s||!id(s.id)||s.slug!==s.id||!['draft','published'].includes(s.status))throw new Error('Invalid story identity or state');
   if(s.unlisted!==undefined && typeof s.unlisted!=='boolean')throw new Error('Invalid story visibility');
-  if(!['Song stories','Listening paths','Scenes & people'].includes(s.category))throw new Error('Unknown story category');
+  if(!['Song stories','Listening paths','Scenes & people','Listener Stories'].includes(s.category))throw new Error('Unknown story category');
   if(!date(s.published)||!date(s.updated)||s.updated<s.published)throw new Error('Invalid story dates');
   for(const k of ['title','description','authorId'])if(typeof s[k]!=='string'||!s[k].trim())throw new Error(`Missing story ${k}`);
   if(!authors.some(a=>a.id===s.authorId))throw new Error('Unknown author');
+  if(s.contributorNote!==undefined&&(s.category!=='Listener Stories'||typeof s.contributorNote!=='string'||!s.contributorNote.trim()))throw new Error('Invalid contributor note');
   for(const k of ['artistIds','keywords'])if(!Array.isArray(s[k])||s[k].some(v=>typeof v!=='string'))throw new Error(`Invalid ${k}`);
   if(!Array.isArray(s.sources)||!s.sources.length||new Set(s.sources.map(x=>x.id)).size!==s.sources.length)throw new Error('Story needs distinct sources');
   for(const source of s.sources) {

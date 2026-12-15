@@ -52,6 +52,24 @@ test('rendered articles escape text, attribute sources and keep one shared-playe
   assert.ok(html.includes('href="/about/#editorial"'));assert.ok(html.includes('id="source-a"'));
   assert.doesNotMatch(html,/AI-assisted research/);
 });
+test('listener stories credit the contributor and lead to the song and the pitch guidelines',()=>{
+  const author={id:'listener',type:'Person',name:'Guest Writer',bio:'One reader & a song.',url:'https://example.org/'};
+  const s={...story(),category:'Listener Stories',authorId:author.id,artistIds:['band'],contributorNote:'The last section was added by <indiek>.'};
+  const song={id:'track',artistId:'band',primaryTrackId:'track',artist:'Band',track:'One Song',slug:'one-song',videoType:'live',lyricNotes:{}};
+  s.blocks.push({type:'listen',trackId:'track',sources:[]});
+  const context={authors:[author],tracks:[song]};
+  validateStory(s,context);
+  const html=storyViews({...context,stories:[s],media:{}}).article(s);
+  assert.ok(html.includes('href="https://example.org/" target="_blank" rel="noopener noreferrer">Guest Writer</a>'));
+  assert.ok(html.includes('One reader &amp; a song. The last section was added by &lt;indiek&gt;.'));
+  assert.throws(()=>validateStory({...s,category:'Song stories'},context),/contributor note/);
+  assert.throws(()=>validateStory({...s,contributorNote:' '},context),/contributor note/);
+  assert.ok(html.includes('href="/artists/band/#lyrics"'));
+  assert.ok(html.includes('href="/about/#contribute"'));
+  assert.equal((html.match(/data-load-player=/g)||[]).length,1);
+  assert.ok(!html.includes('<iframe'));
+});
+
 test('story listening reuses catalogue tracks and only registers extra recordings for the shared player',()=>{
   const s=story();
   s.artistIds=['artist'];

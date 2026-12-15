@@ -9625,7 +9625,7 @@
       ],
       "tracks": [],
       "officialURL": "",
-      "status": "proposed",
+      "status": "added",
       "deezer": {
         "id": 150400252,
         "name": "Broccoli, you too?",
@@ -9659,7 +9659,18 @@
       "score": 14.8,
       "blockers": [],
       "rank": 127,
-      "notes": []
+      "notes": [],
+      "batch": "listener-stories-01",
+      "approved": {
+        "date": "2026-12-15",
+        "by": "user"
+      },
+      "added": {
+        "date": "2026-12-15",
+        "trackIds": [
+          "broccoli-you-too-song-is-universal"
+        ]
+      }
     },
     {
       "id": "low-hanging-fruits",

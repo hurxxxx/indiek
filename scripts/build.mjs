@@ -125,7 +125,7 @@ function page(url, title, description, main, kind = '', editorial = null, option
   const canonical = site.url + url;
   const image = shareImagePath(url);
   socialImages.push({image, title:options.shareTitle || title.replace(/ \| indiek$/, '').replace(' — Listening guide',''), subtitle:'Find your next listen at indiek.com', label:options.shareLabel || (editorial ? 'Listening notes' : 'Music from Korea')});
-  const article = editorial ? {'@type':'Article',headline:title.replace(/ \| indiek$/, ''),description,url:canonical,image:site.url + image,author:{'@type':editorial.authorType||'Organization',name:editorial.author,url:site.url+(editorial.authorURL||'/about/')},...(editorial.published ? {datePublished:editorial.published} : {}),dateModified:editorial.updated,mainEntityOfPage:canonical} : null;
+  const article = editorial ? {'@type':'Article',headline:title.replace(/ \| indiek$/, ''),description,url:canonical,image:site.url + image,author:{'@type':editorial.authorType||'Organization',name:editorial.author,url:new URL(editorial.authorURL||'/about/',site.url).href},...(editorial.published ? {datePublished:editorial.published} : {}),dateModified:editorial.updated,mainEntityOfPage:canonical} : null;
   const nodes = [article, ...(options.structured || [])].filter(Boolean);
   const structured = nodes.length > 1 ? {'@context':'https://schema.org','@graph':nodes} : nodes.length ? {'@context':'https://schema.org',...nodes[0]} : null;
   const html = `<!doctype html>
@@ -382,7 +382,7 @@ page('/',homeConfig.title,homeConfig.description,home,'home-page',null,{structur
 page('/stories/','Stories | indiek','Stories about Korean music: the choices behind a song, the people around it, and where to listen next.',storyView.index);
 for(const s of pageStories){
   const author=authors.find(a=>a.id===s.authorId);
-  page(storyPath(s),`${s.title} | indiek`,s.description,storyView.article(s),'story-detail',{author:author.name,authorType:author.type,authorURL:author.url,published:s.published,updated:s.updated},{noindex:s.unlisted});
+  page(storyPath(s),`${s.title} | indiek`,s.description,storyView.article(s),'story-detail',{author:author.name,authorType:author.type,authorURL:author.url,published:s.published,updated:s.updated},{noindex:s.unlisted,shareLabel:s.category==='Listener Stories'?s.category:undefined});
   if(!s.unlisted) promotionItems.push(storyPromotion(s));
 }
 

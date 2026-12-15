@@ -845,6 +845,27 @@
       "status": "unconfirmed",
       "checked": "2026-12-13",
       "notes": "Release artwork used to identify the selected recording. No reuse licence established; source credit does not establish permission."
+    },
+    {
+      "file": "pretty-girl-pink-gloves.png",
+      "label": "Pink rubber gloves in the crowd",
+      "source": "https://indiek.com/",
+      "credit": "Illustration for indiek",
+      "language": "English",
+      "status": "original",
+      "checked": "2026-12-15",
+      "notes": "Original illustration generated with OpenAI imagegen for Listener Stories. No artist likenesses or third-party photographs used."
+    },
+    {
+      "file": "broccoli-you-too-no-more-encore.jpg",
+      "label": "Broccoli you too — No More Encore. artwork",
+      "source": "https://music.apple.com/us/album/no-more-encore/1770513601",
+      "original": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/61/f6/c6/61f6c69c-2995-10a2-f681-404b6860d2c3/887928026677.jpg/1200x1200bb.jpg",
+      "credit": "Apple Music release artwork",
+      "language": "English",
+      "status": "unconfirmed",
+      "checked": "2026-12-15",
+      "notes": "Release artwork used to identify the selected recording. No reuse licence established; source credit does not establish permission."
     }
   ]
 }

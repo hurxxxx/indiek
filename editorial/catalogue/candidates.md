@@ -132,7 +132,7 @@ Score (0–100) = 0.05 × streaming + 0.15 × community + 0.4 × recognition + 0
 | 124 | `ann-one` | Ann One (앤 원) | solo | rnb-soul | 14.8 | 37 | recognition 0.33 |  | proposed |
 | 125 | `atom-music-heart` | Atom Music Heart (아톰뮤직하트) | bands | band-scene | 14.8 | 37 | recognition 0.33 | After all | proposed |
 | 126 | `bongjeingan` | bongjeingan (봉제인간) | bands | band-scene | 14.8 | 36 | recognition 0.33 |  | proposed |
-| 127 | `broccoli-you-too` | Broccoli, you too? (브로콜리너마저) | bands | band-scene | 14.8 | 45 | recognition 0.33 |  | proposed |
+| 127 | `broccoli-you-too` | Broccoli, you too? (브로콜리너마저) | bands | band-scene | 14.8 | 45 | recognition 0.33 |  | added (listener-stories-01) |
 | 128 | `low-hanging-fruits` | Low Hanging Fruits (로우행잉프루츠) | bands | indie | 14.8 | 36 | recognition 0.33 |  | proposed |
 | 129 | `mind-combined` | Mind Combined (마인드 컴바인드) | bands | rnb-soul | 14.8 | 45 | recognition 0.33 | Show Me | proposed |
 | 130 | `miso` | Miso (미소) | solo | rnb-soul | 14.8 | 41 | recognition 0.33 | Take Me | proposed |

@@ -1,0 +1,261 @@
+{
+  "id": "rescene-kara-pretty-girl",
+  "slug": "rescene-kara-pretty-girl",
+  "status": "published",
+  "category": "Listener Stories",
+  "title": "Watching RESCENE Remake KARA’s “Pretty Girl” (and Bring Back the Rubber Gloves)",
+  "description": "KARA got KPOP STUDENT into K-pop. Years later, a joke about a Korean city led back to the group’s 2008 hit and an unlikely piece of fan gear.",
+  "authorId": "kpop-student",
+  "contributorNote": "The section “One more song from indiek” was added by indiek.",
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "artistIds": [
+    "broccoli-you-too"
+  ],
+  "keywords": [
+    "KPOP STUDENT",
+    "K-pop",
+    "RESCENE",
+    "리센느",
+    "KARA",
+    "카라",
+    "Pretty Girl",
+    "프리티걸",
+    "Geoje Yaho",
+    "거제야호",
+    "WONI",
+    "MINAMI",
+    "Broccoli, you too?",
+    "브로콜리너마저",
+    "Song Is Universal",
+    "보편적인 노래",
+    "고무장갑"
+  ],
+  "cover": {
+    "file": "pretty-girl-pink-gloves.png",
+    "alt": "Two bright pink kitchen gloves wave above a concert crowd under crossing spotlights.",
+    "caption": "Illustration for indiek"
+  },
+  "sources": [
+    {
+      "id": "geoje",
+      "label": "How “Geoje Yaho” led me to RESCENE",
+      "url": "https://kpopstudent.com/geoje-yaho-meaning/",
+      "publisher": "KPOP STUDENT",
+      "language": "English",
+      "published": "2026-08-27",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "pretty-girl",
+      "label": "KARA’s second mini album, Pretty Girl",
+      "url": "https://www.genie.co.kr/detail/albumInfo?axnm=71330633",
+      "publisher": "Genie",
+      "language": "Korean",
+      "published": "2008-12-04",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "gloves",
+      "label": "KARA on the fans who cheered in pink kitchen gloves",
+      "url": "https://www.yna.co.kr/view/AKR20081229170100005",
+      "publisher": "Lee Eun-jung for Yonhap News",
+      "language": "Korean",
+      "published": "2008-12-30",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "short",
+      "label": "프리티걸 🩷 고무장갑 · The gloves return",
+      "url": "https://www.youtube.com/shorts/-g9dPpVhf0g",
+      "publisher": "RESCENE",
+      "language": "Korean",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "first-album",
+      "label": "보편적인 노래 · Track list and release date",
+      "url": "https://music.bugs.co.kr/album/172856",
+      "publisher": "Bugs",
+      "language": "Korean",
+      "published": "2008-12-09",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "song",
+      "label": "Song Is Universal · Korean lyrics",
+      "url": "https://music.bugs.co.kr/track/2690753",
+      "publisher": "Bugs",
+      "language": "Korean",
+      "checked": "2026-12-15"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "The first thing RESCENE sent me looking for was a city. I kept seeing “Geoje Yaho” (거제야호) on YouTube and couldn’t tell if it was a song title or an inside joke I’d missed. A few searches later, I figured out where Geoje was, why it mattered that WONI was from there, and what MINAMI’s Japanese greeting had to do with it. I started checking out more of their music and ran into their remake of “Pretty Girl.”",
+      "sources": [
+        "geoje"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Seeing the title caught me off guard. KARA is the group that first got me into K-pop, so my immediate thought was, “Wait, KARA’s songs are already old enough to be remade?” Then I remembered the original came out in 2008, did the math, and suddenly felt very old.",
+      "sources": [
+        "pretty-girl"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "I listened to both versions back to back. The bouncy chorus was pretty much how I remembered it. When I went back to RESCENE’s version, the drums sounded a little heavier and the mix a little cleaner. They didn’t try to reinvent the song.",
+      "sources": []
+    },
+    {
+      "type": "paragraph",
+      "text": "What made me smile, though, was seeing the gloves again. Back in 2008, KARA fans waved pink rubber kitchen gloves during “Pretty Girl.” Nearly two decades later, there they were in RESCENE’s own Short, decorated this time. I’d gone back to hear what RESCENE had done with the song, and somehow I ended up looking at kitchen gloves again.",
+      "sources": [
+        "gloves",
+        "short"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "My earlier post about RESCENE ended with me finding Geoje on a map. Following that thread a little further took me straight back to my earliest K-pop days. I didn’t expect the kitchen gloves to be the thing that made 2008 feel so close.",
+      "sources": []
+    },
+    {
+      "type": "links",
+      "heading": "Two versions of “Pretty Girl”",
+      "items": [
+        {
+          "label": "KARA · Pretty Girl",
+          "url": "https://www.youtube.com/watch?v=cSh16dtQYzE",
+          "note": "Original music video"
+        },
+        {
+          "label": "RESCENE · Pretty Girl",
+          "url": "https://www.youtube.com/watch?v=qZlu2j2SiBA",
+          "note": "Special video"
+        }
+      ],
+      "sources": []
+    },
+    {
+      "type": "heading",
+      "text": "One more song from indiek",
+      "sources": []
+    },
+    {
+      "type": "paragraph",
+      "text": "Five days after KARA released “Pretty Girl” in December 2008, the Korean indie band Broccoli, you too? released their first album, 보편적인 노래.",
+      "sources": [
+        "pretty-girl",
+        "first-album"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "On the song the album is named after, “Song Is Universal” (보편적인 노래), the narrator wants to give someone a song. If they happen to hear it again one day, will they remember how they felt?",
+      "sources": [
+        "song"
+      ]
+    },
+    {
+      "type": "listen",
+      "trackId": "broccoli-you-too-song-is-universal",
+      "sources": []
+    }
+  ],
+  "review": {
+    "contentHash": "ad1bae0773f68d692829c51ad458b76835579b1673ae0a4d092025c151d51a0e",
+    "skillRevision": "60dcae0cc77e6521c064bbf1b30cf47fdec135ddce0369d632f609b53b6bfed8",
+    "checkedAt": "2026-12-15T05:54:11.125Z",
+    "facts": {
+      "approved": true,
+      "reason": "The supplied originals, recording dossier and thumbnail support the contribution. Neither disputed recollection is contradicted. Yonhap describes fans raising pink rubber-gloved hands overhead, and the earlier post closes by returning to Geoje’s location. The contributor’s wording is reasonable in a personal account. The listening comparisons belong to the identified guest author. The release dates, five-day interval, remake attribution and lyric interpretation are consistent with the evidence. The indiek addition is clearly credited. This approval covers the exact supplied draft and relies on the supplied originals and provenance.",
+      "issues": [],
+      "checkedURLs": [
+        "https://kpopstudent.com/geoje-yaho-meaning/",
+        "https://www.genie.co.kr/detail/albumInfo?axnm=71330633",
+        "https://www.yna.co.kr/view/AKR20081229170100005",
+        "https://www.youtube.com/shorts/-g9dPpVhf0g",
+        "https://music.bugs.co.kr/album/172856",
+        "https://music.bugs.co.kr/track/2690753"
+      ],
+      "supportedClaims": [
+        {
+          "claim": "The contributor connected Geoje with WONI’s hometown and Yaho with a Japanese greeting.",
+          "sourceURL": "https://kpopstudent.com/geoje-yaho-meaning/",
+          "evidence": "Geoje = WONI’s hometown Yaho = a casual Japanese greeting"
+        },
+        {
+          "claim": "The earlier post returns to knowing Geoje’s location in its closing passage.",
+          "sourceURL": "https://kpopstudent.com/geoje-yaho-meaning/",
+          "evidence": "I know where 거제 is"
+        },
+        {
+          "claim": "KARA’s second mini album Pretty Girl was released on December 4, 2008.",
+          "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=71330633",
+          "evidence": "Pretty Girl(2nd Mini Album) 카라 (KARA) 전체 / 가요 카카오엔터테인먼트 DSP 미디어 2008.12.04"
+        },
+        {
+          "claim": "Pretty Girl was the promoted song on KARA’s mini album.",
+          "sourceURL": "https://www.genie.co.kr/detail/albumInfo?axnm=71330633",
+          "evidence": "TITLE Pretty Girl 카라 (KARA)"
+        },
+        {
+          "claim": "Contemporary reporting describes fans cheering with pink rubber-gloved hands raised overhead during Pretty Girl.",
+          "sourceURL": "https://www.yna.co.kr/view/AKR20081229170100005",
+          "evidence": "객석 팬들은 핑크색 고무장갑을 낀 손을 머리 위로 올려 응원한다."
+        },
+        {
+          "claim": "The RESCENE Short explicitly connects Pretty Girl with rubber gloves. Its supplied thumbnail shows bright pink gloves decorated with ribbons, lace and other embellishments.",
+          "sourceURL": "https://www.youtube.com/shorts/-g9dPpVhf0g",
+          "evidence": "프리티걸 🩷 고무장갑"
+        },
+        {
+          "claim": "Broccoli, you too?’s full-length indie rock album was released on December 9, 2008, five days after KARA’s release.",
+          "sourceURL": "https://music.bugs.co.kr/album/172856",
+          "evidence": "아티스트 브로콜리너마저 유형 정규 장르 인디 , 락/메탈 스타일 인디 락 발매일 2008.12.09"
+        },
+        {
+          "claim": "The album includes its namesake song as track eleven. The draft correctly avoids calling it a promoted single.",
+          "sourceURL": "https://music.bugs.co.kr/album/172856",
+          "evidence": "11 곡정보 [권리없는 곡] 보편적인 노래 브로콜리너마저"
+        },
+        {
+          "claim": "The speaker wonders whether the listener will remember their feelings from that time.",
+          "sourceURL": "https://music.bugs.co.kr/track/2690753",
+          "evidence": "그때의 마음을 기억할까, 조금은"
+        },
+        {
+          "claim": "The linked lyric source lists a different album from the December 2008 debut, consistent with the dossier’s recording distinction.",
+          "sourceURL": "https://music.bugs.co.kr/track/2690753",
+          "evidence": "앨범 골든-힛트 모음집 [앵콜요청금지.]"
+        }
+      ]
+    },
+    "editorial": {
+      "approved": true,
+      "reason": "The guest essay earns its place as a Listener Story. Its account of rediscovering KARA through RESCENE builds toward a specific, documented detail of fan culture. The separately credited indiek recommendation extends the essay’s question about musical memory. No material editorial problems were found in the supplied revision.",
+      "issues": [],
+      "contribution": "KPOP STUDENT connects a contemporary RESCENE joke, a personal comparison of two recordings and the return of KARA’s pink gloves. The earlier Geoje post establishes the discovery story, while this essay adds what hearing the remake and recognizing the gloves meant to the contributor. indiek makes a further connection between two releases five days apart and a lyric about whether hearing a song again can recover an earlier feeling.",
+      "referenceIds": [
+        "korean-indie-fifteen",
+        "women-compilation"
+      ],
+      "comparisons": [
+        "Authorship — The KPOP STUDENT byline accurately credits the submitted title and five paragraphs. The contributor note and matching section heading clearly identify indiek’s addition. The guest’s listening impressions and memories have supplied first-person provenance. The documented change from “last” to “earlier” is appropriate.",
+        "Opening and ending — The city in the opening gives the reader a concrete puzzle. The return to Geoje brings the essay full circle, and the final sentence explains why the gloves mattered personally. The title and deck accurately promise this story.",
+        "Originality — [Chris P’s anniversary essay](https://www.koreanindie.com/2026/10/02/korean-indie-at-15-its-been-a-marathon/) demonstrates how specific personal details establish stakes. [Steve Chang’s compilation feature](https://daily.bandcamp.com/features/we-do-it-together-feature) demonstrates how a genuine search can open a larger subject. The guest uses both techniques independently, with no apparent borrowing of distinctive language, experiences or narrative sequences.",
+        "Recent indiek stories — Fromm and Huiwon also begin with concrete objects, but their openings interpret songs or explain their creation. This opening follows a listener’s discovery. The GaYeon Lee feature organizes its material around individual songs. The guest’s circular personal narrative and the separately attributed recommendation give this piece a distinct structure.",
+        "Geoje — The [earlier post](https://kpopstudent.com/geoje-yaho-meaning/) establishes WONI’s hometown, MINAMI’s greeting and the discovery of the remake. Its closing section returns to learning where Geoje is. “Finding Geoje on a map” is a reasonable autobiographical summary. The post does not explicitly mention a map, but it does not contradict the contributor’s recollection.",
+        "Gloves — [Yonhap’s contemporary report](https://www.yna.co.kr/view/AKR20081229170100005) describes fans cheering with pink rubber-gloved hands raised overhead and documents the song’s chart success. “Waved” is compatible with that account, although the report does not specify the exact motion. The supplied thumbnail for [RESCENE’s Short](https://www.youtube.com/shorts/-g9dPpVhf0g) visibly confirms decorated pink gloves. Neither disputed phrase warrants a mandatory rewrite.",
+        "Music writing — The remembered chorus, heavier drums and cleaner mix are identifiable comparisons by the guest. The concluding judgment about reinvention reads naturally as their assessment. The supplied metadata supports the [KARA music video](https://www.youtube.com/watch?v=cSh16dtQYzE) and [RESCENE special video](https://www.youtube.com/watch?v=qZlu2j2SiBA) labels. The essay correctly dates the original song independently of its later video upload.",
+        "indiek addition — [Genie](https://www.genie.co.kr/detail/albumInfo?axnm=71330633) gives December 4, 2008, and [Bugs](https://music.bugs.co.kr/album/172856) gives December 9. The five-day interval is correct. The wording accurately identifies the album’s namesake song without calling it a promoted single. The [Korean lyrics](https://music.bugs.co.kr/track/2690753) support the gift and uncertain recollection. The closing question provides a substantive connection to the guest’s experience without claiming an influence between the artists.",
+        "Public copy — The link heading, source labels and illustration caption serve their respective functions. The supplied image is the Short thumbnail, so the separate cover illustration’s visual correspondence with its alt text could not be independently checked. The rendered player and biography were also unavailable for visual inspection.",
+        "Non-blocking suggestion — If the player does not already identify the later performance of “Song Is Universal,” add that distinction to its recording label so readers can distinguish it from the 2008 album recording."
+      ]
+    }
+  }
+}

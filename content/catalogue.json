@@ -830,6 +830,24 @@
         "updated": "2026-12-13",
         "published": "2026-12-13"
       }
+    },
+    {
+      "id": "broccoli-you-too",
+      "primaryTrackId": "broccoli-you-too-song-is-universal",
+      "artist": "Broccoli, you too?",
+      "korean": "브로콜리너마저",
+      "aliases": "Broccoli you too 브로콜리 너마저 윤덕원",
+      "category": "bands",
+      "artistIntro": "The Korean band Broccoli, you too? (브로콜리너마저) has a song about giving someone a song. Its narrator wonders what will happen if the other person hears it again by chance.",
+      "artistSource": "https://www.melon.com/artist/detail.htm?artistId=230490",
+      "artistSourceName": "Melon — band history and awards",
+      "artistSourceLanguage": "Korean",
+      "biography": "The band released the EP 앵콜요청금지 in 2007 and their first full-length album, 보편적인 노래, in 2008. The song the album is named after won Best Modern Rock Song at the 2010 Korean Music Awards.",
+      "editorial": {
+        "author": "indiek",
+        "updated": "2026-12-15",
+        "published": "2026-12-15"
+      }
     }
   ],
   "tracks": [
@@ -4275,6 +4293,75 @@
           ]
         }
       }
+    },
+    {
+      "id": "broccoli-you-too-song-is-universal",
+      "artistId": "broccoli-you-too",
+      "slug": "song-is-universal",
+      "album": "No More Encore.",
+      "release": "No More Encore.",
+      "year": "2012",
+      "releaseDate": "2012-06-22",
+      "genre": "INDIE ROCK",
+      "image": "broccoli-you-too-no-more-encore.jpg",
+      "track": "Song Is Universal",
+      "koreanTitle": "보편적인 노래",
+      "duration": "07:10",
+      "provider": "youtube",
+      "videoId": "LQ6WVNqa4uo",
+      "channel": "브로콜리너마저",
+      "url": "https://www.youtube.com/watch?v=LQ6WVNqa4uo",
+      "videoType": "live",
+      "performance": "Live performance on the band’s own channel",
+      "note": "Would the same song bring you back to the same day?",
+      "description": "A song can slip by as easily as two strangers passing in the street. What if just a little of the feeling came back with it?",
+      "source": "https://music.apple.com/us/album/no-more-encore/1770513601",
+      "sourceName": "Broccoli, you too? — No More Encore. on Apple Music",
+      "sourceLanguage": "English",
+      "extraSources": [
+        {
+          "url": "https://music.bugs.co.kr/album/172856",
+          "label": "Bugs — the December 2008 album and track list",
+          "language": "Korean"
+        },
+        {
+          "url": "https://www.etnews.com/201206260182",
+          "label": "Electronic Times — how the band recorded their early songs again",
+          "language": "Korean"
+        },
+        {
+          "url": "https://music.bugs.co.kr/album/333151",
+          "label": "Bugs — the 2012 recordings",
+          "language": "Korean"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=zrXHySXfdhk",
+          "label": "Broccoli, you too? — songwriting and arrangement credits",
+          "language": "Korean"
+        }
+      ],
+      "guideTags": [
+        "guitars-and-bands"
+      ],
+      "credits": "Lyrics and music by Yun Deok-won (윤덕원). Arranged by Broccoli, you too?",
+      "listeningNote": "“Song Is Universal” shares its Korean title with the band’s debut album, released on December 9, 2008. In 2012 the band recorded their early songs again, using a one-take method. This song is track nine on the resulting collection, No More Encore.",
+      "lyricNotes": {
+        "heading": "A song for anyone, a memory for two",
+        "themes": [
+          "Chance encounters",
+          "Remembering together",
+          "Parting"
+        ],
+        "paragraphs": [
+          "The speaker wants to give someone a song so ordinary that they might barely notice it if they heard it again. The thought makes the speaker sad. If the song can slip by that easily, perhaps the little feelings that went with it have already slipped away too.",
+          "As the words for ordinary things pile up, the details of their time together start to blur. Then an ordinary love song or breakup song brings a particular moment sharply into focus. The speaker can remember it. Whether the same thing happens to the other person is still an open question."
+        ],
+        "source": {
+          "url": "https://music.bugs.co.kr/track/2690753",
+          "label": "Bugs — Korean lyrics for the 2012 recording",
+          "language": "Korean"
+        }
+      }
     }
   ],
   "featuredArtists": [
@@ -4437,7 +4524,7 @@
       "editorial": {
         "author": "indiek",
         "published": "2026-10-19",
-        "updated": "2026-11-09"
+        "updated": "2026-12-15"
       },
       "sources": [
         {

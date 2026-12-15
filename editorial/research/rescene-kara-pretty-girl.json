@@ -1,0 +1,159 @@
+{
+  "checked": "2026-12-15",
+  "status": "Approved for publication on 2026-12-15. The publisher confirmed that the submission can run without a separate author proof. The byline and editorial recommendation are credited separately.",
+  "question": "Why did a pair of kitchen gloves make 2008 feel so close?",
+  "answer": "The remake brought a familiar chorus back. The sight of pink gloves brought back a way of cheering for KARA that the writer remembered. A Korean indie song released five days after Pretty Girl asks what hearing a tune again can bring back.",
+  "outline": [
+    "Geoje Yaho and the accidental discovery of a remake",
+    "The guest’s comparison of both recordings and the reappearance of the gloves",
+    "The two official videos",
+    "An indiek selection from the same December with a link to the band’s live performance and lyric notes"
+  ],
+  "contribution": {
+    "author": "KPOP STUDENT",
+    "received": "2026-12-15",
+    "material": "Guest title and first five paragraphs. The listening observations and memories are the writer’s. The title, text and paragraph order were compared with the submission. Links moved to references and italics converted to quotation marks around the inner thought. Otherwise the guest text is as submitted, apart from the one copy edit below.",
+    "copyEdits": [
+      {
+        "before": "My last post about RESCENE ended with me finding Geoje on a map.",
+        "after": "My earlier post about RESCENE ended with me finding Geoje on a map."
+      }
+    ],
+    "editor": "indiek supplied the deck, link labels, contributor note and “One more song from indiek”. The note under the byline says that section was added by indiek. The writer has not endorsed the song choice.",
+    "permission": {
+      "confirmed": "2026-12-15",
+      "by": "publisher",
+      "scope": "Publication from the submitted text without a separate author proof."
+    }
+  },
+  "references": [
+    {
+      "id": "women-compilation",
+      "title": "We, Do It Together",
+      "author": "Steve Chang",
+      "url": "https://daily.bandcamp.com/features/we-do-it-together-feature",
+      "published": "2021-02-01",
+      "use": "Let a real search lead into a story without copying another writer’s search or voice."
+    },
+    {
+      "id": "seoul-electronic",
+      "title": "A Guide to Seoul’s Experimental Electronic Scene",
+      "author": "Henry Ivry",
+      "url": "https://daily.bandcamp.com/scene-report/seoul-experimental-electronic-list",
+      "published": "2022-04-13",
+      "use": "Give the reader a specific reason to continue to the next recording."
+    }
+  ],
+  "sources": [
+    {
+      "id": "geoje",
+      "url": "https://kpopstudent.com/geoje-yaho-meaning/",
+      "checked": "2026-12-15",
+      "publisher": "KPOP STUDENT",
+      "published": "2026-08-27",
+      "claims": [
+        "The contributor connected Geoje with WONI’s hometown and Yaho with a Japanese greeting.",
+        "The earlier post returns to knowing Geoje’s location in its closing passage."
+      ]
+    },
+    {
+      "id": "pretty-girl",
+      "url": "https://www.genie.co.kr/detail/albumInfo?axnm=71330633",
+      "checked": "2026-12-15",
+      "publisher": "Genie",
+      "published": "2008-12-04",
+      "claims": [
+        "KARA’s second mini album Pretty Girl was released on December 4, 2008.",
+        "Pretty Girl was the promoted song on KARA’s mini album."
+      ]
+    },
+    {
+      "id": "gloves",
+      "url": "https://www.yna.co.kr/view/AKR20081229170100005",
+      "checked": "2026-12-15",
+      "publisher": "Lee Eun-jung for Yonhap News",
+      "published": "2008-12-30",
+      "claims": [
+        "Contemporary reporting describes fans cheering with pink rubber-gloved hands raised overhead during Pretty Girl."
+      ]
+    },
+    {
+      "id": "short",
+      "url": "https://www.youtube.com/shorts/-g9dPpVhf0g",
+      "checked": "2026-12-15",
+      "publisher": "RESCENE",
+      "claims": [
+        "The RESCENE Short explicitly connects Pretty Girl with rubber gloves. Its supplied thumbnail shows bright pink gloves decorated with ribbons, lace and other embellishments."
+      ]
+    },
+    {
+      "id": "first-album",
+      "url": "https://music.bugs.co.kr/album/172856",
+      "checked": "2026-12-15",
+      "publisher": "Bugs",
+      "published": "2008-12-09",
+      "claims": [
+        "Broccoli, you too?’s full-length indie rock album was released on December 9, 2008, five days after KARA’s release.",
+        "The album includes its namesake song as track eleven. The draft correctly avoids calling it a promoted single."
+      ]
+    },
+    {
+      "id": "song",
+      "url": "https://music.bugs.co.kr/track/2690753",
+      "checked": "2026-12-15",
+      "publisher": "Bugs",
+      "claims": [
+        "The speaker wonders whether the listener will remember their feelings from that time.",
+        "The linked lyric source lists a different album from the December 2008 debut, consistent with the dossier’s recording distinction."
+      ]
+    }
+  ],
+  "recordings": [
+    {
+      "label": "KARA · Pretty Girl",
+      "url": "https://www.youtube.com/watch?v=cSh16dtQYzE",
+      "note": "Original music video"
+    },
+    {
+      "label": "RESCENE · Pretty Girl",
+      "url": "https://www.youtube.com/watch?v=qZlu2j2SiBA",
+      "note": "Special video"
+    },
+    {
+      "label": "STONE MUSIC on the RESCENE remake of KARA’s song",
+      "url": "https://www.youtube.com/watch?v=DpbqnbbR1BU"
+    },
+    {
+      "label": "Live performance, band channel. The Apple Music release is the 2012 re-recording. The debut album is from December 2008.",
+      "url": "https://www.youtube.com/watch?v=LQ6WVNqa4uo"
+    }
+  ],
+  "visualCheck": "The official RESCENE Short thumbnail shows pink gloves decorated with bows, trim and small ornaments. The thumbnail is for verification only.",
+  "artwork": {
+    "file": "pretty-girl-pink-gloves.png",
+    "method": "OpenAI built-in imagegen",
+    "prompt": "An original landscape 3:2 editorial illustration for an independent Korean music magazine. Front and center, two exuberant hot pink long-cuffed household rubber dishwashing gloves worn on two raised waving hands in a concert crowd, fingers naturally spread, one a little higher than the other. Each glove has exactly five fingers including thumb, ridged cuffs and tiny grip texture, one glove with a simple little hand-drawn cream star and heart sticker on it. Viewed from the audience from behind at night, low horizon of tiny dark navy heads and cheering silhouettes along the bottom. Two diagonal warm ivory spotlights, a handful of small celebratory paper confetti pieces in the distance, a few four-point white glints. Bold, expressive vintage Korean screenprinted gig poster, tactile risograph grain on ink, energetic cut paper shapes, limited palette of midnight navy, vivid candy pink, cream and one small tangerine accent. Sophisticated and playful with very strong silhouettes, elegantly restrained detail and deliberate negative space. Keep both gloves complete inside the central 70% so the image works in centered crops. Full bleed, no border. Pure artwork, absolutely no text, numerals, logos, lettering or watermark. No visible performers, no identifiable faces."
+  },
+  "reviews": {
+    "story": "ad1bae0773f68d692829c51ad458b76835579b1673ae0a4d092025c151d51a0e",
+    "track": "b68dcff6cef3a33e2ef794575a561c35b84175a58935d73b3f6214f5a6c836c3",
+    "trackId": "broccoli-you-too-song-is-universal",
+    "record": "Claim evidence and review decisions are included with the draft and in the catalogue ledger. An earlier review round reworded two of the writer’s sentences after the sources; this revision keeps the writer’s wording, and the fact review found neither contradicted. The decorated gloves were checked against the official image. The indiek section names the song the album is named after; Bugs marks 춤 and 유자차 as that album’s promoted title songs."
+  },
+  "reviewReferences": [
+    {
+      "id": "korean-indie-fifteen",
+      "title": "Korean Indie at 15: It’s been a marathon",
+      "author": "Chris P",
+      "url": "https://www.koreanindie.com/2026/10/02/korean-indie-at-15-its-been-a-marathon/",
+      "published": "2026-10-02"
+    },
+    {
+      "id": "women-compilation",
+      "title": "We, Do It Together",
+      "author": "Steve Chang",
+      "url": "https://daily.bandcamp.com/features/we-do-it-together-feature",
+      "published": "2021-02-01"
+    }
+  ]
+}
