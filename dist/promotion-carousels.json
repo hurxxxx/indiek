@@ -1555,6 +1555,44 @@
     },
     {
       "pageKind": "artist",
+      "pageId": "yel",
+      "path": "/artists/yel/love-fig/",
+      "description": "Even the breeze from passing cars seems meant for the two of them. They’re still sorting out how they feel, and already there’s an invitation to leave the city together. Lyrics meaning in English, credits, background and release details.",
+      "artistIds": [
+        "yel"
+      ],
+      "title": "Yel — Love, Fig",
+      "slides": [
+        {
+          "kind": "cover",
+          "image": "/assets/social/carousel/artists-yel-1.jpg",
+          "altText": "Slide 1 of 4. indiek lyric notes: Yel — “Love, Fig”. Beside me or behind me.",
+          "sha256": "9bd8eddc825c5eca9794b1b4d72cf6ea1cdde16350bb27ac33ac71afc9391b43"
+        },
+        {
+          "kind": "text",
+          "image": "/assets/social/carousel/artists-yel-2.jpg",
+          "altText": "Slide 2 of 4. Walking side by side, the speaker loves how neatly they fit inside the other person’s shadow. Once that person is a step behind, the speaker grows restless, unsure where to look.",
+          "text": "Walking side by side, the speaker loves how neatly they fit inside the other person’s shadow. Once that person is a step behind, the speaker grows restless, unsure where to look.",
+          "sha256": "75652cef8f0f988c1835dea243b7a8d0a9a3d698bab1d34b084e6d1cca74468a"
+        },
+        {
+          "kind": "text",
+          "image": "/assets/social/carousel/artists-yel-3.jpg",
+          "altText": "Slide 3 of 4. Twice the speaker seems sure the other person must feel it too. The first time it’s a pounding heart they can both hear. The second time it’s the unease. In between comes a request to hold hands tight. It gives the other person a way to answer.",
+          "text": "Twice the speaker seems sure the other person must feel it too. The first time it’s a pounding heart they can both hear. The second time it’s the unease. In between comes a request to hold hands tight. It gives the other person a way to answer.",
+          "sha256": "25801b3a72a18f0d01a11fb0b6458b1dc7e677fc32564ccab1bec544cfea6662"
+        },
+        {
+          "kind": "end",
+          "image": "/assets/social/carousel/artists-yel-4.jpg",
+          "altText": "Slide 4 of 4. Read the full notes and play the official recording at indiek.com/artists/yel/love-fig/",
+          "sha256": "b1c97603f35c11ca64ac4ae62d25939c084060b3f20d533533982db01969f6f2"
+        }
+      ]
+    },
+    {
+      "pageKind": "artist",
       "pageId": "yoon-mirae",
       "path": "/artists/yoon-mirae/breath/",
       "description": "In “Breath”, guitar leaves plenty of space around Yoon Mirae’s voice. The song is about the ordinary things that keep bringing back someone who is no longer there. Lyrics meaning in English, credits, background and release details.",

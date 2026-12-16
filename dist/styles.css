@@ -1010,6 +1010,8 @@ html:not(.has-mobile-player) body:has(#persistent-player.is-compact:not([hidden]
 .af-profile{margin-top:clamp(70px,10vw,145px)}
 .af-profile header{color:#f7edc6;background:#093f3d;padding:4% 5%;display:grid;align-items:end;grid-template-columns:46% 1fr;gap:18px 5%}
 .af-profile header>span{grid-column:1/-1;color:#ffcf62}
+.af-profile header a{position:relative;z-index:1;display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:5px}
+.af-profile header a:hover{color:#fff7e2}
 .af-profile h2{font:800 clamp(96px,14vw,204px)/.9 var(--display);letter-spacing:-.055em}
 .af-profile h2 small{font:500 clamp(25px,3.5vw,51px)/1.15 var(--body);color:#ffcf62;letter-spacing:-.03em}
 .af-profile header p{font:italic clamp(32px,4vw,60px)/1.1 Georgia,serif;letter-spacing:-.03em;text-wrap:balance;padding-bottom:.09em}
@@ -1092,7 +1094,7 @@ html:not(.has-mobile-player) body:has(#persistent-player.is-compact:not([hidden]
 @media(max-width:800px),(max-width:1024px) and (max-height:540px){
   .af-lyrics .af-line{grid-template-columns:minmax(0,1fr);gap:1px}
   .af-lyrics .af-line+.af-line{margin-top:16px}
-  .af-lyrics-top>span{letter-spacing:.015em;font-size:11px}
+  .af-lyrics-top>span,.af-profile header>span{letter-spacing:.015em;font-size:11px}
   .af-lyrics-top h3{font-size:26px}
   .album-feature .breadcrumb{padding:15px 0}
   .af-lead{display:flex;flex-direction:column;gap:28px;padding:7% 6% 6%}

@@ -1,4 +1,4 @@
-import {escapeHTML as e, externalLink, formatPosition, imageHTML, videoLabel, youtubeConsentHTML} from '../site/shared.mjs';
+import {artistPath, escapeHTML as e, externalLink, formatPosition, imageHTML, songPath, videoLabel, youtubeConsentHTML} from '../site/shared.mjs';
 import {storyDigest} from './editorial/content.mjs';
 import {storyMinutes} from '../site/stories.mjs';
 
@@ -8,7 +8,7 @@ const release = (story,block) => story.sources.find(src=>src.id===block.releaseS
 const playButton = r => r?`<button type="button" class="video-load" data-load-player="${e(r.id)}" data-js-only hidden>Agree &amp; play</button>`:'';
 
 // A profile can point to a CD recording once more without creating a second player ID.
-function profileRecordings(story,profile,cdIds) {
+function profileRecordings(story,profile,cdIds,recordings) {
   const used = new Set();
   const anchors = new Set();
   for (const b of profile.filter(block=>block.type==='links')) {
@@ -23,15 +23,15 @@ function profileRecordings(story,profile,cdIds) {
     for (const [i,item] of b.items.entries()) {
       if (item.playlist && !playlistURL(item.playlist)) throw new Error('Invalid album playlist');
       if (b.role==='further' && !item.recordingId) continue;
-      const r=story.listening?.find(row=>row.id===item.recordingId);
+      const r=recordings.get(item.recordingId);
       const direct=item.url.startsWith('https://www.youtube.com/');
-      if (!r || used.has(r.id) || (cdIds.has(r.id)?r.track!==item.label:r.anchor!==anchor) ||
+      if (!r || used.has(item.recordingId) || (cdIds.has(item.recordingId)?r.track!==item.label:r.anchor!==anchor) ||
           (direct?item.url!==watchURL(r):!item.url.startsWith('https://music.apple.com/us/')) ||
           (b.role==='ep' && (r.track!==item.label || r.artist!==profile[0].text || r.videoType!=='audio')) ||
           (b.role==='versions' && (!direct || item.label!==r.track || !item.note ||
             (i%2 && item.label!==b.items[i-1].label+' ('+item.note+')'))))
         throw new Error('Album profile recording mismatch in '+b.heading);
-      used.add(r.id);
+      used.add(item.recordingId);
     }
   }
   return used;
@@ -59,7 +59,7 @@ export function lyricStanzas({stanzas}) {
 
 // A compilation keeps CD credits and order separate from the digital recordings.
 // Derive the jump index and the notes from the same headings, including external-only songs.
-export function albumSections(story) {
+export function albumSections(story, listening=[]) {
   const intro = [], movements = [], profile = [], songs = [];
   const cd = story.edition;
   if (cd?.type !== 'album' || !Number.isInteger(cd.count) || cd.count < 1 ||
@@ -106,11 +106,22 @@ export function albumSections(story) {
       section.push(block);
     }
   }
+  // Keep the feature's recording references stable when a master joins the catalogue.
+  // Both the CD and the profile must then play the catalogue track, with one playback ID.
+  const recordings = new Map((story.listening||[]).map(ref=>{
+    if (!ref.trackId) return [ref.id,ref];
+    const track=listening.find(r=>r.id===ref.trackId);
+    if (!track || !story.artistIds.includes(track.artistId)) throw new Error('Invalid album catalogue recording');
+    return [ref.id||ref.trackId,track];
+  }));
+  const artist=profile[0];
+  if (artist?.artistId && ![...recordings.values()].some(r=>r.artistId===artist.artistId &&
+      r.artist===artist.text && r.korean===artist.native)) throw new Error('Album profile artist mismatch');
   const ids = new Set();
   const urls = new Set();
   for (const song of songs) {
     const id = song.links?.recordingId;
-    const record = story.listening?.find(r=>r.id===id);
+    const record = recordings.get(id);
     const [youtube,apple] = song.links?.items || [];
     if (!song.notes.length || song.links?.items?.length !== 2 ||
         !/^https:\/\/www\.youtube\.com\/watch\?v=[\w-]{11}$/.test(youtube?.url) ||
@@ -123,17 +134,17 @@ export function albumSections(story) {
     urls.add(youtube.url);
     urls.add(apple.url);
   }
-  const profileIds=profileRecordings(story,profile,ids);
+  const profileIds=profileRecordings(story,profile,ids,recordings);
   if (new Set([...ids,...profileIds]).size !== (story.listening?.length || 0) ||
-      new Set(story.listening?.map(r=>r.videoId)).size !== (story.listening?.length || 0) || songs.length !== cd.count ||
+      new Set([...recordings.values()].map(r=>r.videoId)).size !== (story.listening?.length || 0) || songs.length !== cd.count ||
       !story.cover || !profile.some(b=>b.type==='paragraph') || movements.some(m=>!m.songs.length ||
       m.heading.range !== formatPosition(m.songs[0].heading.number)+'–'+formatPosition(m.songs.at(-1).heading.number)))
     throw new Error('Incomplete album feature or incorrect track range');
-  return {intro,movements,songs,profile};
+  return {intro,movements,songs,profile,recordings};
 }
 
 export function albumArticle(s,{media,byline,sourceRefs,listening,images=[]}) {
-  const {intro,movements,songs,profile}=albumSections(s);
+  const {intro,movements,songs,profile,recordings}=albumSections(s,listening);
   const cd=s.edition;
   const date=new Date(cd.release+'T00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
   const [series,name]=s.title.split(': ');
@@ -152,7 +163,7 @@ export function albumArticle(s,{media,byline,sourceRefs,listening,images=[]}) {
   const paragraph=b=>`<p>${e(b.text)}${b.sources.length?` <span class="af-refs">${sourceRefs(b)}</span>`:''}</p>`;
   const rail=b=>`<section class="af-links af-${e(b.role)}" aria-label="${e(b.heading)}"><h3>${e(b.heading)}${b.sources.length?` <span class="af-refs">${sourceRefs(b)}</span>`:''}</h3><ol>
     ${b.items.map(i=>`<li>${externalLink(i.url,i.label)}${i.note?`<small>${e(i.note)}</small>`:''}</li>`).join('')}</ol></section>`;
-  const recording=item=>listening.find(r=>r.id===item.recordingId);
+  const recording=item=>listening.find(r=>r.id===recordings.get(item.recordingId)?.id);
   const consent=`<div class="af-play-note" data-youtube-consent>Playing a track connects you to YouTube. <a href="/privacy-and-terms/">Privacy &amp; terms</a></div>`;
   function actions(item) {
     const r=recording(item);
@@ -192,7 +203,7 @@ export function albumArticle(s,{media,byline,sourceRefs,listening,images=[]}) {
   const prose=b=>b.lyrics?lyricSheet(b):b.type==='paragraph'?paragraph(b):b.type==='links'?profileList(b):b.type==='image'?art(b):`<h3>${e(b.text)}</h3>`;
   const index=songs.map(({heading:h})=>`<li><a href="#${h.anchor}"><span>${formatPosition(h.number)}</span><b>${e(h.artist)}</b><em>${e(h.text)}</em></a></li>`).join('');
   function song({heading:h,notes,links,lyrics}) {
-    const r=listening.find(item=>item.id===links.recordingId);
+    const r=recording(links);
     const controls=playButton(r);
     return `<section class="af-cut" id="${h.anchor}" aria-labelledby="title-${h.anchor}">
       <div class="af-no">${formatPosition(h.number)}</div><div class="af-song">
@@ -200,7 +211,7 @@ export function albumArticle(s,{media,byline,sourceRefs,listening,images=[]}) {
       <small>${h.year}${r?' · '+e(videoLabel(r)):''}</small>
       ${lyrics?`<a class="af-lyrics-jump" href="#${h.anchor}-lyrics">Lyrics &amp; translation ↓</a>`:''}</div>
       <div class="af-copy">${notes.map(paragraph).join('')}
-        <div class="af-listen">${controls}${links.items.map(i=>externalLink(i.url,i.label)).join('')}</div>
+        <div class="af-listen">${controls}${links.items.map(i=>externalLink(i.url,i.label)).join('')}${r?.slug?`<a href="${songPath(r)}">Song notes ↗</a>`:''}</div>
       </div></section>`;
   }
   const movement=(m,i)=>`<section class="af-set af-set-${i+1}">
@@ -225,7 +236,7 @@ export function albumArticle(s,{media,byline,sourceRefs,listening,images=[]}) {
         <nav aria-label="Jump to a track"><ol>${index}</ol></nav><p>Years refer to the linked releases. CD order follows ${e(cd.label)}.</p>
         ${listening.length?youtubeConsentHTML():''}</section>
       ${movements.map(movement).join('')}
-      <section id="artist-profile" class="af-profile"><header><span>Artist profile</span><h2>${e(profile[0].text)} <small lang="ko">${e(profile[0].native)}</small></h2>
+      <section id="artist-profile" class="af-profile"><header><span>Artist profile${profile[0].artistId?` · <a href="${artistPath(profile[0])}">${e(profile[0].text)} on indiek ↗</a>`:''}</span><h2>${e(profile[0].text)} <small lang="ko">${e(profile[0].native)}</small></h2>
         <p>${e(profile[0].subtitle)}</p></header>
         ${profile.filter(b=>b.type==='image').map(art).join('')}
         <div class="af-prose">${profile.slice(1).filter(b=>b.type!=='image').map(prose).join('')}</div></section>

@@ -966,6 +966,17 @@
       "checked": "2026-12-15",
       "notes": "Original editorial illustration generated with OpenAI image generation for this feature. No artist portrait, documentary photograph or reproduction of the sleeve.",
       "sha256": "939bd9726f0040909121063d5f04d556556dd68c4e5a42f97e8c3821045e85fe"
+    },
+    {
+      "file": "yel-tokyo-express.jpg",
+      "label": "Yel — Tokyo Express - EP artwork",
+      "source": "https://music.apple.com/us/album/tokyo-express-ep/6766390347",
+      "original": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b2/cf/8f/b2cf8f94-be60-25b7-3a1e-ed1398c2a3ed/1070660.jpg/1200x1200bb.jpg",
+      "credit": "Apple Music release artwork",
+      "language": "English",
+      "status": "unconfirmed",
+      "checked": "2026-12-16",
+      "notes": "Release artwork used to identify the selected recording. No reuse licence established; source credit does not establish permission."
     }
   ]
 }

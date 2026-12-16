@@ -848,6 +848,24 @@
         "updated": "2026-12-15",
         "published": "2026-12-15"
       }
+    },
+    {
+      "id": "yel",
+      "primaryTrackId": "yel-love-fig",
+      "artist": "Yel",
+      "korean": "채옐",
+      "aliases": "Chae Yel Chaeyel",
+      "category": "solo",
+      "artistIntro": "The morning after a dance, Yel kept seeing the words “about last night” under her friends’ photos. The phrase gave the Korean singer-songwriter the title of her first EP.",
+      "artistSource": "https://www.thebiaswrecker.com/blog/yel-is-turning-her-best-memories-into-works-of-art",
+      "artistSourceName": "Michael H, Bias Wrecker — an interview with Yel",
+      "artistSourceLanguage": "English",
+      "biography": "Yel shared her early songs on SoundCloud. She keeps a journal of thoughts that might turn into lyrics and often makes a mood board before she records.",
+      "editorial": {
+        "author": "indiek",
+        "updated": "2026-12-16",
+        "published": "2026-12-16"
+      }
     }
   ],
   "tracks": [
@@ -4362,6 +4380,73 @@
           "language": "Korean"
         }
       }
+    },
+    {
+      "id": "yel-love-fig",
+      "artistId": "yel",
+      "slug": "love-fig",
+      "album": "Tokyo Express",
+      "release": "Tokyo Express - EP",
+      "year": "2023",
+      "releaseDate": "2023-03-14",
+      "genre": "R&B / SOUL",
+      "image": "yel-tokyo-express.jpg",
+      "track": "Love, Fig",
+      "koreanTitle": "그 무화과는 사랑을 한다",
+      "duration": "04:13",
+      "provider": "youtube",
+      "videoId": "NU6rN0wHHF8",
+      "channel": "Yel - Topic",
+      "url": "https://www.youtube.com/watch?v=NU6rN0wHHF8",
+      "videoType": "audio",
+      "note": "A racing heart and an invitation to skip town.",
+      "description": "Even the breeze from passing cars seems meant for the two of them. They’re still sorting out how they feel, and already there’s an invitation to leave the city together.",
+      "source": "https://music.apple.com/us/album/tokyo-express-ep/6766390347",
+      "sourceName": "Yel — Tokyo Express - EP on Apple Music",
+      "sourceLanguage": "English",
+      "extraSources": [
+        {
+          "url": "https://music.apple.com/us/song/love-fig/6766390594",
+          "label": "Apple Music — Love, Fig, songwriting and arrangement credits",
+          "language": "English"
+        },
+        {
+          "url": "https://audiomack.com/yel-39/album/tokyo-express",
+          "label": "Audiomack — Tokyo Express track listing and release date",
+          "language": "English"
+        },
+        {
+          "url": "https://prtimes.jp/main/html/rd/p/000000389.000033531.html",
+          "label": "Disk Union — Asian Voices: ANEMOIA, CD track list",
+          "language": "Japanese"
+        },
+        {
+          "url": "https://music.bugs.co.kr/artist/20145794",
+          "label": "Bugs — Yel, artist biography",
+          "language": "Korean"
+        }
+      ],
+      "guideTags": [
+        "distinct-voices"
+      ],
+      "listeningNote": "“Love, Fig” sits right in the middle of Tokyo Express, Yel’s five-song EP from March 2023. It’s track five on the 2026 Kissing Fish Records compilation Asian Voices: ANEMOIA.",
+      "credits": "Lyrics by Yel; music by Yel, Sora Sato and prod.nhaan Xx; arranged by Yel.",
+      "lyricNotes": {
+        "heading": "Beside me or behind me",
+        "themes": [
+          "Attraction",
+          "Uncertainty"
+        ],
+        "paragraphs": [
+          "Walking side by side, the speaker loves how neatly they fit inside the other person’s shadow. Once that person is a step behind, the speaker grows restless, unsure where to look.",
+          "Twice the speaker seems sure the other person must feel it too. The first time it’s a pounding heart they can both hear. The second time it’s the unease. In between comes a request to hold hands tight. It gives the other person a way to answer."
+        ],
+        "source": {
+          "url": "https://www.youtube.com/watch?v=ygCZ5l3BvK8",
+          "label": "Yel — Love, Fig, lyrics in the official visualizer description",
+          "language": "Korean and English"
+        }
+      }
     }
   ],
   "featuredArtists": [
@@ -4524,7 +4609,7 @@
       "editorial": {
         "author": "indiek",
         "published": "2026-10-19",
-        "updated": "2026-12-15"
+        "updated": "2026-12-16"
       },
       "sources": [
         {

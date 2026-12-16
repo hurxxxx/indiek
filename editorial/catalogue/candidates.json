@@ -32458,6 +32458,90 @@
           "lee-gayeon-not-that-kind"
         ]
       }
+    },
+    {
+      "id": "yel",
+      "name": "Yel",
+      "korean": "채옐",
+      "aliases": [
+        "Chae Yel",
+        "Chaeyel"
+      ],
+      "category": "solo",
+      "genres": [
+        "R&B",
+        "pop"
+      ],
+      "scopes": [
+        "rnb-soul"
+      ],
+      "lenses": [
+        "album-feature"
+      ],
+      "signals": [
+        {
+          "type": "official",
+          "url": "https://music.bugs.co.kr/artist/20145794",
+          "publisher": "Bugs",
+          "detail": "The artist profile identifies Yel as Korean singer-songwriter 채옐 and lists Tokyo Express."
+        },
+        {
+          "type": "official",
+          "url": "https://prtimes.jp/main/html/rd/p/000000389.000033531.html",
+          "publisher": "Disk Union",
+          "detail": "The label lists Yel’s Love, Fig at number five on Asian Voices: ANEMOIA."
+        },
+        {
+          "type": "press",
+          "url": "https://www.thebiaswrecker.com/blog/yel-is-turning-her-best-memories-into-works-of-art",
+          "publisher": "Bias Wrecker",
+          "detail": "In an interview with Michael H, Yel discusses journaling, films, her childhood in Singapore and the story of Tokyo Express."
+        }
+      ],
+      "tracks": [
+        {
+          "title": "Love, Fig",
+          "korean": "그 무화과는 사랑을 한다",
+          "reason": "Only selection for the artist entry. Track 3 on Tokyo Express (2023) and track 5 on Asian Voices: ANEMOIA. The shared official master is Yel - Topic video NU6rN0wHHF8. The artist’s longer visualizer ygCZ5l3BvK8 gives the Korean title. The song credits appear on Apple Music US track 6766390594."
+        }
+      ],
+      "officialURL": "https://www.youtube.com/channel/UChcYcdDC9iUyPvVlvWQKbdQ",
+      "status": "added",
+      "apple": {
+        "name": "Yel",
+        "url": "https://music.apple.com/us/artist/yel/1611616268"
+      },
+      "checked": "2026-12-16",
+      "search": {
+        "queries": [],
+        "impressions": 0,
+        "clicks": 0
+      },
+      "components": {
+        "streaming": 0,
+        "community": 0,
+        "recognition": 0,
+        "ost": 0,
+        "scene": 0,
+        "search": 0
+      },
+      "score": 0,
+      "blockers": [],
+      "rank": null,
+      "notes": [
+        "Direct editorial selection for Asian Voices: ANEMOIA. One song from the original EP."
+      ],
+      "batch": "asian-voices-01",
+      "approved": {
+        "date": "2026-12-16",
+        "by": "user"
+      },
+      "added": {
+        "date": "2026-12-16",
+        "trackIds": [
+          "yel-love-fig"
+        ]
+      }
     }
   ]
 }

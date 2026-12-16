@@ -8,7 +8,9 @@
   "authorId": "indiek",
   "published": "2026-12-16",
   "updated": "2026-12-16",
-  "artistIds": [],
+  "artistIds": [
+    "yel"
+  ],
   "keywords": [
     "Disk Union",
     "Kissing Fish Records",
@@ -99,11 +101,7 @@
     },
     {
       "id": "anemoia-love-fig",
-      "artist": "Yel",
-      "track": "Love, Fig",
-      "videoId": "NU6rN0wHHF8",
-      "channel": "Yel - Topic",
-      "videoType": "audio"
+      "trackId": "yel-love-fig"
     },
     {
       "id": "anemoia-ill-love-you-anyway",
@@ -961,6 +959,7 @@
       "type": "heading",
       "text": "Yel",
       "role": "profile",
+      "artistId": "yel",
       "sources": [],
       "native": "채옐",
       "subtitle": "The distance between two words"
@@ -1715,9 +1714,9 @@
     }
   ],
   "review": {
-    "contentHash": "7168197ae7b7d5d007c5af6db28e9b21f4ea1f71b7b5b88d4cb73e35d10c043e",
+    "contentHash": "d2a805a7debe63c0a4e7eba95471a42c4aca477e993563cdc0d400940e825c5d",
     "skillRevision": "60dcae0cc77e6521c064bbf1b30cf47fdec135ddce0369d632f609b53b6bfed8",
-    "checkedAt": "2026-12-16T05:53:00.068Z",
+    "checkedAt": "2026-12-16T06:29:19.742Z",
     "facts": {
       "approved": true,
       "issues": [],
@@ -2477,7 +2476,7 @@
           "evidence": "Yel - 'Always on my mind' M/V"
         }
       ],
-      "reason": "Reviewed the complete current copy against the saved originals, the CD order and the recording credits. All numbered source claims were matched against their source texts again. Checked the artist and Topic channels, the EP and album sequences, the three distinct Always on my mind links, the separate Love, Fig visualizer and the alternate versions against the recording metadata and actual advancing playback. The label’s KMKN171 post also matches all fourteen lead acts and the sleeve artist. The three dates in reverse order support the home teaser."
+      "reason": "Reviewed the complete current copy against the saved originals, the CD order and the recording credits. All numbered source claims were matched against their source texts again. Checked the artist and Topic channels, the EP and album sequences, the three distinct Always on my mind links, the separate Love, Fig visualizer and the alternate versions against the recording metadata and actual advancing playback. The label’s KMKN171 post also matches all fourteen lead acts and the sleeve artist. The catalogue master for track five resolves to the same artist, recording, channel and video as the earlier inline entry. Its song credits and Korean title match the artist’s page and the cited Apple Music song credits."
     },
     "editorial": {
       "approved": true,
@@ -2486,7 +2485,7 @@
         "women-compilation",
         "weatherday-stereogum"
       ],
-      "reason": "Read the revised feature from the full-album introduction through the closing bench image. The deck gives all fourteen acts equal billing. The profile follows the last CD note. Its listening choices now distinguish the studio track, visualizer and later single, and the comparison directly follows the paragraph that names the three alternate versions. No prose or supplied lyric line has been substituted. The home teaser uses the chronology of the last three recordings. The Japanese edition links identify the shop, other stockists and the label’s own album post separately.",
+      "reason": "Read the revised feature from the full-album introduction through the closing bench image. The deck gives all fourteen acts equal billing. The profile follows the last CD note. Its listening choices now distinguish the studio track, visualizer and later single, and the comparison directly follows the paragraph that names the three alternate versions. No prose or supplied lyric line has been substituted. The CD and EP entries now lead to the same master in the catalogue. The new profile and song links preserve the order of the fourteen acts. The song page links readers to the original bilingual text here. The Japanese edition links identify the shop, other stockists and the label’s own album post separately.",
       "contribution": "The sequence connects the two shadows, the changed positions in the lyric and the bench at the end of the CD. The adjacent recordings give the reader a way to hear the changes described in the Perfect Blue paragraph.",
       "comparisons": [
         "The first track’s change in position provides a specific opening independent of the record search in the Bandcamp compilation profile.",

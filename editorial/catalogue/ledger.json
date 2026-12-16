@@ -567,6 +567,33 @@
           }
         ]
       }
+    },
+    "yel": {
+      "artistId": "yel",
+      "batch": "asian-voices-01",
+      "addedAt": "2026-12-16",
+      "candidate": {
+        "score": 0,
+        "rank": null,
+        "approved": {
+          "date": "2026-12-16",
+          "by": "user"
+        },
+        "signals": [
+          {
+            "type": "official",
+            "url": "https://music.bugs.co.kr/artist/20145794"
+          },
+          {
+            "type": "official",
+            "url": "https://prtimes.jp/main/html/rd/p/000000389.000033531.html"
+          },
+          {
+            "type": "press",
+            "url": "https://www.thebiaswrecker.com/blog/yel-is-turning-her-best-memories-into-works-of-art"
+          }
+        ]
+      }
     }
   },
   "tracks": {
@@ -6871,6 +6898,240 @@
         ],
         "suggestions": [
           "In lyricNotes.paragraphs[0], consider replacing “the little feelings that went with it have already slipped away too” with “the other person may no longer remember how they felt then.” This makes the distinction between forgetting a feeling and losing it slightly clearer."
+        ]
+      },
+      "humanSample": true,
+      "humanReview": {
+        "status": "pending"
+      }
+    },
+    "yel-love-fig": {
+      "trackId": "yel-love-fig",
+      "artistId": "yel",
+      "batch": "asian-voices-01",
+      "grade": "A",
+      "role": "primary",
+      "addedAt": "2026-12-16",
+      "contentHash": "a8f228009b93325f361e5be3fa80e446b41d8b7959e026cc02ffa2ff7e4fda0f",
+      "skillRevision": "1b177d4eb23ad13e27ac56c3926c121b0b54a5f611be547fe019b716432bbef7",
+      "reviewedAt": "2026-12-16T06:28:41.796Z",
+      "sources": [
+        "https://www.thebiaswrecker.com/blog/yel-is-turning-her-best-memories-into-works-of-art",
+        "https://music.apple.com/us/song/love-fig/6766390594",
+        "https://audiomack.com/yel-39/album/tokyo-express",
+        "https://prtimes.jp/main/html/rd/p/000000389.000033531.html",
+        "https://music.bugs.co.kr/artist/20145794",
+        "https://www.youtube.com/watch?v=ygCZ5l3BvK8"
+      ],
+      "release": {
+        "appleMusic": "https://music.apple.com/us/album/tokyo-express-ep/6766390347",
+        "trackName": "Love, Fig",
+        "releaseDate": "2023-03-14",
+        "checkedAt": "2026-12-16T06:27:37.167Z"
+      },
+      "playback": {
+        "videoId": "NU6rN0wHHF8",
+        "state": "playing",
+        "checkedAt": "2026-12-16T06:27:42.730Z",
+        "advancedSeconds": 3.5,
+        "method": "headless Chrome, youtube-nocookie embed with the site player parameters, muted autoplay",
+        "channel": "Yel - Topic",
+        "official": "the artist’s YouTube Topic channel (official audio)",
+        "tried": [
+          {
+            "videoId": "NU6rN0wHHF8",
+            "channel": "Yel - Topic",
+            "state": "playing"
+          }
+        ],
+        "recheckedAt": "2026-12-16T06:29:02.147Z"
+      },
+      "facts": {
+        "approved": true,
+        "reason": "The supplied source texts support the artist biography, release history, songwriting credits and lyric commentary. The recording and release fields agree with the pipeline verification. No blocking factual issues were found.",
+        "checkedURLs": [
+          "https://www.thebiaswrecker.com/blog/yel-is-turning-her-best-memories-into-works-of-art",
+          "https://music.apple.com/us/song/love-fig/6766390594",
+          "https://audiomack.com/yel-39/album/tokyo-express",
+          "https://prtimes.jp/main/html/rd/p/000000389.000033531.html",
+          "https://music.bugs.co.kr/artist/20145794",
+          "https://www.youtube.com/watch?v=ygCZ5l3BvK8"
+        ],
+        "supportedClaims": [
+          {
+            "claim": "Yel is a South Korean singer-songwriter whose Korean name is 채옐.",
+            "sourceURL": "https://music.bugs.co.kr/artist/20145794",
+            "evidence": "채옐 (Yel)은 대한민국의 싱어송라이터이다."
+          },
+          {
+            "claim": "Yel is a solo artist.",
+            "sourceURL": "https://music.bugs.co.kr/artist/20145794",
+            "evidence": "유형 솔로 (여성)"
+          },
+          {
+            "claim": "About Last Night was Yel’s first EP.",
+            "sourceURL": "https://music.bugs.co.kr/artist/20145794",
+            "evidence": "첫 EP앨범 [About Last Night..]"
+          },
+          {
+            "claim": "Yel noticed the phrase after her formal.",
+            "sourceURL": "https://www.thebiaswrecker.com/blog/yel-is-turning-her-best-memories-into-works-of-art",
+            "evidence": "The morning after Yel’s formal"
+          },
+          {
+            "claim": "Her friends used the phrase that became the EP title when sharing photographs.",
+            "sourceURL": "https://www.thebiaswrecker.com/blog/yel-is-turning-her-best-memories-into-works-of-art",
+            "evidence": "using the phrase “about last night” as they shared their photos"
+          },
+          {
+            "claim": "Yel shared early music on SoundCloud.",
+            "sourceURL": "https://www.thebiaswrecker.com/blog/yel-is-turning-her-best-memories-into-works-of-art",
+            "evidence": "released some music to her SoundCloud"
+          },
+          {
+            "claim": "Yel keeps a journal.",
+            "sourceURL": "https://www.thebiaswrecker.com/blog/yel-is-turning-her-best-memories-into-works-of-art",
+            "evidence": "I enjoy journaling"
+          },
+          {
+            "claim": "Yel records thoughts for potential lyrics.",
+            "sourceURL": "https://www.thebiaswrecker.com/blog/yel-is-turning-her-best-memories-into-works-of-art",
+            "evidence": "anything I think I can use as lyrics"
+          },
+          {
+            "claim": "Yel often creates mood boards before recording.",
+            "sourceURL": "https://www.thebiaswrecker.com/blog/yel-is-turning-her-best-memories-into-works-of-art",
+            "evidence": "Often before she begins recording, Yel creates mood boards"
+          },
+          {
+            "claim": "Love, Fig is credited to Yel on Tokyo Express - EP, dated March 14, 2023.",
+            "sourceURL": "https://music.apple.com/us/song/love-fig/6766390594",
+            "evidence": "Love, Fig Tokyo Express - EP Yel March 14, 2023"
+          },
+          {
+            "claim": "Yel wrote the lyrics, co-composed and arranged the song.",
+            "sourceURL": "https://music.apple.com/us/song/love-fig/6766390594",
+            "evidence": "Yel — Composer, Lyrics, Arranger"
+          },
+          {
+            "claim": "Sora Sato is a co-composer.",
+            "sourceURL": "https://music.apple.com/us/song/love-fig/6766390594",
+            "evidence": "Sora Sato — Composer"
+          },
+          {
+            "claim": "prod.nhaan Xx is a co-composer.",
+            "sourceURL": "https://music.apple.com/us/song/love-fig/6766390594",
+            "evidence": "prod.nhaan Xx — Composer"
+          },
+          {
+            "claim": "Love, Fig is the third of five tracks on Tokyo Express.",
+            "sourceURL": "https://audiomack.com/yel-39/album/tokyo-express",
+            "evidence": "3 . Love, Fig Yel 4 . Silly Yel 5 . Tokyo Express Yel"
+          },
+          {
+            "claim": "Tokyo Express was released on March 14, 2023.",
+            "sourceURL": "https://audiomack.com/yel-39/album/tokyo-express",
+            "evidence": "Release Date: March 14, 2023"
+          },
+          {
+            "claim": "Tokyo Express is a five-song EP.",
+            "sourceURL": "https://music.bugs.co.kr/artist/20145794",
+            "evidence": "채옐의 두번째 EP앨범 ‘Tokyo Express’는 각 매력이 뚜렷한 5곡으로"
+          },
+          {
+            "claim": "The compilation is titled Asian Voices: ANEMOIA.",
+            "sourceURL": "https://prtimes.jp/main/html/rd/p/000000389.000033531.html",
+            "evidence": "タイトル：Asian Voices: ANEMOIA"
+          },
+          {
+            "claim": "Kissing Fish Records is the compilation label.",
+            "sourceURL": "https://prtimes.jp/main/html/rd/p/000000389.000033531.html",
+            "evidence": "レーベル : Kissing Fish Records"
+          },
+          {
+            "claim": "The compilation has a November 2026 release date.",
+            "sourceURL": "https://prtimes.jp/main/html/rd/p/000000389.000033531.html",
+            "evidence": "発売日 : 2026年11月25日"
+          },
+          {
+            "claim": "Love, Fig is track five on the compilation.",
+            "sourceURL": "https://prtimes.jp/main/html/rd/p/000000389.000033531.html",
+            "evidence": "5. Love,Fig / Yel"
+          },
+          {
+            "claim": "The official visualizer identifies the Korean title as 그 무화과는 사랑을 한다.",
+            "sourceURL": "https://www.youtube.com/watch?v=ygCZ5l3BvK8",
+            "evidence": "그 무화과는 사랑을 한다"
+          },
+          {
+            "claim": "The speaker describes a growing heartbeat.",
+            "sourceURL": "https://www.youtube.com/watch?v=ygCZ5l3BvK8",
+            "evidence": "커지는 심장 소리"
+          },
+          {
+            "claim": "The speaker suggests that the other person can hear it too.",
+            "sourceURL": "https://www.youtube.com/watch?v=ygCZ5l3BvK8",
+            "evidence": "나만 들리는 건 아니잖아"
+          },
+          {
+            "claim": "Passing cars seem to create a breeze for the pair.",
+            "sourceURL": "https://www.youtube.com/watch?v=ygCZ5l3BvK8",
+            "evidence": "우릴 위한 바람을 불어주는 것 같고"
+          },
+          {
+            "claim": "The speaker treasures the image of fitting inside the other person’s shadow.",
+            "sourceURL": "https://www.youtube.com/watch?v=ygCZ5l3BvK8",
+            "evidence": "너의 그림자 안에 쏙 들어간"
+          },
+          {
+            "claim": "The speaker invites the other person to leave the city despite uncertainty.",
+            "sourceURL": "https://www.youtube.com/watch?v=ygCZ5l3BvK8",
+            "evidence": "알다가도 모르겠다는 마음을 붙잡고"
+          },
+          {
+            "claim": "The invitation is to leave the city.",
+            "sourceURL": "https://www.youtube.com/watch?v=ygCZ5l3BvK8",
+            "evidence": "이 도시를 떠나요"
+          },
+          {
+            "claim": "The speaker asks the other person to hold their hand tightly.",
+            "sourceURL": "https://www.youtube.com/watch?v=ygCZ5l3BvK8",
+            "evidence": "내 손을 꼭 잡아"
+          },
+          {
+            "claim": "The other person being behind the speaker brings anxiety.",
+            "sourceURL": "https://www.youtube.com/watch?v=ygCZ5l3BvK8",
+            "evidence": "그대가 뒤에 있으면 자꾸만 불안해져"
+          },
+          {
+            "claim": "The speaker describes an unfocused gaze and increasing impatience.",
+            "sourceURL": "https://www.youtube.com/watch?v=ygCZ5l3BvK8",
+            "evidence": "갈 곳 없는 두 눈과 심해지는 조급함"
+          },
+          {
+            "claim": "The speaker suggests that the other person shares the feeling of unease.",
+            "sourceURL": "https://www.youtube.com/watch?v=ygCZ5l3BvK8",
+            "evidence": "나만 느끼는 건 아니잖아"
+          }
+        ],
+        "notes": [
+          "The reading of hand-holding as a way for the other person to answer is a reasonable interpretation of the gesture and its placement between the two parallel expressions of shared feeling.",
+          "“Walking side by side” and “a step behind” give the spatial contrast slightly more specificity than the lyrics establish. The underlying contrast is supported.",
+          "The romanized aliases Chae Yel and Chaeyel correspond to the documented Hangul. The supplied sources establish Yel as the English artist credit.",
+          "The entry appropriately avoids the conflicting debut-year accounts. The March 2023 release date for Tokyo Express is consistent across the supplied release records.",
+          "Review used the supplied fetched originals and accepted the pipeline’s recording and Apple Music verification as instructed."
+        ]
+      },
+      "editorial": {
+        "approved": true,
+        "reason": "The artist introduction gives Yel a distinctive, concrete origin story. The song introduction leads with a lyrical image, and the commentary connects changes in walking position, a pounding heart and a request to hold hands to the speaker’s uncertainty. The interpretation is measured and keeps the speaker separate from Yel. The prose is specific to this entry and sufficiently distinct from the recent catalogue examples. All grade A requirements are present.",
+        "gradeChecks": [
+          {
+            "key": "t1",
+            "grade": "A",
+            "meets": true,
+            "missing": []
+          }
         ]
       },
       "humanSample": true,

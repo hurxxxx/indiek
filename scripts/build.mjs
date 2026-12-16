@@ -4,6 +4,7 @@ import path from 'node:path';
 import {loadStories,storyListeningRecords,validateStory} from './editorial/content.mjs';
 import {publishedStories,storyIndex,storyPath} from '../site/stories.mjs';
 import {storyViews,storyPromotion} from './story-pages.mjs';
+import {albumSections} from './album-feature.mjs';
 import {spawnSync} from 'node:child_process';
 import {loadCatalogue} from './catalogue.mjs';
 import {lastmodTracker, sitemapXML} from './sitemap.mjs';
@@ -43,6 +44,15 @@ for(const s of pageStories) {
 if(new Set(pageStories.map(s=>s.slug)).size!==pageStories.length||new Set(pageStories.map(s=>s.id)).size!==pageStories.length)throw new Error('Duplicate story identity');
 const storyRecordings = pageStories.flatMap(story => storyListeningRecords(story,all).filter(recording => recording.storyPath));
 getPlaybackRecords({...catalogue,storyRecordings});
+const albumFeatures = stories.filter(s=>s.edition?.type==='album').map(story=>({story,...albumSections(story,all)}));
+function albumLinks(r,section) {
+  return albumFeatures.map(({story,profile,songs,recordings})=>{
+    const link=(anchor,text)=>`<p class="song-page-link"><a href="${storyPath(story)}#${anchor}">${e(text)} in ${e(story.title)} <span aria-hidden="true">↗</span></a></p>`;
+    if (section==='profile') return profile[0].artistId===artistId(r)?link('artist-profile',r.artist):'';
+    const song=songs.find(s=>recordings.get(s.links.recordingId)?.id===r.id);
+    return song?.lyrics?link(song.heading.anchor+'-lyrics','Lyrics and translation'):'';
+  }).join('');
+}
 const storyView=storyViews({stories,authors,media,tracks:all,pick,images:rights.images});
 const homeConfig=resolveHome(JSON.parse(read('content/home.json')),{catalogue,stories:allStories,media,rights});
 const polls=validatePolls(JSON.parse(read('content/polls.json')),all);
@@ -278,7 +288,7 @@ function songMain(r) {
   <div class="track-reading">${player(r)}
     <section class="song-facts" id="credits" aria-labelledby="credits-title"><p class="eyebrow">CREDITS &amp; RELEASE</p><h2 id="credits-title">About the recording</h2><dl>${facts.map(([term,value])=>`<div><dt>${term}</dt><dd>${value}</dd></div>`).join('')}</dl></section>
     ${r.listeningNote?`<section class="listening-note" id="background" aria-labelledby="background-title"><p class="eyebrow">BACKGROUND</p><h2 id="background-title">A little background</h2><p>${e(r.listeningNote)}</p><ul class="song-source-list">${backgroundSources(r).map(source=>`<li>${sourceLink(source.url,source.label,source.language)}</li>`).join('')}</ul></section>`:''}
-    ${lyricNotes(r,{id:'lyrics',level:2})}
+    ${lyricNotes(r,{id:'lyrics',level:2})}${albumLinks(r,'lyrics')}
   </div></section>
   <section class="related-listening song-similar" id="similar" aria-labelledby="similar-title"><p class="eyebrow">SIMILAR SONGS</p><h2 id="similar-title">Three more to try.</h2><div class="related-tracks">${similar.map(({track,note,guide})=>`<article data-similar-song="${track.id}"><a href="${readingPath(track)}"><h3>${e(track.artist)}</h3><span>${e(track.track)} / ${videoLabel(track)}</span><p>${e(note)}</p>${guide?`<span class="similar-reason mono">${guide.selection==='curated'?'SUGGESTED IN':'ALSO IN'} ${e(guide.title.toUpperCase())}</span>`:''}</a><div class="guide-track-controls"><button class="underlink" data-load-player="${track.id}" data-js-only hidden>Agree &amp; play</button>${track!==pick?saveButton(track,true):''}</div></article>`).join('')}</div></section>
   <section class="song-artist${portrait?' song-artist-with-photo':''}" id="about-artist" aria-labelledby="about-artist-title">${portrait?`<figure>${imageHTML(media,portrait.image,portrait.alt,{sizes:'(max-width: 760px) 40vw, 280px',style:`object-position:${portrait.position}`})}<figcaption>${photoCredit(portrait.image) || '<a href="/about/#image-credits">Image credits</a>'}</figcaption></figure>`:''}<div><p class="eyebrow">ABOUT THE ARTIST / <span lang="ko">${e(r.korean)}</span></p><h2 id="about-artist-title">${e(r.artist)}</h2><p>${e(artist.artistIntro)}</p>${artist.biography?`<p>${e(artist.biography)}</p>`:''}
@@ -404,7 +414,7 @@ for(const r of artists) {
   const main=`<main id="main" class="wrap artist-page"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">indiek</a><span aria-hidden="true">/</span><a href="/artists/">Artists</a></nav>
   <header class="artist-heading"><p class="eyebrow">MEET THE ARTIST / <span lang="ko">${e(r.korean)}</span></p><h1>${e(r.artist)}</h1><p class="artist-lead">${e(r.artistIntro)}</p>${byline(r.editorial)}${shareControl()}${r.lyricNotes?`<nav class="artist-sections" aria-label="On this artist page"><a href="#listen">Listen ↓</a><a href="#lyrics">${r.lyricNotes.translation?'English adaptation':notesWords(r).section} ↓</a>${(r.performances||[]).map(video=>`<a href="#${video.id}">Full live session ↓</a>`).join('')}</nav>`:''}${artistTracks.some(songPath)?`<nav class="artist-song-pages" aria-label="Song pages for ${e(r.artist)}"><span class="mono">SONG PAGES</span>${artistTracks.filter(songPath).map(track=>`<a href="${songPath(track)}">${e(track.track)} <span aria-hidden="true">↗</span></a>`).join('')}</nav>`:''}</header>
   ${feature?`<figure class="artist-portrait">${imageHTML(media,feature.image,feature.alt,{priority:true,sizes:'(max-width: 760px) 92vw, 960px',style:`object-position:${feature.position}`})}<figcaption>${e(rights.images.find(image=>image.file===feature.image)?.caption || 'Artist photograph.')} ${photoCredit(feature.image) || '<a href="/about/#image-credits">Image credits</a>'}</figcaption></figure>`:''}
-  ${r.biography?`<div class="artist-extra"><p>${e(r.biography)}</p></div>`:''}
+  ${r.biography?`<div class="artist-extra"><p>${e(r.biography)}</p>${albumLinks(r,'profile')}</div>`:''}
   ${artistTracks.map((track,i)=>trackSection(track,artistTracks.findIndex(other=>other.image===track.image)===i)).join('\n  ')}
   ${performances(r)}
   ${collaborations(r)}
