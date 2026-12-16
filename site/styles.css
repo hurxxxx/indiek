@@ -751,13 +751,6 @@ html.has-mobile-player.mobile-player-side body:has(#persistent-player.is-compact
  .story-body{font-size:17px;line-height:1.8}.story-page>article>.story-cover{margin:28px auto 36px}
  .story-index-footer{gap:22px}.story-body>h2{font-size:30px}
 }
-@media(max-width:1024px) and (max-height:540px) and (orientation:landscape){
- .home-page .masthead:has(+ .magazine-cover) h1{font-size:min(24cqw,26svh)}
- .home-page .masthead:has(+ .magazine-cover) .brand-note p{font-size:clamp(22px,6svh,30px)}
- .masthead + .magazine-cover{padding-top:16px;align-items:start}
- .masthead + .magazine-cover .cover-copy>:is(.eyebrow,.mono){display:inline-block;margin:0 16px 0 0}
- .masthead + .magazine-cover .cover-copy h2{font-size:clamp(32px,5vw,44px);max-width:none;margin-top:8px}
-}
 @media(max-width:380px){.topbar nav{gap:8px;font-size:10px}.topbar{gap:10px}.header-actions{gap:8px}.topbar .small-logo{font-size:30px}.saved-count{margin-left:2px}.saved-link{white-space:nowrap}}
 
 .story-index-feature{display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:center;margin:40px 0}
