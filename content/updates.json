@@ -1,5 +1,15 @@
 [
   {
+    "id": "asian-voices-anemoia",
+    "status": "published",
+    "kind": "story",
+    "path": "/stories/asian-voices-anemoia/",
+    "title": "Asian Voices: ANEMOIA",
+    "description": "Fourteen artists, one song each. The last three tracks take us back from 2026 to 2017.",
+    "published": "2026-12-16",
+    "includeWithFeature": true
+  },
+  {
     "id": "listeners-picks-2026",
     "status": "published",
     "kind": "poll",

@@ -3,6 +3,18 @@
   "origin": "https://indiek.com",
   "items": [
     {
+      "id": "asian-voices-anemoia",
+      "kind": "story",
+      "title": "Asian Voices: ANEMOIA",
+      "path": "/stories/asian-voices-anemoia/",
+      "description": "Fourteen artists from across Asia, one song each. Kissing Fish Records opens its Asian Voices series with ANEMOIA, a collection spanning R&B, city pop, indie pop and dream pop.",
+      "artistIds": [],
+      "image": "/assets/social/stories-asian-voices-anemoia.jpg",
+      "altText": "Asian Voices: ANEMOIA — indiek. Original typographic article card.",
+      "revision": "7168197ae7b7d5d007c5af6db28e9b21f4ea1f71b7b5b88d4cb73e35d10c043e",
+      "published": "2026-12-16"
+    },
+    {
       "id": "rescene-kara-pretty-girl",
       "kind": "story",
       "title": "Watching RESCENE Remake KARA’s “Pretty Girl” (and Bring Back the Rubber Gloves)",

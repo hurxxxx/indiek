@@ -1,0 +1,1120 @@
+{
+  "checked": "2026-12-16",
+  "question": "What changes when fourteen recordings originally issued apart find new neighbours on the first Asian Voices CD?",
+  "answer": "A song can acquire a new beginning or a new ending through the song beside it. Mars B moves into the opening slot. A shadow in Yel’s song reappears in another form three tracks later. A bench at the end of the disc offers the walkers an imagined destination.",
+  "outline": [
+    "The Japanese CD and the first Asian Voices release, its sequence, the word anemoia, and Ozawa’s painting.",
+    "Fourteen artists, one track each in the announced CD order, grouped into seven illustrated pairs without changing that order.",
+    "Yel and Love, Fig, the bilingual lyric sheet, then the five tracks of Tokyo Express, early work, songwriting and collaborations, subsequent recordings and a return to the final track.",
+    "Numbered sources and a link to the original source for the text."
+  ],
+  "contribution": "Connects tracks 05 and 08 through the position and edges of shadows, reads the change of one syllable in the opening phrase, and returns to the bench visible in the track 14 artwork. These are editorial readings. They are not claims about what the compilers or songwriters intended.",
+  "references": [
+    {
+      "id": "women-compilation",
+      "title": "We, Do It Together",
+      "author": "Steve Chang",
+      "url": "https://daily.bandcamp.com/features/we-do-it-together-feature",
+      "published": "2021-02-01",
+      "use": "Read the disc as a sequence in which otherwise separate artists meet. Use our own track comparisons."
+    },
+    {
+      "id": "weatherday-stereogum",
+      "title": "Sputnik Speaks: Weatherday’s Mastermind",
+      "author": "Eli Enis",
+      "url": "https://stereogum.com/2294446/sputnik-speaks-weatherdays-mastermind-on-their-long-awaited-new-album-and-everything-else/interviews",
+      "published": "2025-01-29",
+      "use": "Place Yel’s account of working alone beside a collaborator’s account of writing with her. Both accounts come from a credited published interview."
+    }
+  ],
+  "sources": [
+    {
+      "id": "press",
+      "url": "https://prtimes.jp/main/html/rd/p/000000389.000033531.html",
+      "publisher": "Disk Union · PR Times",
+      "published": "2026-09-09",
+      "checked": "2026-12-15",
+      "claims": "Disk Union’s announcement lists the debut instalment, repertoire since 2017, genres, 14 numbered artist and track pairs, illustrator, Japanese release date, label, format and catalogue number.",
+      "originalSHA256": "d51c3a2d8af2ad4c95755864ddf15645052b8829378b98f4fa40b48290416f75"
+    },
+    {
+      "id": "cdj",
+      "url": "https://www.cdjapan.co.jp/product/KMKN-171",
+      "publisher": "CDJapan",
+      "published": null,
+      "checked": "2026-12-15",
+      "claims": "Retail corroboration for KMKN-171, single-disc Japanese CD, date and sleeve.",
+      "originalSHA256": "13c298876773fc5088f348b9132c7a718838ea2c94df15c24407f8de505917ad"
+    },
+    {
+      "id": "store",
+      "url": "https://diskunion-ochanomizusoulraregroove.blog.jp/archives/31149968.html",
+      "publisher": "Disk Union · Ochanomizu Soul / Rare Groove",
+      "published": "2026-11-24",
+      "checked": "2026-12-15",
+      "claims": "Disk Union shop profiles of the participants and Ozawa. The artist biographies are label context. See the notes on differences between sources.",
+      "originalSHA256": "7beb573953bb4ed83d83636599ff064168f67a3cd317677688cd3fd1b96d7b08"
+    },
+    {
+      "id": "spin",
+      "url": "https://spincoaster.com/news/asian-voices-anemoia",
+      "publisher": "Spincoaster",
+      "published": "2026-09-08",
+      "checked": "2026-12-15",
+      "claims": "Separate Japanese reporting of the title, artist list, release details and cover credit. Do not use the country in its Emily Sie profile.",
+      "originalSHA256": "7333dbe5c93057ac721cb0b02e5ec6ab5968370b48439aacd14f5e44ae065110"
+    },
+    {
+      "id": "koenig",
+      "url": "https://www.youtube.com/watch?v=wH6ZCIRjI14",
+      "publisher": "Dictionary of Obscure Sorrows · YouTube",
+      "published": "2014-12-21",
+      "checked": "2026-12-15",
+      "claims": "John Koenig’s English coinage and meaning. The echoes found by indiek between the tracks are an independent reading.",
+      "originalSHA256": "cd55a311b8e0294fcb42fff185a1a1a075baefb436ce0e435b81336c282d489d"
+    },
+    {
+      "id": "ozawa",
+      "url": "https://mastered.jp/feature/masashiozawa-interview/",
+      "publisher": "Maruro Yamashita · Mastered",
+      "published": "2017-10-12",
+      "checked": "2026-12-15",
+      "claims": "The painter describes an interest in sleeve and poster design and the turn towards painting while at art school.",
+      "originalSHA256": "6caa29c34651a999627115b4a7c5fe708cebb068ae153f036791aae673e14ed9"
+    },
+    {
+      "id": "ep01",
+      "url": "https://music.apple.com/us/album/still-ep/1441777547",
+      "publisher": "Mars B · Apple Music",
+      "published": "2018-11-11",
+      "checked": "2026-12-15",
+      "claims": "Still is the second of four songs. Daze features Kaye, the digital billing for Still names Naztykeys.",
+      "originalSHA256": "a7b97f6dd5c05e441f4dbb90bae1d39592f8ad1a6406e2e77b7960faf1d31ef7"
+    },
+    {
+      "id": "kevapop",
+      "url": "https://pophariini.com/news/assia-keva-meluncurkan-album-mini-perdana-2004/",
+      "publisher": "Gerald Manuel · Pophariini",
+      "published": "2023-10-24",
+      "checked": "2026-12-15",
+      "claims": "Keva’s Bali background and explanation of 2004 as a year of birth and a musical diary.",
+      "originalSHA256": "96b93630f292e61652a5ee30c4e008d892f4ce120387ba1145fa185764f0ad23"
+    },
+    {
+      "id": "keva",
+      "url": "https://imusic.id/assia-keva-rilis-catatan-harian-musikalnya-di-album-perdana-2004/",
+      "publisher": "Frans Eko · iMusic.id",
+      "published": "2023-10-20",
+      "checked": "2026-12-15",
+      "claims": "The songwriter’s account of the rush of falling in love behind the EP opener.",
+      "originalSHA256": "e13f0fbfe34bf3c19672cacbb425a4e277b9a2d3faea4c1dae786982c300f994"
+    },
+    {
+      "id": "ep02",
+      "url": "https://music.apple.com/us/album/2004-ep/6767537175",
+      "publisher": "Assia Keva · Apple Music",
+      "published": "2023-10-20",
+      "checked": "2026-12-15",
+      "claims": "I’m So High opens 2004.",
+      "originalSHA256": "02aba08b7107e4a0a3b64ba1f9c75228e7ff3e44a7ec1569e2f95f5c5807ac4b"
+    },
+    {
+      "id": "yt03",
+      "url": "https://www.youtube.com/watch?v=r_J9QwQs-_c",
+      "publisher": "MIZUKIVEVO · YouTube",
+      "published": "2025-06-02",
+      "checked": "2026-12-15",
+      "claims": "The car and blurred lights are visible in the lyric video. The playable selection is the standard-length Topic recording.",
+      "originalSHA256": "b3fae1fb8bb7cb578be071c9eea2dab4fe16ffe0a68e14687f5ca610fce71ddd"
+    },
+    {
+      "id": "mizuki",
+      "url": "https://music.apple.com/us/album/stay-the-night-single/1811302915",
+      "publisher": "MIZUKI · Apple Music",
+      "published": "2025-05-23",
+      "checked": "2026-12-15",
+      "claims": "The regular and sped-up editions of the same song share a single.",
+      "originalSHA256": "cdd2dbe15d9a7353f07ab6e49e593310716a2e9a5a199402add0b1eb5fcb7973"
+    },
+    {
+      "id": "pap",
+      "url": "https://theflyinglugaw.com/track-review-paprikka-itataya/",
+      "publisher": "JK Caray · The Flying Lugaw",
+      "published": null,
+      "checked": "2026-12-15",
+      "claims": "Manila, city pop covers, and the debut single. See Paprikka’s own visualizer for the full personnel.",
+      "originalSHA256": "9723c21fcaeee889d4d70bf593caf81c6d7d17481a5b701e990d6be01186edc7"
+    },
+    {
+      "id": "ylvis",
+      "url": "https://www.youtube.com/watch?v=ygCZ5l3BvK8",
+      "publisher": "Yel · YouTube",
+      "published": "2024-02-13",
+      "checked": "2026-12-15",
+      "claims": "Published by Yel. Korean title and parallel text in the description support the account of physical position, heartbeat, moving cars and holding hands. Opening phrase only changes by one syllable. The publisher supplied the full Korean and English text directly. The artist’s description served as a cross-check and is linked from the lyric sheet.",
+      "originalSHA256": "19fef8f59e53cea3262d6e27fb52a165a13c08cf9bc1714e49c896d3a67cb95f"
+    },
+    {
+      "id": "yapple",
+      "url": "https://music.apple.com/us/album/tokyo-express-ep/6766390347",
+      "publisher": "Yel · Apple Music",
+      "published": "2023-03-14",
+      "checked": "2026-12-15",
+      "claims": "Digital release and full five-song sequence. Love, Fig comes third. The fourth track is a collaboration with Jimmy Brown.",
+      "originalSHA256": "837bdd0da3fe9180fcfc028a8a5c46fd2cc94fc37aec854e025d9f4a4ab75097"
+    },
+    {
+      "id": "pink",
+      "url": "https://music-tw.line.me/magazine/1984",
+      "publisher": "Soundscape · LINE MUSIC Taiwan",
+      "published": "2026-01-30",
+      "checked": "2026-12-15",
+      "claims": "The film and the progression from irritation to affection are attributed to the songwriter. The observation about language changes is editorial.",
+      "originalSHA256": "f54e2cde888f5d8d8c4cf698e4d88a57f68b7e46d3cefeeeab5fddacae9cb36a"
+    },
+    {
+      "id": "ant7",
+      "url": "https://www.antaranews.com/berita/1493748/grace-rilis-lagu-debut-on-repeat",
+      "publisher": "Yogi Rachman · ANTARA",
+      "published": "2020-05-15",
+      "checked": "2026-12-15",
+      "claims": "GRACE. describes the melody, Krista Monica’s input, the time remaining in Sydney and recording with Glenn Lumanta.",
+      "originalSHA256": "ee2a560ee3d7579db123a00fba9eda0f305783215886b011f75a2efbe8c8b7e2"
+    },
+    {
+      "id": "em6",
+      "url": "https://www.broadcastmagz.com/emily-siepenyanyi-penulis-lagu-asal-indonesiamerilis-ep-baru/",
+      "publisher": "Broadcastmagz",
+      "published": "2023-07-13",
+      "checked": "2026-12-15",
+      "claims": "Emily Sie discussed leaving home for college and turning unspoken thoughts into writing.",
+      "originalSHA256": "5c2ace71c4fbac17eb3cc06a8cee66190d9da96ed0afe10ffc81e72373f09bbc"
+    },
+    {
+      "id": "emily4",
+      "url": "https://music.apple.com/us/album/all-the-things-i-couldnt-say-ep/1817758042",
+      "publisher": "Emily Sie · Apple Music",
+      "published": "2023-06-16",
+      "checked": "2026-12-15",
+      "claims": "The track follows the introduction on this digital EP.",
+      "originalSHA256": "62ad7290948b5974c4b7b6161fd3a38eae8b1103a4cabcffd9df2c1b3683fcd7"
+    },
+    {
+      "id": "owell2",
+      "url": "https://music.apple.com/us/song/afterglow/1811080679",
+      "publisher": "owellciao · Apple Music",
+      "published": "2025-05-23",
+      "checked": "2026-12-15",
+      "claims": "Original May 2025 song on CODE SWITCH, distinguished from the duet.",
+      "originalSHA256": "f7ff9c41bfc782f423bd7d0d93c6a83e1ecd9bba639ae9eb051378456091887c"
+    },
+    {
+      "id": "hinapple",
+      "url": "https://music.apple.com/us/album/tomorrow-ill-never-be-twenty-two/1643755396",
+      "publisher": "H I N A N O · Apple Music",
+      "published": "2022-09-21",
+      "checked": "2026-12-15",
+      "claims": "Album title and placement of the earlier single at the end.",
+      "originalSHA256": "a73bc4aeecfdd6f6ebafba723ac3d648b079e229ee191a93b1c5426513aa3336"
+    },
+    {
+      "id": "lola2",
+      "url": "https://www.bandwagon.asia/articles/lola-amour-celebrate-10-year-anniversary-with-single-lambing",
+      "publisher": "Sharvamaya Mohan · Bandwagon",
+      "published": "2026-04-21",
+      "checked": "2026-12-15",
+      "claims": "Anniversary and timing of the Manila band’s 2026 single.",
+      "originalSHA256": "f528e1b3c865b6d6f45c394ca24fdeea9935800d0219cfbe49895c2bef6c36dd"
+    },
+    {
+      "id": "yt12",
+      "url": "https://www.youtube.com/watch?v=3gWDnZFDbw8",
+      "publisher": "Lola Amour · YouTube",
+      "published": "2026-04-07",
+      "checked": "2026-12-15",
+      "claims": "Writing credits and official lyric context. The tenor saxophone and trumpet provide a link to Assia Keva’s horn section.",
+      "originalSHA256": "0bca8a3c9a7341026c8b5264fb1cb15b2af32bc4dfee5795aaae4e24bffce4b0"
+    },
+    {
+      "id": "ray2",
+      "url": "https://old.dcdc.id/index.php/coklatnews/tentang-dinamika-usia-20an-tergambar-di-ep-terbaru-ray-viera-laxmana",
+      "publisher": "Wenky Wiradi · DCDC",
+      "published": "2020-03-20",
+      "checked": "2026-12-15",
+      "claims": "The musician’s sleep difficulties, consequences and co-writer, as reported by Wenky Wiradi.",
+      "originalSHA256": "1bd741af9c380000d05fc8e109e33f60ee463c05308a9e4c2307984ac4c6b992"
+    },
+    {
+      "id": "ray4",
+      "url": "https://music.apple.com/us/album/the-noir-scene-and-the-white-sheep-before-i-sleep-ep/1500396906",
+      "publisher": "Ray Viera Laxmana · Apple Music",
+      "published": "2020-02-20",
+      "checked": "2026-12-15",
+      "claims": "Track, EP title, year and five-song digital sequence.",
+      "originalSHA256": "b9e99ffb7c5631b36704f207045bffabca99d1d0403e6119c09e2d1b9c539998"
+    },
+    {
+      "id": "ybug",
+      "url": "https://music.bugs.co.kr/artist/20145794",
+      "publisher": "Bugs",
+      "published": null,
+      "checked": "2026-12-15",
+      "claims": "Identity and Korean artist name. Avoid inferring a debut date from the short biography.",
+      "originalSHA256": "76955fc21a91411c2fce9683583dca1b4ebd201c4723c0e60cd86427882a37f0"
+    },
+    {
+      "id": "ybias",
+      "url": "https://www.thebiaswrecker.com/blog/yel-is-turning-her-best-memories-into-works-of-art",
+      "publisher": "Michael H · Bias Wrecker",
+      "published": "2023-12-30",
+      "checked": "2026-12-15",
+      "claims": "Michael H’s interview with Yel and comments from G. Nine. Childhood, journalling, mood boards, the two earlier projects, the cinema connection, working alone and collaborating, and the ending of Found you.",
+      "originalSHA256": "ff71cf0e4c66b6928ec9645dd269db209baefe928264f0642cc97784fbcd8404"
+    },
+    {
+      "id": "yabout",
+      "url": "https://music.apple.com/us/album/about-last-night-ep/1802248800",
+      "publisher": "Yel · Apple Music",
+      "published": "2022-04-04",
+      "checked": "2026-12-15",
+      "claims": "Digital EP date, length and shared EP and song title.",
+      "originalSHA256": "3147151943ed9c5f308e406b5b031f6b8d499b11fb4e58909c16166edcc91309"
+    },
+    {
+      "id": "eventually",
+      "url": "https://www.youtube.com/watch?v=vJdpX4p3LZU",
+      "publisher": "G. Nine - Topic · YouTube",
+      "published": "2023-09-04",
+      "checked": "2026-12-15",
+      "claims": "The official G. Nine recording credits Yel as a featured artist and lyric contributor.",
+      "originalSHA256": "f65faa89cfbc3af83b2db7f8c685f8a0891d48fa2a575fa82a92f8fafaeba124"
+    },
+    {
+      "id": "yfound",
+      "url": "https://music.bugs.co.kr/album/20612656",
+      "publisher": "Yel · Bugs",
+      "published": "2023-12-16",
+      "checked": "2026-12-15",
+      "claims": "Found you and the separate original version of Always on my mind with song-specific composition, writing and arrangement credits.",
+      "originalSHA256": "128c5787a495fa24db7fe41264176bee7438c63a031e383f4546c0a0ec6d30a9"
+    },
+    {
+      "id": "ytfound",
+      "url": "https://www.youtube.com/watch?v=JNjioes5sqU",
+      "publisher": "Yel · YouTube",
+      "published": "2023-12-16",
+      "checked": "2026-12-15",
+      "claims": "The artist’s lyric film references Lost in Translation and gives the order of the two recordings.",
+      "originalSHA256": "14008b21eb9c498394b24898240ac20a3894d29d36c9b9724e3daea3b8e39997"
+    },
+    {
+      "id": "ypb",
+      "url": "https://music.apple.com/us/album/perfect-blue/1824770715",
+      "publisher": "Yel · Apple Music",
+      "published": "2025-07-11",
+      "checked": "2026-12-15",
+      "claims": "July digital release and three alternate versions included within the sequence.",
+      "originalSHA256": "5bd535d6fe0cfe1d82a187aa42169502a71c5304462a17d468c05f17462ef552"
+    },
+    {
+      "id": "ypr",
+      "url": "https://music.apple.com/us/album/praise/6813004902",
+      "publisher": "Yel · Apple Music",
+      "published": "2026-10-15",
+      "checked": "2026-12-15",
+      "claims": "PRAISE is listed as a seven-song album with an October 2026 digital date.",
+      "originalSHA256": "ed926de76b0d76c4bf9ec056bf39424db6da590198b84e7eca76b541de91e5d6"
+    },
+    {
+      "id": "soka1",
+      "url": "https://sokarecords.shop/",
+      "publisher": "Soka Records",
+      "published": null,
+      "checked": "2026-12-15",
+      "claims": "Physical LP and CD listings for PRAISE. No availability or shipping claims.",
+      "originalSHA256": "bf6548b5a959554c28257579fe2b0de9922516f4ecf087cc643e969cff04ff69"
+    },
+    {
+      "id": "ap05",
+      "url": "https://music.apple.com/us/song/love-fig/6766390594",
+      "publisher": "Yel · Apple Music",
+      "published": "2023-03-14",
+      "checked": "2026-12-15",
+      "claims": "Linked release and Apple Music contributor roles for Love, Fig. Contributor spelling follows Apple Music.",
+      "originalSHA256": "d0a06366dbb3f35230a0ee5eac30670abbeb3c27ab81abd678790cc2414a0da9"
+    },
+    {
+      "id": "ap16",
+      "url": "https://music.apple.com/us/song/eventually-feat-yel/1703746735",
+      "publisher": "G. Nine feat. Yel · Apple Music",
+      "published": "2023-09-05",
+      "checked": "2026-12-15",
+      "claims": "Opening grammar and digital recording. See the artist’s recording for the lyric credit.",
+      "originalSHA256": "58e438e729899488c56470f000f282691c5fc905022bb258b1577890c0e6a7e1"
+    },
+    {
+      "id": "yt08",
+      "url": "https://www.youtube.com/watch?v=KsML4ne76x4",
+      "publisher": "李花 leehua · YouTube",
+      "published": "2024-05-08",
+      "checked": "2026-12-15",
+      "claims": "Artist renders name as 李花 and Leehua. Shared words and music credit with 余竑龍. Shadow and scent images in the song.",
+      "originalSHA256": "3418ad87241ecc0ca31880857727556e9fdf7e29cbbd3cdd114edb83d3e38244"
+    },
+    {
+      "id": "yt14",
+      "url": "https://www.youtube.com/watch?v=ZVf0bXbf1hY",
+      "publisher": "t. rucira · YouTube",
+      "published": "2017-07-18",
+      "checked": "2026-12-15",
+      "claims": "Artist’s upload, credits for Riana Pohan and Hana Adzania, and a frame showing the bench. No title translation implied.",
+      "originalSHA256": "af0ddb15e06b8ce49c561edc86be28279b48746e027cc216e0e08c90615abf92"
+    },
+    {
+      "id": "ruci3",
+      "url": "https://music.apple.com/us/album/lalu-single/1861946358",
+      "publisher": "T. Rucira · Apple Music",
+      "published": "2017-07-19",
+      "checked": "2026-12-15",
+      "claims": "The single was released digitally in July 2017.",
+      "originalSHA256": "e759e55830843d3ac95e350304ccf2033b23ee1084ebf5c708948926a4edfa76"
+    },
+    {
+      "id": "project",
+      "url": "https://kissingfish.lnk.to/kmkn171",
+      "publisher": "Kissing Fish Records · Linkfire",
+      "published": null,
+      "checked": "2026-12-15",
+      "claims": "Label landing page for the CD, with retailer links.",
+      "originalSHA256": "e11e9640d7ac3af98a717a3eb853e5d925ddcc63d0dd60171b766c07eb2a81ba"
+    },
+    {
+      "id": "yt01",
+      "url": "https://www.youtube.com/watch?v=CdnX5cJilI0",
+      "publisher": "Mars B - Topic · YouTube",
+      "published": "2018-11-10",
+      "checked": "2026-12-15",
+      "claims": "Original digital billing, keyboards and producer.",
+      "originalSHA256": "b553c17114c991c60c69e07d225eea5567df29897e7d11d261efa9efcd8c50bd"
+    },
+    {
+      "id": "ap01",
+      "url": "https://music.apple.com/us/song/still-feat-naztykeys/1441777555",
+      "publisher": "Apple Music",
+      "published": "2018-11-11",
+      "checked": "2026-12-15",
+      "claims": "Digital year and identification of the selected recording of Still by Mars B.",
+      "originalSHA256": "e4e5c8f737b68d5f8cb2fd43f31b3ceed0020ea44b357a382d56ea9b04eb1bcc"
+    },
+    {
+      "id": "ly02",
+      "url": "https://www.youtube.com/watch?v=Hwy4tjsESso",
+      "publisher": "Assia Keva · YouTube",
+      "published": "2023-10-26",
+      "checked": "2026-12-15",
+      "claims": "Four individual horn credits and the singer’s backing vocals.",
+      "originalSHA256": "95efbbe173c089b423b06f46339bb74cceab8e0202c3c5e00f074ddc327e711c"
+    },
+    {
+      "id": "ap02",
+      "url": "https://music.apple.com/us/song/im-so-high/6767537176",
+      "publisher": "Apple Music",
+      "published": "2023-10-20",
+      "checked": "2026-12-15",
+      "claims": "Digital year and identification of the selected recording of I’m So High by Assia Keva.",
+      "originalSHA256": "473ee620a93bcda09a6ad5e0814b708478d6b65f71bbf7f282dd47b22c19eb2b"
+    },
+    {
+      "id": "au03",
+      "url": "https://www.youtube.com/watch?v=HI4Hw9--t4w",
+      "publisher": "MIZUKI - Topic · YouTube",
+      "published": "2025-05-22",
+      "checked": "2026-12-15",
+      "claims": "The Topic issue for the standard version. The other MIZUKI reference is the lyric film.",
+      "originalSHA256": "5c73410f8ba0e853b282dcda6ccdfc52ec25f113c11c1724a2218adf4765726f"
+    },
+    {
+      "id": "mizukisong",
+      "url": "https://music.apple.com/us/song/stay-the-night/1811302916",
+      "publisher": "Apple Music",
+      "published": "2025-05-23",
+      "checked": "2026-12-15",
+      "claims": "Digital year and identification of the selected recording of Stay The Night by MIZUKI.",
+      "originalSHA256": "056fc4ae02c6b8f6ba5056fcc0a4b7929f2c9510862d0624917477342efb15ae"
+    },
+    {
+      "id": "yt04",
+      "url": "https://www.youtube.com/watch?v=XXS9OVRvhUk",
+      "publisher": "Paprikka · YouTube",
+      "published": "2025-03-25",
+      "checked": "2026-12-15",
+      "claims": "Official credits for Minaw and Paprikka, film direction, editing and song text.",
+      "originalSHA256": "ff60b6d5f7ba40907fcf1e0b1b8799031c49054f6cc228bf3faad0806cd47bb9"
+    },
+    {
+      "id": "ap04",
+      "url": "https://music.apple.com/us/song/itataya/1802526341",
+      "publisher": "Apple Music",
+      "published": "2025-03-26",
+      "checked": "2026-12-15",
+      "claims": "Digital year and identification of the selected recording of Itataya by Paprikka.",
+      "originalSHA256": "655ce00eefba48c4771c3f2fb393078cc8553b9ee061ab8afbcf1792ae2315b7"
+    },
+    {
+      "id": "ylsong",
+      "url": "https://www.youtube.com/watch?v=NU6rN0wHHF8",
+      "publisher": "Yel - Topic · YouTube",
+      "published": "2026-05-01",
+      "checked": "2026-12-15",
+      "claims": "The official Topic recording of Love, Fig. Distinct from the longer visualizer referenced in the profile.",
+      "originalSHA256": "cac3bc4f09f566410a011e01d2eac4a22c79834628ef854af6a3b9355c6658a8"
+    },
+    {
+      "id": "yt06",
+      "url": "https://www.youtube.com/watch?v=S84XTAJ1ck8",
+      "publisher": "品怡Pink · YouTube",
+      "published": "2026-06-20",
+      "checked": "2026-12-15",
+      "claims": "Bilingual song text and the film title allusion.",
+      "originalSHA256": "019d983082932c7b7ed8c97b845e060812c90a9d342dfa5cacc9e266d59bfefd"
+    },
+    {
+      "id": "ap06",
+      "url": "https://music.apple.com/us/song/ill-love-you-anyway/1862190590",
+      "publisher": "Apple Music",
+      "published": "2025-12-26",
+      "checked": "2026-12-15",
+      "claims": "Digital year and identification of the selected recording of I’ll Love You Anyway by Pink (品怡).",
+      "originalSHA256": "8c74ed13e8932116e5c43948574b2a9080dfb73edeccaebefd4503a6d8e7019b"
+    },
+    {
+      "id": "g7",
+      "url": "https://www.youtube.com/watch?v=i376Xcirguo",
+      "publisher": "GRACE. · YouTube",
+      "published": "2020-05-07",
+      "checked": "2026-12-15",
+      "claims": "Artist lyric video, courtship and the remembered smile.",
+      "originalSHA256": "cb4377b4923b75a27a8c0ab29404291f0bf567d7243f6bcf2796c6d709255e5b"
+    },
+    {
+      "id": "ap07",
+      "url": "https://music.apple.com/us/song/on-repeat/1791967507",
+      "publisher": "Apple Music",
+      "published": "2020-05-08",
+      "checked": "2026-12-15",
+      "claims": "Digital year and identification of the selected recording of On Repeat by GRACE..",
+      "originalSHA256": "202ec4d94bd471da086294d4d39a9ac9858e725d0108f3c06269f9e3106aa849"
+    },
+    {
+      "id": "ap08",
+      "url": "https://music.apple.com/us/song/%E7%94%9C/1741696039",
+      "publisher": "Apple Music",
+      "published": "2024-04-30",
+      "checked": "2026-12-15",
+      "claims": "Digital year and identification of the selected recording of 甜 by 李花.",
+      "originalSHA256": "ce08fb30946124c31cc7eeafc102804790645ae1eb6aa61996bb5428ab9d26d9"
+    },
+    {
+      "id": "yt09",
+      "url": "https://www.youtube.com/watch?v=LnK15AuEGd8",
+      "publisher": "Emily Sie · YouTube",
+      "published": "2023-05-19",
+      "checked": "2026-12-15",
+      "claims": "Lyric video breakfast frame and credits. The person at the table is not named in the feature.",
+      "originalSHA256": "30ed1077acdfdee4ef65d3a8b694073a8f825708684f5bc6ea0686a887a19dfe"
+    },
+    {
+      "id": "ap09",
+      "url": "https://music.apple.com/us/song/autopilot/1817757956",
+      "publisher": "Apple Music",
+      "published": "2023-05-19",
+      "checked": "2026-12-15",
+      "claims": "Digital year and identification of the selected recording of autopilot by Emily Sie.",
+      "originalSHA256": "3f9337b206402df5d83df7d185be75f826916fcbb6a5872e8ea66a0858951d1e"
+    },
+    {
+      "id": "yt10",
+      "url": "https://www.youtube.com/watch?v=7ofk0JHSWFs",
+      "publisher": "owellciao ♪ · YouTube",
+      "published": "2025-08-30",
+      "checked": "2026-12-15",
+      "claims": "August video featuring YAØ and the narrative shift from a disagreement to a first encounter.",
+      "originalSHA256": "68d317842d071ab4dfeab3da34aa583add24fa597cbbd69495fefd657647a7f6"
+    },
+    {
+      "id": "ap10",
+      "url": "https://music.apple.com/us/song/afterglow-feat-ya%C3%B8-remix/1830201683",
+      "publisher": "Apple Music",
+      "published": "2025-08-29",
+      "checked": "2026-12-15",
+      "claims": "Digital year and identification of the selected recording of afterglow (feat. YAØ) by owellciao.",
+      "originalSHA256": "d9996bca9872d65b8b426afde9b5675e6d504d2ec823a046e032517a9ad37d0b"
+    },
+    {
+      "id": "yt11b",
+      "url": "https://www.youtube.com/watch?v=tP9GRYRLzVc",
+      "publisher": "H I N A N O · YouTube",
+      "published": "2020-12-21",
+      "checked": "2026-12-15",
+      "claims": "The song’s birthday scenario and H I N A N O’s credits for writing and art direction.",
+      "originalSHA256": "d88d484fda6956f747e1bf60c0698dd45719b067a35a22cc02a626105eb507e8"
+    },
+    {
+      "id": "ap11",
+      "url": "https://music.apple.com/us/song/tomorrow-ill-be-twenty-two/1546730189",
+      "publisher": "Apple Music",
+      "published": "2020-12-21",
+      "checked": "2026-12-15",
+      "claims": "Digital year and identification of the selected recording of Tomorrow I’ll be Twenty-Two by H I N A N O.",
+      "originalSHA256": "bb12357ee02c13261c0193baa915ba326fca0770fc2b68c839917820c288f9cd"
+    },
+    {
+      "id": "au12",
+      "url": "https://www.youtube.com/watch?v=m6h7VEsuxi4",
+      "publisher": "Lola Amour - Topic · YouTube",
+      "published": "2026-04-07",
+      "checked": "2026-12-15",
+      "claims": "Standard Topic recording of Lambing. The lyric video is a separate reference.",
+      "originalSHA256": "99d0ac77e227f3cd684090a73e17e7984bda346041096c322c1602172256f35d"
+    },
+    {
+      "id": "ap12",
+      "url": "https://music.apple.com/us/song/lambing/1883194751",
+      "publisher": "Apple Music",
+      "published": "2026-04-08",
+      "checked": "2026-12-15",
+      "claims": "Digital year and identification of the selected recording of Lambing by Lola Amour.",
+      "originalSHA256": "0f4ca53e7780a202f4ee98a179c9b48466af0c2f2cdc68d9cf65ed3742c90c80"
+    },
+    {
+      "id": "yt13",
+      "url": "https://www.youtube.com/watch?v=NtdTw3OHcf8",
+      "publisher": "Benua Biru · YouTube",
+      "published": "2020-04-10",
+      "checked": "2026-12-15",
+      "claims": "The lyric video credit and title track.",
+      "originalSHA256": "dcc321565e94a5bc7390a95368a810ce537de8f167546e3f7c74234858f17979"
+    },
+    {
+      "id": "ap13",
+      "url": "https://music.apple.com/us/song/the-noir-scene-and-the-white-sheep-before-i-sleep/1500396923",
+      "publisher": "Apple Music",
+      "published": "2020-02-20",
+      "checked": "2026-12-15",
+      "claims": "Digital year and identification of the selected recording of The Noir Scene and The White Sheep Before I Sleep by Ray Viera Laxmana.",
+      "originalSHA256": "cccc45e7a72c756419d6dad69669696fa9cab467428bf8496543f567d9bc51b0"
+    },
+    {
+      "id": "ruci",
+      "url": "https://music.apple.com/us/song/lalu/1861946360",
+      "publisher": "Apple Music",
+      "published": "2017-07-19",
+      "checked": "2026-12-15",
+      "claims": "Digital year and identification of the selected recording of Lalu by T. Rucira.",
+      "originalSHA256": "577d02a987dae8a40fb9e2df8f7755e2ca8593788c7526e9e07537553fe95a08"
+    },
+    {
+      "id": "sun",
+      "url": "https://music.apple.com/us/song/sunshine/6766390352",
+      "publisher": "Apple Music",
+      "published": "2023-03-14",
+      "checked": "2026-12-15",
+      "claims": "Digital listing of Sunshine by Yel in the profile listening links.",
+      "originalSHA256": "0ce08bd8cbd023184fc8f2fc342cc0e828dc48f7f2d11d92ed7cd0e5149e6b1d"
+    },
+    {
+      "id": "mind",
+      "url": "https://music.apple.com/us/song/always-on-my-mind/6766390353",
+      "publisher": "Apple Music",
+      "published": "2023-03-14",
+      "checked": "2026-12-15",
+      "claims": "Digital listing of Always on my mind by Yel in the profile listening links.",
+      "originalSHA256": "3dddcdf6cba17f11a20153a0ea105b2058a2b7dbf730acb33f6d98b5ae13efd9"
+    },
+    {
+      "id": "silly",
+      "url": "https://music.apple.com/us/song/silly-feat-jimmy-brown/6766390597",
+      "publisher": "Apple Music",
+      "published": "2023-03-14",
+      "checked": "2026-12-15",
+      "claims": "Digital listing of Silly (feat. Jimmy Brown) by Yel in the profile listening links.",
+      "originalSHA256": "ff1bfb71424e9d44c2bba2a76a38d4f9f5dd320155b5e871de2c1c7e5a517a9c"
+    },
+    {
+      "id": "tokyo",
+      "url": "https://music.apple.com/us/song/tokyo-express/6766390598",
+      "publisher": "Apple Music",
+      "published": "2023-03-14",
+      "checked": "2026-12-15",
+      "claims": "Digital listing of Tokyo Express by Yel in the profile listening links.",
+      "originalSHA256": "31cb7d56292d75b4d441ed14252a326f5850202c069b074cec16f245bedf32ce"
+    },
+    {
+      "id": "ep15",
+      "url": "https://music.apple.com/us/album/found-you-single/1721135987",
+      "publisher": "Apple Music",
+      "published": "2023-12-16",
+      "checked": "2026-12-15",
+      "claims": "Digital listing of Found you - Single by Yel in the profile listening links.",
+      "originalSHA256": "d53efd86c0c58b566d8feb9ed96a7bafc075a01662eda60c8ff530abf758215d"
+    },
+    {
+      "id": "kmkn171",
+      "publisher": "Kissing Fish Records · Tumblr",
+      "url": "https://www.tumblr.com/kissingfishrecords/832881721437487104/kmkn171",
+      "published": "2026-11-10",
+      "checked": "2026-12-16",
+      "claims": "The label identifies all fourteen acts and Masashi Ozawa in the post for KMKN-171.",
+      "originalSHA256": "893d14db3b20ad52309588f6da24f3b03a59aade24c8b98f106d55b6d8d41d8d"
+    }
+  ],
+  "recordings": [
+    {
+      "track": 1,
+      "artist": "Mars B",
+      "title": "Still",
+      "digitalYear": "2018",
+      "youtube": "https://www.youtube.com/watch?v=CdnX5cJilI0",
+      "channel": "Mars B - Topic",
+      "apple": "https://music.apple.com/us/song/still-feat-naztykeys/1441777555",
+      "embedded": true,
+      "playback": {
+        "checked": "2026-12-15T06:33:55.929Z",
+        "advancedSeconds": 3.5,
+        "duration": 198,
+        "method": "headless Chrome, youtube-nocookie embed with the site player parameters, muted autoplay"
+      },
+      "onPage": {
+        "checked": "2026-12-15T07:32:33.607Z",
+        "advancedSeconds": 1.4,
+        "duration": 198.281
+      }
+    },
+    {
+      "track": 2,
+      "artist": "Assia Keva",
+      "title": "I’m So High",
+      "digitalYear": "2023",
+      "youtube": "https://www.youtube.com/watch?v=Hwy4tjsESso",
+      "channel": "Assia Keva",
+      "apple": "https://music.apple.com/us/song/im-so-high/6767537176",
+      "embedded": true,
+      "playback": {
+        "checked": "2026-12-15T06:34:01.969Z",
+        "advancedSeconds": 3.5,
+        "duration": 214,
+        "method": "headless Chrome, youtube-nocookie embed with the site player parameters, muted autoplay"
+      },
+      "onPage": {
+        "checked": "2026-12-15T07:32:36.287Z",
+        "advancedSeconds": 1.4,
+        "duration": 213.521
+      }
+    },
+    {
+      "track": 3,
+      "artist": "MIZUKI",
+      "title": "Stay The Night",
+      "digitalYear": "2025",
+      "youtube": "https://www.youtube.com/watch?v=HI4Hw9--t4w",
+      "channel": "MIZUKI - Topic",
+      "apple": "https://music.apple.com/us/song/stay-the-night/1811302916",
+      "embedded": true,
+      "playback": {
+        "checked": "2026-12-15T06:36:18.532Z",
+        "advancedSeconds": 3.5,
+        "duration": 207,
+        "method": "headless Chrome, youtube-nocookie embed with the site player parameters, muted autoplay"
+      },
+      "onPage": {
+        "checked": "2026-12-15T07:32:38.371Z",
+        "advancedSeconds": 1.4,
+        "duration": 206.921
+      }
+    },
+    {
+      "track": 4,
+      "artist": "Paprikka",
+      "title": "Itataya",
+      "digitalYear": "2025",
+      "youtube": "https://www.youtube.com/watch?v=XXS9OVRvhUk",
+      "channel": "Paprikka",
+      "apple": "https://music.apple.com/us/song/itataya/1802526341",
+      "embedded": true,
+      "playback": {
+        "checked": "2026-12-15T06:34:08.026Z",
+        "advancedSeconds": 3.5,
+        "duration": 294,
+        "method": "headless Chrome, youtube-nocookie embed with the site player parameters, muted autoplay"
+      },
+      "onPage": {
+        "checked": "2026-12-15T07:32:40.647Z",
+        "advancedSeconds": 1.4,
+        "duration": 294.241
+      }
+    },
+    {
+      "track": 5,
+      "artist": "Yel",
+      "title": "Love, Fig",
+      "digitalYear": "2023",
+      "youtube": "https://www.youtube.com/watch?v=NU6rN0wHHF8",
+      "channel": "Yel - Topic",
+      "apple": "https://music.apple.com/us/song/love-fig/6766390594",
+      "embedded": true,
+      "playback": {
+        "checked": "2026-12-15T06:34:13.075Z",
+        "advancedSeconds": 3.5,
+        "duration": 253,
+        "method": "headless Chrome, youtube-nocookie embed with the site player parameters, muted autoplay"
+      },
+      "onPage": {
+        "checked": "2026-12-15T07:32:42.721Z",
+        "advancedSeconds": 1.4,
+        "duration": 253.441
+      }
+    },
+    {
+      "track": 6,
+      "artist": "Pink (品怡)",
+      "title": "I’ll Love You Anyway",
+      "digitalYear": "2025",
+      "youtube": "https://www.youtube.com/watch?v=S84XTAJ1ck8",
+      "channel": "品怡Pink",
+      "apple": "https://music.apple.com/us/song/ill-love-you-anyway/1862190590",
+      "embedded": true,
+      "playback": {
+        "checked": "2026-12-15T06:34:18.109Z",
+        "advancedSeconds": 3.5,
+        "duration": 245,
+        "method": "headless Chrome, youtube-nocookie embed with the site player parameters, muted autoplay"
+      },
+      "onPage": {
+        "checked": "2026-12-15T07:32:45.599Z",
+        "advancedSeconds": 1.4,
+        "duration": 245.361
+      }
+    },
+    {
+      "track": 7,
+      "artist": "GRACE.",
+      "title": "On Repeat",
+      "digitalYear": "2020",
+      "youtube": "https://www.youtube.com/watch?v=i376Xcirguo",
+      "channel": "GRACE.",
+      "apple": "https://music.apple.com/us/song/on-repeat/1791967507",
+      "embedded": false,
+      "playback": {
+        "checked": "2026-12-15T06:46:02.416Z",
+        "advancedSeconds": 2.4,
+        "duration": 272.5,
+        "method": "Headless Chrome, muted playback on the original YouTube watch page. Video duration and title checked."
+      },
+      "embedError": 150,
+      "decision": "No in-page button. The official watch page and Apple Music remain accessible directly."
+    },
+    {
+      "track": 8,
+      "artist": "李花",
+      "title": "甜",
+      "digitalYear": "2024",
+      "youtube": "https://www.youtube.com/watch?v=KsML4ne76x4",
+      "channel": "李花 leehua",
+      "apple": "https://music.apple.com/us/song/%E7%94%9C/1741696039",
+      "embedded": false,
+      "playback": {
+        "checked": "2026-12-15T06:45:34.898Z",
+        "advancedSeconds": 2.4,
+        "duration": 141,
+        "method": "Headless Chrome, muted playback on the original YouTube watch page. Video duration and title checked."
+      },
+      "embedError": 150,
+      "decision": "No in-page button. The official watch page and Apple Music remain accessible directly."
+    },
+    {
+      "track": 9,
+      "artist": "Emily Sie",
+      "title": "autopilot",
+      "digitalYear": "2023",
+      "youtube": "https://www.youtube.com/watch?v=LnK15AuEGd8",
+      "channel": "Emily Sie",
+      "apple": "https://music.apple.com/us/song/autopilot/1817757956",
+      "embedded": true,
+      "playback": {
+        "checked": "2026-12-15T06:34:25.177Z",
+        "advancedSeconds": 3.5,
+        "duration": 225,
+        "method": "headless Chrome, youtube-nocookie embed with the site player parameters, muted autoplay"
+      },
+      "onPage": {
+        "checked": "2026-12-15T07:32:47.683Z",
+        "advancedSeconds": 1.4,
+        "duration": 224.501
+      }
+    },
+    {
+      "track": 10,
+      "artist": "owellciao",
+      "title": "afterglow (feat. YAØ)",
+      "digitalYear": "2025",
+      "youtube": "https://www.youtube.com/watch?v=7ofk0JHSWFs",
+      "channel": "owellciao ♪",
+      "apple": "https://music.apple.com/us/song/afterglow-feat-ya%C3%B8-remix/1830201683",
+      "embedded": true,
+      "playback": {
+        "checked": "2026-12-15T06:34:30.225Z",
+        "advancedSeconds": 3.5,
+        "duration": 170,
+        "method": "headless Chrome, youtube-nocookie embed with the site player parameters, muted autoplay"
+      },
+      "onPage": {
+        "checked": "2026-12-15T07:32:50.156Z",
+        "advancedSeconds": 1.4,
+        "duration": 169.941
+      }
+    },
+    {
+      "track": 11,
+      "artist": "H I N A N O",
+      "title": "Tomorrow I’ll be Twenty-Two",
+      "digitalYear": "2020",
+      "youtube": "https://www.youtube.com/watch?v=tP9GRYRLzVc",
+      "channel": "H I N A N O",
+      "apple": "https://music.apple.com/us/song/tomorrow-ill-be-twenty-two/1546730189",
+      "embedded": false,
+      "playback": {
+        "checked": "2026-12-15T06:45:39.411Z",
+        "advancedSeconds": 2.4,
+        "duration": 251.4,
+        "method": "Headless Chrome, muted playback on the original YouTube watch page. Video duration and title checked."
+      },
+      "embedError": 150,
+      "decision": "No in-page button. The official watch page and Apple Music remain accessible directly."
+    },
+    {
+      "track": 12,
+      "artist": "Lola Amour",
+      "title": "Lambing",
+      "digitalYear": "2026",
+      "youtube": "https://www.youtube.com/watch?v=m6h7VEsuxi4",
+      "channel": "Lola Amour - Topic",
+      "apple": "https://music.apple.com/us/song/lambing/1883194751",
+      "embedded": true,
+      "playback": {
+        "checked": "2026-12-15T06:35:46.450Z",
+        "advancedSeconds": 3.5,
+        "duration": 244,
+        "method": "headless Chrome, youtube-nocookie embed with the site player parameters, muted autoplay"
+      },
+      "onPage": {
+        "checked": "2026-12-15T07:32:52.230Z",
+        "advancedSeconds": 1.39,
+        "duration": 243.541
+      }
+    },
+    {
+      "track": 13,
+      "artist": "Ray Viera Laxmana",
+      "title": "The Noir Scene and The White Sheep Before I Sleep",
+      "digitalYear": "2020",
+      "youtube": "https://www.youtube.com/watch?v=NtdTw3OHcf8",
+      "channel": "Benua Biru",
+      "apple": "https://music.apple.com/us/song/the-noir-scene-and-the-white-sheep-before-i-sleep/1500396923",
+      "embedded": false,
+      "playback": {
+        "checked": "2026-12-15T06:45:44.038Z",
+        "advancedSeconds": 2.4,
+        "duration": 279,
+        "method": "Headless Chrome, muted playback on the original YouTube watch page. Video duration and title checked."
+      },
+      "embedError": 150,
+      "decision": "No in-page button. The official watch page and Apple Music remain accessible directly."
+    },
+    {
+      "track": 14,
+      "artist": "T. Rucira",
+      "title": "Lalu",
+      "digitalYear": "2017",
+      "youtube": "https://www.youtube.com/watch?v=ZVf0bXbf1hY",
+      "channel": "t. rucira",
+      "apple": "https://music.apple.com/us/song/lalu/1861946360",
+      "embedded": true,
+      "playback": {
+        "checked": "2026-12-15T06:34:39.312Z",
+        "advancedSeconds": 3.5,
+        "duration": 203,
+        "method": "headless Chrome, youtube-nocookie embed with the site player parameters, muted autoplay"
+      },
+      "onPage": {
+        "checked": "2026-12-15T07:32:54.298Z",
+        "advancedSeconds": 1.4,
+        "duration": 203.081
+      }
+    }
+  ],
+  "visualCheck": [
+    "Original CD image in Disk Union’s public press announcement. Eye, flowers, typography and colour are visual observations. The CD shape is an editorial design element.",
+    "MIZUKI lyric video around 00:10, car interior and light outside the window. The audio button uses the standard-length track.",
+    "Emily Sie lyric video around 00:20, breakfast, paper and a woman resting her head. No identification of that person.",
+    "T. Rucira illustrated recording around 00:30, empty bench. The final meeting is an explicitly imagined scene."
+  ],
+  "additionalCheck": {
+    "url": "https://theiskandarian.com/emily-sie-autopilot/",
+    "published": "2023-05-19",
+    "checked": "2026-12-15",
+    "publisher": "The Iskandarian",
+    "claim": "Artist background reported for Emily Sie. Used to examine the conflicting country labels only."
+  },
+  "lyrics": {
+    "suppliedBy": "indiek publisher",
+    "date": "2026-12-16",
+    "source": "https://www.youtube.com/watch?v=ygCZ5l3BvK8",
+    "sourceCheck": "The text supplied by the publisher matches the order, capitalisation and repetitions in the description of Yel’s visualizer.",
+    "displayedTextSHA256": "750711b0f5b36fc6838c8e058ae8616f882b488ec4917216b6dd68b10aeb3292",
+    "sourceLineCounts": [
+      28,
+      8,
+      6
+    ],
+    "pairedLines": 17,
+    "koreanOnly": 1,
+    "englishOnly": 7,
+    "sourceId": "ylvis",
+    "lyricistSourceId": "ap05",
+    "anchor": "love-fig-lyrics",
+    "alignment": "Keep the unpaired Korean parenthetical line as received. Print the English refrain exactly once per supplied line. No added translation or interpretation inside the text.",
+    "credit": "Words by Yel. The visualizer does not identify a separate translator.",
+    "digestMethod": "UTF-8 with LF between lines, one blank line between stanzas and no terminal newline. Only trailing whitespace was removed from the supplied lines."
+  },
+  "sourceMethod": "The numbered endnotes identify the sources cited in the text. This record also includes the individual recordings, store pages and artist playlists. Digital release dates are distinct from upload dates. Unknown publication dates are left blank.",
+  "distinctions": [
+    "The artist names and titles follow the Disk Union announcement. Apostrophes and spacing are normalised. Track 05 follows Yel’s comma spacing. Track 01 features Naztykeys in the original digital billing. The single-song digital credits are not presented as the CD liner notes.",
+    "The official artist channel of 李花 uses Leehua. The heading follows the CD.",
+    "The country attached to Emily Sie differs between Spincoaster and other reporting. Broadcastmagz and The Iskandarian describe an Indonesian artist. The article makes no nationality claim.",
+    "Pink is presented as based in Taiwan. No inference is made about citizenship.",
+    "The video of afterglow with YAØ credits owellciao and YAØ as writers. Apple Music has a songwriter entry for Celine Tay. The note identifies the duet and Apple’s remix label without equating the writing credits.",
+    "Apple Music dates the Ray Viera Laxmana EP to February 2020. DCDC discusses the release in March. The note uses 2020.",
+    "For Lalu, July 2017 is supported by the artist’s upload and the Apple Music single, versus a later date in retail copy. Use 2017 for the linked edition.",
+    "Bugs identifies Yel as 채옐. The 2021 wording in its short profile differs from the April 2022 digital EP date and the other reporting. The profile makes no claim about an exact debut year.",
+    "The Apple Music contributor string prod.nhaan Xx is preserved verbatim. Attribution is explicitly to Apple.",
+    "The Yel Topic recording has a different running time from her longer visualizer. The CD guide links to the song recording, the profile links separately to Yel’s own visualizer description."
+  ],
+  "artwork": {
+    "ledger": "content/image-rights.json",
+    "cover": "Masashi Ozawa (小澤雅志) for Kissing Fish Records. Sleeve from the Disk Union announcement on PR Times.",
+    "illustrations": "Eight original indiek illustrations for the seven pairs of songs and the Yel profile."
+  },
+  "profileListening": {
+    "checked": "2026-12-16",
+    "albums": [
+      {
+        "title": "Tokyo Express",
+        "url": "https://www.youtube.com/playlist?list=OLAK5uy_lqE_DikwVdzo_WquPIm1rs7alwB43PbX4",
+        "count": 5
+      },
+      {
+        "title": "Perfect Blue",
+        "url": "https://www.youtube.com/playlist?list=OLAK5uy_m06fC9ivC38zk0p3wksm-14CaQ4mfHEXk",
+        "count": 9
+      },
+      {
+        "title": "PRAISE",
+        "url": "https://www.youtube.com/playlist?list=OLAK5uy_nG4tGjG2t4pWjwf2bA0fNDMUnpDdbOLwM",
+        "count": 7
+      }
+    ],
+    "recordings": [
+      {
+        "title": "Love, Fig (Visualizer)",
+        "channel": "Yel",
+        "youtube": "https://www.youtube.com/watch?v=ygCZ5l3BvK8"
+      },
+      {
+        "title": "Sunshine",
+        "channel": "Yel - Topic",
+        "youtube": "https://www.youtube.com/watch?v=Maq-LMnCKH0"
+      },
+      {
+        "title": "Always on my mind",
+        "channel": "Yel - Topic",
+        "youtube": "https://www.youtube.com/watch?v=ONeFvRY0Nx4"
+      },
+      {
+        "title": "Love, Fig",
+        "channel": "Yel - Topic",
+        "youtube": "https://www.youtube.com/watch?v=NU6rN0wHHF8"
+      },
+      {
+        "title": "Silly (feat. Jimmy Brown)",
+        "channel": "Yel - Topic",
+        "youtube": "https://www.youtube.com/watch?v=CJGjjqlWroU"
+      },
+      {
+        "title": "Tokyo Express",
+        "channel": "Yel - Topic",
+        "youtube": "https://www.youtube.com/watch?v=F5hQEzUiNyc"
+      },
+      {
+        "title": "was it a lie",
+        "channel": "Yel - Topic",
+        "youtube": "https://www.youtube.com/watch?v=X6Mpdn2d6Ow"
+      },
+      {
+        "title": "was it a lie (Slowed + Reverb)",
+        "channel": "Yel - Topic",
+        "youtube": "https://www.youtube.com/watch?v=u35m-G8Gcc8"
+      },
+      {
+        "title": "9to5",
+        "channel": "Yel - Topic",
+        "youtube": "https://www.youtube.com/watch?v=nYuUf5eDnSk"
+      },
+      {
+        "title": "9to5 (Slowed + Reverb)",
+        "channel": "Yel - Topic",
+        "youtube": "https://www.youtube.com/watch?v=SXbWPgfMCeQ"
+      },
+      {
+        "title": "when you were asleep",
+        "channel": "Yel - Topic",
+        "youtube": "https://www.youtube.com/watch?v=wLqJsENG2Zo"
+      },
+      {
+        "title": "when you were asleep (Sped Up)",
+        "channel": "Yel - Topic",
+        "youtube": "https://www.youtube.com/watch?v=Q6alCLdVcuA"
+      },
+      {
+        "title": "About Last Night..",
+        "channel": "Yel",
+        "youtube": "https://www.youtube.com/watch?v=tdzUmuXRivs"
+      },
+      {
+        "title": "eventually (feat. Yel)",
+        "channel": "G. Nine - Topic",
+        "youtube": "https://www.youtube.com/watch?v=vJdpX4p3LZU"
+      },
+      {
+        "title": "Found you",
+        "channel": "Yel",
+        "youtube": "https://www.youtube.com/watch?v=JNjioes5sqU"
+      },
+      {
+        "title": "Always on my mind (Original version)",
+        "channel": "Yel - Topic",
+        "youtube": "https://www.youtube.com/watch?v=6I2mdzilz0Y"
+      },
+      {
+        "title": "Always on my mind (Music video)",
+        "channel": "Yel",
+        "youtube": "https://www.youtube.com/watch?v=s3CaObcv3fk"
+      }
+    ]
+  },
+  "review": {
+    "contentHash": "7168197ae7b7d5d007c5af6db28e9b21f4ea1f71b7b5b88d4cb73e35d10c043e",
+    "skillRevision": "60dcae0cc77e6521c064bbf1b30cf47fdec135ddce0369d632f609b53b6bfed8",
+    "checkedAt": "2026-12-16T05:53:00.068Z",
+    "record": "content/stories/asian-voices-anemoia.json"
+  }
+}

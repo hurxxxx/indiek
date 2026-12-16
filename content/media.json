@@ -95,6 +95,222 @@
       }
     ]
   },
+  "anemoia-brass.webp": {
+    "width": 1921,
+    "height": 819,
+    "variants": [
+      {
+        "src": "/assets/optimized/anemoia-brass-320.webp",
+        "width": 320,
+        "height": 136,
+        "bytes": 12396
+      },
+      {
+        "src": "/assets/optimized/anemoia-brass-640.webp",
+        "width": 640,
+        "height": 273,
+        "bytes": 35948
+      },
+      {
+        "src": "/assets/optimized/anemoia-brass-1000.webp",
+        "width": 1000,
+        "height": 426,
+        "bytes": 75878
+      }
+    ]
+  },
+  "anemoia-breakfast.webp": {
+    "width": 1921,
+    "height": 819,
+    "variants": [
+      {
+        "src": "/assets/optimized/anemoia-breakfast-320.webp",
+        "width": 320,
+        "height": 136,
+        "bytes": 14244
+      },
+      {
+        "src": "/assets/optimized/anemoia-breakfast-640.webp",
+        "width": 640,
+        "height": 273,
+        "bytes": 45284
+      },
+      {
+        "src": "/assets/optimized/anemoia-breakfast-1000.webp",
+        "width": 1000,
+        "height": 426,
+        "bytes": 106366
+      }
+    ]
+  },
+  "anemoia-cake.webp": {
+    "width": 1923,
+    "height": 818,
+    "variants": [
+      {
+        "src": "/assets/optimized/anemoia-cake-320.webp",
+        "width": 320,
+        "height": 136,
+        "bytes": 7720
+      },
+      {
+        "src": "/assets/optimized/anemoia-cake-640.webp",
+        "width": 640,
+        "height": 272,
+        "bytes": 21158
+      },
+      {
+        "src": "/assets/optimized/anemoia-cake-1000.webp",
+        "width": 1000,
+        "height": 425,
+        "bytes": 46336
+      }
+    ]
+  },
+  "anemoia-cover.jpg": {
+    "width": 1000,
+    "height": 992,
+    "variants": [
+      {
+        "src": "/assets/optimized/anemoia-cover-320.webp",
+        "width": 320,
+        "height": 317,
+        "bytes": 30872
+      },
+      {
+        "src": "/assets/optimized/anemoia-cover-640.webp",
+        "width": 640,
+        "height": 635,
+        "bytes": 100544
+      },
+      {
+        "src": "/assets/optimized/anemoia-cover-1000.webp",
+        "width": 1000,
+        "height": 992,
+        "bytes": 246296
+      }
+    ]
+  },
+  "anemoia-crossing.webp": {
+    "width": 1923,
+    "height": 818,
+    "variants": [
+      {
+        "src": "/assets/optimized/anemoia-crossing-320.webp",
+        "width": 320,
+        "height": 136,
+        "bytes": 9532
+      },
+      {
+        "src": "/assets/optimized/anemoia-crossing-640.webp",
+        "width": 640,
+        "height": 272,
+        "bytes": 29382
+      },
+      {
+        "src": "/assets/optimized/anemoia-crossing-1000.webp",
+        "width": 1000,
+        "height": 425,
+        "bytes": 68774
+      }
+    ]
+  },
+  "anemoia-express.webp": {
+    "width": 1923,
+    "height": 818,
+    "variants": [
+      {
+        "src": "/assets/optimized/anemoia-express-320.webp",
+        "width": 320,
+        "height": 136,
+        "bytes": 9212
+      },
+      {
+        "src": "/assets/optimized/anemoia-express-640.webp",
+        "width": 640,
+        "height": 272,
+        "bytes": 27050
+      },
+      {
+        "src": "/assets/optimized/anemoia-express-1000.webp",
+        "width": 1000,
+        "height": 425,
+        "bytes": 56974
+      }
+    ]
+  },
+  "anemoia-insomnia.webp": {
+    "width": 1923,
+    "height": 818,
+    "variants": [
+      {
+        "src": "/assets/optimized/anemoia-insomnia-320.webp",
+        "width": 320,
+        "height": 136,
+        "bytes": 6202
+      },
+      {
+        "src": "/assets/optimized/anemoia-insomnia-640.webp",
+        "width": 640,
+        "height": 272,
+        "bytes": 17938
+      },
+      {
+        "src": "/assets/optimized/anemoia-insomnia-1000.webp",
+        "width": 1000,
+        "height": 425,
+        "bytes": 40126
+      }
+    ]
+  },
+  "anemoia-scent.webp": {
+    "width": 1921,
+    "height": 819,
+    "variants": [
+      {
+        "src": "/assets/optimized/anemoia-scent-320.webp",
+        "width": 320,
+        "height": 136,
+        "bytes": 7936
+      },
+      {
+        "src": "/assets/optimized/anemoia-scent-640.webp",
+        "width": 640,
+        "height": 273,
+        "bytes": 27936
+      },
+      {
+        "src": "/assets/optimized/anemoia-scent-1000.webp",
+        "width": 1000,
+        "height": 426,
+        "bytes": 71960
+      }
+    ]
+  },
+  "anemoia-traffic.webp": {
+    "width": 1921,
+    "height": 819,
+    "variants": [
+      {
+        "src": "/assets/optimized/anemoia-traffic-320.webp",
+        "width": 320,
+        "height": 136,
+        "bytes": 10762
+      },
+      {
+        "src": "/assets/optimized/anemoia-traffic-640.webp",
+        "width": 640,
+        "height": 273,
+        "bytes": 31228
+      },
+      {
+        "src": "/assets/optimized/anemoia-traffic-1000.webp",
+        "width": 1000,
+        "height": 426,
+        "bytes": 64304
+      }
+    ]
+  },
   "baek-a-amor.jpg": {
     "width": 1200,
     "height": 1200,

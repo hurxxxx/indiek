@@ -1,0 +1,2497 @@
+{
+  "id": "asian-voices-anemoia",
+  "slug": "asian-voices-anemoia",
+  "status": "published",
+  "category": "Listening paths",
+  "title": "Asian Voices: ANEMOIA",
+  "description": "Fourteen artists from across Asia, one song each. Kissing Fish Records opens its Asian Voices series with ANEMOIA, a collection spanning R&B, city pop, indie pop and dream pop.",
+  "authorId": "indiek",
+  "published": "2026-12-16",
+  "updated": "2026-12-16",
+  "artistIds": [],
+  "keywords": [
+    "Disk Union",
+    "Kissing Fish Records",
+    "KMKN-171",
+    "Masashi Ozawa",
+    "小澤雅志",
+    "YAØ",
+    "채옐",
+    "그 무화과는 사랑을 한다",
+    "Tokyo Express",
+    "Leehua",
+    "Mars B",
+    "Assia Keva",
+    "MIZUKI",
+    "Paprikka",
+    "Yel",
+    "Pink (品怡)",
+    "GRACE.",
+    "李花",
+    "Emily Sie",
+    "owellciao",
+    "H I N A N O",
+    "Lola Amour",
+    "Ray Viera Laxmana",
+    "T. Rucira",
+    "Still",
+    "I’m So High",
+    "Stay The Night",
+    "Itataya",
+    "Love, Fig",
+    "I’ll Love You Anyway",
+    "On Repeat",
+    "甜",
+    "autopilot",
+    "afterglow (feat. YAØ)",
+    "Tomorrow I’ll be Twenty-Two",
+    "Lambing",
+    "The Noir Scene and The White Sheep Before I Sleep",
+    "Lalu"
+  ],
+  "cover": {
+    "file": "anemoia-cover.jpg",
+    "alt": "Two eyes partly hidden by red, pink and orange flowers, with the album title in white below.",
+    "caption": "Cover painting by Masashi Ozawa (小澤雅志) for Asian Voices: ANEMOIA."
+  },
+  "edition": {
+    "type": "album",
+    "label": "Kissing Fish Records",
+    "format": "CD",
+    "number": "KMKN-171",
+    "release": "2026-11-25",
+    "market": "Japan",
+    "count": 14
+  },
+  "listening": [
+    {
+      "id": "anemoia-still",
+      "artist": "Mars B",
+      "track": "Still",
+      "videoId": "CdnX5cJilI0",
+      "channel": "Mars B - Topic",
+      "videoType": "audio"
+    },
+    {
+      "id": "anemoia-im-so-high",
+      "artist": "Assia Keva",
+      "track": "I’m So High",
+      "videoId": "Hwy4tjsESso",
+      "channel": "Assia Keva",
+      "videoType": "lyric-video"
+    },
+    {
+      "id": "anemoia-stay-the-night",
+      "artist": "MIZUKI",
+      "track": "Stay The Night",
+      "videoId": "HI4Hw9--t4w",
+      "channel": "MIZUKI - Topic",
+      "videoType": "audio"
+    },
+    {
+      "id": "anemoia-itataya",
+      "artist": "Paprikka",
+      "track": "Itataya",
+      "videoId": "XXS9OVRvhUk",
+      "channel": "Paprikka",
+      "videoType": "lyric-video",
+      "label": "Official lyric visualizer"
+    },
+    {
+      "id": "anemoia-love-fig",
+      "artist": "Yel",
+      "track": "Love, Fig",
+      "videoId": "NU6rN0wHHF8",
+      "channel": "Yel - Topic",
+      "videoType": "audio"
+    },
+    {
+      "id": "anemoia-ill-love-you-anyway",
+      "artist": "Pink (品怡)",
+      "track": "I’ll Love You Anyway",
+      "videoId": "S84XTAJ1ck8",
+      "channel": "品怡Pink",
+      "videoType": "lyric-video"
+    },
+    {
+      "id": "anemoia-autopilot",
+      "artist": "Emily Sie",
+      "track": "autopilot",
+      "videoId": "LnK15AuEGd8",
+      "channel": "Emily Sie",
+      "videoType": "lyric-video"
+    },
+    {
+      "id": "anemoia-afterglow",
+      "artist": "owellciao",
+      "track": "afterglow (feat. YAØ)",
+      "videoId": "7ofk0JHSWFs",
+      "channel": "owellciao ♪",
+      "videoType": "music-video"
+    },
+    {
+      "id": "anemoia-lambing",
+      "artist": "Lola Amour",
+      "track": "Lambing",
+      "videoId": "m6h7VEsuxi4",
+      "channel": "Lola Amour - Topic",
+      "videoType": "audio"
+    },
+    {
+      "id": "anemoia-lalu",
+      "artist": "T. Rucira",
+      "track": "Lalu",
+      "videoId": "ZVf0bXbf1hY",
+      "channel": "t. rucira",
+      "videoType": "audio",
+      "label": "Official audio · illustration by Hana Adzania"
+    },
+    {
+      "id": "anemoia-yel-visualizer",
+      "artist": "Yel",
+      "track": "Love, Fig (Visualizer)",
+      "videoId": "ygCZ5l3BvK8",
+      "channel": "Yel",
+      "videoType": "music-video",
+      "anchor": "love-fig-lyrics",
+      "label": "Official visualizer"
+    },
+    {
+      "id": "anemoia-yel-sunshine",
+      "artist": "Yel",
+      "track": "Sunshine",
+      "videoId": "Maq-LMnCKH0",
+      "channel": "Yel - Topic",
+      "videoType": "audio",
+      "anchor": "tokyo-express"
+    },
+    {
+      "id": "anemoia-yel-always-on-my-mind",
+      "artist": "Yel",
+      "track": "Always on my mind",
+      "videoId": "ONeFvRY0Nx4",
+      "channel": "Yel - Topic",
+      "videoType": "audio",
+      "anchor": "tokyo-express"
+    },
+    {
+      "id": "anemoia-yel-silly",
+      "artist": "Yel",
+      "track": "Silly (feat. Jimmy Brown)",
+      "videoId": "CJGjjqlWroU",
+      "channel": "Yel - Topic",
+      "videoType": "audio",
+      "anchor": "tokyo-express"
+    },
+    {
+      "id": "anemoia-yel-tokyo-express",
+      "artist": "Yel",
+      "track": "Tokyo Express",
+      "videoId": "F5hQEzUiNyc",
+      "channel": "Yel - Topic",
+      "videoType": "audio",
+      "anchor": "tokyo-express"
+    },
+    {
+      "id": "anemoia-yel-was-it-a-lie",
+      "artist": "Yel",
+      "track": "was it a lie",
+      "videoId": "X6Mpdn2d6Ow",
+      "channel": "Yel - Topic",
+      "videoType": "audio",
+      "anchor": "perfect-blue"
+    },
+    {
+      "id": "anemoia-yel-was-it-a-lie-alternate",
+      "artist": "Yel",
+      "track": "was it a lie (Slowed + Reverb)",
+      "videoId": "u35m-G8Gcc8",
+      "channel": "Yel - Topic",
+      "videoType": "audio",
+      "anchor": "perfect-blue"
+    },
+    {
+      "id": "anemoia-yel-9to5",
+      "artist": "Yel",
+      "track": "9to5",
+      "videoId": "nYuUf5eDnSk",
+      "channel": "Yel - Topic",
+      "videoType": "audio",
+      "anchor": "perfect-blue"
+    },
+    {
+      "id": "anemoia-yel-9to5-alternate",
+      "artist": "Yel",
+      "track": "9to5 (Slowed + Reverb)",
+      "videoId": "SXbWPgfMCeQ",
+      "channel": "Yel - Topic",
+      "videoType": "audio",
+      "anchor": "perfect-blue"
+    },
+    {
+      "id": "anemoia-yel-when-you-were-asleep",
+      "artist": "Yel",
+      "track": "when you were asleep",
+      "videoId": "wLqJsENG2Zo",
+      "channel": "Yel - Topic",
+      "videoType": "audio",
+      "anchor": "perfect-blue"
+    },
+    {
+      "id": "anemoia-yel-when-you-were-asleep-alternate",
+      "artist": "Yel",
+      "track": "when you were asleep (Sped Up)",
+      "videoId": "Q6alCLdVcuA",
+      "channel": "Yel - Topic",
+      "videoType": "audio",
+      "anchor": "perfect-blue"
+    },
+    {
+      "id": "anemoia-yel-last-night",
+      "artist": "Yel",
+      "track": "About Last Night..",
+      "videoId": "tdzUmuXRivs",
+      "channel": "Yel",
+      "videoType": "audio",
+      "anchor": "more-from-yel"
+    },
+    {
+      "id": "anemoia-yel-eventually",
+      "artist": "G. Nine",
+      "track": "eventually (feat. Yel)",
+      "videoId": "vJdpX4p3LZU",
+      "channel": "G. Nine - Topic",
+      "videoType": "audio",
+      "anchor": "more-from-yel"
+    },
+    {
+      "id": "anemoia-yel-found-you",
+      "artist": "Yel",
+      "track": "Found you",
+      "videoId": "JNjioes5sqU",
+      "channel": "Yel",
+      "videoType": "lyric-video",
+      "anchor": "more-from-yel"
+    },
+    {
+      "id": "anemoia-yel-always-original",
+      "artist": "Yel",
+      "track": "Always on my mind (Original version)",
+      "videoId": "6I2mdzilz0Y",
+      "channel": "Yel - Topic",
+      "videoType": "audio",
+      "anchor": "more-from-yel"
+    },
+    {
+      "id": "anemoia-yel-always-video",
+      "artist": "Yel",
+      "track": "Always on my mind (Music video)",
+      "videoId": "s3CaObcv3fk",
+      "channel": "Yel",
+      "videoType": "music-video",
+      "anchor": "more-from-yel"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "“Still” was the second song on Mars B’s 2018 debut EP, the one that gave the record its name. Eight years later, Kissing Fish Records moved it up one place. Now “Still” opens an entire series.",
+      "sources": [
+        "press",
+        "store",
+        "ep01"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "In September, Disk Union announced Asian Voices as a way into contemporary music across Asia. For the first volume, ANEMOIA, Kissing Fish Records chose one song apiece from fourteen acts, drawing on R&B, city pop and dream pop from Korea, Taiwan, Thailand, Singapore, the Philippines, Indonesia and beyond. The CD came out in Japan on November 25, 2026.",
+      "sources": [
+        "press",
+        "cdj",
+        "spin"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Time runs backwards over the last three tracks. Lola Amour’s 2026 single “Lambing” gives way to a song Ray Viera Laxmana put on an EP in 2020. Then comes “Lalu”, which T. Rucira released in 2017. The earliest song on the disc gets the last word.",
+      "sources": [
+        "press",
+        "ray4",
+        "ruci3"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "John Koenig coined “anemoia” for the longing we sometimes feel for a time we never lived through. There’s a smaller, stranger pleasure here too. Two songs from consecutive years can seem to remember the same afternoon. On track five, Yel’s narrator fits inside someone else’s shadow. Three songs later, the narrator of “甜” by 李花 (Leehua) watches two shadows lose their edges.",
+      "sources": [
+        "koenig",
+        "ylvis",
+        "yt08"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Through the flowers",
+      "role": "sleeve",
+      "sources": []
+    },
+    {
+      "type": "paragraph",
+      "text": "On Masashi Ozawa’s cover, two eyes look straight out through a thicket of flowers. A slash of green nearly reaches one eye. The same reds that form the petals run across the bridge of the nose. For a moment it’s hard to say where the face ends.",
+      "sources": [
+        "press"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Ozawa painted the image for ANEMOIA. Years earlier, he told Mastered’s Maruro Yamashita that looking at album jackets and posters had drawn him to graphic design. At art school he decided to make paintings. Here the name of the record fits along the bottom, leaving almost the whole sleeve to that gaze.",
+      "sources": [
+        "press",
+        "ozawa"
+      ]
+    },
+    {
+      "type": "links",
+      "heading": "The Japanese edition",
+      "items": [
+        {
+          "label": "CDJapan",
+          "url": "https://www.cdjapan.co.jp/product/KMKN-171"
+        },
+        {
+          "label": "Kissing Fish Records · stores",
+          "url": "https://kissingfish.lnk.to/kmkn171"
+        },
+        {
+          "label": "Kissing Fish Records · album announcement",
+          "url": "https://www.tumblr.com/kissingfishrecords/832881721437487104/kmkn171"
+        }
+      ],
+      "sources": [],
+      "role": "edition"
+    },
+    {
+      "type": "heading",
+      "text": "A keyboard and four horns",
+      "role": "movement",
+      "sources": [],
+      "range": "01–02"
+    },
+    {
+      "type": "image",
+      "file": "anemoia-brass.webp",
+      "alt": "A yellow trumpet and a red saxophone cross a keyboard on a deep green ground.",
+      "caption": "Keys and horns",
+      "sources": []
+    },
+    {
+      "type": "heading",
+      "text": "Still",
+      "role": "track",
+      "sources": [],
+      "number": 1,
+      "artist": "Mars B",
+      "year": "2018",
+      "anchor": "still"
+    },
+    {
+      "type": "paragraph",
+      "text": "“Daze”, the first cut on the Singapore-based singer’s EP, features Kaye. For the second, Mars B brought in a different partner. The original billing for “Still” names Naztykeys, and the credits put the guest at the keyboards, with Fauxe producing.",
+      "sources": [
+        "store",
+        "ep01"
+      ]
+    },
+    {
+      "type": "links",
+      "heading": "Mars B · Still",
+      "items": [
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/watch?v=CdnX5cJilI0"
+        },
+        {
+          "label": "Apple Music",
+          "url": "https://music.apple.com/us/song/still-feat-naztykeys/1441777555"
+        }
+      ],
+      "sources": [],
+      "role": "recording",
+      "recordingId": "anemoia-still"
+    },
+    {
+      "type": "heading",
+      "text": "I’m So High",
+      "role": "track",
+      "sources": [],
+      "number": 2,
+      "artist": "Assia Keva",
+      "year": "2023",
+      "anchor": "im-so-high"
+    },
+    {
+      "type": "paragraph",
+      "text": "Assia Keva named her first EP 2004 for the year she was born. The singer from Bali described the songs as a way of keeping a diary. Its opening entry gives the rush of falling for somebody a surprisingly large cast. Rio Sidik plays trumpet, Joseph Robida plays trombone and there are parts for both alto and tenor saxophone. Keva sings her own backing vocals.",
+      "sources": [
+        "kevapop",
+        "keva",
+        "ep02"
+      ]
+    },
+    {
+      "type": "links",
+      "heading": "Assia Keva · I’m So High",
+      "items": [
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/watch?v=Hwy4tjsESso"
+        },
+        {
+          "label": "Apple Music",
+          "url": "https://music.apple.com/us/song/im-so-high/6767537176"
+        }
+      ],
+      "sources": [],
+      "role": "recording",
+      "recordingId": "anemoia-im-so-high"
+    },
+    {
+      "type": "heading",
+      "text": "An invitation and a gamble",
+      "role": "movement",
+      "sources": [],
+      "range": "03–04"
+    },
+    {
+      "type": "image",
+      "file": "anemoia-traffic.webp",
+      "alt": "Night traffic streaks past a green car mirror beneath an elevated roadway.",
+      "caption": "Through the car window",
+      "sources": []
+    },
+    {
+      "type": "heading",
+      "text": "Stay The Night",
+      "role": "track",
+      "sources": [],
+      "number": 3,
+      "artist": "MIZUKI",
+      "year": "2025",
+      "anchor": "stay-the-night"
+    },
+    {
+      "type": "paragraph",
+      "text": "In the lyric video for “Stay The Night”, a passenger sits in the back of a car. The city lights blur against the glass. Everything outside that window seems to be in a hurry, which makes the invitation in the title feel particularly hopeful. MIZUKI, a songwriter of Japanese descent based in Australia, released the single in two versions, with a sped-up take right after the original.",
+      "sources": [
+        "store",
+        "yt03",
+        "mizuki"
+      ]
+    },
+    {
+      "type": "links",
+      "heading": "MIZUKI · Stay The Night",
+      "items": [
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/watch?v=HI4Hw9--t4w"
+        },
+        {
+          "label": "Apple Music",
+          "url": "https://music.apple.com/us/song/stay-the-night/1811302916"
+        }
+      ],
+      "sources": [],
+      "role": "recording",
+      "recordingId": "anemoia-stay-the-night"
+    },
+    {
+      "type": "heading",
+      "text": "Itataya",
+      "role": "track",
+      "sources": [],
+      "number": 4,
+      "artist": "Paprikka",
+      "year": "2025",
+      "anchor": "itataya"
+    },
+    {
+      "type": "paragraph",
+      "text": "Paprikka had been singing city pop covers before releasing “Itataya”, her debut single. The speaker imagines swimming out into unexpectedly deep water. A heart is at stake. Minaw wrote the lyrics and arranged the vocals. Paprikka, who is based in Manila, contributed additional vocal arrangements and directed and edited the lyric visualizer.",
+      "sources": [
+        "pap"
+      ]
+    },
+    {
+      "type": "links",
+      "heading": "Paprikka · Itataya",
+      "items": [
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/watch?v=XXS9OVRvhUk"
+        },
+        {
+          "label": "Apple Music",
+          "url": "https://music.apple.com/us/song/itataya/1802526341"
+        }
+      ],
+      "sources": [],
+      "role": "recording",
+      "recordingId": "anemoia-itataya"
+    },
+    {
+      "type": "heading",
+      "text": "A breeze for two",
+      "role": "movement",
+      "sources": [],
+      "range": "05–06"
+    },
+    {
+      "type": "image",
+      "file": "anemoia-crossing.webp",
+      "alt": "Two long shadows touch on a vermilion pavement beside a passing car.",
+      "caption": "In the wake of a passing car",
+      "sources": []
+    },
+    {
+      "type": "heading",
+      "text": "Love, Fig",
+      "role": "track",
+      "sources": [],
+      "number": 5,
+      "artist": "Yel",
+      "year": "2023",
+      "anchor": "love-fig"
+    },
+    {
+      "type": "paragraph",
+      "text": "Korean singer-songwriter Yel gives the traffic a small part in a love song. Cars passing at speed seem to stir up a breeze especially for two people on the road. For a few lines, even the city seems to be on their side.",
+      "sources": [
+        "ylvis"
+      ]
+    },
+    {
+      "type": "links",
+      "heading": "Yel · Love, Fig",
+      "items": [
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/watch?v=NU6rN0wHHF8"
+        },
+        {
+          "label": "Apple Music",
+          "url": "https://music.apple.com/us/song/love-fig/6766390594"
+        }
+      ],
+      "sources": [],
+      "role": "recording",
+      "recordingId": "anemoia-love-fig"
+    },
+    {
+      "type": "heading",
+      "text": "I’ll Love You Anyway",
+      "role": "track",
+      "sources": [],
+      "number": 6,
+      "artist": "Pink (品怡)",
+      "year": "2025",
+      "anchor": "ill-love-you-anyway"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pink told Soundscape that the spark for this song was the film 10 Things I Hate About You. What caught her attention was how the two leads begin to see the good in each other despite the very things they find irritating. The Taiwan-based songwriter slips the movie title into the first few lines, then moves between English and Mandarin. The chorus imagines a promise that outlasts even the moon.",
+      "sources": [
+        "pink"
+      ]
+    },
+    {
+      "type": "links",
+      "heading": "Pink (品怡) · I’ll Love You Anyway",
+      "items": [
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/watch?v=S84XTAJ1ck8"
+        },
+        {
+          "label": "Apple Music",
+          "url": "https://music.apple.com/us/song/ill-love-you-anyway/1862190590"
+        }
+      ],
+      "sources": [],
+      "role": "recording",
+      "recordingId": "anemoia-ill-love-you-anyway"
+    },
+    {
+      "type": "heading",
+      "text": "What lingers",
+      "role": "movement",
+      "sources": [],
+      "range": "07–08"
+    },
+    {
+      "type": "image",
+      "file": "anemoia-scent.webp",
+      "alt": "A pink perfume bottle and a turquoise one cast overlapping shadows on a yellow surface.",
+      "caption": "Two scents in the sun",
+      "sources": []
+    },
+    {
+      "type": "heading",
+      "text": "On Repeat",
+      "role": "track",
+      "sources": [],
+      "number": 7,
+      "artist": "GRACE.",
+      "year": "2020",
+      "anchor": "on-repeat"
+    },
+    {
+      "type": "paragraph",
+      "text": "GRACE. had a chorus melody. She passed it to her friend Krista Monica, who gave her the words that set the rest of “On Repeat” in motion. The Indonesian singer had a month left in Sydney before a move to Singapore. She made her debut single with producer Glenn Lumanta in that month. It’s a song about the part of a courtship you can do alone, replaying a smile long after the meeting is over.",
+      "sources": [
+        "store",
+        "ant7"
+      ]
+    },
+    {
+      "type": "links",
+      "heading": "GRACE. · On Repeat",
+      "items": [
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/watch?v=i376Xcirguo"
+        },
+        {
+          "label": "Apple Music",
+          "url": "https://music.apple.com/us/song/on-repeat/1791967507"
+        }
+      ],
+      "sources": [],
+      "role": "recording"
+    },
+    {
+      "type": "heading",
+      "text": "甜",
+      "role": "track",
+      "sources": [],
+      "number": 8,
+      "artist": "李花",
+      "year": "2024",
+      "anchor": "tian"
+    },
+    {
+      "type": "paragraph",
+      "text": "In the glare of the sun, the two shadows stretch until the line between them disappears. In “Love, Fig” one person could still point to the other’s shadow. Here, whose is whose? The Taiwan-based singer shares the words and music with 余竑龍. The title means “sweet”. It’s the other person’s scent that earns the word.",
+      "sources": [
+        "store",
+        "ylvis",
+        "yt08"
+      ]
+    },
+    {
+      "type": "links",
+      "heading": "李花 · 甜",
+      "items": [
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/watch?v=KsML4ne76x4"
+        },
+        {
+          "label": "Apple Music",
+          "url": "https://music.apple.com/us/song/%E7%94%9C/1741696039"
+        }
+      ],
+      "sources": [],
+      "role": "recording"
+    },
+    {
+      "type": "heading",
+      "text": "Morning and afterglow",
+      "role": "movement",
+      "sources": [],
+      "range": "09–10"
+    },
+    {
+      "type": "image",
+      "file": "anemoia-breakfast.webp",
+      "alt": "A glass of milk, toast, a red pencil and crumpled paper on a blue table.",
+      "caption": "A blank page at breakfast",
+      "sources": []
+    },
+    {
+      "type": "heading",
+      "text": "autopilot",
+      "role": "track",
+      "sources": [],
+      "number": 9,
+      "artist": "Emily Sie",
+      "year": "2023",
+      "anchor": "autopilot"
+    },
+    {
+      "type": "paragraph",
+      "text": "On the breakfast table in Emily Sie’s lyric video, a glass of milk stands beside a pencil and several balls of crumpled paper. A woman rests her head on her arms. The day has barely begun. Sie has spoken about the difficulty of being away at college and how she began writing down things she couldn’t say to people. On her EP all the things i couldn’t say, “autopilot” is the first song after the intro.",
+      "sources": [
+        "em6",
+        "emily4"
+      ]
+    },
+    {
+      "type": "links",
+      "heading": "Emily Sie · autopilot",
+      "items": [
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/watch?v=LnK15AuEGd8"
+        },
+        {
+          "label": "Apple Music",
+          "url": "https://music.apple.com/us/song/autopilot/1817757956"
+        }
+      ],
+      "sources": [],
+      "role": "recording",
+      "recordingId": "anemoia-autopilot"
+    },
+    {
+      "type": "heading",
+      "text": "afterglow (feat. YAØ)",
+      "role": "track",
+      "sources": [],
+      "number": 10,
+      "artist": "owellciao",
+      "year": "2025",
+      "anchor": "afterglow"
+    },
+    {
+      "type": "paragraph",
+      "text": "Singapore’s owellciao released “afterglow” on the EP CODE SWITCH in May 2025. In August 2025 she returned to the song with YAØ. A request to put off a fight for the night gives way to a memory of the first time their eyes met. The CD lists the duet. Apple Music labels it a remix.",
+      "sources": [
+        "press",
+        "store",
+        "owell2"
+      ]
+    },
+    {
+      "type": "links",
+      "heading": "owellciao · afterglow (feat. YAØ)",
+      "items": [
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/watch?v=7ofk0JHSWFs"
+        },
+        {
+          "label": "Apple Music",
+          "url": "https://music.apple.com/us/song/afterglow-feat-ya%C3%B8-remix/1830201683"
+        }
+      ],
+      "sources": [],
+      "role": "recording",
+      "recordingId": "anemoia-afterglow"
+    },
+    {
+      "type": "heading",
+      "text": "Two anniversaries",
+      "role": "movement",
+      "sources": [],
+      "range": "11–12"
+    },
+    {
+      "type": "image",
+      "file": "anemoia-cake.webp",
+      "alt": "Two lit candles on a slice of birthday cake are reflected in a window.",
+      "caption": "Candlelight for two",
+      "sources": []
+    },
+    {
+      "type": "heading",
+      "text": "Tomorrow I’ll be Twenty-Two",
+      "role": "track",
+      "sources": [],
+      "number": 11,
+      "artist": "H I N A N O",
+      "year": "2020",
+      "anchor": "tomorrow"
+    },
+    {
+      "type": "paragraph",
+      "text": "Making a birthday cake and seeing a few friends sounds manageable. Figuring out what to do with the rest of your life by tomorrow is a much bigger ask. H I N A N O, a songwriter with Thai and Japanese roots, wrote the melody and words and did the art direction for the video. Two years after this debut single, she put it last on an album whose title adds a single word to that prediction. The album is called Tomorrow I’ll Never Be Twenty-Two.",
+      "sources": [
+        "store",
+        "hinapple"
+      ]
+    },
+    {
+      "type": "links",
+      "heading": "H I N A N O · Tomorrow I’ll be Twenty-Two",
+      "items": [
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/watch?v=tP9GRYRLzVc"
+        },
+        {
+          "label": "Apple Music",
+          "url": "https://music.apple.com/us/song/tomorrow-ill-be-twenty-two/1546730189"
+        }
+      ],
+      "sources": [],
+      "role": "recording"
+    },
+    {
+      "type": "heading",
+      "text": "Lambing",
+      "role": "track",
+      "sources": [],
+      "number": 12,
+      "artist": "Lola Amour",
+      "year": "2026",
+      "anchor": "lambing"
+    },
+    {
+      "type": "paragraph",
+      "text": "The two people in “Lambing” are friends. The speaker is at some pains to make that clear, which is precisely what makes it sound uncertain. Manila’s Lola Amour released the song in their tenth anniversary year. Pio Dumayas wrote the words, and seven band members share the composition credit. A trumpet and a tenor saxophone bring back two of the instruments on Assia Keva’s opening rush of infatuation.",
+      "sources": [
+        "lola2",
+        "yt12",
+        "store"
+      ]
+    },
+    {
+      "type": "links",
+      "heading": "Lola Amour · Lambing",
+      "items": [
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/watch?v=m6h7VEsuxi4"
+        },
+        {
+          "label": "Apple Music",
+          "url": "https://music.apple.com/us/song/lambing/1883194751"
+        }
+      ],
+      "sources": [],
+      "role": "recording",
+      "recordingId": "anemoia-lambing"
+    },
+    {
+      "type": "heading",
+      "text": "After dark",
+      "role": "movement",
+      "sources": [],
+      "range": "13–14"
+    },
+    {
+      "type": "image",
+      "file": "anemoia-insomnia.webp",
+      "alt": "A sheep leaps over a crescent moon beyond an open window, a red curtain and piano keys.",
+      "caption": "One more sheep",
+      "sources": []
+    },
+    {
+      "type": "heading",
+      "text": "The Noir Scene and The White Sheep Before I Sleep",
+      "role": "track",
+      "sources": [],
+      "number": 13,
+      "artist": "Ray Viera Laxmana",
+      "year": "2020",
+      "anchor": "the-noir-scene"
+    },
+    {
+      "type": "paragraph",
+      "text": "That long title fits the stretch of time between turning out the light and finally dropping off. According to DCDC’s Wenky Wiradi, the Bandung songwriter drew on his own difficulty sleeping and the anxiety and overthinking that followed. He wrote the lyrics with Luki Muhammad Sapari. The song gives a five-track EP its name.",
+      "sources": [
+        "ray2",
+        "ray4"
+      ]
+    },
+    {
+      "type": "links",
+      "heading": "Ray Viera Laxmana · The Noir Scene and The White Sheep Before I Sleep",
+      "items": [
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/watch?v=NtdTw3OHcf8"
+        },
+        {
+          "label": "Apple Music",
+          "url": "https://music.apple.com/us/song/the-noir-scene-and-the-white-sheep-before-i-sleep/1500396923"
+        }
+      ],
+      "sources": [],
+      "role": "recording"
+    },
+    {
+      "type": "heading",
+      "text": "Lalu",
+      "role": "track",
+      "sources": [],
+      "number": 14,
+      "artist": "T. Rucira",
+      "year": "2017",
+      "anchor": "lalu"
+    },
+    {
+      "type": "paragraph",
+      "text": "In T. Rucira’s closing song, a request to walk together gives way to a quieter one. Could the speaker sit beside the other person and say nothing? The Jakarta songwriter credits Riana Pohan on keys. Hana Adzania’s illustration for the recording leaves an empty bench waiting for them.",
+      "sources": [
+        "store",
+        "yt14",
+        "ruci3"
+      ]
+    },
+    {
+      "type": "links",
+      "heading": "T. Rucira · Lalu",
+      "items": [
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/watch?v=ZVf0bXbf1hY"
+        },
+        {
+          "label": "Apple Music",
+          "url": "https://music.apple.com/us/song/lalu/1861946360"
+        }
+      ],
+      "sources": [],
+      "role": "recording",
+      "recordingId": "anemoia-lalu"
+    },
+    {
+      "type": "heading",
+      "text": "Yel",
+      "role": "profile",
+      "sources": [],
+      "native": "채옐",
+      "subtitle": "The distance between two words"
+    },
+    {
+      "type": "image",
+      "file": "anemoia-express.webp",
+      "alt": "A red notebook and a pencil on an empty train seat in afternoon light.",
+      "caption": "An open page on the Tokyo Express",
+      "sources": []
+    },
+    {
+      "type": "heading",
+      "text": "Beside me, behind me",
+      "role": "profile-section",
+      "sources": []
+    },
+    {
+      "type": "paragraph",
+      "text": "“Lalu” ends the CD with a wish to sit side by side. It’s the starting position in “Love, Fig”. At first the other person is 옆에, right beside the narrator. When the opening phrase returns, one syllable has changed. Now they’re 뒤에, behind. The distance could be a single step.",
+      "sources": [
+        "ylvis",
+        "yt14"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "With the two side by side, the narrator’s mind goes blank. Surely both of them can hear that heartbeat? When the other person falls behind, the narrator’s eyes have nowhere to settle. The narrator insists the other person must feel the unease too. How do you check the look on a face you can no longer see?",
+      "sources": [
+        "ylvis"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "In English, the comma makes “Love, Fig” look like the end of a letter, with Fig signing off. The Korean title on Yel’s visualizer, 그 무화과는 사랑을 한다, makes the fig the one doing the loving.",
+      "sources": [
+        "ylvis"
+      ]
+    },
+    {
+      "type": "links",
+      "heading": "Love, Fig · 그 무화과는 사랑을 한다",
+      "items": [
+        {
+          "label": "Yel’s visualizer",
+          "url": "https://www.youtube.com/watch?v=ygCZ5l3BvK8",
+          "note": "YouTube · Video description",
+          "recordingId": "anemoia-yel-visualizer"
+        }
+      ],
+      "sources": [
+        "ylvis",
+        "ap05"
+      ],
+      "role": "visualizer",
+      "lyrics": {
+        "track": "love-fig",
+        "label": "Korean lyrics and English translation",
+        "credit": "Lyrics by Yel",
+        "stanzas": [
+          [
+            {
+              "ko": "그대가 옆에 있으면 아무 생각이 안 나",
+              "en": "I can't think of anything when you're next to me"
+            },
+            {
+              "ko": "발그레진 두 볼과 커지는 심장 소리",
+              "en": "pink cheeks and growing heartbeat"
+            },
+            {
+              "ko": "나만 들리는 건 아니잖아",
+              "en": "i know i'm not the only one hearing it"
+            },
+            {
+              "ko": "도로 위에 차들이 쌩 지나갈 땐",
+              "en": "when the cars pass by us on the highway"
+            },
+            {
+              "ko": "우릴 위한 바람을 불어주는 것 같고",
+              "en": "feels like they're blowing the wind for us"
+            },
+            {
+              "ko": "너의 그림자 안에 쏙 들어간",
+              "en": "the image of me inside your shadow"
+            },
+            {
+              "ko": "우리의 모습이 소중한 것 같은데",
+              "en": "is something so precious"
+            },
+            {
+              "ko": "알다가도 모르겠다는 마음을 붙잡고",
+              "en": "let's grab our indecisive hearts"
+            },
+            {
+              "ko": "이 도시를 떠나요",
+              "en": "and run away from this city"
+            },
+            {
+              "ko": "내 손을 꼭 잡아",
+              "en": "hold my hand tight"
+            },
+            {
+              "ko": "놓치면 끝인 줄 알아!",
+              "en": "if you let go, you bet it's over!"
+            },
+            {
+              "ko": "그대가 뒤에 있으면 자꾸만 불안해져",
+              "en": "i get anxious when you're behind me"
+            },
+            {
+              "ko": "갈 곳 없는 두 눈과 심해지는 조급함",
+              "en": "growing anxiety and impatience"
+            },
+            {
+              "ko": "나만 느끼는 건 아니잖아",
+              "en": "i know i'm not the only one feeling it"
+            }
+          ],
+          [
+            {
+              "ko": "똑같은 하루도",
+              "en": "even on another boring day,"
+            },
+            {
+              "ko": "함께라면",
+              "en": "if we're together"
+            },
+            {
+              "ko": "(색다른 분위기에 취해)"
+            },
+            {
+              "ko": "망설이지 말고 이제 내게",
+              "en": "stop hesitating, now come to me"
+            },
+            {
+              "en": "I FEEL LIKE LOVING YOU"
+            }
+          ],
+          [
+            {
+              "en": "I feel like loving you"
+            },
+            {
+              "en": "I feel like loving you"
+            },
+            {
+              "en": "(and I think about you all the time)"
+            },
+            {
+              "en": "I feel like loving you"
+            },
+            {
+              "en": "I feel like loving you"
+            },
+            {
+              "en": "(and I think about you all the time)"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "type": "heading",
+      "text": "A train with five stops",
+      "role": "profile-section",
+      "sources": []
+    },
+    {
+      "type": "paragraph",
+      "text": "“Sunshine”, the first song on Yel’s March 2023 EP Tokyo Express, opens with a clip from the film Before Sunrise, as Michael H reported in Bias Wrecker. Two strangers meet on a train in the film, and a train carries a pair of strangers through Yel’s EP too. Yel told him that the announcement in Japanese on the final title track closes the story of two lovers.",
+      "sources": [
+        "yapple",
+        "ybias"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Halfway through the EP, “Love, Fig” takes the couple out on the road. The narrator proposes leaving the city together and tells the other person to hold on tight. The warning that follows makes holding hands sound like a condition of staying together.",
+      "sources": [
+        "ylvis"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Apple Music credits Yel with the lyrics, arrangement and production, and lists three composers for “Love, Fig” — Yel, Sora Sato and prod.nhaan Xx.",
+      "sources": [
+        "ap05"
+      ]
+    },
+    {
+      "type": "links",
+      "heading": "Tokyo Express",
+      "items": [
+        {
+          "label": "Sunshine",
+          "url": "https://music.apple.com/us/song/sunshine/6766390352",
+          "recordingId": "anemoia-yel-sunshine"
+        },
+        {
+          "label": "Always on my mind",
+          "url": "https://music.apple.com/us/song/always-on-my-mind/6766390353",
+          "recordingId": "anemoia-yel-always-on-my-mind"
+        },
+        {
+          "label": "Love, Fig",
+          "url": "https://music.apple.com/us/song/love-fig/6766390594",
+          "recordingId": "anemoia-love-fig"
+        },
+        {
+          "label": "Silly (feat. Jimmy Brown)",
+          "url": "https://music.apple.com/us/song/silly-feat-jimmy-brown/6766390597",
+          "recordingId": "anemoia-yel-silly"
+        },
+        {
+          "label": "Tokyo Express",
+          "url": "https://music.apple.com/us/song/tokyo-express/6766390598",
+          "recordingId": "anemoia-yel-tokyo-express"
+        }
+      ],
+      "sources": [],
+      "role": "ep",
+      "anchor": "tokyo-express",
+      "playlist": "https://www.youtube.com/playlist?list=OLAK5uy_lqE_DikwVdzo_WquPIm1rs7alwB43PbX4",
+      "releaseSource": "yapple"
+    },
+    {
+      "type": "heading",
+      "text": "What she keeps",
+      "role": "profile-section",
+      "sources": []
+    },
+    {
+      "type": "paragraph",
+      "text": "Yel (채옐) was born in Korea and moved to Singapore as a child. By the time of her 2023 interview with Bias Wrecker she had also lived in California. She described keeping a journal of thoughts she might use in songs, and gathering images on mood boards before recording. One of her early titles came from the captions friends put under their photos after a formal.",
+      "sources": [
+        "ybug",
+        "store",
+        "ybias"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "“About Last Night..” became both a song and the title of her four-track EP. The phrase changes its meaning every morning.",
+      "sources": [
+        "ybias",
+        "yabout"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Yel told Bias Wrecker she usually worked alone. It was hard to explain the ideas behind a song when the feelings were so personal. G. Nine told the same interviewer how well Yel understood what he wanted for “eventually”, the single they wrote lyrics for together. The song opens in the first person plural just as the couple begin to consider going separate ways.",
+      "sources": [
+        "eventually",
+        "ybias",
+        "ap16"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "A song comes back",
+      "role": "profile-section",
+      "sources": []
+    },
+    {
+      "type": "paragraph",
+      "text": "In December 2023, Yel released “Found you”. The video draws on Sofia Coppola’s Lost in Translation. Yel told Bias Wrecker what interested her about the song’s ending. Even in the company of somebody who tries to understand, its narrator can still feel alone.",
+      "sources": [
+        "ytfound",
+        "ybias"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "The second track on the single is what Yel calls the original version of “Always on my mind”, the song immediately before “Love, Fig” on Tokyo Express. She wrote the words, shared the composition credit with MBWAV and arranged this version herself.",
+      "sources": [
+        "yfound",
+        "yapple",
+        "ytfound"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "On Perfect Blue, released in July 2025, three songs get second lives within the same album. “was it a lie” and “9to5” come back slowed down with reverb, then a sped-up “when you were asleep” closes the record only three places after the original.",
+      "sources": [
+        "ypb"
+      ]
+    },
+    {
+      "type": "links",
+      "role": "versions",
+      "anchor": "perfect-blue",
+      "heading": "Perfect Blue",
+      "playlist": "https://www.youtube.com/playlist?list=OLAK5uy_m06fC9ivC38zk0p3wksm-14CaQ4mfHEXk",
+      "releaseSource": "ypb",
+      "items": [
+        {
+          "label": "was it a lie",
+          "url": "https://www.youtube.com/watch?v=X6Mpdn2d6Ow",
+          "note": "Original",
+          "recordingId": "anemoia-yel-was-it-a-lie"
+        },
+        {
+          "label": "was it a lie (Slowed + Reverb)",
+          "url": "https://www.youtube.com/watch?v=u35m-G8Gcc8",
+          "note": "Slowed + Reverb",
+          "recordingId": "anemoia-yel-was-it-a-lie-alternate"
+        },
+        {
+          "label": "9to5",
+          "url": "https://www.youtube.com/watch?v=nYuUf5eDnSk",
+          "note": "Original",
+          "recordingId": "anemoia-yel-9to5"
+        },
+        {
+          "label": "9to5 (Slowed + Reverb)",
+          "url": "https://www.youtube.com/watch?v=SXbWPgfMCeQ",
+          "note": "Slowed + Reverb",
+          "recordingId": "anemoia-yel-9to5-alternate"
+        },
+        {
+          "label": "when you were asleep",
+          "url": "https://www.youtube.com/watch?v=wLqJsENG2Zo",
+          "note": "Original",
+          "recordingId": "anemoia-yel-when-you-were-asleep"
+        },
+        {
+          "label": "when you were asleep (Sped Up)",
+          "url": "https://www.youtube.com/watch?v=Q6alCLdVcuA",
+          "note": "Sped Up",
+          "recordingId": "anemoia-yel-when-you-were-asleep-alternate"
+        }
+      ],
+      "sources": []
+    },
+    {
+      "type": "paragraph",
+      "text": "On ANEMOIA, “Love, Fig” has two new neighbours, Paprikka and Pink. Between the gamble of giving someone your heart and the promise of lasting love, there’s Yel’s couple trying to keep in step.",
+      "sources": [
+        "yapple",
+        "press"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "And what if the two walkers in “Love, Fig” made it all the way to the empty bench in “Lalu”? For as long as they sat there, neither of them could fall a step behind.",
+      "sources": [
+        "ylvis",
+        "yt14"
+      ]
+    },
+    {
+      "type": "links",
+      "heading": "More from Yel",
+      "items": [
+        {
+          "label": "About Last Night..",
+          "url": "https://music.apple.com/us/album/about-last-night-ep/1802248800",
+          "note": "2022 · EP",
+          "recordingId": "anemoia-yel-last-night"
+        },
+        {
+          "label": "eventually",
+          "url": "https://music.apple.com/us/song/eventually-feat-yel/1703746735",
+          "note": "2023 · G. Nine feat. Yel",
+          "recordingId": "anemoia-yel-eventually"
+        },
+        {
+          "label": "Found you",
+          "url": "https://music.apple.com/us/album/found-you-single/1721135987",
+          "note": "2023 · Lyric video",
+          "recordingId": "anemoia-yel-found-you"
+        },
+        {
+          "label": "Always on my mind",
+          "note": "Original version on Found you",
+          "url": "https://www.youtube.com/watch?v=6I2mdzilz0Y",
+          "recordingId": "anemoia-yel-always-original"
+        },
+        {
+          "label": "Always on my mind",
+          "note": "Official music video",
+          "url": "https://www.youtube.com/watch?v=s3CaObcv3fk",
+          "recordingId": "anemoia-yel-always-video"
+        },
+        {
+          "label": "PRAISE",
+          "url": "https://music.apple.com/us/album/praise/6813004902",
+          "note": "October 2026 · Seven-song album",
+          "playlist": "https://www.youtube.com/playlist?list=OLAK5uy_nG4tGjG2t4pWjwf2bA0fNDMUnpDdbOLwM"
+        },
+        {
+          "label": "PRAISE · Physical editions",
+          "url": "https://sokarecords.shop/",
+          "note": "LP and CD"
+        }
+      ],
+      "sources": [
+        "ypr",
+        "soka1"
+      ],
+      "role": "further",
+      "anchor": "more-from-yel"
+    }
+  ],
+  "sources": [
+    {
+      "id": "press",
+      "label": "Asian Voices series announcement and full CD sequence",
+      "publisher": "Disk Union · PR Times",
+      "language": "Japanese",
+      "checked": "2026-12-15",
+      "url": "https://prtimes.jp/main/html/rd/p/000000389.000033531.html",
+      "published": "2026-09-09"
+    },
+    {
+      "id": "cdj",
+      "label": "KMKN-171 · Japanese CD edition",
+      "publisher": "CDJapan",
+      "language": "English",
+      "checked": "2026-12-15",
+      "url": "https://www.cdjapan.co.jp/product/KMKN-171"
+    },
+    {
+      "id": "store",
+      "label": "Asian Voices · artist and cover notes",
+      "publisher": "Disk Union · Ochanomizu Soul / Rare Groove",
+      "language": "Japanese",
+      "checked": "2026-12-15",
+      "url": "https://diskunion-ochanomizusoulraregroove.blog.jp/archives/31149968.html",
+      "published": "2026-11-24"
+    },
+    {
+      "id": "spin",
+      "label": "Asian Voices · release credits and artist listings",
+      "publisher": "Spincoaster",
+      "language": "Japanese",
+      "checked": "2026-12-15",
+      "url": "https://spincoaster.com/news/asian-voices-anemoia",
+      "published": "2026-09-08"
+    },
+    {
+      "id": "koenig",
+      "label": "John Koenig on anemoia",
+      "publisher": "Dictionary of Obscure Sorrows · YouTube",
+      "language": "English",
+      "checked": "2026-12-15",
+      "url": "https://www.youtube.com/watch?v=wH6ZCIRjI14",
+      "published": "2014-12-21"
+    },
+    {
+      "id": "ozawa",
+      "label": "Masashi Ozawa on painting and music",
+      "publisher": "Maruro Yamashita · Mastered",
+      "language": "Japanese",
+      "checked": "2026-12-15",
+      "url": "https://mastered.jp/feature/masashiozawa-interview/",
+      "published": "2017-10-12"
+    },
+    {
+      "id": "ep01",
+      "label": "Still · four-track EP",
+      "publisher": "Mars B · Apple Music",
+      "language": "English",
+      "checked": "2026-12-15",
+      "url": "https://music.apple.com/us/album/still-ep/1441777547",
+      "published": "2018-11-11"
+    },
+    {
+      "id": "kevapop",
+      "label": "How Assia Keva made 2004",
+      "publisher": "Gerald Manuel · Pophariini",
+      "language": "Indonesian",
+      "checked": "2026-12-15",
+      "url": "https://pophariini.com/news/assia-keva-meluncurkan-album-mini-perdana-2004/",
+      "published": "2023-10-24"
+    },
+    {
+      "id": "keva",
+      "label": "The story of “I’m So High”",
+      "publisher": "Frans Eko · iMusic.id",
+      "language": "Indonesian",
+      "checked": "2026-12-15",
+      "url": "https://imusic.id/assia-keva-rilis-catatan-harian-musikalnya-di-album-perdana-2004/",
+      "published": "2023-10-20"
+    },
+    {
+      "id": "ep02",
+      "label": "2004 · running order",
+      "publisher": "Assia Keva · Apple Music",
+      "language": "English",
+      "checked": "2026-12-15",
+      "url": "https://music.apple.com/us/album/2004-ep/6767537175",
+      "published": "2023-10-20"
+    },
+    {
+      "id": "yt03",
+      "label": "Stay The Night · lyric film",
+      "publisher": "MIZUKIVEVO · YouTube",
+      "language": "English",
+      "checked": "2026-12-15",
+      "url": "https://www.youtube.com/watch?v=r_J9QwQs-_c",
+      "published": "2025-06-02"
+    },
+    {
+      "id": "mizuki",
+      "label": "Stay The Night · the two versions of the single",
+      "publisher": "MIZUKI · Apple Music",
+      "language": "English",
+      "checked": "2026-12-15",
+      "url": "https://music.apple.com/us/album/stay-the-night-single/1811302915",
+      "published": "2025-05-23"
+    },
+    {
+      "id": "pap",
+      "label": "Paprikka’s move from covers to “Itataya”",
+      "publisher": "JK Caray · The Flying Lugaw",
+      "language": "English",
+      "checked": "2026-12-15",
+      "url": "https://theflyinglugaw.com/track-review-paprikka-itataya/"
+    },
+    {
+      "id": "ylvis",
+      "label": "Love, Fig (그 무화과는 사랑을 한다) · visualizer and text",
+      "publisher": "Yel · YouTube",
+      "language": "Korean, English",
+      "checked": "2026-12-15",
+      "url": "https://www.youtube.com/watch?v=ygCZ5l3BvK8",
+      "published": "2024-02-13"
+    },
+    {
+      "id": "yapple",
+      "label": "Tokyo Express · five-song EP",
+      "publisher": "Yel · Apple Music",
+      "language": "English",
+      "checked": "2026-12-15",
+      "url": "https://music.apple.com/us/album/tokyo-express-ep/6766390347",
+      "published": "2023-03-14"
+    },
+    {
+      "id": "pink",
+      "label": "Pink on the film behind “I’ll Love You Anyway”",
+      "publisher": "Soundscape · LINE MUSIC Taiwan",
+      "language": "Chinese",
+      "checked": "2026-12-15",
+      "url": "https://music-tw.line.me/magazine/1984",
+      "published": "2026-01-30"
+    },
+    {
+      "id": "ant7",
+      "label": "GRACE. on writing and recording “On Repeat”",
+      "publisher": "Yogi Rachman · ANTARA",
+      "language": "Indonesian",
+      "checked": "2026-12-15",
+      "url": "https://www.antaranews.com/berita/1493748/grace-rilis-lagu-debut-on-repeat",
+      "published": "2020-05-15"
+    },
+    {
+      "id": "em6",
+      "label": "Emily Sie on writing away from home",
+      "publisher": "Broadcastmagz",
+      "language": "Indonesian",
+      "checked": "2026-12-15",
+      "url": "https://www.broadcastmagz.com/emily-siepenyanyi-penulis-lagu-asal-indonesiamerilis-ep-baru/",
+      "published": "2023-07-13"
+    },
+    {
+      "id": "emily4",
+      "label": "all the things i couldn’t say · release sequence",
+      "publisher": "Emily Sie · Apple Music",
+      "language": "English",
+      "checked": "2026-12-15",
+      "url": "https://music.apple.com/us/album/all-the-things-i-couldnt-say-ep/1817758042",
+      "published": "2023-06-16"
+    },
+    {
+      "id": "owell2",
+      "label": "afterglow · original CODE SWITCH version",
+      "publisher": "owellciao · Apple Music",
+      "language": "English",
+      "checked": "2026-12-15",
+      "url": "https://music.apple.com/us/song/afterglow/1811080679",
+      "published": "2025-05-23"
+    },
+    {
+      "id": "hinapple",
+      "label": "Tomorrow I’ll Never Be Twenty-Two · album sequence",
+      "publisher": "H I N A N O · Apple Music",
+      "language": "English",
+      "checked": "2026-12-15",
+      "url": "https://music.apple.com/us/album/tomorrow-ill-never-be-twenty-two/1643755396",
+      "published": "2022-09-21"
+    },
+    {
+      "id": "lola2",
+      "label": "Lambing and Lola Amour’s tenth anniversary",
+      "publisher": "Sharvamaya Mohan · Bandwagon",
+      "language": "English",
+      "checked": "2026-12-15",
+      "url": "https://www.bandwagon.asia/articles/lola-amour-celebrate-10-year-anniversary-with-single-lambing",
+      "published": "2026-04-21"
+    },
+    {
+      "id": "yt12",
+      "label": "Lambing · lyric video",
+      "publisher": "Lola Amour · YouTube",
+      "language": "Filipino",
+      "checked": "2026-12-15",
+      "url": "https://www.youtube.com/watch?v=3gWDnZFDbw8",
+      "published": "2026-04-07"
+    },
+    {
+      "id": "ray2",
+      "label": "Ray Viera Laxmana on the story of the EP",
+      "publisher": "Wenky Wiradi · DCDC",
+      "language": "Indonesian",
+      "checked": "2026-12-15",
+      "url": "https://old.dcdc.id/index.php/coklatnews/tentang-dinamika-usia-20an-tergambar-di-ep-terbaru-ray-viera-laxmana",
+      "published": "2020-03-20"
+    },
+    {
+      "id": "ray4",
+      "label": "The Noir Scene and The White Sheep Before I Sleep · EP",
+      "publisher": "Ray Viera Laxmana · Apple Music",
+      "language": "English",
+      "checked": "2026-12-15",
+      "url": "https://music.apple.com/us/album/the-noir-scene-and-the-white-sheep-before-i-sleep-ep/1500396906",
+      "published": "2020-02-20"
+    },
+    {
+      "id": "ybug",
+      "label": "Yel (채옐) · artist profile",
+      "publisher": "Bugs",
+      "language": "Korean",
+      "checked": "2026-12-15",
+      "url": "https://music.bugs.co.kr/artist/20145794"
+    },
+    {
+      "id": "ybias",
+      "label": "Yel on making records, with comments from G. Nine",
+      "publisher": "Michael H · Bias Wrecker",
+      "language": "English",
+      "checked": "2026-12-15",
+      "url": "https://www.thebiaswrecker.com/blog/yel-is-turning-her-best-memories-into-works-of-art",
+      "published": "2023-12-30"
+    },
+    {
+      "id": "yabout",
+      "label": "About Last Night.. · EP",
+      "publisher": "Yel · Apple Music",
+      "language": "English",
+      "checked": "2026-12-15",
+      "url": "https://music.apple.com/us/album/about-last-night-ep/1802248800",
+      "published": "2022-04-04"
+    },
+    {
+      "id": "eventually",
+      "label": "eventually (feat. Yel) · writers and credits",
+      "publisher": "G. Nine - Topic · YouTube",
+      "language": "English",
+      "checked": "2026-12-15",
+      "url": "https://www.youtube.com/watch?v=vJdpX4p3LZU",
+      "published": "2023-09-04"
+    },
+    {
+      "id": "yfound",
+      "label": "Found you · both recordings and full credits",
+      "publisher": "Yel · Bugs",
+      "language": "Korean",
+      "checked": "2026-12-15",
+      "url": "https://music.bugs.co.kr/album/20612656",
+      "published": "2023-12-16"
+    },
+    {
+      "id": "ytfound",
+      "label": "Found you · lyric film and track list",
+      "publisher": "Yel · YouTube",
+      "language": "English",
+      "checked": "2026-12-15",
+      "url": "https://www.youtube.com/watch?v=JNjioes5sqU",
+      "published": "2023-12-16"
+    },
+    {
+      "id": "ypb",
+      "label": "Perfect Blue · album sequence",
+      "publisher": "Yel · Apple Music",
+      "language": "English",
+      "checked": "2026-12-15",
+      "url": "https://music.apple.com/us/album/perfect-blue/1824770715",
+      "published": "2025-07-11"
+    },
+    {
+      "id": "ypr",
+      "label": "PRAISE · seven-song album",
+      "publisher": "Yel · Apple Music",
+      "language": "English",
+      "checked": "2026-12-15",
+      "url": "https://music.apple.com/us/album/praise/6813004902",
+      "published": "2026-10-15"
+    },
+    {
+      "id": "soka1",
+      "label": "PRAISE · LP and CD editions",
+      "publisher": "Soka Records",
+      "language": "English",
+      "checked": "2026-12-15",
+      "url": "https://sokarecords.shop/"
+    },
+    {
+      "id": "ap05",
+      "label": "Love, Fig · songwriting and production credits",
+      "publisher": "Yel · Apple Music",
+      "language": "English",
+      "checked": "2026-12-15",
+      "url": "https://music.apple.com/us/song/love-fig/6766390594",
+      "published": "2023-03-14"
+    },
+    {
+      "id": "ap16",
+      "label": "eventually · song credits and opening",
+      "publisher": "G. Nine feat. Yel · Apple Music",
+      "language": "English",
+      "checked": "2026-12-15",
+      "url": "https://music.apple.com/us/song/eventually-feat-yel/1703746735",
+      "published": "2023-09-05"
+    },
+    {
+      "id": "yt08",
+      "label": "甜 · words and music",
+      "publisher": "李花 leehua · YouTube",
+      "language": "Chinese",
+      "checked": "2026-12-15",
+      "url": "https://www.youtube.com/watch?v=KsML4ne76x4",
+      "published": "2024-05-08"
+    },
+    {
+      "id": "yt14",
+      "label": "Lalu · credits and text",
+      "publisher": "t. rucira · YouTube",
+      "language": "Indonesian",
+      "checked": "2026-12-15",
+      "url": "https://www.youtube.com/watch?v=ZVf0bXbf1hY",
+      "published": "2017-07-18"
+    },
+    {
+      "id": "ruci3",
+      "label": "Lalu · single edition",
+      "publisher": "T. Rucira · Apple Music",
+      "language": "English",
+      "checked": "2026-12-15",
+      "url": "https://music.apple.com/us/album/lalu-single/1861946358",
+      "published": "2017-07-19"
+    }
+  ],
+  "review": {
+    "contentHash": "7168197ae7b7d5d007c5af6db28e9b21f4ea1f71b7b5b88d4cb73e35d10c043e",
+    "skillRevision": "60dcae0cc77e6521c064bbf1b30cf47fdec135ddce0369d632f609b53b6bfed8",
+    "checkedAt": "2026-12-16T05:53:00.068Z",
+    "facts": {
+      "approved": true,
+      "issues": [],
+      "checkedURLs": [
+        "https://prtimes.jp/main/html/rd/p/000000389.000033531.html",
+        "https://www.cdjapan.co.jp/product/KMKN-171",
+        "https://diskunion-ochanomizusoulraregroove.blog.jp/archives/31149968.html",
+        "https://spincoaster.com/news/asian-voices-anemoia",
+        "https://www.youtube.com/watch?v=wH6ZCIRjI14",
+        "https://mastered.jp/feature/masashiozawa-interview/",
+        "https://music.apple.com/us/album/still-ep/1441777547",
+        "https://pophariini.com/news/assia-keva-meluncurkan-album-mini-perdana-2004/",
+        "https://imusic.id/assia-keva-rilis-catatan-harian-musikalnya-di-album-perdana-2004/",
+        "https://music.apple.com/us/album/2004-ep/6767537175",
+        "https://www.youtube.com/watch?v=r_J9QwQs-_c",
+        "https://music.apple.com/us/album/stay-the-night-single/1811302915",
+        "https://theflyinglugaw.com/track-review-paprikka-itataya/",
+        "https://www.youtube.com/watch?v=ygCZ5l3BvK8",
+        "https://music.apple.com/us/album/tokyo-express-ep/6766390347",
+        "https://music-tw.line.me/magazine/1984",
+        "https://www.antaranews.com/berita/1493748/grace-rilis-lagu-debut-on-repeat",
+        "https://www.broadcastmagz.com/emily-siepenyanyi-penulis-lagu-asal-indonesiamerilis-ep-baru/",
+        "https://music.apple.com/us/album/all-the-things-i-couldnt-say-ep/1817758042",
+        "https://music.apple.com/us/song/afterglow/1811080679",
+        "https://music.apple.com/us/album/tomorrow-ill-never-be-twenty-two/1643755396",
+        "https://www.bandwagon.asia/articles/lola-amour-celebrate-10-year-anniversary-with-single-lambing",
+        "https://www.youtube.com/watch?v=3gWDnZFDbw8",
+        "https://old.dcdc.id/index.php/coklatnews/tentang-dinamika-usia-20an-tergambar-di-ep-terbaru-ray-viera-laxmana",
+        "https://music.apple.com/us/album/the-noir-scene-and-the-white-sheep-before-i-sleep-ep/1500396906",
+        "https://music.bugs.co.kr/artist/20145794",
+        "https://www.thebiaswrecker.com/blog/yel-is-turning-her-best-memories-into-works-of-art",
+        "https://music.apple.com/us/album/about-last-night-ep/1802248800",
+        "https://www.youtube.com/watch?v=vJdpX4p3LZU",
+        "https://music.bugs.co.kr/album/20612656",
+        "https://www.youtube.com/watch?v=JNjioes5sqU",
+        "https://music.apple.com/us/album/perfect-blue/1824770715",
+        "https://music.apple.com/us/album/praise/6813004902",
+        "https://sokarecords.shop/",
+        "https://music.apple.com/us/song/love-fig/6766390594",
+        "https://music.apple.com/us/song/eventually-feat-yel/1703746735",
+        "https://www.youtube.com/watch?v=KsML4ne76x4",
+        "https://www.youtube.com/watch?v=ZVf0bXbf1hY",
+        "https://music.apple.com/us/album/lalu-single/1861946358",
+        "https://kissingfish.lnk.to/kmkn171",
+        "https://www.youtube.com/watch?v=CdnX5cJilI0",
+        "https://music.apple.com/us/song/still-feat-naztykeys/1441777555",
+        "https://www.youtube.com/watch?v=Hwy4tjsESso",
+        "https://music.apple.com/us/song/im-so-high/6767537176",
+        "https://www.youtube.com/watch?v=HI4Hw9--t4w",
+        "https://music.apple.com/us/song/stay-the-night/1811302916",
+        "https://www.youtube.com/watch?v=XXS9OVRvhUk",
+        "https://music.apple.com/us/song/itataya/1802526341",
+        "https://www.youtube.com/watch?v=NU6rN0wHHF8",
+        "https://www.youtube.com/watch?v=S84XTAJ1ck8",
+        "https://music.apple.com/us/song/ill-love-you-anyway/1862190590",
+        "https://www.youtube.com/watch?v=i376Xcirguo",
+        "https://music.apple.com/us/song/on-repeat/1791967507",
+        "https://music.apple.com/us/song/%E7%94%9C/1741696039",
+        "https://www.youtube.com/watch?v=LnK15AuEGd8",
+        "https://music.apple.com/us/song/autopilot/1817757956",
+        "https://www.youtube.com/watch?v=7ofk0JHSWFs",
+        "https://music.apple.com/us/song/afterglow-feat-ya%C3%B8-remix/1830201683",
+        "https://www.youtube.com/watch?v=tP9GRYRLzVc",
+        "https://music.apple.com/us/song/tomorrow-ill-be-twenty-two/1546730189",
+        "https://www.youtube.com/watch?v=m6h7VEsuxi4",
+        "https://music.apple.com/us/song/lambing/1883194751",
+        "https://www.youtube.com/watch?v=NtdTw3OHcf8",
+        "https://music.apple.com/us/song/the-noir-scene-and-the-white-sheep-before-i-sleep/1500396923",
+        "https://music.apple.com/us/song/lalu/1861946360",
+        "https://music.apple.com/us/song/sunshine/6766390352",
+        "https://music.apple.com/us/song/always-on-my-mind/6766390353",
+        "https://music.apple.com/us/song/silly-feat-jimmy-brown/6766390597",
+        "https://music.apple.com/us/song/tokyo-express/6766390598",
+        "https://music.apple.com/us/album/found-you-single/1721135987",
+        "https://www.youtube.com/watch?v=Maq-LMnCKH0",
+        "https://www.youtube.com/watch?v=ONeFvRY0Nx4",
+        "https://www.youtube.com/watch?v=CJGjjqlWroU",
+        "https://www.youtube.com/watch?v=F5hQEzUiNyc",
+        "https://www.youtube.com/watch?v=X6Mpdn2d6Ow",
+        "https://www.youtube.com/watch?v=u35m-G8Gcc8",
+        "https://www.youtube.com/watch?v=nYuUf5eDnSk",
+        "https://www.youtube.com/watch?v=SXbWPgfMCeQ",
+        "https://www.youtube.com/watch?v=wLqJsENG2Zo",
+        "https://www.youtube.com/watch?v=Q6alCLdVcuA",
+        "https://www.youtube.com/watch?v=tdzUmuXRivs",
+        "https://www.youtube.com/watch?v=6I2mdzilz0Y",
+        "https://www.youtube.com/watch?v=s3CaObcv3fk",
+        "https://www.youtube.com/playlist?list=OLAK5uy_lqE_DikwVdzo_WquPIm1rs7alwB43PbX4",
+        "https://www.youtube.com/playlist?list=OLAK5uy_m06fC9ivC38zk0p3wksm-14CaQ4mfHEXk",
+        "https://www.youtube.com/playlist?list=OLAK5uy_nG4tGjG2t4pWjwf2bA0fNDMUnpDdbOLwM",
+        "https://www.tumblr.com/kissingfishrecords/832881721437487104/kmkn171"
+      ],
+      "supportedClaims": [
+        {
+          "claim": "Disk Union identifies ANEMOIA as the first Asian Voices compilation.",
+          "sourceURL": "https://prtimes.jp/main/html/rd/p/000000389.000033531.html",
+          "evidence": "「Asian Voices」第一弾『ANEMOIA』"
+        },
+        {
+          "claim": "The Japanese CD release date is November 25, 2026.",
+          "sourceURL": "https://prtimes.jp/main/html/rd/p/000000389.000033531.html",
+          "evidence": "発売日 : 2026年11月25日"
+        },
+        {
+          "claim": "The label is Kissing Fish Records.",
+          "sourceURL": "https://prtimes.jp/main/html/rd/p/000000389.000033531.html",
+          "evidence": "レーベル : Kissing Fish Records"
+        },
+        {
+          "claim": "The CD catalogue number is KMKN-171.",
+          "sourceURL": "https://prtimes.jp/main/html/rd/p/000000389.000033531.html",
+          "evidence": "規格番号 : KMKN-171"
+        },
+        {
+          "claim": "Tracks 01 and 02 are Still by Mars B and I’m So High by Assia Keva.",
+          "sourceURL": "https://prtimes.jp/main/html/rd/p/000000389.000033531.html",
+          "evidence": "1. Still / Mars B\n2. I'm So High/ Assia Keva"
+        },
+        {
+          "claim": "Tracks 03 and 04 are Stay The Night by MIZUKI and Itataya by Paprikka.",
+          "sourceURL": "https://prtimes.jp/main/html/rd/p/000000389.000033531.html",
+          "evidence": "3. Stay The Night / MIZUKI\n4. Itataya / Paprikka"
+        },
+        {
+          "claim": "Tracks 05 and 06 are Love, Fig by Yel and I’ll Love You Anyway by Pink (品怡).",
+          "sourceURL": "https://prtimes.jp/main/html/rd/p/000000389.000033531.html",
+          "evidence": "5. Love,Fig / Yel\n6. I'll Love You Anyway/ Pink(品怡)"
+        },
+        {
+          "claim": "Tracks 07 and 08 are On Repeat by GRACE. and 甜 by 李花.",
+          "sourceURL": "https://prtimes.jp/main/html/rd/p/000000389.000033531.html",
+          "evidence": "7. On Repeat / GRACE.\n8. 甜 / 李花"
+        },
+        {
+          "claim": "Tracks 09 and 10 are autopilot by Emily Sie and afterglow featuring YAØ by owellciao.",
+          "sourceURL": "https://prtimes.jp/main/html/rd/p/000000389.000033531.html",
+          "evidence": "9. autopilot / Emily Sie\n10. afterglow(feat. YAØ) / owellciao"
+        },
+        {
+          "claim": "Track 11 preserves H I N A N O’s spaced name and the label’s title capitalization.",
+          "sourceURL": "https://prtimes.jp/main/html/rd/p/000000389.000033531.html",
+          "evidence": "11. Tomorrow I'll be Twenty-Two / H I N A N O"
+        },
+        {
+          "claim": "Track 12 is Lambing by Lola Amour.",
+          "sourceURL": "https://prtimes.jp/main/html/rd/p/000000389.000033531.html",
+          "evidence": "12. Lambing / Lola Amour"
+        },
+        {
+          "claim": "Track 13 is The Noir Scene and The White Sheep Before I Sleep by Ray Viera Laxmana.",
+          "sourceURL": "https://prtimes.jp/main/html/rd/p/000000389.000033531.html",
+          "evidence": "13. The Noir Scene and The White Sheep Before I Sleep / Ray Viera Laxmana"
+        },
+        {
+          "claim": "Track 14 is Lalu by T. Rucira.",
+          "sourceURL": "https://prtimes.jp/main/html/rd/p/000000389.000033531.html",
+          "evidence": "14. Lalu / T.Rucira"
+        },
+        {
+          "claim": "CDJapan identifies the physical edition and its newly commissioned Ozawa jacket.",
+          "sourceURL": "https://www.cdjapan.co.jp/product/KMKN-171",
+          "evidence": "The jacket is a newly drawn work by painter Masashi Ozawa."
+        },
+        {
+          "claim": "The compilation draws on city pop, R&B and dream pop.",
+          "sourceURL": "https://www.cdjapan.co.jp/product/KMKN-171",
+          "evidence": "CITY POP, R&B, and DREAM POP"
+        },
+        {
+          "claim": "Disk Union’s store identifies the first CD volume and its period of selection.",
+          "sourceURL": "https://diskunion-ochanomizusoulraregroove.blog.jp/archives/31149968.html",
+          "evidence": "第一弾『ANEMOIA』では、韓国、台湾、タイなど各国の2017年以降の楽曲"
+        },
+        {
+          "claim": "Mars B released Still as a debut EP in 2018.",
+          "sourceURL": "https://diskunion-ochanomizusoulraregroove.blog.jp/archives/31149968.html",
+          "evidence": "2018年にデビューEP『Still』を発表し"
+        },
+        {
+          "claim": "MIZUKI is an Australia-based singer-songwriter of Japanese descent.",
+          "sourceURL": "https://diskunion-ochanomizusoulraregroove.blog.jp/archives/31149968.html",
+          "evidence": "オーストラリアを拠点に活動する日系シンガー・ソングライター、MIZUKI"
+        },
+        {
+          "claim": "Yel was born in Korea and grew up in Singapore.",
+          "sourceURL": "https://diskunion-ochanomizusoulraregroove.blog.jp/archives/31149968.html",
+          "evidence": "韓国生まれ、シンガポール育ちで"
+        },
+        {
+          "claim": "The store describes HINANO’s Thai and Japanese roots.",
+          "sourceURL": "https://diskunion-ochanomizusoulraregroove.blog.jp/archives/31149968.html",
+          "evidence": "タイと日本にルーツを持つシンガー・ソングライター、HINANO"
+        },
+        {
+          "claim": "The label’s store identifies Lola Amour as a seven-member Manila band.",
+          "sourceURL": "https://diskunion-ochanomizusoulraregroove.blog.jp/archives/31149968.html",
+          "evidence": "フィリピン・マニラを拠点に活動する7人組のバンド、Lola Amour"
+        },
+        {
+          "claim": "Spincoaster independently identifies the cover artist in Japanese and Roman letters.",
+          "sourceURL": "https://spincoaster.com/news/asian-voices-anemoia",
+          "evidence": "Artwork by：小澤雅志 (Masashi Ozawa)"
+        },
+        {
+          "claim": "John Koenig’s project defines anemoia as nostalgia for an unfamiliar time.",
+          "sourceURL": "https://www.youtube.com/watch?v=wH6ZCIRjI14",
+          "evidence": "Anemoia: Nostalgia For A Time You’ve Never Known"
+        },
+        {
+          "claim": "Maruro Yamashita conducted and wrote the Mastered interview.",
+          "sourceURL": "https://mastered.jp/feature/masashiozawa-interview/",
+          "evidence": "Interview&Text：Maruro Yamashita"
+        },
+        {
+          "claim": "Ozawa discusses album jackets and posters as early influences.",
+          "sourceURL": "https://mastered.jp/feature/masashiozawa-interview/",
+          "evidence": "アルバムのジャケットとか、ポスターとか"
+        },
+        {
+          "claim": "Mars B’s EP places the Kaye collaboration before the Naztykeys collaboration.",
+          "sourceURL": "https://music.apple.com/us/album/still-ep/1441777547",
+          "evidence": "01  Daze (feat. Kaye)\n02  Still (feat. Naztykeys)"
+        },
+        {
+          "claim": "Assia Keva named her first EP after her birth year.",
+          "sourceURL": "https://pophariini.com/news/assia-keva-meluncurkan-album-mini-perdana-2004/",
+          "evidence": "Tajuk album diambil dari tahun lahir sang solois"
+        },
+        {
+          "claim": "Keva described her songs as a musical diary.",
+          "sourceURL": "https://pophariini.com/news/assia-keva-meluncurkan-album-mini-perdana-2004/",
+          "evidence": "hampir seperti sebuah catatan harian musikal"
+        },
+        {
+          "claim": "The reporting associates I’m So High with the euphoria of falling in love.",
+          "sourceURL": "https://imusic.id/assia-keva-rilis-catatan-harian-musikalnya-di-album-perdana-2004/",
+          "evidence": "euforia hati yang melayang saat jatuh cinta"
+        },
+        {
+          "claim": "I’m So High opens the 2023 EP 2004.",
+          "sourceURL": "https://music.apple.com/us/album/2004-ep/6767537175",
+          "evidence": "01  I'm So High"
+        },
+        {
+          "claim": "The separately referenced MIZUKI source is the official lyric video.",
+          "sourceURL": "https://www.youtube.com/watch?v=r_J9QwQs-_c",
+          "evidence": "MIZUKI - Stay The Night (Official Lyric Video)"
+        },
+        {
+          "claim": "The original Stay The Night precedes its sped-up version.",
+          "sourceURL": "https://music.apple.com/us/album/stay-the-night-single/1811302915",
+          "evidence": "01  Stay The Night\n02  Stay The Night (Sped Up)"
+        },
+        {
+          "claim": "Paprikka began with city pop covers before her debut single.",
+          "sourceURL": "https://theflyinglugaw.com/track-review-paprikka-itataya/",
+          "evidence": "Starting out by covering beloved City pop tracks"
+        },
+        {
+          "claim": "Yel’s visualizer identifies the English and Korean titles.",
+          "sourceURL": "https://www.youtube.com/watch?v=ygCZ5l3BvK8",
+          "evidence": "Yel - 'Love, Fig' (그 무화과는 사랑을 한다)' Visualizer"
+        },
+        {
+          "claim": "Tokyo Express places Love, Fig third, immediately after Always on my mind.",
+          "sourceURL": "https://music.apple.com/us/album/tokyo-express-ep/6766390347",
+          "evidence": "02  Always on my mind\n03  Love, Fig"
+        },
+        {
+          "claim": "Tokyo Express is a five-song March 2023 EP.",
+          "sourceURL": "https://music.apple.com/us/album/tokyo-express-ep/6766390347",
+          "evidence": "March 14, 2023\n5 songs, 17 minutes"
+        },
+        {
+          "claim": "Pink names 10 Things I Hate About You as the inspiration for the song.",
+          "sourceURL": "https://music-tw.line.me/magazine/1984",
+          "evidence": "這首歌的靈感來自一部電影《10 things I hate about you》"
+        },
+        {
+          "claim": "GRACE. described passing the chorus melody to Krista Monica.",
+          "sourceURL": "https://www.antaranews.com/berita/1493748/grace-rilis-lagu-debut-on-repeat",
+          "evidence": "melody chorus nya ke temen gue, Krista Monica"
+        },
+        {
+          "claim": "The production and recording took one month in Sydney.",
+          "sourceURL": "https://www.antaranews.com/berita/1493748/grace-rilis-lagu-debut-on-repeat",
+          "evidence": "satu bulan saja dan dikerjakan seluruhnya di Sydney"
+        },
+        {
+          "claim": "Emily Sie discussed the difficult transition to college and living away from home.",
+          "sourceURL": "https://www.broadcastmagz.com/emily-siepenyanyi-penulis-lagu-asal-indonesiamerilis-ep-baru/",
+          "evidence": "Setelah awal yang sulit di Perguruan Tinggi"
+        },
+        {
+          "claim": "autopilot immediately follows the EP introduction.",
+          "sourceURL": "https://music.apple.com/us/album/all-the-things-i-couldnt-say-ep/1817758042",
+          "evidence": "01  intro\n02  autopilot"
+        },
+        {
+          "claim": "The original afterglow appeared on CODE SWITCH in May 2025.",
+          "sourceURL": "https://music.apple.com/us/song/afterglow/1811080679",
+          "evidence": "CODE SWITCH - EP\nowellciao\nMay 23, 2025"
+        },
+        {
+          "claim": "H I N A N O’s later album is titled Tomorrow I’ll Never Be Twenty-Two.",
+          "sourceURL": "https://music.apple.com/us/album/tomorrow-ill-never-be-twenty-two/1643755396",
+          "evidence": "Tomorrow I'll Never Be Twenty-Two"
+        },
+        {
+          "claim": "The 2022 indie pop album places the debut song seventh and last.",
+          "sourceURL": "https://music.apple.com/us/album/tomorrow-ill-never-be-twenty-two/1643755396",
+          "evidence": "07  Tomorrow I'll be Twenty-Two"
+        },
+        {
+          "claim": "Bandwagon places Lambing in Lola Amour’s tenth anniversary celebrations.",
+          "sourceURL": "https://www.bandwagon.asia/articles/lola-amour-celebrate-10-year-anniversary-with-single-lambing",
+          "evidence": "their milestone 10th year anniversary with their single"
+        },
+        {
+          "claim": "The separate source for the friendship reading is Lola Amour’s official lyric video.",
+          "sourceURL": "https://www.youtube.com/watch?v=3gWDnZFDbw8",
+          "evidence": "Lola Amour - Lambing (Official Lyric Video)"
+        },
+        {
+          "claim": "Wenky Wiradi reports Ray’s personal experience of disrupted sleep.",
+          "sourceURL": "https://old.dcdc.id/index.php/coklatnews/tentang-dinamika-usia-20an-tergambar-di-ep-terbaru-ray-viera-laxmana",
+          "evidence": "pengalaman personal Ray melawan masalah pola tidur"
+        },
+        {
+          "claim": "Ray’s digital EP is classified as indie pop and contains five tracks.",
+          "sourceURL": "https://music.apple.com/us/album/the-noir-scene-and-the-white-sheep-before-i-sleep-ep/1500396906",
+          "evidence": "February 20, 2020\n5 songs, 20 minutes"
+        },
+        {
+          "claim": "The digital classification supports the deck’s inclusion of indie pop.",
+          "sourceURL": "https://music.apple.com/us/album/the-noir-scene-and-the-white-sheep-before-i-sleep-ep/1500396906",
+          "evidence": "Indie Pop · 2020"
+        },
+        {
+          "claim": "Bugs identifies 채옐 as the Korean singer-songwriter Yel.",
+          "sourceURL": "https://music.bugs.co.kr/artist/20145794",
+          "evidence": "채옐 (Yel)은 대한민국의 싱어송라이터이다."
+        },
+        {
+          "claim": "Michael H reports Yel’s use of Before Sunrise on Sunshine.",
+          "sourceURL": "https://www.thebiaswrecker.com/blog/yel-is-turning-her-best-memories-into-works-of-art",
+          "evidence": "Yel uses an audio clip from “Before Sunrise”"
+        },
+        {
+          "claim": "The EP narrative concerns strangers meeting aboard the Tokyo Express.",
+          "sourceURL": "https://www.thebiaswrecker.com/blog/yel-is-turning-her-best-memories-into-works-of-art",
+          "evidence": "two strangers who meet on the Tokyo Express"
+        },
+        {
+          "claim": "Yel explains the significance of the announcement ending the record.",
+          "sourceURL": "https://www.thebiaswrecker.com/blog/yel-is-turning-her-best-memories-into-works-of-art",
+          "evidence": "the end of the album and the story of two lovers"
+        },
+        {
+          "claim": "Yel prepares mood boards before recording.",
+          "sourceURL": "https://www.thebiaswrecker.com/blog/yel-is-turning-her-best-memories-into-works-of-art",
+          "evidence": "Often before she begins recording, Yel creates mood boards"
+        },
+        {
+          "claim": "The profile reports Yel’s preference for working independently.",
+          "sourceURL": "https://www.thebiaswrecker.com/blog/yel-is-turning-her-best-memories-into-works-of-art",
+          "evidence": "She creates the majority of her music alone."
+        },
+        {
+          "claim": "G. Nine describes Yel’s understanding of his musical direction.",
+          "sourceURL": "https://www.thebiaswrecker.com/blog/yel-is-turning-her-best-memories-into-works-of-art",
+          "evidence": "Yel has an intuitive grasp of my musical direction"
+        },
+        {
+          "claim": "The interview describes the lingering loneliness in Found you.",
+          "sourceURL": "https://www.thebiaswrecker.com/blog/yel-is-turning-her-best-memories-into-works-of-art",
+          "evidence": "she still feels loneliness"
+        },
+        {
+          "claim": "Apple lists About Last Night.. as a four-song 2022 EP.",
+          "sourceURL": "https://music.apple.com/us/album/about-last-night-ep/1802248800",
+          "evidence": "April 4, 2022\n4 songs, 11 minutes"
+        },
+        {
+          "claim": "G. Nine and Yel both receive lyricist credits for eventually.",
+          "sourceURL": "https://www.youtube.com/watch?v=vJdpX4p3LZU",
+          "evidence": "Lyricist: G. Nine\nLyricist: Yel"
+        },
+        {
+          "claim": "The original Always on my mind arrangement is Yel’s, with MBWAV sharing composition.",
+          "sourceURL": "https://music.bugs.co.kr/album/20612656",
+          "evidence": "작곡: 채옐, MBWAV\n편곡: 채옐"
+        },
+        {
+          "claim": "Yel’s Found you video identifies Sofia Coppola’s film.",
+          "sourceURL": "https://www.youtube.com/watch?v=JNjioes5sqU",
+          "evidence": "'Lost in Translation' (2003), a film by Sofia Coppola."
+        },
+        {
+          "claim": "The artist identifies the second track as the original version.",
+          "sourceURL": "https://www.youtube.com/watch?v=JNjioes5sqU",
+          "evidence": "02. Always on my mind (Original ver.)"
+        },
+        {
+          "claim": "Perfect Blue contains the two slowed and reverberated versions.",
+          "sourceURL": "https://music.apple.com/us/album/perfect-blue/1824770715",
+          "evidence": "07  was it a lie (Slowed + Reverb)\n08  9to5 (Slowed + Reverb)"
+        },
+        {
+          "claim": "The sped-up version of when you were asleep closes Perfect Blue.",
+          "sourceURL": "https://music.apple.com/us/album/perfect-blue/1824770715",
+          "evidence": "09  when you were asleep (Sped Up)"
+        },
+        {
+          "claim": "PRAISE is listed as a seven-song October 2026 album.",
+          "sourceURL": "https://music.apple.com/us/album/praise/6813004902",
+          "evidence": "October 15, 2026\n7 songs, 20 minutes"
+        },
+        {
+          "claim": "Soka Records lists LP and CD editions of PRAISE.",
+          "sourceURL": "https://sokarecords.shop/",
+          "evidence": "The album · 1LP & CD"
+        },
+        {
+          "claim": "Apple credits Yel with composition, lyrics and arrangement for Love, Fig.",
+          "sourceURL": "https://music.apple.com/us/song/love-fig/6766390594",
+          "evidence": "Yel — Composer, Lyrics, Arranger"
+        },
+        {
+          "claim": "Sora Sato and prod.nhaan Xx are the other listed composers.",
+          "sourceURL": "https://music.apple.com/us/song/love-fig/6766390594",
+          "evidence": "Sora Sato — Composer\nprod.nhaan Xx — Composer"
+        },
+        {
+          "claim": "Yel also has the production credit.",
+          "sourceURL": "https://music.apple.com/us/song/love-fig/6766390594",
+          "evidence": "Yel — Producer"
+        },
+        {
+          "claim": "Apple lists Yel’s lyric contribution to eventually.",
+          "sourceURL": "https://music.apple.com/us/song/eventually-feat-yel/1703746735",
+          "evidence": "Yel — Lyrics"
+        },
+        {
+          "claim": "李花 and 余竑龍 share lyric and composition credits for 甜.",
+          "sourceURL": "https://www.youtube.com/watch?v=KsML4ne76x4",
+          "evidence": "作詞：余竑龍、李花\n作曲：余竑龍、李花"
+        },
+        {
+          "claim": "The official upload uses Leehua as the Roman spelling.",
+          "sourceURL": "https://www.youtube.com/watch?v=KsML4ne76x4",
+          "evidence": "李花 Leehua - 甜 (lyric video)"
+        },
+        {
+          "claim": "T. Rucira credits Riana Pohan on keys.",
+          "sourceURL": "https://www.youtube.com/watch?v=ZVf0bXbf1hY",
+          "evidence": "keys: riana pohan"
+        },
+        {
+          "claim": "Hana Adzania is credited for the illustration.",
+          "sourceURL": "https://www.youtube.com/watch?v=ZVf0bXbf1hY",
+          "evidence": "illustration: hana adzania"
+        },
+        {
+          "claim": "Apple’s single record dates Lalu to July 2017.",
+          "sourceURL": "https://music.apple.com/us/album/lalu-single/1861946358",
+          "evidence": "July 19, 2017\n1 song, 3 minutes"
+        },
+        {
+          "claim": "The linked label destination identifies the compilation and offers store choices.",
+          "sourceURL": "https://kissingfish.lnk.to/kmkn171",
+          "evidence": "Asian Voices: ANEMOIA\nChoose music service"
+        },
+        {
+          "claim": "The Mars B audio carries the original featured billing.",
+          "sourceURL": "https://www.youtube.com/watch?v=CdnX5cJilI0",
+          "evidence": "Still (feat. Naztykeys)\nMars B - Topic"
+        },
+        {
+          "claim": "Naztykeys plays keyboards on Still.",
+          "sourceURL": "https://music.apple.com/us/song/still-feat-naztykeys/1441777555",
+          "evidence": "NAzTyKeys — Keyboards"
+        },
+        {
+          "claim": "Fauxe produced Still.",
+          "sourceURL": "https://music.apple.com/us/song/still-feat-naztykeys/1441777555",
+          "evidence": "Fauxe — Producer"
+        },
+        {
+          "claim": "Assia Keva’s recording credits Rio Sidik on trumpet.",
+          "sourceURL": "https://www.youtube.com/watch?v=Hwy4tjsESso",
+          "evidence": "Trumpet by Rio Sidik"
+        },
+        {
+          "claim": "The recording includes both alto and tenor saxophones.",
+          "sourceURL": "https://www.youtube.com/watch?v=Hwy4tjsESso",
+          "evidence": "Alto Saxophone by Bernard Zulfredo Purba\nTenor Saxophone by Pramono Abdi Pamungkas"
+        },
+        {
+          "claim": "Joseph Robida plays trombone.",
+          "sourceURL": "https://www.youtube.com/watch?v=Hwy4tjsESso",
+          "evidence": "Trombone by Joseph Robida"
+        },
+        {
+          "claim": "Keva provides her own backing vocals.",
+          "sourceURL": "https://www.youtube.com/watch?v=Hwy4tjsESso",
+          "evidence": "Backing vocals by Assia Keva"
+        },
+        {
+          "claim": "The linked Apple recording is the 2023 2004 EP track.",
+          "sourceURL": "https://music.apple.com/us/song/im-so-high/6767537176",
+          "evidence": "2004 - EP\nAssia Keva\nOctober 20, 2023"
+        },
+        {
+          "claim": "The MIZUKI listening button leads to the Topic audio.",
+          "sourceURL": "https://www.youtube.com/watch?v=HI4Hw9--t4w",
+          "evidence": "Stay The Night\nMIZUKI - Topic"
+        },
+        {
+          "claim": "The linked MIZUKI single dates to May 2025.",
+          "sourceURL": "https://music.apple.com/us/song/stay-the-night/1811302916",
+          "evidence": "MIZUKI\nMay 23, 2025"
+        },
+        {
+          "claim": "Minaw wrote the lyrics and arranged the vocals for Itataya.",
+          "sourceURL": "https://www.youtube.com/watch?v=XXS9OVRvhUk",
+          "evidence": "Lyrics and Vocal Arrangement: Minaw - @MinawPH"
+        },
+        {
+          "claim": "Paprikka contributed additional vocal arrangements.",
+          "sourceURL": "https://www.youtube.com/watch?v=XXS9OVRvhUk",
+          "evidence": "Vocals and addt'l. Vocal Arrangement: Paprikka"
+        },
+        {
+          "claim": "Paprikka directed and edited the visualizer.",
+          "sourceURL": "https://www.youtube.com/watch?v=XXS9OVRvhUk",
+          "evidence": "Directed and Edited by: Paprikka"
+        },
+        {
+          "claim": "The linked Itataya single dates to March 2025.",
+          "sourceURL": "https://music.apple.com/us/song/itataya/1802526341",
+          "evidence": "Paprikka\nMarch 26, 2025"
+        },
+        {
+          "claim": "The Topic upload identifies the original Love, Fig release in March 2023.",
+          "sourceURL": "https://www.youtube.com/watch?v=NU6rN0wHHF8",
+          "evidence": "Released on: 2023-03-14"
+        },
+        {
+          "claim": "Pink’s listening link identifies the official lyric video.",
+          "sourceURL": "https://www.youtube.com/watch?v=S84XTAJ1ck8",
+          "evidence": "品怡Pink - I'll love you anyway (Official Lyric Video)"
+        },
+        {
+          "claim": "Pink’s recording appeared on Pink Hour in December 2025.",
+          "sourceURL": "https://music.apple.com/us/song/ill-love-you-anyway/1862190590",
+          "evidence": "Pink Hour\n品怡 Pink\nDecember 26, 2025"
+        },
+        {
+          "claim": "GRACE., Glenn Lumanta and Krista Monica share the lyric credit.",
+          "sourceURL": "https://www.youtube.com/watch?v=i376Xcirguo",
+          "evidence": "Lyrics by: GRACE., Glenn Lumanta & Krista Monica"
+        },
+        {
+          "claim": "Glenn Lumanta produced the 2020 recording.",
+          "sourceURL": "https://music.apple.com/us/song/on-repeat/1791967507",
+          "evidence": "Glenn Lumanta — Producer"
+        },
+        {
+          "claim": "The digital single 甜 dates to April 2024.",
+          "sourceURL": "https://music.apple.com/us/song/%E7%94%9C/1741696039",
+          "evidence": "甜 - Single\n李花\nApril 30, 2024"
+        },
+        {
+          "claim": "Emily Sie’s listening link identifies the lyric video used for the breakfast observation.",
+          "sourceURL": "https://www.youtube.com/watch?v=LnK15AuEGd8",
+          "evidence": "Emily Sie - autopilot (Lyric Video)"
+        },
+        {
+          "claim": "The autopilot single dates to May 2023.",
+          "sourceURL": "https://music.apple.com/us/song/autopilot/1817757956",
+          "evidence": "Emily Sie\nMay 19, 2023"
+        },
+        {
+          "claim": "The official afterglow music video features YAØ.",
+          "sourceURL": "https://www.youtube.com/watch?v=7ofk0JHSWFs",
+          "evidence": "owellciao - afterglow (ft. YAØ) (Official Music Video)"
+        },
+        {
+          "claim": "Apple labels the featured afterglow recording a remix.",
+          "sourceURL": "https://music.apple.com/us/song/afterglow-feat-ya%C3%B8-remix/1830201683",
+          "evidence": "afterglow (feat. YAØ) [Remix]"
+        },
+        {
+          "claim": "The featured release dates to August 2025.",
+          "sourceURL": "https://music.apple.com/us/song/afterglow-feat-ya%C3%B8-remix/1830201683",
+          "evidence": "owellciao\nAugust 29, 2025"
+        },
+        {
+          "claim": "H I N A N O wrote the lyrics and melody.",
+          "sourceURL": "https://www.youtube.com/watch?v=tP9GRYRLzVc",
+          "evidence": "Lyrics by: H I N A N O\nMelody by: H I N A N O"
+        },
+        {
+          "claim": "H I N A N O is credited with the video’s art direction.",
+          "sourceURL": "https://www.youtube.com/watch?v=tP9GRYRLzVc",
+          "evidence": "Art director: H I N A N O"
+        },
+        {
+          "claim": "The original Tomorrow I’ll be Twenty-Two single dates to 2020.",
+          "sourceURL": "https://music.apple.com/us/song/tomorrow-ill-be-twenty-two/1546730189",
+          "evidence": "H I N A N O\nDecember 21, 2020"
+        },
+        {
+          "claim": "The official Lambing audio credits Pio Dumayas as lyricist.",
+          "sourceURL": "https://www.youtube.com/watch?v=m6h7VEsuxi4",
+          "evidence": "Lyricist: Pio Antonio Benitez Dumayas"
+        },
+        {
+          "claim": "Lambing credits its trumpet player.",
+          "sourceURL": "https://music.apple.com/us/song/lambing/1883194751",
+          "evidence": "Jose Angelo Roberto Tinio Mesina — Trumpet"
+        },
+        {
+          "claim": "Lambing also credits tenor saxophone.",
+          "sourceURL": "https://music.apple.com/us/song/lambing/1883194751",
+          "evidence": "Jeffrey Thomas Sanvictores Abueg — Tenor Saxophone"
+        },
+        {
+          "claim": "The Lambing digital release is dated April 2026.",
+          "sourceURL": "https://music.apple.com/us/song/lambing/1883194751",
+          "evidence": "Lola Amour\nApril 8, 2026"
+        },
+        {
+          "claim": "Ray Viera Laxmana and Luki Muhammad Sapari share the lyric credit.",
+          "sourceURL": "https://www.youtube.com/watch?v=NtdTw3OHcf8",
+          "evidence": "Lyrics by Ray Viera Laxmana & Luki Muhammad Sapari"
+        },
+        {
+          "claim": "The linked Ray Viera Laxmana recording carries a 2020 digital date.",
+          "sourceURL": "https://music.apple.com/us/song/the-noir-scene-and-the-white-sheep-before-i-sleep/1500396923",
+          "evidence": "Ray Viera Laxmana\nFebruary 20, 2020"
+        },
+        {
+          "claim": "The direct Apple recording confirms Lalu’s 2017 date.",
+          "sourceURL": "https://music.apple.com/us/song/lalu/1861946360",
+          "evidence": "T. Rucira\nJuly 19, 2017"
+        },
+        {
+          "claim": "The Sunshine link identifies the Tokyo Express recording.",
+          "sourceURL": "https://music.apple.com/us/song/sunshine/6766390352",
+          "evidence": "Sunshine\nTokyo Express - EP"
+        },
+        {
+          "claim": "The Always on my mind link identifies the EP recording.",
+          "sourceURL": "https://music.apple.com/us/song/always-on-my-mind/6766390353",
+          "evidence": "Always on my mind\nTokyo Express - EP"
+        },
+        {
+          "claim": "The Silly link preserves Jimmy Brown’s featured credit.",
+          "sourceURL": "https://music.apple.com/us/song/silly-feat-jimmy-brown/6766390597",
+          "evidence": "Silly (feat. Jimmy Brown)"
+        },
+        {
+          "claim": "The final Tokyo Express link identifies the title track.",
+          "sourceURL": "https://music.apple.com/us/song/tokyo-express/6766390598",
+          "evidence": "Tokyo Express\nTokyo Express - EP"
+        },
+        {
+          "claim": "Found you is a December 2023 two-song single.",
+          "sourceURL": "https://music.apple.com/us/album/found-you-single/1721135987",
+          "evidence": "December 16, 2023\n2 songs, 7 minutes"
+        },
+        {
+          "claim": "Love, Fig (Visualizer) is available on Yel.",
+          "sourceURL": "https://www.youtube.com/watch?v=ygCZ5l3BvK8",
+          "evidence": "Yel - 'Love, Fig' (그 무화과는 사랑을 한다)' Visualizer"
+        },
+        {
+          "claim": "Sunshine is available on Yel - Topic.",
+          "sourceURL": "https://www.youtube.com/watch?v=Maq-LMnCKH0",
+          "evidence": "Sunshine"
+        },
+        {
+          "claim": "Always on my mind is available on Yel - Topic.",
+          "sourceURL": "https://www.youtube.com/watch?v=ONeFvRY0Nx4",
+          "evidence": "Always on my mind"
+        },
+        {
+          "claim": "Love, Fig is available on Yel - Topic.",
+          "sourceURL": "https://www.youtube.com/watch?v=NU6rN0wHHF8",
+          "evidence": "Love, Fig"
+        },
+        {
+          "claim": "Silly (feat. Jimmy Brown) is available on Yel - Topic.",
+          "sourceURL": "https://www.youtube.com/watch?v=CJGjjqlWroU",
+          "evidence": "Silly · Yel · Jimmy Brown"
+        },
+        {
+          "claim": "Tokyo Express is available on Yel - Topic.",
+          "sourceURL": "https://www.youtube.com/watch?v=F5hQEzUiNyc",
+          "evidence": "Tokyo Express"
+        },
+        {
+          "claim": "was it a lie is available on Yel - Topic.",
+          "sourceURL": "https://www.youtube.com/watch?v=X6Mpdn2d6Ow",
+          "evidence": "was it a lie"
+        },
+        {
+          "claim": "was it a lie (Slowed + Reverb) is available on Yel - Topic.",
+          "sourceURL": "https://www.youtube.com/watch?v=u35m-G8Gcc8",
+          "evidence": "was it a lie (Slowed + Reverb)"
+        },
+        {
+          "claim": "9to5 is available on Yel - Topic.",
+          "sourceURL": "https://www.youtube.com/watch?v=nYuUf5eDnSk",
+          "evidence": "9to5 · Yel"
+        },
+        {
+          "claim": "9to5 (Slowed + Reverb) is available on Yel - Topic.",
+          "sourceURL": "https://www.youtube.com/watch?v=SXbWPgfMCeQ",
+          "evidence": "9to5 (Slowed + Reverb)"
+        },
+        {
+          "claim": "when you were asleep is available on Yel - Topic.",
+          "sourceURL": "https://www.youtube.com/watch?v=wLqJsENG2Zo",
+          "evidence": "when you were asleep"
+        },
+        {
+          "claim": "when you were asleep (Sped Up) is available on Yel - Topic.",
+          "sourceURL": "https://www.youtube.com/watch?v=Q6alCLdVcuA",
+          "evidence": "when you were asleep (Sped Up)"
+        },
+        {
+          "claim": "About Last Night.. is available on Yel.",
+          "sourceURL": "https://www.youtube.com/watch?v=tdzUmuXRivs",
+          "evidence": "Yel - About Last Night.."
+        },
+        {
+          "claim": "eventually (feat. Yel) is available on G. Nine - Topic.",
+          "sourceURL": "https://www.youtube.com/watch?v=vJdpX4p3LZU",
+          "evidence": "eventually (feat. Yel)"
+        },
+        {
+          "claim": "Found you is available on Yel.",
+          "sourceURL": "https://www.youtube.com/watch?v=JNjioes5sqU",
+          "evidence": "Yel - 'Found you' lyric video"
+        },
+        {
+          "claim": "Always on my mind (Original version) is available on Yel - Topic.",
+          "sourceURL": "https://www.youtube.com/watch?v=6I2mdzilz0Y",
+          "evidence": "Always on my mind"
+        },
+        {
+          "claim": "Always on my mind (Music video) is available on Yel.",
+          "sourceURL": "https://www.youtube.com/watch?v=s3CaObcv3fk",
+          "evidence": "Yel - 'Always on my mind' M/V"
+        }
+      ],
+      "reason": "Reviewed the complete current copy against the saved originals, the CD order and the recording credits. All numbered source claims were matched against their source texts again. Checked the artist and Topic channels, the EP and album sequences, the three distinct Always on my mind links, the separate Love, Fig visualizer and the alternate versions against the recording metadata and actual advancing playback. The label’s KMKN171 post also matches all fourteen lead acts and the sleeve artist. The three dates in reverse order support the home teaser."
+    },
+    "editorial": {
+      "approved": true,
+      "issues": [],
+      "referenceIds": [
+        "women-compilation",
+        "weatherday-stereogum"
+      ],
+      "reason": "Read the revised feature from the full-album introduction through the closing bench image. The deck gives all fourteen acts equal billing. The profile follows the last CD note. Its listening choices now distinguish the studio track, visualizer and later single, and the comparison directly follows the paragraph that names the three alternate versions. No prose or supplied lyric line has been substituted. The home teaser uses the chronology of the last three recordings. The Japanese edition links identify the shop, other stockists and the label’s own album post separately.",
+      "contribution": "The sequence connects the two shadows, the changed positions in the lyric and the bench at the end of the CD. The adjacent recordings give the reader a way to hear the changes described in the Perfect Blue paragraph.",
+      "comparisons": [
+        "The first track’s change in position provides a specific opening independent of the record search in the Bandcamp compilation profile.",
+        "The separate accounts by Yel and G. Nine support the collaboration paragraph without the shape or imagery of the Weatherday interview."
+      ]
+    }
+  }
+}

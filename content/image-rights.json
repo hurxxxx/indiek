@@ -866,6 +866,106 @@
       "status": "unconfirmed",
       "checked": "2026-12-15",
       "notes": "Release artwork used to identify the selected recording. No reuse licence established; source credit does not establish permission."
+    },
+    {
+      "file": "anemoia-cover.jpg",
+      "label": "Asian Voices: ANEMOIA · CD cover",
+      "credit": "Masashi Ozawa (小澤雅志) · Kissing Fish Records",
+      "status": "unconfirmed",
+      "source": "https://prtimes.jp/main/html/rd/p/000000389.000033531.html",
+      "original": "https://prcdn.freetls.fastly.net/release_image/33531/389/33531-389-64585aeee3afb80d12c7fa4453eab565-1000x992.jpg",
+      "language": "Japanese",
+      "checked": "2026-12-16",
+      "notes": "Original CD cover from Disk Union’s public announcement. Painting and lettering retained. No separate reuse licence confirmed.",
+      "sha256": "77431f01665f60b5b96d10605eeaec385b5b34a75022ec06904eff7ffe3b56f2"
+    },
+    {
+      "file": "anemoia-brass.webp",
+      "label": "Keys and horns",
+      "source": "https://indiek.com/about/#editorial",
+      "credit": "Illustration by indiek",
+      "language": "English",
+      "status": "original",
+      "checked": "2026-12-15",
+      "notes": "Original editorial illustration generated with OpenAI image generation for this feature. No artist portrait, documentary photograph or reproduction of the sleeve.",
+      "sha256": "7c25711621c979d000a7383683e1ee18dcca3348b192d273adf0268b544fe185"
+    },
+    {
+      "file": "anemoia-traffic.webp",
+      "label": "Through the car window",
+      "source": "https://indiek.com/about/#editorial",
+      "credit": "Illustration by indiek",
+      "language": "English",
+      "status": "original",
+      "checked": "2026-12-15",
+      "notes": "Original editorial illustration generated with OpenAI image generation for this feature. No artist portrait, documentary photograph or reproduction of the sleeve.",
+      "sha256": "66431bbc99df27918956cca4c018337ce487bf408dd5bd878b53a65ecf76276e"
+    },
+    {
+      "file": "anemoia-crossing.webp",
+      "label": "In the wake of a passing car",
+      "source": "https://indiek.com/about/#editorial",
+      "credit": "Illustration by indiek",
+      "language": "English",
+      "status": "original",
+      "checked": "2026-12-15",
+      "notes": "Original editorial illustration generated with OpenAI image generation for this feature. No artist portrait, documentary photograph or reproduction of the sleeve.",
+      "sha256": "d580d486cd18f54e96bcc755f4829b32e56b51fffc7214396d8326e5565cb683"
+    },
+    {
+      "file": "anemoia-scent.webp",
+      "label": "Two scents in the sun",
+      "source": "https://indiek.com/about/#editorial",
+      "credit": "Illustration by indiek",
+      "language": "English",
+      "status": "original",
+      "checked": "2026-12-15",
+      "notes": "Original editorial illustration generated with OpenAI image generation for this feature. No artist portrait, documentary photograph or reproduction of the sleeve.",
+      "sha256": "4f8e9e43644b50e1d6adf4ba4f9a44f1c969766c755963cc8e308ae482452997"
+    },
+    {
+      "file": "anemoia-breakfast.webp",
+      "label": "A blank page at breakfast",
+      "source": "https://indiek.com/about/#editorial",
+      "credit": "Illustration by indiek",
+      "language": "English",
+      "status": "original",
+      "checked": "2026-12-15",
+      "notes": "Original editorial illustration generated with OpenAI image generation for this feature. No artist portrait, documentary photograph or reproduction of the sleeve.",
+      "sha256": "6417e723031ebc8efada1829027764ad08de7ab8ce7c84e1578c77fbab775790"
+    },
+    {
+      "file": "anemoia-cake.webp",
+      "label": "Candlelight for two",
+      "source": "https://indiek.com/about/#editorial",
+      "credit": "Illustration by indiek",
+      "language": "English",
+      "status": "original",
+      "checked": "2026-12-15",
+      "notes": "Original editorial illustration generated with OpenAI image generation for this feature. No artist portrait, documentary photograph or reproduction of the sleeve.",
+      "sha256": "b445ae98367642f45d171d89a0ff11064d7c06c11b75f060682039335c189bed"
+    },
+    {
+      "file": "anemoia-insomnia.webp",
+      "label": "One more sheep",
+      "source": "https://indiek.com/about/#editorial",
+      "credit": "Illustration by indiek",
+      "language": "English",
+      "status": "original",
+      "checked": "2026-12-15",
+      "notes": "Original editorial illustration generated with OpenAI image generation for this feature. No artist portrait, documentary photograph or reproduction of the sleeve.",
+      "sha256": "bd911470a1049fda2bbf99c31fb48b5da4259a9a9348857acbf163903653b6b0"
+    },
+    {
+      "file": "anemoia-express.webp",
+      "label": "An open page on the Tokyo Express",
+      "source": "https://indiek.com/about/#editorial",
+      "credit": "Illustration by indiek",
+      "language": "English",
+      "status": "original",
+      "checked": "2026-12-15",
+      "notes": "Original editorial illustration generated with OpenAI image generation for this feature. No artist portrait, documentary photograph or reproduction of the sleeve.",
+      "sha256": "939bd9726f0040909121063d5f04d556556dd68c4e5a42f97e8c3821045e85fe"
     }
   ]
 }
