@@ -33,8 +33,9 @@ export function storyListeningRecords(story,tracks) {
     if (!id(recordingId) || typeof artist !== 'string' || !artist.trim() || typeof track !== 'string' || !track.trim()
       || typeof channel !== 'string' || !channel.trim() || typeof videoId !== 'string' || !/^[\w-]{11}$/.test(videoId)
       || !['audio','live','music-video','lyric-video'].includes(videoType) || (label !== undefined && (typeof label !== 'string' || !label.trim()))) throw new Error('Invalid story recording');
+    if (item.anchor !== undefined && (story.edition?.type !== 'album' || !id(item.anchor))) throw new Error('Invalid album recording anchor');
     return {id:recordingId, artistId, artist, track, videoId, channel, videoType, ...(label ? {videoLabel:label} : {}),
-      storyPath:`${storyPath(story)}#story-listening`};
+      storyPath:`${storyPath(story)}#${item.anchor ?? 'story-listening'}`};
   });
   if (new Set(recordings.map(record => record.id)).size !== recordings.length) throw new Error('Duplicate story listening track');
   return recordings;

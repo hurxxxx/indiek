@@ -3,6 +3,7 @@ import {storyPath,storyMinutes} from '../site/stories.mjs';
 import {lyricsPath} from './song-pages.mjs';
 import {shareImagePath} from '../site/editorial.mjs';
 import {storyDigest,storyListeningRecords} from './editorial/content.mjs';
+import {albumArticle} from './album-feature.mjs';
 
 export function storyViews({stories,authors,media,tracks,pick,images=[]}) {
   const picture=(p,priority=false,className='story-cover',refs='')=>`<figure class="${className}">${imageHTML(media,p.file,p.alt,{priority,sizes:'(max-width: 760px) 90vw, 560px'})}<figcaption>${e(p.caption)} <a href="/about/#image-${p.file.replace(/\.[^.]+$/,'')}">Image credit</a>${refs? ` <span class="story-source-refs">${refs}</span>`: ''}</figcaption></figure>`;
@@ -28,6 +29,7 @@ export function storyViews({stories,authors,media,tracks,pick,images=[]}) {
     const byline = `<a href="${e(author.url)}"${/^https:\/\//.test(author.url)?' target="_blank" rel="noopener noreferrer"':''}>${e(author.name)}</a>`;
     const sourceRefs=b=>(b.sources||[]).map(ref=>{const source=s.sources.find(x=>x.id===ref);return `<a class="story-source-ref" href="#source-${ref}" aria-label="Source: ${e(source.label)}">[${s.sources.indexOf(source)+1}]</a>`;}).join(' ');
     const listening=storyListeningRecords(s,tracks);
+    if(s.edition?.type==='album')return albumArticle(s,{media,byline,sourceRefs,listening,images});
     const recordingRow = r => `<li><div><strong>${e(r.track)}</strong><small>${videoLabel(r)}</small></div>
       <div class="story-recording-actions"><button class="video-load" data-load-player="${r.id}" data-js-only hidden>Agree &amp; play</button>
       ${!r.storyPath&&r!==pick?saveButton(r,true):''}${externalLink(`https://www.youtube.com/watch?v=${r.videoId}`,'YouTube','underlink')}</div></li>`;

@@ -321,7 +321,10 @@ promoted={i['path'] for i in promotion['items'] if i['kind']=='artist'}
 for record in artists:
     if artist_path(record) not in promoted: errors.append('Promotion catalogue misses artist '+record['artistId'])
 for source,target in [(f'site/{name}',f'dist/{name}') for name in ['app.js','analytics.mjs','navigation.mjs','directory.mjs','mobile.mjs','player.mjs','participation.mjs','styles.css','shared.mjs','stories.mjs']]:
-    if (root/source).read_bytes()!=(root/target).read_bytes(): errors.append('Stale build: '+target)
+    expected=(root/source).read_bytes()
+    if source=='site/styles.css' and any(s.get('edition',{}).get('type')=='album' for s in page_stories):
+        expected+=b'\n'+(root/'site/album-feature.css').read_bytes()
+    if expected!=(root/target).read_bytes(): errors.append('Stale build: '+target)
 runtime=json.loads((dist/'catalogue.js').read_text().removeprefix('export default ').strip().removesuffix(';'))
 story_index=[{**{k:s[k] for k in ['id','slug','title','description','category','published','artistIds','keywords']},'path':f"/stories/{s['slug']}/"} for s in stories]
 artist_names={artist['artistId']:artist['artist'] for artist in artists}
@@ -329,7 +332,7 @@ story_recordings=[
     {**{key:item[key] for key in ['id','track','videoId','channel','videoType']},
      **({'artistId':item['artistId'], 'artist':artist_names[item['artistId']]} if 'artistId' in item else {'artist':item['artist']}),
      **({'videoLabel':item['label']} if item.get('label') else {}),
-     'storyPath':f"/stories/{story['slug']}/#story-listening"}
+     'storyPath':f"/stories/{story['slug']}/#{item.get('anchor', 'story-listening')}"}
     for story in page_stories for item in story.get('listening', []) if 'trackId' not in item
 ]
 if runtime!={**catalogue,'listeningGuides':[g for g in catalogue['listeningGuides'] if g.get('status')!='draft'],'media':media,'stories':story_index,'storyRecordings':story_recordings,'polls':[{'id':poll['id'],'path':f"/polls/{poll['id']}/"} for poll in public_polls]}: errors.append('Stale catalogue; run npm run build')

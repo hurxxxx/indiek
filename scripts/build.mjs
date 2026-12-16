@@ -470,7 +470,9 @@ copyFileSync(path.join(root,'site/navigation.mjs'),path.join(root,'dist/navigati
 copyFileSync(path.join(root,'site/directory.mjs'),path.join(root,'dist/directory.mjs'));
 copyFileSync(path.join(root,'site/player.mjs'),path.join(root,'dist/player.mjs'));
 copyFileSync(path.join(root,'site/participation.mjs'),path.join(root,'dist/participation.mjs'));
-copyFileSync(path.join(root,'site/styles.css'),path.join(root,'dist/styles.css'));
+// The persistent player permits navigation into a feature without reloading the head.
+const featureCSS=pageStories.some(story=>story.edition?.type==='album') ? '\n'+read('site/album-feature.css') : '';
+writeFileSync(path.join(root,'dist/styles.css'),read('site/styles.css')+featureCSS);
 writeFileSync(path.join(root,'dist/robots.txt'),`User-agent: *\nAllow: /\n\nSitemap: ${site.url}/sitemap.xml\n`);
 // IndexNow ownership: the root file <key>.txt holds exactly the key (scripts/search-console/run.mjs submits with it).
 if(site.indexNowKey!==undefined){
