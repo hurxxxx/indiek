@@ -19,6 +19,17 @@
       }
     },
     {
+      "id": "magazine",
+      "type": "story",
+      "enabled": true,
+      "storyId": "asian-voices-anemoia",
+      "copy": {
+        "eyebrow": "FROM THE MAGAZINE",
+        "link": "Read the story",
+        "allLink": "All stories"
+      }
+    },
+    {
       "id": "latest",
       "type": "updates",
       "enabled": true,
@@ -183,17 +194,6 @@
       "enabled": true,
       "copy": {
         "title": "Meet the people behind the music."
-      }
-    },
-    {
-      "id": "magazine",
-      "type": "story",
-      "enabled": true,
-      "storyId": null,
-      "copy": {
-        "eyebrow": "FROM THE MAGAZINE",
-        "link": "Read the story",
-        "allLink": "All stories"
       }
     },
     {
