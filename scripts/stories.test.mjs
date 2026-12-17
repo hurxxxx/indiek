@@ -144,6 +144,16 @@ test('source checks reject missing original evidence even when model approves',a
   assert.equal((await verifyClaims(g.facts,s,async()=>({body:'No support here'}))).approved,false);
   assert.equal((await verifyClaims(g.facts,s,async()=>({body:'<p>original evidence</p>'}))).approved,true);
 });
+test('literal evidence keeps angle-bracketed album titles from the rendered source',async()=>{
+  const s=story(), {facts}=good();
+  const page=async()=>({body:'<p>첫 음반 &lt;새벽의 노래&gt; 발매 소식</p>'});
+  const claim=facts.supportedClaims[0];
+  claim.evidence='첫 음반 <새벽의 노래> 발매 소식';
+  assert.equal((await verifyClaims(facts,s,page)).approved,true);
+  claim.evidence='첫 음반 <다른 제목> 발매 소식';
+  assert.equal((await verifyClaims(facts,s,page)).approved,false);
+  assert.equal((await verifyClaims(facts,s,async()=>({body:'<p>첫 음반 발매 소식</p>'}))).approved,false);
+});
 test('auto commit rejects source-code changes and publication needs the exact public revision',async()=>{
   assert.doesNotThrow(()=>assertChanges(['content/stories/a-song.json','dist/index.html']));
   assert.throws(()=>assertChanges(['scripts/build.mjs']),/only/);

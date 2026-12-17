@@ -23,9 +23,17 @@ const context = {catalogue,media:read('media.json'),rights:read('image-rights.js
 ]};
 const section = (home,type) => home.sections.find(s=>s.type===type);
 
+test('an artist without a custom headline gets the artist name and an escaped song note',()=>{
+  const editorPick = {...catalogue.editorPick,track:'A & B',note:'A <test>.'};
+  const [feature] = getFeaturedArtists({records:[],editorPick});
+  assert.equal(feature.title,editorPick.artist);
+  assert.equal(feature.deck,'<em>A &amp; B</em> · A &lt;test&gt;.');
+});
+
 test('home preferences reorder complete collections without changing the catalogue or Saved',()=>{
   const data=source(), snapshot=JSON.stringify(context);
-  section(data,'discover').features.unshift({id:'gongwon',title:'Home only'});
+  const discoverConfig = section(data,'discover');
+  discoverConfig.features = [{id:'gongwon',title:'Home only'}, ...discoverConfig.features.filter(f=>f.id!=='gongwon')];
   section(data,'discover').trackOrder=['yoon-mirae','gongwon'];
   section(data,'guides').guideOrder=[getListeningGuides(catalogue).at(-1).id];
   section(data,'pick').trackId='black-skirts';
@@ -225,7 +233,8 @@ test('isolated builds support rearrangement, different picks and hidden sections
     cpSync(path.join(root,'dist/favicon.svg'),path.join(dir,'dist/favicon.svg'));
     const data=source();
     data.sections.reverse();
-    section(data,'discover').features.unshift({id:'gongwon'});
+    const discoverConfig = section(data,'discover');
+    discoverConfig.features = [{id:'gongwon'}, ...discoverConfig.features.filter(f=>f.id!=='gongwon')];
     section(data,'discover').trackOrder=['yoon-mirae','gongwon'];
     section(data,'guides').guideOrder=getListeningGuides(catalogue).map(g=>g.id).reverse();
     section(data,'pick').trackId='black-skirts';

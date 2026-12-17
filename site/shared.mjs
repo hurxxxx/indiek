@@ -90,7 +90,7 @@ export function getFeaturedArtists(catalogue) {
     return {
       id, image: record.image, alt: `${record.release || record.album} — release artwork`,
       position: '50% 50%', kind: feature.image ? 'portrait' : 'artwork',
-      title: record.note, deck: `Meet ${escapeHTML(record.artist)} through <em>${escapeHTML(record.track)}</em>.`,
+      title: record.artist, deck: `<em>${escapeHTML(record.track)}</em> · ${escapeHTML(record.note)}`,
       ...feature,
     };
   });

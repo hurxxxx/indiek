@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "indiek — Korean indie music, bands and solo artists",
-  "description": "Korean indie music and more: bands and solo artists in official recordings and live performances, with English lyric notes and the stories behind the songs.",
+  "description": "Korean indie music in English. Live sessions, the stories behind the songs and a closer look at the words, from folk and rock to R&B.",
   "sections": [
     {
       "id": "masthead",
@@ -13,9 +13,9 @@
         "topRight": "A KOREAN INDIE MUSIC MAGAZINE",
         "eyebrow": "LOCAL ROOTS. OPEN EARS.",
         "title": "Good music\ntravels.",
-        "link": "Find your next favorite",
+        "link": "Browse the artists",
         "bottomLeft": "KOREAN INDIE MUSIC, PERSONALLY PICKED.",
-        "bottomRight": "START SOMEWHERE. KEEP LISTENING."
+        "bottomRight": "BANDS, SOLO ARTISTS & LIVE SESSIONS"
       }
     },
     {
@@ -25,7 +25,7 @@
       "copy": {
         "eyebrow": "ADDED & UPDATED",
         "title": "New on indiek.",
-        "intro": "Artists, songs & stories."
+        "intro": "New songs, features and reader stories."
       }
     },
     {
@@ -55,7 +55,7 @@
       "alt": "GaYeon Lee singing into a handheld microphone onstage in a blue dress",
       "position": "50% 45%",
       "copy": {
-        "eyebrow": "SPECIAL FEATURE / SINGER-SONGWRITER",
+        "eyebrow": "SPECIAL FEATURE",
         "title": "Singer-Songwriter GaYeon Lee, in Four Songs",
         "deck": "“In Case You Call” opens with a sample of Dvořák’s Humoresque. Even an angry call would be welcome to the woman in the song.",
         "link": "Read the feature",
@@ -69,8 +69,8 @@
       "features": [
         {
           "id": "lee-gayeon",
-          "title": "GaYeon Lee’s I Still.",
-          "deck": "The narrator says she doesn’t want to know how he’s doing. Then she imagines running into him on a walk.",
+          "title": "A chance meeting, imagined.",
+          "deck": "She says she doesn’t want to know how he’s doing. Then she pictures running into him on a walk in GaYeon Lee’s <em>I Still</em>.",
           "image": "lee-gayeon-think-about-you.jpg",
           "alt": "Cover of GaYeon Lee’s mini album Think About You",
           "kind": "artwork",
@@ -78,22 +78,22 @@
         },
         {
           "id": "sondia",
-          "title": "Sondia’s voice in My Mister.",
-          "deck": "The official OST video for <em>Grown Ups</em>, with English notes on a tired day and dreams that feel far away."
+          "title": "Who sang that song in My Mister?",
+          "deck": "Viewers were asking about Sondia’s <em>Grown Ups</em> after just two episodes."
         },
         {
           "id": "moneto",
-          "title": "moneto and MRCH, in She.",
-          "deck": "An English-language collaboration, performed live by MRCH on her own channel. Follow her voice to <em>Surrender</em> too."
+          "title": "moneto and MRCH, together again.",
+          "deck": "After <em>Lullaby</em> and <em>Classic</em>, the pair wrote <em>She</em> together. MRCH sings it live."
         },
         {
           "id": "mrch",
-          "title": "A white flag in the everyday.",
-          "deck": "MRCH performs <em>Surrender</em> live, with the story behind its chorus and a link back to her collaboration with moneto."
+          "title": "A year for one chorus.",
+          "deck": "MRCH had the words to <em>Surrender</em>. It took a friend’s frank opinion and a much simpler melody to get the chorus right."
         },
         {
           "id": "youra",
-          "title": "A name to call in MIMI.",
+          "title": "Calling out for Mimi.",
           "deck": "In youra’s <em>MIMI</em>, a question about why love disappears gives way to a plea for a friend to come looking.",
           "image": "youra-gaussian.jpg",
           "alt": "Cover of youra’s EP GAUSSIAN",
@@ -101,73 +101,198 @@
         },
         {
           "id": "baek-a",
-          "title": "First love, in Baek A’s words.",
-          "deck": "Baek A performs <em>Amor</em> live for MONTBEST, with a poetic English adaptation to read alongside the song."
+          "title": "First love at eighteen.",
+          "deck": "In Baek A’s <em>Amor</em>, memories of a first love come back as a film and a sky full of stars."
         },
         {
           "id": "ydbb",
-          "title": "Hoping to be remembered.",
-          "deck": "YdBB’s <em>ONCE</em> is about letting someone go, with the hope that they’ll remember you kindly."
+          "title": "What’s in Yu Dabin’s hand?",
+          "deck": "For the cover of YdBB’s <em>ONCE</em>, she drew over a photo of her own hand. What it holds is up to you."
         },
         {
           "id": "whiteusedsocks",
-          "title": "From the band’s early days.",
-          "deck": "<em>Don’t feel sad</em> is an early WhiteUsedSocks song, written and composed by Jung Jaeheon."
+          "title": "A smile, in time.",
+          "deck": "In <em>Don’t feel sad</em>, WhiteUsedSocks put a little regret into a wish for someone else’s happiness."
         },
         {
           "id": "motte",
-          "title": "Motte’s song for A-TEEN.",
-          "deck": "Motte sang <em>Don’t run away</em> for the web drama. The song has a place here whether or not you’ve seen it."
+          "title": "How was your day?",
+          "deck": "A few careless words have hurt someone. In Motte’s <em>Don’t run away</em> from <em>A-TEEN</em>, a small question offers a way back."
         },
         {
           "id": "hanroro",
-          "title": "Getting through the day.",
-          "deck": "In <em>Even if you leave</em>, HANRORO writes about letting go and the blame we turn on ourselves."
+          "title": "What’s in a title?",
+          "deck": "HANRORO calls the song <em>Even if you leave</em> in English. The Korean title, 자처, brings in the idea of blaming yourself."
         },
         {
           "id": "black-skirts",
-          "title": "A love song from TEAM BABY.",
-          "deck": "<em>EVERYTHING</em> came out on its own before becoming part of The Black Skirts’ <em>TEAM BABY</em>."
+          "title": "The last song came first.",
+          "deck": "When The Black Skirts released <em>EVERYTHING</em> in 2016, the closing track of the next album was already decided."
         },
         {
           "id": "sunwoojunga",
-          "title": "Run with Me, on stage.",
-          "deck": "sunwoojunga sings a song from <em>Serenade</em> at the concert of the same name."
+          "title": "There’s time to walk.",
+          "deck": "For all the urgency in its title, sunwoojunga’s <em>Run with Me</em> makes room for someone too tired to hurry."
         },
         {
           "id": "car-the-garden",
-          "title": "Tree, in an Open Mic session.",
-          "deck": "Car, the garden performs <em>Tree</em> for the official <em>Begin Again</em> Open Mic series."
+          "title": "What makes a tree dance?",
+          "deck": "In this <em>Begin Again</em> performance of <em>Tree</em>, Car, the garden sings of the rough music that can set a tree dancing."
         },
         {
           "id": "choi-yu-ree",
-          "title": "A place to belong.",
-          "deck": "In <em>Forest</em>, Choi Yu Ree finds an image for belonging in trees growing together. Here she sings it live."
+          "title": "From one small tree.",
+          "deck": "Choi Yu Ree once felt like a little tree among tall ones. In <em>Forest</em>, that little tree wants to shelter someone else."
         },
         {
           "id": "bol4",
-          "title": "Eternal love, live at Bloom.",
-          "deck": "Ahn Ji-young brings a song from <em>Merry Go Round</em> to BOL4’s 2024 <em>Bloom</em> concert."
+          "title": "BOL4 at Bloom.",
+          "deck": "The person in <em>Eternal love</em> watches from a distance. The hands they clasp are their own."
         },
         {
           "id": "esegye",
-          "title": "Romance, youth, love.",
-          "deck": "An early ESEGYE song, recorded at the band’s first <em>BLIND</em> concert at Veloso Hongdae."
+          "title": "Three boats, one travelling companion.",
+          "deck": "Romance, youth and love each become a boat in ESEGYE’s <em>RomanceYouthLove</em>. Where the two people aboard are headed is anyone’s guess."
         },
         {
           "id": "se-so-neon",
-          "title": "The Wave keeps going.",
-          "deck": "SE SO NEON’s <em>The Wave</em> stretches into a long instrumental ending in this <em>2020/NEON</em> performance."
+          "title": "After the last word of “The Wave”.",
+          "deck": "The singing ends well before the playing does in SE SO NEON’s performance at <em>2020/NEON</em>."
         },
         {
           "id": "yoon-mirae",
-          "title": "Guitar, voice and Breath.",
-          "deck": "<em>Breath</em> is an acoustic R&B song about the little reminders left after a breakup."
+          "title": "Colour fades. Warmth lasts.",
+          "deck": "A winter with someone comes back in the folds of a scarf. Yoon Mirae sings <em>Breath</em> over acoustic guitar."
         },
         {
           "id": "yerin-baek",
-          "title": "Yerin Baek’s 0310.",
-          "deck": "Yerin Baek sings <em>0310</em> in English, with lyrics on screen in her own video. The song is from <em>Every letter I sent you.</em>"
+          "title": "Trying to sound fine.",
+          "deck": "The harder the voice in Yerin Baek’s <em>0310</em> tries to sound casual about a goodbye, the more it seems to hurt."
+        },
+        {
+          "id": "10cm",
+          "title": "Petals on a white path.",
+          "deck": "Two people have a past together. In 10CM’s <em>Spring Snow</em> from <em>Lovely Runner</em>, falling in love still takes its time."
+        },
+        {
+          "id": "kim-sawol",
+          "title": "A lonely night in “Someone”.",
+          "deck": "Kim Sawol turns from reassuring another person to describing how it feels to need a few kind words yourself."
+        },
+        {
+          "id": "gongwon",
+          "title": "What grew in the damp?",
+          "deck": "gongwon’s <em>Flower</em> has a very different name in Korean. 곰팡이 means “mold”."
+        },
+        {
+          "id": "yebit",
+          "title": "Alone in Seoul Forest.",
+          "deck": "On a familiar walk in Yebit’s <em>Only You</em>, the person it hurts to see is also the one whose company would help."
+        },
+        {
+          "id": "say-sue-me",
+          "title": "The friends who left town.",
+          "deck": "The street is still there, and so is the beach. In Say Sue Me’s <em>Old Town</em>, it’s the company that’s changed."
+        },
+        {
+          "id": "silica-gel",
+          "title": "A house for singing.",
+          "deck": "In Silica Gel’s <em>NO PAIN</em>, the person welcoming everybody in has been thinking about leaving."
+        },
+        {
+          "id": "meaningful-stone",
+          "title": "Why wait to call?",
+          "deck": "A crane could fall on a walk through town. In Meaningful Stone’s <em>Beep-Boop, Beep-Boop</em>, a phone call shouldn’t have to wait for an accident."
+        },
+        {
+          "id": "lang-lee",
+          "title": "Who gets called a wolf?",
+          "deck": "In Lang Lee’s <em>There is A Wolf</em>, the hungry people at the gate are the very people who made the food."
+        },
+        {
+          "id": "jeongmilla",
+          "title": "Walking home from the station.",
+          "deck": "In <em>Departing from Seoul Station</em>, a mother worries about a late trip home. The answer is good news. It’s close enough to walk now."
+        },
+        {
+          "id": "lacuna",
+          "title": "One last dance.",
+          "deck": "The world could disappear as easily as a door closing. In Lacuna’s notes for <em>Dancing in the Rain</em>, everyone is still dancing together."
+        },
+        {
+          "id": "ohchill",
+          "title": "Back to the first chorus.",
+          "deck": "OHCHILL tried one melody after another for <em>Something’s Wrong</em>. The one they kept was the one they’d written first."
+        },
+        {
+          "id": "kang-asol",
+          "title": "Nowhere to hide from the wind.",
+          "deck": "Nobody can reach the shore in Kang Asol’s <em>Island</em>. The person washed up there can’t get away from themselves."
+        },
+        {
+          "id": "danpyunsun-and-the-moments-ensemble",
+          "title": "The fox gets the last word.",
+          "deck": "Danpyunsun and the Moments Ensemble’s <em>You, Me and Namyangju</em> goes from footsteps in the snow to a fox looking for insects."
+        },
+        {
+          "id": "black-string",
+          "title": "A dance in a mask.",
+          "deck": "Black String take <em>Mask Dance</em> from Cheoyongmu, a Korean dance performed to drive away evil spirits."
+        },
+        {
+          "id": "soombee",
+          "title": "Has winter come early?",
+          "deck": "One cup of coffee is still warm. In Soombee’s <em>eighteen winter</em>, it’s hard to tell whether the chill comes from the wind or the heart."
+        },
+        {
+          "id": "nell",
+          "title": "What can a glass remember?",
+          "deck": "A stranger, a drinking glass and a mirror all bring someone to mind in NELL’s <em>The Time of Walking On Remembrance</em>."
+        },
+        {
+          "id": "huiwon",
+          "title": "How long can a flash last?",
+          "deck": "In <em>light</em>, the last song on Huiwon’s EP 反骨商會, someone asks a flash of light to stay."
+        },
+        {
+          "id": "leenalchi",
+          "title": "Spring arrives on the wing.",
+          "deck": "Swallows and rushing water fill LEENALCHI’s <em>Bird</em>, a song with roots in the Korean folk tune <em>Saetaryeong</em>."
+        },
+        {
+          "id": "shin-in-ryu",
+          "title": "Small talk about the weather.",
+          "deck": "Every time the subject comes up in Shin In Ryu’s <em>Fairy Castor</em>, the real wish gets a little clearer. Come by again."
+        },
+        {
+          "id": "adoy",
+          "title": "The windows fly open.",
+          "deck": "A wave, then someone opening the windows of a summer house. That’s how it feels to be loved in ADOY’s <em>Simply</em>."
+        },
+        {
+          "id": "chudahye-chagis",
+          "title": "A question for the spirits.",
+          "deck": "Who were you when you were alive? Chudahye Chagis put the question to the spirits in <em>Heosse!</em>"
+        },
+        {
+          "id": "parannoul",
+          "title": "What the photo album kept.",
+          "deck": "In Parannoul’s <em>We Shine at Night</em>, a group of friends can still see the days they spent together. Will they remember one another?"
+        },
+        {
+          "id": "jane",
+          "title": "JANE’s first solo single.",
+          "deck": "The voice asking for help in <em>A Door of Light</em> is offering a hand by daybreak. JANE wrote the words and melody and made the cover art."
+        },
+        {
+          "id": "broccoli-you-too",
+          "title": "A song given as a gift.",
+          "deck": "In <em>Song Is Universal</em>, Broccoli, you too? wonder if hearing it again could bring two people back to the same day."
+        },
+        {
+          "id": "yel",
+          "title": "A breeze meant for two.",
+          "deck": "In Yel’s <em>Love, Fig</em>, even the cars rushing past seem to be sending a breeze the couple’s way."
         }
       ],
       "trackOrder": [
@@ -180,8 +305,8 @@
         "eyebrow": "IN FOCUS",
         "roomEyebrow": "THE LISTENING ROOM",
         "roomTitle": "Pick a song.",
-        "roomIntro": "Songs from across the journal, all in one place.",
-        "roomLink": "Meet all the artists"
+        "roomIntro": "Studio recordings, live performances and songs from Korean dramas.",
+        "roomLink": "All artists A–Z"
       },
       "spotlightArtistIds": [
         "moneto",
@@ -193,7 +318,7 @@
       "type": "directory",
       "enabled": true,
       "copy": {
-        "title": "Meet the people behind the music."
+        "title": "Who made that song?"
       }
     },
     {
@@ -203,7 +328,7 @@
       "trackId": "yoon-mirae",
       "copy": {
         "eyebrow": "EDITOR’S PICK",
-        "link": "The story behind the voice"
+        "link": "About the artist"
       }
     },
     {
@@ -216,8 +341,8 @@
         "title": "Follow the sound.",
         "link": "All listening guides",
         "introBefore": "New to Korean indie music?",
-        "introLink": "A few places to start ↗",
-        "introAfter": "Or browse live performances, bands and voices."
+        "introLink": "Five songs to start with ↗",
+        "introAfter": "Or follow a guitar, a voice or a live set."
       },
       "layout": "links"
     },
@@ -227,9 +352,9 @@
       "enabled": true,
       "copy": {
         "eyebrow": "A NOTE FROM INDIEK",
-        "title": "Different language.\nSame feeling.",
-        "body": "Korean artists and songs I wish more people knew.\nI add to the selection as I find more music to share.\nI hope you find something you like.",
-        "link": "About this journal"
+        "title": "Why indiek?",
+        "body": "I started indiek to share songs from Korea with people who might never hear them otherwise. Some are new. Others have been around for years.",
+        "link": "About indiek"
       }
     }
   ]

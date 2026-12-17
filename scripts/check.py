@@ -113,10 +113,18 @@ for path in dist.rglob('*.html'):
             url=recording.get('url','')
             anchor=urlsplit(url).fragment
             if not (url in allowed or (url.startswith(page.canonical[0]+'#') and anchor in page.ids)) or recording.get('byArtist',{}).get('@id')!=(groups[0]['@id'] if groups else None): errors.append(f'{path}: structured recording does not match the page')
-        for t in tracks:
-            if t['artistId']==artist_id and song_path(t) not in page.refs: errors.append(f'{path}: missing link to song page {song_path(t)}')
+        song_links=[song_path(t) for t in tracks if t['artistId']==artist_id]
+        for link in song_links:
+            if link not in page.refs: errors.append(f'{path}: missing link to song page {link}')
+        if ('class="artist-song-pages"' in text)!=(len(song_links)>1):
+            errors.append(f'{path}: only multi-song artists need a song index')
+        if opening and opening.get('lyricNotes'):
+            notes_link=(song_path(opening) if song_ready(opening) else '')+'#lyrics'
+            if notes_link not in page.refs: errors.append(f'{path}: missing direct link to {notes_link}')
         title=re.search(r'<title>(.*?)</title>', text, re.S)
         title=unescape(title.group(1)) if title else ''
+        if opening and page.meta.get('description')!=opening.get('artistIntro'):
+            errors.append(f'{path}: search description must use the artist introduction')
         if opening and re.sub(r'\s*\(feat\.[^)]*\)','',opening['track'],flags=re.I) not in title: errors.append(f'{path}: search title must name the opening song')
     section='stories' if relative.startswith('stories/') else 'artists' if relative.startswith('artists/') else 'guides' if relative.startswith('notes/') else 'home' if not relative else None
     expected_nav=[(id,href,('page' if href=='/'+relative else 'true') if id==section else None) for id,href in [('home','/'),('stories','/stories/'),('artists','/artists/'),('guides','/notes/first-listens/')]]
@@ -194,15 +202,24 @@ for record in tracks:
     if record['id'] not in song.loads or record['videoId'] not in text: errors.append(f'{label}: missing shared-player button or direct video link')
     if (record['id']!=catalogue['editorPick']['id'])!=(record['id'] in song.saves): errors.append(f'{label}: save button must follow Saved eligibility')
     if artist_path(record) not in song.refs or record['source'] not in song.refs: errors.append(f'{label}: missing artist or release link')
+    if song.meta.get('description')!=record['description']: errors.append(f'{label}: search description must use the song introduction')
     for field in ['credits','listeningNote','description']:
         if record.get(field) and escape(record[field]).replace('&#x27;','&#39;') not in text: errors.append(f'{label}: missing {field}')
-    for source in [*record.get('extraSources',[]), *record.get('lyricNotes',{}).get('backgroundSources',[])] if record.get('listeningNote') else []:
-        if source['url'] not in song.refs: errors.append(f'{label}: missing background source')
+    # Release, lyric and background links can overlap. A single link to each source suffices.
+    notes = record.get('lyricNotes', {})
+    sources = [*record.get('extraSources', []), *notes.get('backgroundSources', [])]
+    required_urls = {record['source'], record['artistSource'], *(s['url'] for s in sources)}
+    if notes: required_urls.add(notes['source']['url'])
+    for url in required_urls:
+        if song.refs.count(url)!=1: errors.append(f'{label}: expected one link to {url}')
     title=re.search(r'<title>(.*?)</title>', text, re.S)
     title=unescape(title.group(1)) if title else ''
     if record['artist'] not in title or re.sub(r'\s*\(feat\.[^)]*\)','',record['track'],flags=re.I) not in title: errors.append(f'{label}: search title must name the artist and song')
     # A title promises lyric notes only when the page has them (grade B songs do not), and never nests brackets.
-    if 'lyrics meaning' in title.lower() and not record.get('lyricNotes',{}).get('paragraphs'): errors.append(f'{label}: title promises lyrics meaning without lyric notes')
+    if any(term in title.lower() for term in ('lyrics meaning', 'lyrics explained', 'lyric notes', 'music notes')) and not notes.get('paragraphs'):
+        errors.append(f'{label}: title promises commentary missing from the song')
+    if 'english adaptation' in title.lower() and not notes.get('translation', {}).get('stanzas'):
+        errors.append(f'{label}: title promises an English adaptation missing from the song')
     if re.search(r'\([^()]*\(', title): errors.append(f'{label}: title has nested brackets')
     # Instrumental pieces have music notes: no page about them may promise or label lyrics.
     if record.get('instrumental') and ('lyric' in title.lower() or 'INSIDE THE LYRICS' in text or (record.get('lyricNotes') and 'INSIDE THE MUSIC' not in text)): errors.append(f'{label}: instrumental piece labelled as lyrics')

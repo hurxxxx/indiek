@@ -39,7 +39,11 @@ export async function verifyClaims(facts,story,request=publicRequest) {
     if(!claims.length){issues.push(`Source lacks claim-level evidence: ${source.url}`);continue;}
     try {
       const page=await request(source.url),body=plain(page.body);
-      for(const c of claims)if(!c.claim?.trim()||plain(c.evidence).length<8||!body.includes(plain(c.evidence)))issues.push(`Evidence not found for: ${c.claim}`);
+      for(const c of claims){
+        // Evidence is already rendered text. Parsing it as HTML would strip titles like <새벽의 노래>.
+        const excerpt=typeof c.evidence==='string'?c.evidence.replace(/\s+/g,' ').trim():'';
+        if(!c.claim?.trim()||excerpt.length<8||!body.includes(excerpt))issues.push(`Evidence not found for: ${c.claim}`);
+      }
     }catch{issues.push(`Source could not be independently fetched: ${source.url}`);}
   }
   return issues.length?{...facts,approved:false,issues:[...facts.issues,...issues]}:facts;

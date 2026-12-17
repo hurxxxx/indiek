@@ -47,7 +47,7 @@ getPlaybackRecords({...catalogue,storyRecordings});
 const albumFeatures = stories.filter(s=>s.edition?.type==='album').map(story=>({story,...albumSections(story,all)}));
 function albumLinks(r,section) {
   return albumFeatures.map(({story,profile,songs,recordings})=>{
-    const link=(anchor,text)=>`<p class="song-page-link"><a href="${storyPath(story)}#${anchor}">${e(text)} in ${e(story.title)} <span aria-hidden="true">↗</span></a></p>`;
+    const link=(anchor,text)=>`<p class="song-page-link"><a href="${storyPath(story)}#${anchor}">${e(text)} in ${e(story.title)}&nbsp;<span aria-hidden="true">↗</span></a></p>`;
     if (section==='profile') return profile[0].artistId===artistId(r)?link('artist-profile',r.artist):'';
     const song=songs.find(s=>recordings.get(s.links.recordingId)?.id===r.id);
     return song?.lyrics?link(song.heading.anchor+'-lyrics','Lyrics and translation'):'';
@@ -101,7 +101,7 @@ function overlays() {
     <span class="sr-only" tabindex="0" data-player-focus="start" hidden></span>
     <div class="persistent-player-heading"><div><p class="mono">NOW LISTENING</p><a data-current-track href="/#records"></a></div><button class="player-saved-toggle" data-library data-mobile-queue aria-label="Open saved tracks" hidden>Saved <span class="saved-count">0</span></button><button class="player-size-toggle" data-resize-player aria-label="Minimize and keep listening">Minimize</button><button data-unload-player aria-label="Stop and close YouTube player" title="Stop and close">×</button></div>
     <div class="persistent-player-body"><div class="persistent-player-stage" data-player-stage></div>
-      <aside class="player-playlist" data-player-playlist aria-labelledby="playlist-title" hidden><div class="playlist-heading"><h2 id="playlist-title">Your saved tracks</h2><span class="mono" data-playlist-count></span></div><ol data-playlist-rows></ol><div class="playlist-footer"><p>Play all starts from the first track.<br>Auto-next follows the order shown.</p><button data-library>Manage saved tracks ↗</button></div></aside>
+      <aside class="player-playlist" data-player-playlist aria-labelledby="playlist-title" hidden><div class="playlist-heading"><h2 id="playlist-title">Your saved tracks</h2><span class="mono" data-playlist-count></span></div><ol data-playlist-rows></ol><div class="playlist-footer"><p>Play all starts at the beginning.<br>Auto-next follows the order shown.</p><button data-library>Manage saved tracks ↗</button></div></aside>
     </div><div class="player-transport"><div class="queue-controls" data-queue-controls hidden><button data-play-all title="Play saved tracks from the beginning">Play all</button><button data-previous-track aria-label="Previous saved track" disabled>← Previous</button><button data-next-track aria-label="Next saved track" disabled>Next →</button><button data-auto-next aria-pressed="true">Auto-next: on</button></div><div class="playback-message"><p data-playback-status role="status" aria-live="polite"></p><button data-retry-player hidden>Try again</button></div></div><span class="sr-only" tabindex="0" data-player-focus="end" hidden></span>
   </section>`;
 }
@@ -110,20 +110,19 @@ const searchTrackName = track => track.track.replace(/\s*\(feat\.[^)]*\)/i, '');
 const searchKoreanTitle = track => track.koreanTitle?.replace(/\s*\(feat\.[^)]*\)/i, '');
 // Instrumental pieces carry music notes in the same lyricNotes structure and anchors; only the words change.
 const notesWords = r => r?.instrumental
-  ? {eyebrow:'INSIDE THE MUSIC', section:'Inside the music', read:'Read the music notes', title:'music notes', meta:'Music notes in English', themes:'Musical themes'}
-  : {eyebrow:'INSIDE THE LYRICS', section:'Inside the lyrics', read:'Read the lyric notes', title:'lyrics meaning', meta:'Lyrics meaning in English', themes:'Lyrical themes'};
-// Search titles follow observed queries ("<artist> <song> lyrics meaning"); share cards keep their shorter title.
+  ? {eyebrow:'INSIDE THE MUSIC', section:'Inside the music', read:'Read the music notes', title:'music notes', themes:'Musical themes'}
+  : {eyebrow:'INSIDE THE LYRICS', section:'Inside the lyrics', read:'Read the lyric notes', title:'lyrics explained', themes:'Lyrical themes'};
+// The artist page introduces the musician. Detailed notes belong to the song page.
 function artistSearchMeta(r, tracks) {
   const korean = r.korean && r.korean !== r.artist ? ` (${r.korean})` : '';
-  // Only songs with lyric notes (or an adaptation) are named before "lyrics meaning"; grade B songs have none.
-  const explained = tracks.filter(track => track.lyricNotes?.paragraphs?.length || track.lyricNotes?.translation);
-  const named = (explained.length ? explained : tracks).slice(0, 2).map(track => `“${searchTrackName(track)}”`).join(', ');
-  const adaptation = tracks.some(track => track.lyricNotes?.translation && !track.lyricNotes.paragraphs?.length);
-  const more = tracks.length - 1;
-  return {
-    title:`${r.artist}${korean} — ${named} ${adaptation ? 'in English' : notesWords((explained.length ? explained : tracks)[0]).title} | indiek`,
-    description:`${r.artist}${korean}: ${adaptation ? 'an English adaptation of' : 'what'} “${searchTrackName(r)}”${r.koreanTitle ? ` (${searchKoreanTitle(r)})` : ''}${adaptation ? '' : ' is about, in English'}${more ? `, plus ${more} more ${more === 1 ? 'song' : 'songs'}` : ''}. ${r.note} Official recording, release details and sources.`,
-  };
+  const songs = tracks.slice(0, 2).map(track => `“${searchTrackName(track)}”`).join(' and ');
+  return {title:`${r.artist}${korean} — ${songs} | indiek`, description:r.artistIntro};
+}
+// Album features already link to the profile and lyrics. A listener's essay may
+// have an artist ID only because of an editorial recommendation at the end.
+function artistStoryLink(r) {
+  const story = stories.find(s => s.edition?.type !== 'album' && s.category !== 'Listener Stories' && s.artistIds.includes(artistId(r)));
+  return story ? `<p class="song-page-link"><a href="${storyPath(story)}">${e(story.title)}&nbsp;<span aria-hidden="true">↗</span></a></p>` : '';
 }
 function artistStructuredData(r, tracks) {
   const artistURL = site.url + artistPath(r);
@@ -163,7 +162,7 @@ function artistCard(r) {
     <a class="artist-card-image artist-card-image-${feature.kind}" href="${artistPath(r)}" aria-label="Meet ${e(r.artist)}">${imageHTML(media,feature.image,feature.alt,{sizes:'(max-width: 760px) 88px, (max-width: 1050px) 45vw, 30vw',style:`object-position:${feature.position}`})}</a>
     <div class="artist-card-heading"><p class="eyebrow">${e(r.genre)}</p><h2><a href="${artistPath(r)}">${e(r.artist)} <span aria-hidden="true">↗</span></a></h2><p lang="ko">${e(r.korean)}</p>${photoCredit(feature.image)}</div>
     <p class="artist-card-intro">${e(r.artistIntro)}</p>
-    <div class="artist-card-track"><a href="${trackPath(r)}"><span class="mono">A SONG TO START WITH</span><strong>${e(r.track)}</strong><span class="artist-card-format">${videoLabel(r)}</span></a><div class="artist-card-actions"><button class="underlink" data-load-player="${r.id}" aria-label="Agree &amp; play: ${e(r.track)} by ${e(r.artist)}" data-js-only hidden>Agree &amp; play</button>${r!==pick?saveButton(r):''}</div></div>
+    <div class="artist-card-track"><a href="${trackPath(r)}"><span class="mono">FEATURED SONG</span><strong>${e(r.track)}</strong><span class="artist-card-format">${videoLabel(r)}</span></a><div class="artist-card-actions"><button class="underlink" data-load-player="${r.id}" aria-label="Agree &amp; play: ${e(r.track)} by ${e(r.artist)}" data-js-only hidden>Agree &amp; play</button>${r!==pick?saveButton(r):''}</div></div>
   </article>`;
 }
 function guideCards(heading = 'h3', compact = false, selection = guides, imageGuideIds = null) {
@@ -190,7 +189,7 @@ function guideTrack(r,i,guide) {
     <span class="guide-track-number mono" aria-hidden="true">${formatPosition(i+1)}</span>${!guide || guide.records.findIndex(track=>track.image===r.image)===i ? coverHTML(media,r,{sizes:'(max-width: 760px) 76px, 100px'}) : '<span aria-hidden="true"></span>'}
     <div class="guide-track-copy"><p class="eyebrow">${e(r.artist)} / <span lang="ko">${e(r.korean)}</span></p><h2>${e(r.track)}</h2><p class="guide-track-note">${e(guide?.trackNotes?.[r.id] || r.note)}</p></div>
     <span class="guide-track-action"><span class="mono">${videoLabel(r)}</span><span>Listen & read <span aria-hidden="true">↗</span></span></span>
-  </a>${detail?`<div class="guide-track-details"><p><strong>Behind the song.</strong> ${e(detail.listenFor)}</p><p><strong>You might also like:</strong> <a href="${artistPath(next)}">${e(next.artist)} / ${e(next.track)}</a>. ${e(detail.nextNote)}</p></div>`:''}<div class="guide-track-controls"><button class="underlink" data-load-player="${r.id}" data-js-only hidden>Agree &amp; play</button>${r!==pick?saveButton(r,true):''}${lyricNotesLink(r)}${readingPath(r)!==trackPath(r)?`<a class="underlink" href="${artistPath(r)}">More from ${e(r.artist)} ↗</a>`:''}</div></li>`;
+  </a>${detail?`<div class="guide-track-details"><p>${e(detail.listenFor)}</p><p><strong>Listen next</strong> · <a href="${artistPath(next)}">${e(next.artist)} / ${e(next.track)}</a>. ${e(detail.nextNote)}</p></div>`:''}<div class="guide-track-controls"><button class="underlink" data-load-player="${r.id}" data-js-only hidden>Agree &amp; play</button>${r!==pick?saveButton(r,true):''}${lyricNotesLink(r)}${readingPath(r)!==trackPath(r)?`<a class="underlink" href="${artistPath(r)}">More from ${e(r.artist)} ↗</a>`:''}</div></li>`;
 }
 
 const countWords = ['No','One','Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten'];
@@ -199,7 +198,7 @@ function guideContents(guide) {
   const songs = guide.records.length;
   const items = [
     `<li><a href="#guide-tracks">${countWords[songs] || songs} ${songs===1?'song':'songs'} to start with</a><ol>${guide.records.map(r=>`<li><a href="#guide-${r.id}">${e(r.artist)} — ${e(r.track)}</a></li>`).join('')}</ol></li>`,
-    guide.moreRecords?.length && `<li><a href="#guide-catalogue-title">More artists to spend time with</a></li>`,
+    guide.moreRecords?.length && `<li><a href="#guide-catalogue-title">More artists, one song each</a></li>`,
     guide.sources?.length && `<li><a href="#guide-sources">Sources &amp; song context</a></li>`,
     `<li><a href="#guide-next">Other listening guides</a></li>`,
   ].filter(Boolean);
@@ -212,12 +211,12 @@ function lyricNotesLink(r) {
 
 function guideCatalogue(guide) {
   if (!guide.moreRecords?.length) return '';
-  return `<section class="related-listening guide-catalogue" aria-labelledby="guide-catalogue-title"><p class="eyebrow">MORE TO HEAR / ${guide.moreRecords.length} ARTISTS</p><h2 id="guide-catalogue-title">More artists to spend time with.</h2><p class="guide-catalogue-intro">Folk, pop, R&B and more, from artists elsewhere in the journal. Each has a song here and a little of their story.</p><div class="related-tracks">${guide.moreRecords.map(r=>`<article data-guide-more="${r.id}"><a href="${artistPath(r)}"><h3>${e(r.artist)}</h3><span>${e(r.track)} / ${videoLabel(r)}</span><p>${e(r.artistIntro)}</p><span class="guide-catalogue-link">Meet the artist ↗</span></a><div class="guide-track-controls"><button class="underlink" data-load-player="${r.id}" data-js-only hidden>Agree &amp; play</button>${r!==pick?saveButton(r,true):''}${lyricNotesLink(r)}</div></article>`).join('')}</div></section>`;
+  return `<section class="related-listening guide-catalogue" aria-labelledby="guide-catalogue-title"><p class="eyebrow">MORE TO HEAR / ${guide.moreRecords.length} ARTISTS</p><h2 id="guide-catalogue-title">More artists, one song each.</h2><div class="related-tracks">${guide.moreRecords.map(r=>`<article data-guide-more="${r.id}"><a href="${artistPath(r)}"><h3>${e(r.artist)}</h3><span>${e(r.track)} / ${videoLabel(r)}</span><p>${e(r.artistIntro)}</p><span class="guide-catalogue-link">Meet the artist ↗</span></a><div class="guide-track-controls"><button class="underlink" data-load-player="${r.id}" data-js-only hidden>Agree &amp; play</button>${r!==pick?saveButton(r,true):''}${lyricNotesLink(r)}</div></article>`).join('')}</div></section>`;
 }
 function player(r, cover = false) {
   if(r.externalOnly) return `<div class="external-player"><p class="eyebrow">${videoLabel(r)} · ${r.duration}</p><p>${e(r.performance)}</p>${out(r.url,'Watch live on YouTube','room-button')}<p class="embed-caption">This performance opens on YouTube.</p></div>`;
   return `<div class="player-shell${cover?' player-with-cover':''}" data-player="${r.id}">
-  <div class="player-stage"><div class="player-placeholder">${cover ? coverHTML(media,r,{sizes:'(max-width: 760px) 90vw, 560px',className:'player-cover'}) : `<p class="eyebrow">${videoLabel(r)}${r.duration ? ` · ${r.duration}` : ''}</p><p>${e(r.performance || r.channel)}</p>`}<button class="video-load" data-load-player="${r.id}" data-js-only hidden><span class="play-triangle" aria-hidden="true"></span> Agree &amp; play</button></div></div>
+  <div class="player-stage"><div class="player-placeholder">${cover ? coverHTML(media,r,{sizes:'(max-width: 760px) 90vw, 560px',className:'player-cover'}) : `<p class="eyebrow">${videoLabel(r)}${r.duration ? ` · ${r.duration}` : ''}</p>${r.videoType==='live' && r.performance?`<p>${e(r.performance)}</p>`:''}`}<button class="video-load" data-load-player="${r.id}" data-js-only hidden><span class="play-triangle" aria-hidden="true"></span> Agree &amp; play</button></div></div>
   <div class="video-caption"><span class="mono">VIA ${e(r.channel)}</span>${out(r.url,r.videoType==='live'?'Watch live on YouTube':'Open on YouTube','underlink')}</div>
   ${youtubeConsentHTML()}
   <button class="underlink disconnect-player" data-unload-player hidden>Disconnect YouTube</button></div>`;
@@ -245,7 +244,7 @@ function performances(r) {
 }
 const releaseLine = r => r.releaseYear ? `Single: ${r.year} · ${e(r.release)}: ${r.releaseYear}` : `${e(r.release || r.album)} · ${e(r.releaseDate || r.year)}`;
 const releaseLink = r => `<p class="release-link">${out(r.source,new URL(r.source).hostname==='music.apple.com'?'View release on Apple Music':'Release details','underlink')}</p>`;
-const featuredLines = r => (r.featuredArtistIds || []).map(id=>{const guest=findArtist(id);return `<p class="pick-credits">Meet featured artist <a href="${artistPath(guest)}">${e(guest.artist)}</a> through <a href="${readingPath(guest)}">${e(guest.track)} ↗</a>.</p>`;}).join('');
+const featuredLines = r => (r.featuredArtistIds || []).map(id=>{const guest=findArtist(id);return `<p class="pick-credits">Meet featured artist <a href="${artistPath(guest)}">${e(guest.artist)}</a> · <a href="${readingPath(guest)}">${e(guest.track)} ↗</a></p>`;}).join('');
 // A complete song page carries the background and lyric notes; its artist-page section keeps
 // the old anchors, the recording and a short pointer, so existing links still land on the song.
 function lyricPreview(r) {
@@ -256,19 +255,37 @@ function lyricPreview(r) {
 function trackSection(r, showCover = true) {
   const titleId = trackAnchor(r) === 'listen' ? 'track-title' : `track-title-${r.id}`;
   const song = songPageStatus(r);
-  const summary = `<div class="track-summary">${showCover ? coverHTML(media,r,{sizes:'(max-width: 760px) 45vw, 300px',className:'detail-cover'}) : ''}<p class="eyebrow">${e(r.genre)} / ${r.year}</p><h2 id="${titleId}">${e(r.track)}${r.koreanTitle?`<span class="track-korean" lang="ko">${e(r.koreanTitle)}</span>`:''}</h2><p class="record-format mono">${videoLabel(r)}</p>${r.releaseYear?`<p class="embed-caption">${releaseLine(r)}</p>`:''}${r!==pick?saveButton(r,true):''}${releaseLink(r)}</div>`;
+  const summary = `<div class="track-summary">${showCover ? coverHTML(media,r,{sizes:'(max-width: 760px) 45vw, 300px',className:'detail-cover'}) : ''}<p class="eyebrow">${e(r.genre)} / ${r.year}</p><h2 id="${titleId}">${e(r.track)}${r.koreanTitle?`<span class="track-korean" lang="ko">${e(r.koreanTitle)}</span>`:''}</h2>${r.releaseYear?`<p class="embed-caption">${releaseLine(r)}</p>`:''}${r!==pick?saveButton(r,true):''}${releaseLink(r)}</div>`;
   const reading = song.ready
-    ? `<p class="track-description">${e(r.description)}</p>${r.credits?`<p class="pick-credits">${e(r.credits)}</p>`:''}${featuredLines(r)}${player(r)}${lyricPreview(r)}<a class="room-button song-page-button" href="${song.path}">${e(r.track)}: ${notesWords(r).title}, credits &amp; background <span aria-hidden="true">↗</span></a>`
-    : `<p class="track-description">${e(r.description)}</p>${r.listeningNote?`<section class="listening-note"><h3>A little background</h3><p>${e(r.listeningNote)}</p></section>`:''}${r.credits?`<p class="pick-credits">${e(r.credits)}</p>`:''}${featuredLines(r)}${player(r)}${lyricNotes(r)}${song.path?`<p class="song-page-link"><a class="underlink" href="${song.path}">Song page: ${e(r.track)} <span aria-hidden="true">↗</span></a></p>`:''}`;
+    ? `<p class="track-description">${e(r.description)}</p>${r.credits?`<p class="pick-credits">${e(r.credits)}</p>`:''}${featuredLines(r)}${player(r)}${lyricPreview(r)}<a class="room-button song-page-button" href="${song.path}">${e(r.track)} ${r.instrumental?'· music notes, credits &amp; background':'· credits &amp; background'} <span aria-hidden="true">↗</span></a>`
+    : `<p class="track-description">${e(r.description)}</p>${r.listeningNote?`<section class="listening-note"><h3>Behind the song</h3><p>${e(r.listeningNote)}</p></section>`:''}${r.credits?`<p class="pick-credits">${e(r.credits)}</p>`:''}${featuredLines(r)}${player(r)}${lyricNotes(r)}${song.path?`<p class="song-page-link"><a class="underlink" href="${song.path}">More about “${e(r.track)}” <span aria-hidden="true">↗</span></a></p>`:''}`;
   return `<section class="track-page${song.ready?' track-hub':''}" id="${trackAnchor(r)}" aria-labelledby="${titleId}">${summary}<div class="track-reading">${reading}</div></section>`;
 }
-function songSources(r, artist) {
-  const list = [{url:r.source,label:r.sourceName,language:r.sourceLanguage},...(r.lyricNotes?[r.lyricNotes.source]:[]),...backgroundSources(r),{url:artist.artistSource,label:artist.artistSourceName,language:artist.artistSourceLanguage}];
-  return list.filter((source,i)=>list.findIndex(other=>other.url===source.url)===i);
+// The release link is beside the cover. Notes cite their sources in place.
+function furtherReading(artist, tracks, inlineNotes) {
+  const shown = new Set(tracks.flatMap(track => [track.source, track.url]));
+  for (const notes of inlineNotes) {
+    shown.add(notes.source.url);
+    for (const source of notes.backgroundSources || []) shown.add(source.url);
+  }
+  const sources = [
+    {url:artist.artistSource,label:artist.artistSourceName,language:artist.artistSourceLanguage},
+    ...tracks.flatMap(backgroundSources),
+  ];
+  return sources.filter(({url}) => {
+    if (shown.has(url)) return false;
+    shown.add(url);
+    return true;
+  });
+}
+function readingFooter(sources) {
+  const title = sources.length ? 'Sources &amp; further reading' : 'Credits &amp; corrections';
+  const items = sources.map(({url,label,language}) => `<li>${sourceLink(url,label,language)}</li>`).join('');
+  return `<section class="page-sources" aria-labelledby="sources-title"><h2 id="sources-title">${title}</h2>${items ? `<ul>${items}</ul>` : ''}<p>Corrections welcome at <a href="mailto:${site.email}">${site.email}</a>.</p><p><a href="/about/#image-credits">Image credits</a></p></section><a class="underlink back-to-shelf" href="/artists/">All artists <span aria-hidden="true">↗</span></a>`;
 }
 function songMain(r) {
-  const status = songPageStatus(r);
   const artist = findArtist(artistId(r));
+  const sources = furtherReading(artist, [r], r.lyricNotes ? [r.lyricNotes] : []);
   const guests = (r.featuredArtistIds || []).map(findArtist);
   const moreSongs = [...all.filter(track=>artistId(track)===artistId(r)&&track!==r).sort((a,b)=>Number(b.id===b.primaryTrackId)-Number(a.id===a.primaryTrackId)),...all.filter(track=>track.featuredArtistIds?.includes(artistId(r)))];
   const portrait = features.find(f=>f.id===artistId(r) && f.kind==='portrait');
@@ -280,35 +297,34 @@ function songMain(r) {
     ['Release',releaseLine(r)],
     ['This recording',e(r.performance || `${videoLabel(r)} · ${r.channel}`)],
   ].filter(Boolean);
-  const sections = [['listen','Listen'],['credits','Credits & release'],r.listeningNote&&['background','Background'],r.lyricNotes&&['lyrics',r.lyricNotes.translation&&!r.lyricNotes.paragraphs.length?'English adaptation':notesWords(r).section],['similar','Similar songs'],['about-artist',`About ${r.artist}`]].filter(Boolean);
+  const sections = [['listen','Listen'],['credits','Credits & release'],r.listeningNote&&['background','Background'],r.lyricNotes&&['lyrics',r.lyricNotes.translation&&!r.lyricNotes.paragraphs.length?'English adaptation':notesWords(r).section],['similar','Similar songs'],['about-artist',`About ${r.artist}`],sources.length&&['sources-title','Sources']].filter(Boolean);
   const similar = similarSongs(r, catalogue, {guides});
   return `<main id="main" class="wrap artist-page song-page" data-song-page="${r.id}"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">indiek</a><span aria-hidden="true">/</span><a href="/artists/">Artists</a><span aria-hidden="true">/</span><a href="${artistPath(r)}">${e(r.artist)}</a></nav>
   <header class="artist-heading song-heading"><p class="eyebrow">SONG / ${e(r.artist)} / <span lang="ko">${e(r.korean)}</span></p><h1>${e(r.track)}${r.koreanTitle?`<span class="song-korean" lang="ko">${e(r.koreanTitle)}</span>`:''}</h1><p class="artist-lead">${e(r.description)}</p>${shareControl()}<nav class="artist-sections" aria-label="On this song page">${sections.map(([id,label])=>`<a href="#${id}">${e(label)} ↓</a>`).join('')}</nav></header>
-  <section class="track-page" id="listen" aria-labelledby="listen-title"><div class="track-summary">${coverHTML(media,r,{priority:true,sizes:'(max-width: 760px) 45vw, 300px',className:'detail-cover'})}<p class="eyebrow">${e(r.genre)} / ${r.year}</p><h2 id="listen-title" class="sr-only">Listen to ${e(r.track)}</h2><p class="record-format mono">${videoLabel(r)}</p>${r!==pick?saveButton(r,true):''}${releaseLink(r)}</div>
+  <section class="track-page" id="listen" aria-labelledby="listen-title"><div class="track-summary">${coverHTML(media,r,{priority:true,sizes:'(max-width: 760px) 45vw, 300px',className:'detail-cover'})}<p class="eyebrow">${e(r.genre)} / ${r.year}</p><h2 id="listen-title" class="sr-only">Listen to ${e(r.track)}</h2>${r!==pick?saveButton(r,true):''}${releaseLink(r)}</div>
   <div class="track-reading">${player(r)}
     <section class="song-facts" id="credits" aria-labelledby="credits-title"><p class="eyebrow">CREDITS &amp; RELEASE</p><h2 id="credits-title">About the recording</h2><dl>${facts.map(([term,value])=>`<div><dt>${term}</dt><dd>${value}</dd></div>`).join('')}</dl></section>
-    ${r.listeningNote?`<section class="listening-note" id="background" aria-labelledby="background-title"><p class="eyebrow">BACKGROUND</p><h2 id="background-title">A little background</h2><p>${e(r.listeningNote)}</p><ul class="song-source-list">${backgroundSources(r).map(source=>`<li>${sourceLink(source.url,source.label,source.language)}</li>`).join('')}</ul></section>`:''}
+    ${r.listeningNote?`<section class="listening-note" id="background" aria-labelledby="background-title"><h2 id="background-title">Behind the song</h2><p>${e(r.listeningNote)}</p></section>`:''}
     ${lyricNotes(r,{id:'lyrics',level:2})}${albumLinks(r,'lyrics')}
   </div></section>
   <section class="related-listening song-similar" id="similar" aria-labelledby="similar-title"><p class="eyebrow">SIMILAR SONGS</p><h2 id="similar-title">Three more to try.</h2><div class="related-tracks">${similar.map(({track,note,guide})=>`<article data-similar-song="${track.id}"><a href="${readingPath(track)}"><h3>${e(track.artist)}</h3><span>${e(track.track)} / ${videoLabel(track)}</span><p>${e(note)}</p>${guide?`<span class="similar-reason mono">${guide.selection==='curated'?'SUGGESTED IN':'ALSO IN'} ${e(guide.title.toUpperCase())}</span>`:''}</a><div class="guide-track-controls"><button class="underlink" data-load-player="${track.id}" data-js-only hidden>Agree &amp; play</button>${track!==pick?saveButton(track,true):''}</div></article>`).join('')}</div></section>
   <section class="song-artist${portrait?' song-artist-with-photo':''}" id="about-artist" aria-labelledby="about-artist-title">${portrait?`<figure>${imageHTML(media,portrait.image,portrait.alt,{sizes:'(max-width: 760px) 40vw, 280px',style:`object-position:${portrait.position}`})}<figcaption>${photoCredit(portrait.image) || '<a href="/about/#image-credits">Image credits</a>'}</figcaption></figure>`:''}<div><p class="eyebrow">ABOUT THE ARTIST / <span lang="ko">${e(r.korean)}</span></p><h2 id="about-artist-title">${e(r.artist)}</h2><p>${e(artist.artistIntro)}</p>${artist.biography?`<p>${e(artist.biography)}</p>`:''}
     ${moreSongs.length?`<h3>More from ${e(r.artist)}</h3><ul class="song-list">${moreSongs.map(track=>`<li><a href="${readingPath(track)}">${e(track.track)}${artistId(track)!==artistId(r)?` <span>with ${e(track.artist)}</span>`:''} <span aria-hidden="true">↗</span></a></li>`).join('')}</ul>`:''}
+    ${artistStoryLink(r)}
     <a class="underlink" href="${artistPath(r)}">Meet ${e(r.artist)} <span aria-hidden="true">↗</span></a></div></section>
-  ${requestPrompt(`Is there something more you’d like to know about “${e(r.track)}”?`,`track=${r.id}`)}
-  <section class="page-sources" aria-labelledby="sources-title"><h2 id="sources-title">Sources & further reading</h2><ul>${songSources(r,artist).map(source=>`<li>${sourceLink(source.url,source.label,source.language)}</li>`).join('')}</ul><p>These are independent listening notes, not an interview or an official artist statement. For a correction, email <a href="mailto:${site.email}">${site.email}</a>.</p><p><a href="/about/#image-credits">Image credits</a></p></section><a class="underlink back-to-shelf" href="${artistPath(r)}">All about ${e(r.artist)} <span aria-hidden="true">↗</span></a></main>`;
+  ${requestPrompt(`Curious about “${e(r.track)}”?`,`track=${r.id}`)}
+  ${readingFooter(sources)}</main>`;
 }
 function songMeta(r) {
   const korean = r.koreanTitle ? ` (${searchKoreanTitle(r)})` : '';
-  const adaptation = r.lyricNotes?.translation && !r.lyricNotes.paragraphs.length;
-  // Grade B songs have no lyric notes yet, so their titles promise only what the page holds.
-  const explained = r.lyricNotes?.paragraphs?.length;
-  const lead = adaptation ? 'English adaptation' : explained ? notesWords(r).title : '';
-  const covers = lead ? `${lead}${r.listeningNote ? ' & background' : ''}` : [r.listeningNote && 'background', r.credits && 'credits'].filter(Boolean).join(' & ') || 'release details';
-  const parts = [adaptation ? 'An English adaptation' : explained && notesWords(r).meta, r.credits && 'credits', r.listeningNote && 'background', 'release details'].filter(Boolean);
-  parts[0] = parts[0][0].toUpperCase() + parts[0].slice(1);
+  // Only name material that appears on this particular song page.
+  const hasNotes = r.lyricNotes?.paragraphs?.length;
+  let covers = [r.listeningNote && 'background', r.credits && 'credits'].filter(Boolean).join(' & ') || 'release details';
+  if (r.lyricNotes?.translation) covers = hasNotes ? 'lyric notes & English adaptation' : 'English adaptation';
+  else if (hasNotes) covers = r.instrumental && r.listeningNote ? 'music notes & background' : notesWords(r).title;
   return {
     title:`${r.artist} — ${searchTrackName(r)}${korean}: ${covers} | indiek`,
-    description:`${r.description} ${parts.length > 1 ? `${parts.slice(0,-1).join(', ')} and ${parts.at(-1)}` : parts[0]}.`,
+    description:r.description,
   };
 }
 function collaborations(r) {
@@ -327,7 +343,7 @@ function byline(editorial) {
 }
 function related(r) {
   const next = relatedRecords(r,guides);
-  return `<section class="related-listening" aria-labelledby="related-title"><p class="eyebrow">WHERE TO NEXT</p><h2 id="related-title">More music you might like.</h2><div class="related-tracks">${next.records.map(other=>`<a href="${artistPath(other)}"><strong>${e(other.artist)}</strong><span>${e(other.track)}</span></a>`).join('')}</div><p class="related-guide-links">${next.guides.map(g=>`<a class="underlink" href="${guidePath(g)}">${e(g.title)} ↗</a>`).join('')}</p></section>`;
+  return `<section class="related-listening" aria-labelledby="related-title"><p class="eyebrow">WHERE TO NEXT</p><h2 id="related-title">More to hear.</h2><div class="related-tracks">${next.records.map(other=>`<a href="${artistPath(other)}"><strong>${e(other.artist)}</strong><span>${e(other.track)}</span></a>`).join('')}</div><p class="related-guide-links">${next.guides.map(g=>`<a class="underlink" href="${guidePath(g)}">${e(g.title)} ↗</a>`).join('')}</p></section>`;
 }
 // Reader requests and listener polls use the optional /api/; without it these stay plain pages.
 function requestPrompt(question, query) {
@@ -340,23 +356,23 @@ function requestMain() {
   return `<main id="main" class="wrap prose-page request-page" data-request-page>
   <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">indiek</a><span aria-hidden="true">/</span><span>Requests</span></nav>
   <p class="eyebrow">READER REQUESTS</p><h1>What should we write about next?</h1>
-  <p class="prose-lead">Ask for a song to be explained or an artist to be introduced, whether they’re on indiek already or not yet.</p>
+  <p class="prose-lead">Suggest an artist you’d like to read about or a song you’ve been wondering about.</p>
   <p class="request-fallback" data-request-fallback>The request form needs JavaScript. You can also email <a href="mailto:${site.email}">${site.email}</a>.</p>
   <div class="request-status" data-js-only hidden><p data-request-status role="status"></p><button class="underlink" data-request-retry hidden>Try again</button></div>
   <form class="request-form" data-request-form aria-label="Send a request" novalidate hidden>
     <fieldset class="request-kind"><legend>What would you like to read about?</legend>
       <label><input type="radio" name="type" value="song" checked><span><strong>A song</strong><small>What it’s about, or the story behind it</small></span></label>
-      <label><input type="radio" name="type" value="artist"><span><strong>An artist</strong><small>An introduction, or more about them</small></span></label>
+      <label><input type="radio" name="type" value="artist"><span><strong>An artist</strong><small>Their music and how they got started</small></span></label>
     </fieldset>
     <div class="request-field" data-request-for="song"><label for="request-track">A song already on indiek <span>(optional)</span></label><select id="request-track"><option value="">None, I’ll name it below</option>${tracks.map(r=>`<option value="${r.id}">${e(r.artist)} — ${e(r.track)}</option>`).join('')}</select></div>
     <div class="request-field" data-request-for="artist" hidden><label for="request-artist">An artist already on indiek <span>(optional)</span></label><select id="request-artist"><option value="">None, I’ll name them below</option>${people.map(r=>`<option value="${artistId(r)}">${e(r.artist)}${r.korean&&r.korean!==r.artist?` (${e(r.korean)})`:''}</option>`).join('')}</select></div>
     <div class="request-field"><label for="request-text">Your note</label><p class="request-hint" id="request-hint" data-request-hint></p><textarea id="request-text" rows="3" aria-describedby="request-hint request-rules request-count" autocomplete="off"></textarea><p class="request-count mono" id="request-count" data-request-count>0 / ${requestTextLimit}</p></div>
-    <p class="request-rules" id="request-rules">There’s no contact field, so we can’t reply. Links, email addresses and phone numbers aren’t accepted; please leave out personal details.</p>
+    <p class="request-rules" id="request-rules">No links, email addresses or phone numbers, please. Leave out any other personal details too. We can’t reply to requests here.</p>
     <button type="submit" class="room-button">Send request <span aria-hidden="true">↗</span></button>
     <p class="request-message" data-request-message role="status"></p>
   </form>
-  <div class="request-done" data-request-done hidden><h2 data-request-done-title tabindex="-1">Thank you. Your request has reached indiek.</h2><p>We can’t reply, but a page written in response may mention that readers asked for it, without naming anyone.</p><button class="underlink" data-request-again>Send another request</button></div>
-  <section id="how-requests-work"><h2>How requests work.</h2><p>A request holds the song or artist you chose and your note, with the time it arrived. Requests are reviewed by indiek and never published as written. Declined requests are deleted within 30 days of review. <a href="/privacy-and-terms/#participation">More on how requests are stored</a>.</p><p>For corrections, or anything that needs an answer, email <a href="mailto:${site.email}">${site.email}</a>.</p></section>
+  <div class="request-done" data-request-done hidden><h2 data-request-done-title tabindex="-1">Thanks for the suggestion.</h2><p>If we write about it, we may mention that a reader asked. We won’t name anyone.</p><button class="underlink" data-request-again>Send another request</button></div>
+  <section id="how-requests-work"><h2>How requests work.</h2><p>We receive your note, your selection and the time you sent it. We review each request and never publish it as written. We delete declined requests within 30 days of review. <a href="/privacy-and-terms/#participation">More on how requests are stored</a>.</p><p>For corrections, or anything that needs an answer, email <a href="mailto:${site.email}">${site.email}</a>.</p></section>
   <p class="prose-back"><a class="underlink" href="/artists/">Browse the artists <span aria-hidden="true">↗</span></a></p></main>`;
 }
 function pollMain(poll) {
@@ -378,7 +394,7 @@ function pollMain(poll) {
   <div class="poll-status" data-js-only hidden><p data-poll-status-text role="status" tabindex="-1">Checking whether voting is open…</p><button class="underlink" data-poll-retry hidden>Try again</button></div>
   <section class="poll-results" data-poll-results aria-labelledby="poll-results-title" hidden><p class="eyebrow">RESULTS</p><h2 id="poll-results-title">The listeners’ picks.</h2><p class="poll-ballots mono" data-poll-ballots></p><ol class="poll-result-list" data-poll-result-rows></ol><p class="poll-empty" data-poll-empty hidden>No votes were cast in this poll.</p></section>
   <section class="poll-ballot" data-poll-ballot aria-labelledby="poll-songs-title">
-    <div class="poll-list-heading"><p class="eyebrow">THE SONGS / ${choices.length}</p><h2 id="poll-songs-title">${everySong?'Every song in the journal.':'The songs.'}</h2><p>Play a song in the shared player, or read about it first. Only songs introduced on indiek can be chosen; to suggest another, <a href="/request/">send a request</a>.</p></div>
+    <div class="poll-list-heading"><p class="eyebrow">THE SONGS / ${choices.length}</p><h2 id="poll-songs-title">${everySong?'Every song in the journal.':'The songs.'}</h2><p>Voting is limited to the songs listed here. To suggest another song, <a href="/request/">send a request</a>.</p></div>
     ${youtubeConsentHTML()}
     <fieldset><legend class="sr-only">Choose up to ${countWord(max)} ${songs(max)}</legend><ol class="poll-choices">${rows}</ol></fieldset>
     <form class="poll-actions" id="poll-ballot" aria-label="Your picks" data-poll-form data-poll-actions novalidate hidden><p class="poll-count mono" data-poll-count role="status" hidden></p><button type="submit" class="room-button" data-poll-submit disabled>Send my picks <span aria-hidden="true">↗</span></button><p class="poll-message" data-poll-message role="status"></p></form>
@@ -389,16 +405,16 @@ function pollMain(poll) {
 const home = renderHome(homeConfig,{catalogue,media,entries,updates,preview,photoCredit,guideCards,storyHome:storyView.home,template:name=>read(`site/templates/${name}`)});
 // WebSite data gives search engines the site name and the same description as the home metadata.
 page('/',homeConfig.title,homeConfig.description,home,'home-page',null,{structured:[{'@type':'WebSite','@id':`${site.url}/#website`,name:site.name,url:`${site.url}/`,description:homeConfig.description,inLanguage:'en'}]});
-page('/stories/','Stories | indiek','Stories about Korean music: the choices behind a song, the people around it, and where to listen next.',storyView.index);
+page('/stories/','Stories | indiek','Stories about Korean music, the musicians who make it and the listeners who pass it on.',storyView.index);
 for(const s of pageStories){
   const author=authors.find(a=>a.id===s.authorId);
   page(storyPath(s),`${s.title} | indiek`,s.description,storyView.article(s),'story-detail',{author:author.name,authorType:author.type,authorURL:author.url,published:s.published,updated:s.updated},{noindex:s.unlisted,shareLabel:s.category==='Listener Stories'?s.category:undefined});
   if(!s.unlisted) promotionItems.push(storyPromotion(s));
 }
 
-page('/artists/','Korean artists A–Z | indiek','Browse Korean bands and solo artists, find a song and get to know the people behind it. Artist stories and official recordings, with more to come.',`<main id="main" class="wrap artist-directory" data-artist-directory>
+page('/artists/','Korean artists A–Z | indiek','Korean bands and solo artists from A to Z, with a song to get to know each one.',`<main id="main" class="wrap artist-directory" data-artist-directory>
   <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">indiek</a><span aria-hidden="true">/</span><span>Artists</span></nav>
-  <header class="guide-heading"><p class="eyebrow">${artists.length} ARTISTS AND COUNTING</p><h1>Meet the artists.</h1><p class="guide-lead">Bands, songwriters and voices from Korea. A song from each, a little of their story, and more to come.</p></header>
+  <header class="guide-heading"><p class="eyebrow">${artists.length} ARTISTS</p><h1>Meet the artists.</h1><p class="guide-lead">A song for each name, from debut singles to live favourites.</p></header>
   <div class="directory-controls" data-js-only hidden><label for="artist-query">Find an artist or song</label><input id="artist-query" type="search" enterkeyhint="search" placeholder="Name or song, in English or Korean" autocomplete="off" aria-controls="artist-grid" spellcheck="false"><div class="filter-bar"><div class="filters" role="group" aria-label="Filter by artist type"><button data-directory-filter="all" aria-pressed="true" aria-controls="artist-grid">All artists</button><button data-directory-filter="bands" aria-pressed="false" aria-controls="artist-grid">Bands</button><button data-directory-filter="solo" aria-pressed="false" aria-controls="artist-grid">Solo artists</button></div><button class="directory-reset" data-directory-reset hidden>Reset filters</button></div></div>
   <div class="directory-summary"><p class="mono" id="artist-result-count" tabindex="-1" role="status" aria-live="polite" aria-atomic="true">${artists.length} artists · A–Z</p><a class="underlink" href="/notes/first-listens/">Try a listening guide <span aria-hidden="true">↗</span></a></div>
   <p id="artist-empty" class="directory-empty" hidden>No artists found. Try another name or reset the filters.</p>
@@ -409,19 +425,23 @@ page('/artists/','Korean artists A–Z | indiek','Browse Korean bands and solo a
 for(const r of artists) {
   const artistTracks = [r, ...all.filter(track=>artistId(track)===artistId(r) && track.id!==r.id)];
   const feature=features.find(f=>f.id===artistId(r) && f.kind==='portrait');
-  const sourceList=[{url:r.source,label:r.sourceName,language:r.sourceLanguage},{url:r.artistSource,label:r.artistSourceName,language:r.artistSourceLanguage},...(r.extraSources||[]),...artistTracks.slice(1).flatMap(track=>[{url:track.source,label:track.sourceName,language:track.sourceLanguage},...(track.extraSources||[])])];
-  const sources=sourceList.filter((source,i)=>sourceList.findIndex(other=>other.url===source.url)===i);
+  const featureLink=albumLinks(r,'profile') || artistStoryLink(r);
+  const hasSongPage = songPageStatus(r).ready;
+  const songsWithPages = artistTracks.filter(songPath);
+  const notesLabel = r.lyricNotes?.translation ? 'English adaptation' : notesWords(r).section;
+  const inlineNotes=artistTracks.filter(track=>!songPageStatus(track).ready && track.lyricNotes).map(track=>track.lyricNotes);
+  const sources=furtherReading(r, artistTracks, inlineNotes);
   const main=`<main id="main" class="wrap artist-page"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">indiek</a><span aria-hidden="true">/</span><a href="/artists/">Artists</a></nav>
-  <header class="artist-heading"><p class="eyebrow">MEET THE ARTIST / <span lang="ko">${e(r.korean)}</span></p><h1>${e(r.artist)}</h1><p class="artist-lead">${e(r.artistIntro)}</p>${byline(r.editorial)}${shareControl()}${r.lyricNotes?`<nav class="artist-sections" aria-label="On this artist page"><a href="#listen">Listen ↓</a><a href="#lyrics">${r.lyricNotes.translation?'English adaptation':notesWords(r).section} ↓</a>${(r.performances||[]).map(video=>`<a href="#${video.id}">Full live session ↓</a>`).join('')}</nav>`:''}${artistTracks.some(songPath)?`<nav class="artist-song-pages" aria-label="Song pages for ${e(r.artist)}"><span class="mono">SONG PAGES</span>${artistTracks.filter(songPath).map(track=>`<a href="${songPath(track)}">${e(track.track)} <span aria-hidden="true">↗</span></a>`).join('')}</nav>`:''}</header>
+  <header class="artist-heading"><p class="eyebrow">MEET THE ARTIST / <span lang="ko">${e(r.korean)}</span></p><h1>${e(r.artist)}</h1><p class="artist-lead">${e(r.artistIntro)}</p>${byline(r.editorial)}${shareControl()}${r.lyricNotes?`<nav class="artist-sections" aria-label="Listen and read"><a href="#listen">Listen ↓</a><a href="${hasSongPage?lyricsPath(r):'#lyrics'}">${notesLabel} ${hasSongPage?'↗':'↓'}</a>${(r.performances||[]).map(video=>`<a href="#${video.id}">Full live session ↓</a>`).join('')}</nav>`:''}${songsWithPages.length>1?`<nav class="artist-song-pages" aria-label="Song pages for ${e(r.artist)}"><span class="mono">SONGS</span>${songsWithPages.map(track=>`<a href="${songPath(track)}">${e(track.track)} <span aria-hidden="true">↗</span></a>`).join('')}</nav>`:''}</header>
   ${feature?`<figure class="artist-portrait">${imageHTML(media,feature.image,feature.alt,{priority:true,sizes:'(max-width: 760px) 92vw, 960px',style:`object-position:${feature.position}`})}<figcaption>${e(rights.images.find(image=>image.file===feature.image)?.caption || 'Artist photograph.')} ${photoCredit(feature.image) || '<a href="/about/#image-credits">Image credits</a>'}</figcaption></figure>`:''}
-  ${r.biography?`<div class="artist-extra"><p>${e(r.biography)}</p>${albumLinks(r,'profile')}</div>`:''}
+  ${r.biography || featureLink ? `<div class="artist-extra">${r.biography?`<p>${e(r.biography)}</p>`:''}${featureLink}</div>`:''}
   ${artistTracks.map((track,i)=>trackSection(track,artistTracks.findIndex(other=>other.image===track.image)===i)).join('\n  ')}
   ${performances(r)}
   ${collaborations(r)}
   ${r.moreTracks?`<div class="more-listening">${moreTracks(r)}</div>`:''}
   ${related(r)}
-  ${requestPrompt(`Would you like to read more about ${e(r.artist)}, or about music that isn’t on indiek yet?`,`artist=${artistId(r)}`)}
-  <section class="page-sources" aria-labelledby="sources-title"><h2 id="sources-title">Sources & further reading</h2><ul>${sources.map(s=>`<li>${sourceLink(s.url,s.label,s.language)}</li>`).join('')}</ul><p>These are independent listening notes, not an interview or an official artist statement. For a correction, email <a href="mailto:${site.email}">${site.email}</a>.</p><p><a href="/about/#image-credits">Image credits</a></p></section><a class="underlink back-to-shelf" href="/artists/">All artists <span aria-hidden="true">↗</span></a></main>`;
+  ${requestPrompt(`What else would you like to know about ${e(r.artist)}?`,`artist=${artistId(r)}`)}
+  ${readingFooter(sources)}</main>`;
   const search = artistSearchMeta(r, artistTracks);
   page(artistPath(r),search.title,search.description,main,'detail-page',r.editorial,{shareTitle:`${r.artist} — ${r.track}`,structured:artistStructuredData(r, artistTracks)});
   promotionItems.push({id:artistId(r),kind:'artist',title:`${r.artist} — ${r.track}`,path:artistPath(r),description:r.description,artistIds:[artistId(r)],image:shareImagePath(artistPath(r)),altText:`indiek listening notes: ${r.artist} — ${r.track}. Typographic card.`});
@@ -431,9 +451,9 @@ for (const r of all.filter(songPath)) {
   page(songPath(r),meta.title,meta.description,songMain(r),'detail-page song-detail',null,{shareTitle:`${r.artist} — ${r.track}`,shareLabel:'Song notes',structured:songStructuredData(r,site.url),noindex:!songPageStatus(r).ready});
 }
 const prose=(eyebrow,title,body)=>`<main id="main" class="wrap prose-page"><p class="eyebrow">${eyebrow}</p><h1>${title}</h1>${body}<p class="prose-back"><a class="underlink" href="/#records">Back to the music <span aria-hidden="true">↗</span></a></p></main>`;
-page('/notes/first-listens/','Listening guides | indiek','Korean music grouped around live performances, guitars and voices, with an introductory guide for new listeners.',`<main id="main" class="wrap guide-hub">
+page('/notes/first-listens/','Listening guides | indiek','Korean indie music on stage and on record, with guides to bands, solo artists and singers.',`<main id="main" class="wrap guide-hub">
   <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">indiek</a><span aria-hidden="true">/</span><span>Listening guides</span></nav>
-  <header class="guide-heading"><p class="eyebrow">${artists.length} ARTISTS / ${guides.length} GUIDES</p><h1>Find your way in.</h1><p class="guide-lead">A few ways to browse the music here: live performances, guitar songs or a voice that catches your ear. There’s an introductory guide too, if you’re new to Korean music.</p></header>
+  <header class="guide-heading"><p class="eyebrow">${artists.length} ARTISTS / ${guides.length} GUIDES</p><h1>Find your way in.</h1><p class="guide-lead">A club show in Hongdae, a voice from a favourite drama, a guitar in a four-piece band. Any one of them could be a first listen.</p></header>
   ${shareControl()}${guideCards('h2')}<a class="underlink back-to-shelf" href="/#notes">Back to the journal <span aria-hidden="true">↗</span></a></main>`);
 
 for (const guide of guides) {
@@ -442,13 +462,13 @@ for (const guide of guides) {
   const portrait = portraits.find(f=>f.id===guide.cardImageArtistId) || portraits[0];
   page(guidePath(guide),guide.seoTitle || `${guide.title} — Listening guide | indiek`,guide.seoDescription || guide.description,`<main id="main" class="wrap guide-page" data-guide-page="${guide.id}">
     <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">indiek</a><span aria-hidden="true">/</span><a href="/notes/first-listens/">Listening guides</a></nav>
-    <header class="guide-heading${portrait?' guide-heading-with-cover':''}"><div><p class="eyebrow">LISTENING GUIDE / ${members.length} ${members.length===1?'TRACK':'TRACKS'}</p><h1>${e(guide.title)}</h1><p class="guide-lead">${e(guide.intro)}</p>${byline(guide.editorial)}${shareControl()}</div>${portrait?`<figure>${imageHTML(media,portrait.image,portrait.alt,{priority:true,sizes:'(max-width: 760px) 100px, 240px',className:'guide-portrait',style:`object-position:${portrait.position}`})}<figcaption><span>In this guide</span><br><a href="${artistPath(portrait)}">${e(findArtist(portrait.id).artist)}</a>${photoCredit(portrait.image)}</figcaption></figure>`:''}</header>
+    <header class="guide-heading${portrait?' guide-heading-with-cover':''}"><div><p class="eyebrow">LISTENING GUIDE / ${members.length} ${members.length===1?'TRACK':'TRACKS'}</p><h1>${e(guide.title)}</h1><p class="guide-lead">${e(guide.intro)}</p>${byline(guide.editorial)}${shareControl()}</div>${portrait?`<figure>${imageHTML(media,portrait.image,portrait.alt,{priority:true,sizes:'(max-width: 760px) 100px, 240px',className:'guide-portrait',style:`object-position:${portrait.position}`})}<figcaption><a href="${artistPath(portrait)}">${e(findArtist(portrait.id).artist)}</a>${photoCredit(portrait.image)}</figcaption></figure>`:''}</header>
     <div class="guide-essay">${(guide.paragraphs||[]).map(text=>`<p>${e(text)}</p>`).join('')}</div>
     ${guide.selection==='curated'?guideContents(guide):''}
     ${youtubeConsentHTML()}
     <ol class="guide-tracks" id="guide-tracks" aria-label="Tracks in this guide">${guide.records.map((r,i)=>guideTrack(r,i,guide)).join('')}</ol>
     ${guideCatalogue(guide)}
-    ${guide.sources?`<section class="guide-sources" id="guide-sources"><h2>Sources & song context</h2><ul>${guide.sources.map(source=>`<li><a href="${e(source.url)}">${e(source.label)}</a></li>`).join('')}</ul><p>The artist pages link to the interviews, release notes and other sources behind these stories.</p></section>`:''}
+    ${guide.sources?`<section class="guide-sources" id="guide-sources"><h2>Sources & song context</h2><ul>${guide.sources.map(source=>`<li><a href="${e(source.url)}">${e(source.label)}</a></li>`).join('')}</ul></section>`:''}
     <nav class="guide-next" id="guide-next" aria-label="Other listening guides"><h2>Keep exploring.</h2><div>${guides.filter(other=>other.id!==guide.id).map(other=>`<a class="underlink" href="${guidePath(other)}">${e(other.title)} <span aria-hidden="true">↗</span></a>`).join('')}</div></nav>
     <a class="underlink back-to-shelf" href="/notes/first-listens/">All listening guides <span aria-hidden="true">↗</span></a></main>`,'',guide.editorial,{shareTitle:guide.title});
   if(guide.status!=='draft')promotionItems.push({id:guide.id,kind:'guide',title:guide.title,path:guidePath(guide),description:guide.description,artistIds:[...new Set(members.map(artistId))],image:shareImagePath(guidePath(guide)),altText:`indiek listening guide: ${guide.title}. Typographic card.`});
@@ -457,9 +477,14 @@ for (const guide of guides) {
 for (const poll of pagePolls) {
   page(pollPath(poll),`${poll.title} | indiek`,poll.description,pollMain(poll),'poll-detail',null,{shareTitle:poll.title,shareLabel:'Listener poll',noindex:poll.status==='draft'});
 }
-page('/request/','Request a song or artist | indiek','Ask indiek to explain a song or introduce an artist, whether they’re on indiek already or not yet. No account or email address needed.',requestMain(),'request-detail',null,{shareTitle:'What should we write about next?',shareLabel:'Reader requests'});
+page('/request/','Request a song or artist | indiek','Suggest a song or artist for indiek to write about. No account or email address needed.',requestMain(),'request-detail',null,{shareTitle:'What should we write about next?',shareLabel:'Reader requests'});
 
-page('/about/','About & contact | indiek','Korean artists and songs I wish more people knew. A personal music selection, with room for new discoveries. Get in touch at hello@indiek.com.',prose('A NOTE FROM INDIEK','Good music travels.',`<p class="prose-lead">Korean artists and songs I wish more people knew.</p><section><h2>Why I made indiek.</h2><p>I wanted a place to share music I like with people who might not have heard it. There are bands and solo artists here, from indie and folk to pop, hip-hop and R&amp;B.</p><p>I add to the selection as I find more music. A song doesn’t have to be new to belong here. Alongside the recordings and live clips, there’s a little about the artists and the stories behind their songs.</p><p>indiek is not affiliated with the featured artists, their labels, YouTube or Apple Music.</p></section><section id="editorial"><h2>How the stories are made.</h2><p>For features credited to indiek, we use AI to research sources, draft articles and run factual and editorial checks. We also use it for some illustrations. Each feature links to its sources, and we welcome corrections.</p><p>We distinguish reported information from interpretation. We do not invent interviews, personal listening memories or visits to a show. An existing interview stays credited to its original publication. A date changes when a story is actually updated, not to make an older article look new.</p><p>Guest contributions carry the contributor’s own name and a description of their involvement. Sources and image credits are part of the editing process; a public photograph is not automatically licensed for reuse.</p></section><section id="contribute"><h2>Have a story in mind?</h2><p>We welcome ideas about music from Korea: a song with an unexpected history, a small scene worth understanding, or a question you have spent time exploring. Send a short pitch, the angle and any relevant writing samples to <a href="mailto:${site.email}?subject=Story%20pitch">${site.email}</a>.</p><p>Please tell us what you have researched or experienced yourself and disclose any involvement with the artists. We will discuss editing, credits, rights and any terms before accepting a contribution. Sending a pitch does not transfer your rights or guarantee publication.</p></section><section id="contact"><h2>Get in touch.</h2><p>For questions, factual corrections, credit updates, or requests concerning an image or other content, email <a href="mailto:${site.email}">${site.email}</a>.</p><p>To suggest a song or artist for indiek to write about, you can also use the <a href="/request/">request form</a>. It needs no email address, so it can’t be answered.</p><p>Include the page address and the material you are referring to. For an image request, please describe your connection to the work. Please avoid sending sensitive personal documents in an initial message.</p></section><section id="image-credits"><h2>Image credits.</h2><p>Artist photographs and release artwork belong to their respective rights holders. The links below identify the sources of images used in the journal. Source credit does not itself grant permission to reuse an image.</p><ul class="credit-list">${rights.images.map(image=>`<li id="${creditId(image.file)}"><strong>${e(image.label)}</strong><br>${sourceLink(image.source,image.credit,image.language)}${image.license?` · ${image.licenseUrl?out(image.licenseUrl,image.license):e(image.license)}<br>${e(image.changes)}`:""}</li>`).join('')}</ul><p>The indiek sharing graphics are original typography. Barlow Condensed, DM Sans and IBM Plex Mono are used under the SIL Open Font License.</p></section>`));
+page('/about/','About & contact | indiek','Why I started indiek, how the magazine is made and how to pitch a story or send a correction.',prose('A NOTE FROM INDIEK','Good music travels.',`<p class="prose-lead">Korean artists and songs I wish more people knew.</p>
+<section><h2>Why I made indiek.</h2><p>I wanted a place to share music I like with people who might never have heard it. A song can be years old and still be new to someone.</p><p>That’s how a folk song, a live set in a small club and a voice from a TV drama can all end up here together.</p><p>indiek is not affiliated with the featured artists, their labels, YouTube or Apple Music.</p></section>
+<section id="editorial"><h2>How the stories are made.</h2><p>For stories credited to indiek, we use AI to research sources, draft articles and check facts and wording. We also use it for some illustrations.</p><p>We link to our sources and credit interviews to the publications that conducted them. Our readings of songs are our own.</p><p>Guest writers tell their stories under their own names or pen names. We label any sections added by indiek and mark revisions with an updated date.</p></section>
+<section id="contribute"><h2>Have a story in mind?</h2><p>How did you find a song you still play years later? Is there a local music scene you know well? Send a short pitch about music from Korea to <a href="mailto:${site.email}?subject=Story%20pitch">${site.email}</a>. Writing samples are welcome.</p><p>Tell us what you’ve researched or experienced yourself and how you’re connected to any of the artists involved. We’ll discuss editing, credits, rights and terms before accepting a piece. Sending a pitch doesn’t transfer your rights or guarantee publication.</p></section>
+<section id="contact"><h2>Get in touch.</h2><p>For questions, corrections, credit updates or other requests, email <a href="mailto:${site.email}">${site.email}</a>. Include the page address and the material you’re writing about. For an image request, please explain your connection to the work. Please leave sensitive personal documents out of your first message.</p><p>To suggest a song or artist, use the <a href="/request/">request form</a>. Email us instead if you need a reply.</p></section>
+<section id="image-credits"><h2>Image credits.</h2><p>Artist photographs and release artwork belong to their respective rights holders. A credit does not grant permission to reuse an image.</p><ul class="credit-list">${rights.images.map(image=>`<li id="${creditId(image.file)}"><strong>${e(image.label)}</strong><br>${sourceLink(image.source,image.credit,image.language)}${image.license?` · ${image.licenseUrl?out(image.licenseUrl,image.license):e(image.license)}<br>${e(image.changes)}`:""}</li>`).join('')}</ul><p>The indiek sharing graphics are original typography. Barlow Condensed, DM Sans and IBM Plex Mono are used under the SIL Open Font License.</p></section>`));
 
 page('/privacy-and-terms/','Privacy & terms | indiek','How indiek uses browser storage, optional visit statistics, embedded YouTube players, listener polls and reader requests.',prose('HOW THIS SITE WORKS','Privacy & terms.',`<p class="policy-date mono">LAST UPDATED / 10 NOVEMBER 2026</p><p class="prose-lead">indiek is an independent music journal. Questions about these practices can be sent to <a href="mailto:${site.email}">${site.email}</a>.</p>
 <section><h2>Your saved tracks.</h2><p>When you save a track, its identifier is kept in this browser’s local storage. The list stays on this device and browser; indiek does not send it to an account or a server. It remains until you remove tracks or clear this site’s browser data.</p><p>To delete an entry, open Saved and choose Remove beside the track. Remove all entries to empty the list, or use your browser’s site-data controls to clear it entirely. If browser storage is unavailable, saving works only for the current page visit.</p><p>Search runs against the journal’s music catalogue in your browser. Search terms are not sent to a search service. The site does not include advertising trackers, account registration or a comment form.</p></section>

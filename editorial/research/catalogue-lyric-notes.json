@@ -1,8 +1,8 @@
 {
-  "checked": "2026-11-09",
+  "checked": "2026-12-17",
   "status": "reviewed-local",
   "readerQuestion": "What do the words contribute to each song, without needing a full English translation?",
-  "scope": "All 23 introduced tracks: the 20 previously reviewed notes/adaptation remain byte-identical; three new commentaries have separate factual and editorial passes in sondia-moneto-mrch.json.",
+  "scope": "The 23 tracks listed here. This pass covers 22 English commentaries and confirms the supplied adaptation of “Amor” is unchanged. The separate expansion ledger covers the other catalogue tracks.",
   "referenceChoices": [
     {
       "id": "sunwoojunga-kraze",
@@ -30,7 +30,7 @@
           "publisher": "Bugs",
           "lyricistCredit": "검정치마",
           "published": null,
-          "checked": "2026-10-21",
+          "checked": "2026-12-17",
           "supports": "Rain and the shared room; affection includes an unpolished appearance."
         }
       ],
@@ -39,7 +39,7 @@
     },
     {
       "trackId": "sunwoojunga",
-      "angle": "Someone who will go with you",
+      "angle": "There’s time to walk",
       "outline": [
         "Permission to cry and walk slowly; a return after leaving.",
         "Companionship accommodates exhaustion without claiming recovery."
@@ -50,7 +50,7 @@
           "publisher": "Bugs",
           "lyricistCredit": "선우정아, 곽은정",
           "published": null,
-          "checked": "2026-10-21",
+          "checked": "2026-12-17",
           "supports": "Permission to cry and walk slowly; a return after leaving."
         }
       ],
@@ -59,7 +59,7 @@
     },
     {
       "trackId": "car-the-garden",
-      "angle": "Finding room for awkwardness",
+      "angle": "A place for awkwardness",
       "outline": [
         "Beloved as dancing tree; speaker as rough music; timid fears become affectionate imagery.",
         "Awkwardness belongs to the speaker, not an invented shared personality."
@@ -70,7 +70,7 @@
           "publisher": "Bugs",
           "lyricistCredit": "카더가든, 유라",
           "published": null,
-          "checked": "2026-10-21",
+          "checked": "2026-12-17",
           "supports": "Beloved as dancing tree; speaker as rough music; timid fears become affectionate imagery."
         }
       ],
@@ -79,7 +79,7 @@
     },
     {
       "trackId": "choi-yu-ree",
-      "angle": "Wanting to be a place for someone",
+      "angle": "A place for someone to stay",
       "outline": [
         "A forest offered to another person; tall trees; uncertainty between forest and sea.",
         "Care and the wish to be recognised coexist with an unsettled self."
@@ -90,7 +90,7 @@
           "publisher": "Bugs",
           "lyricistCredit": "최유리",
           "published": null,
-          "checked": "2026-10-21",
+          "checked": "2026-12-17",
           "supports": "A forest offered to another person; tall trees; uncertainty between forest and sea."
         }
       ],
@@ -99,7 +99,7 @@
     },
     {
       "trackId": "bol4",
-      "angle": "When love asks for restraint",
+      "angle": "Whose hands are clasped?",
       "outline": [
         "The speaker clasps their hands, watches from afar and steps back over their own desires.",
         "Restraint within devotion; no claim of holding the beloved’s hands or ending an established relationship."
@@ -110,7 +110,7 @@
           "publisher": "Bugs",
           "lyricistCredit": "안지영",
           "published": null,
-          "checked": "2026-10-21",
+          "checked": "2026-12-17",
           "supports": "The speaker clasps their hands, watches from afar and steps back over their own desires."
         }
       ],
@@ -119,7 +119,7 @@
     },
     {
       "trackId": "esegye",
-      "angle": "Setting off without a destination",
+      "angle": "Setting off together",
       "outline": [
         "Three boat metaphors; unknown destination; repeated assurance of being together.",
         "Optimism draws on companionship, not knowledge of the future."
@@ -130,7 +130,7 @@
           "publisher": "Bugs",
           "lyricistCredit": "김정호",
           "published": null,
-          "checked": "2026-10-21",
+          "checked": "2026-12-17",
           "supports": "Three boat metaphors; unknown destination; repeated assurance of being together."
         }
       ],
@@ -139,7 +139,7 @@
     },
     {
       "trackId": "se-so-neon",
-      "angle": "A departure with no explanation",
+      "angle": "A figure and the moon",
       "outline": [
         "A moon-associated figure departs silently; no explained relationship history.",
         "Dreamlike distance; loss is one possible reading. Avoid exhaustive paraphrase of this very short lyric."
@@ -150,7 +150,7 @@
           "publisher": "Bugs",
           "lyricistCredit": "황소윤",
           "published": null,
-          "checked": "2026-10-21",
+          "checked": "2026-12-17",
           "supports": "A moon-associated figure departs silently; no explained relationship history."
         }
       ],
@@ -159,7 +159,7 @@
     },
     {
       "trackId": "ydbb",
-      "angle": "Hoping to be remembered kindly",
+      "angle": "The start of a goodbye",
       "outline": [
         "Immediate affection, kind remembrance, regret and growing distance.",
         "Continuing attachment during parting; no unsupported decision about who ended the relationship."
@@ -170,7 +170,7 @@
           "publisher": "Bugs",
           "lyricistCredit": "유다빈",
           "published": null,
-          "checked": "2026-10-21",
+          "checked": "2026-12-17",
           "supports": "Immediate affection, kind remembrance, regret and growing distance."
         }
       ],
@@ -179,7 +179,7 @@
     },
     {
       "trackId": "whiteusedsocks",
-      "angle": "A wish made through regret",
+      "angle": "A wish tinged with regret",
       "outline": [
         "Involuntary memory; past selfishness; hope for a memory that permits smiling.",
         "Regret complicates reassurance; do not claim a specific injury inflicted on the addressee."
@@ -190,7 +190,7 @@
           "publisher": "Bugs",
           "lyricistCredit": "정재헌",
           "published": null,
-          "checked": "2026-10-21",
+          "checked": "2026-12-17",
           "supports": "Involuntary memory; past selfishness; hope for a memory that permits smiling."
         }
       ],
@@ -199,7 +199,7 @@
     },
     {
       "trackId": "motte",
-      "angle": "Trust after words go wrong",
+      "angle": "Asking about an ordinary day",
       "outline": [
         "Attempts at closeness create distance; clumsy speech hurts; asks about the other person’s day.",
         "Trust is a request made with anxiety, and repair is a possible reading."
@@ -210,7 +210,7 @@
           "publisher": "Genie",
           "lyricistCredit": "모트",
           "published": null,
-          "checked": "2026-10-21",
+          "checked": "2026-12-17",
           "supports": "Attempts at closeness create distance; clumsy speech hurts; asks about the other person’s day."
         }
       ],
@@ -219,7 +219,7 @@
     },
     {
       "trackId": "hanroro",
-      "angle": "The pull of self-blame",
+      "angle": "What 자처 adds to the title",
       "outline": [
         "Self-blame in the lyric; release note opens the addressee beyond a lover.",
         "Separate the artist’s stated writing intention from a reading of guilt."
@@ -230,7 +230,7 @@
           "publisher": "Genie",
           "lyricistCredit": "한로로",
           "published": null,
-          "checked": "2026-10-21",
+          "checked": "2026-12-17",
           "supports": "Self-blame in the lyric; release note opens the addressee beyond a lover."
         },
         {
@@ -248,7 +248,7 @@
     },
     {
       "trackId": "kim-sawol",
-      "angle": "Reassurance with doubt underneath",
+      "angle": "Who needs a kind word?",
       "outline": [
         "Second-person affirmation turns to a first-person night of feeling unloved.",
         "Reassuring another person can coexist with needing reassurance."
@@ -259,7 +259,7 @@
           "publisher": "Bugs",
           "lyricistCredit": "김사월",
           "published": null,
-          "checked": "2026-10-21",
+          "checked": "2026-12-17",
           "supports": "Second-person affirmation turns to a first-person night of feeling unloved."
         }
       ],
@@ -268,7 +268,7 @@
     },
     {
       "trackId": "yerin-baek",
-      "angle": "Trying to sound less attached",
+      "angle": "Trying to sound casual",
       "outline": [
         "English lyric; attempted indifference, fear of another departure, hidden truth and looking fine.",
         "Defensiveness protects attachment; do not infer the title’s date or private biography."
@@ -279,7 +279,7 @@
           "publisher": "Genie",
           "lyricistCredit": "백예린",
           "published": null,
-          "checked": "2026-10-21",
+          "checked": "2026-12-17",
           "supports": "English lyric; attempted indifference, fear of another departure, hidden truth and looking fine."
         }
       ],
@@ -299,7 +299,7 @@
           "publisher": "Bugs",
           "lyricistCredit": "공원",
           "published": null,
-          "checked": "2026-10-21",
+          "checked": "2026-12-17",
           "supports": "Mold contrasted with hoped-for flowering; damp room; continued growth and request for love."
         },
         {
@@ -316,7 +316,7 @@
     },
     {
       "trackId": "yebit",
-      "angle": "When the place stays the same",
+      "angle": "A familiar walk",
       "outline": [
         "Seoul Forest, changed relationship, outward smile and comfort sought from the same person.",
         "Composure conceals hurt. Lyrics credited to Choi Hong-gyu (Rebuild), not the performer."
@@ -327,7 +327,7 @@
           "publisher": "Genie",
           "lyricistCredit": "최홍규 (Rebuild)",
           "published": null,
-          "checked": "2026-10-21",
+          "checked": "2026-12-17",
           "supports": "Seoul Forest, changed relationship, outward smile and comfort sought from the same person."
         }
       ],
@@ -336,7 +336,7 @@
     },
     {
       "trackId": "yoon-mirae",
-      "angle": "Warmth that outlasts a goodbye",
+      "angle": "The warmth in a faded scarf",
       "outline": [
         "Faded scarf still warms; winter evokes the absent person and a private smile.",
         "Ordinary comfort and pain coexist. Lyrics credited to Tiger JK, not assumed autobiography."
@@ -347,7 +347,7 @@
           "publisher": "Bugs",
           "lyricistCredit": "Tiger JK",
           "published": null,
-          "checked": "2026-10-21",
+          "checked": "2026-12-17",
           "supports": "Faded scarf still warms; winter evokes the absent person and a private smile."
         }
       ],
@@ -414,188 +414,205 @@
     },
     {
       "trackId": "youra-flicker",
-      "angle": "Closeness and hesitation",
+      "angle": "Under a streetlight",
       "outline": [
-        "A selected lyrical detail",
-        "A restrained reading of the speaker’s request or image"
+        "An embrace, a flickering streetlight, the possibility of having imagined a connection and the wish to hide.",
+        "The uncertain light suits a moment of closeness the speaker doubts."
       ],
       "sources": [
         {
           "url": "https://music.bugs.co.kr/track/31485668",
           "publisher": "Bugs / youra",
-          "checked": "2026-10-27",
+          "checked": "2026-12-17",
           "supports": [
-            "Selected lyric details and credits"
+            "An embrace, a flickering streetlight, the possibility of having imagined a connection and the wish to hide.",
+            "Songwriting credits"
           ],
           "method": "Original licensed lyric display read; full lyrics and translations not retained."
         }
       ],
-      "interpretation": "Selective editorial reading, not a claim about the artist’s private life.",
+      "interpretation": "The uncertain light suits a moment of closeness the speaker doubts.",
       "uncertainty": "No identity assigned to an addressee and no literal autobiographical event inferred.",
       "research": "editorial/research/youra.json"
     },
     {
       "trackId": "youra-mimi",
-      "angle": "Calling to someone absent",
+      "angle": "Who’s looking for whom?",
       "outline": [
-        "A selected lyrical detail",
-        "A restrained reading of the speaker’s request or image"
+        "The refrain calls out to Mimi and a friend is asked to come looking.",
+        "Longing for someone and wanting to be found can go together. Mimi’s identity stays open."
       ],
       "sources": [
         {
           "url": "https://music.bugs.co.kr/track/32136561",
           "publisher": "Bugs / youra",
-          "checked": "2026-10-27",
+          "checked": "2026-12-17",
           "supports": [
-            "Selected lyric details and credits"
+            "The refrain calls out to Mimi and a friend is asked to come looking.",
+            "Songwriting credits"
           ],
           "method": "Original licensed lyric display read; full lyrics and translations not retained."
         }
       ],
-      "interpretation": "Selective editorial reading, not a claim about the artist’s private life.",
+      "interpretation": "Longing for someone and wanting to be found can go together. Mimi’s identity stays open.",
       "uncertainty": "No identity assigned to an addressee and no literal autobiographical event inferred.",
       "research": "editorial/research/youra.json"
     },
     {
       "trackId": "youra-motif",
-      "angle": "Something fragile beside a promise",
+      "angle": "A few more steps",
       "outline": [
-        "A selected lyrical detail",
-        "A restrained reading of the speaker’s request or image"
+        "A promise in a garden, a sinking sandcastle and an invitation to walk farther.",
+        "Walking together for a little while is easier to imagine than keeping a promise of forever."
       ],
       "sources": [
         {
           "url": "https://music.bugs.co.kr/track/32902369",
           "publisher": "Bugs / youra",
-          "checked": "2026-10-27",
+          "checked": "2026-12-17",
           "supports": [
-            "Selected lyric details and credits"
+            "A promise in a garden, a sinking sandcastle and an invitation to walk farther.",
+            "Songwriting credits"
           ],
           "method": "Original licensed lyric display read; full lyrics and translations not retained."
         }
       ],
-      "interpretation": "Selective editorial reading, not a claim about the artist’s private life.",
+      "interpretation": "Walking together for a little while is easier to imagine than keeping a promise of forever.",
       "uncertainty": "No identity assigned to an addressee and no literal autobiographical event inferred.",
       "research": "editorial/research/youra.json"
     },
     {
       "trackId": "sondia-grown-ups",
-      "angle": "A question at the end of a long day",
+      "angle": "Who smiles back?",
       "outline": [
-        "Selected lyrical image",
-        "Measured interpretation tied to that image"
+        "Estrangement among smiling people, a dream and the closing question.",
+        "A smile that initially marks a distance might also be a sign of belonging."
       ],
       "sources": [
         {
           "url": "https://music.bugs.co.kr/track/31009023",
           "publisher": "Bugs",
-          "checked": "2026-11-09",
+          "checked": "2026-12-17",
           "supports": [
-            "Lyric details and credits"
+            "Estrangement among smiling people, a dream and the closing question.",
+            "Songwriting credits"
           ],
           "method": "Licensed lyric display read; no full lyric copy retained."
         }
       ],
-      "interpretation": "Selective editorial reading, not a claim about the performer’s personal life.",
+      "interpretation": "A smile that initially marks a distance might also be a sign of belonging.",
       "uncertainty": "No specific addressee, cause of absence or biographical event is inferred.",
       "research": "editorial/research/sondia-moneto-mrch.json"
     },
     {
       "trackId": "moneto-she",
-      "angle": "Keeping someone’s memories close",
+      "angle": "What a melody can bring back",
       "outline": [
-        "Selected lyrical image",
-        "Measured interpretation tied to that image"
+        "A crowded scene, companionship in sleep, old age, memories and a melody.",
+        "The return of a melody suggests how a memory may come back. The reason for the separation stays open."
       ],
       "sources": [
         {
           "url": "https://music.bugs.co.kr/track/32909568",
           "publisher": "Bugs",
-          "checked": "2026-11-09",
+          "checked": "2026-12-17",
           "supports": [
-            "Lyric details and credits"
+            "A crowded scene, companionship in sleep, old age, memories and a melody.",
+            "Songwriting credits"
           ],
           "method": "Licensed lyric display read; no full lyric copy retained."
         }
       ],
-      "interpretation": "Selective editorial reading, not a claim about the performer’s personal life.",
+      "interpretation": "The return of a melody suggests how a memory may come back. The reason for the separation stays open.",
       "uncertainty": "No specific addressee, cause of absence or biographical event is inferred.",
       "research": "editorial/research/sondia-moneto-mrch.json"
     },
     {
       "trackId": "mrch-surrender",
-      "angle": "Putting down the need to win",
+      "angle": "Picking your battles",
       "outline": [
-        "Selected lyrical image",
-        "Measured interpretation tied to that image"
+        "The words of battle enter an ordinary day of alerts, dessert and a screen at bedtime.",
+        "A white flag could mean a break from having to win every little battle."
       ],
       "sources": [
         {
           "url": "https://music.bugs.co.kr/track/32992876",
           "publisher": "Bugs",
-          "checked": "2026-11-09",
+          "checked": "2026-12-17",
           "supports": [
-            "Lyric details and credits"
+            "The words of battle enter an ordinary day of alerts, dessert and a screen at bedtime.",
+            "Songwriting credits"
           ],
           "method": "Licensed lyric display read; no full lyric copy retained."
         }
       ],
-      "interpretation": "Selective editorial reading, not a claim about the performer’s personal life.",
+      "interpretation": "A white flag could mean a break from having to win every little battle.",
       "uncertainty": "No specific addressee, cause of absence or biographical event is inferred.",
       "research": "editorial/research/sondia-moneto-mrch.json"
     }
   ],
   "revision": {
     "algorithm": "sha256",
-    "scope": "JSON.stringify(catalogue.tracks.map(t => ({trackId:t.id,lyricNotes:t.lyricNotes}))) encoded as UTF-8",
-    "hash": "2579ac32043b7e8f6e209f2faaeb61124c0737d615c9e8508c6e47802d25f17e"
+    "scope": "UTF-8 JSON.stringify of {trackId, lyricNotes} objects for the listed tracks in catalogue order, including headings, themes, sources and any adaptation.",
+    "hash": "ec5bfac971a78a49810a48f885943e678b17cff81f018a0fd78ce0ff8f222570"
   },
   "reviews": [
     {
       "kind": "facts",
-      "checked": "2026-11-09",
-      "reviewer": "Separate pass by the same assistant; not independent human verification",
-      "revision": "2579ac32043b7e8f6e209f2faaeb61124c0737d615c9e8508c6e47802d25f17e",
+      "checked": "2026-12-17",
+      "reviewer": "Separate pass by the same assistant",
+      "revision": "ec5bfac971a78a49810a48f885943e678b17cff81f018a0fd78ce0ff8f222570",
       "approved": true,
       "findings": [
-        "Titles, release dates, credits, channel names and recording durations checked against opened original sources.",
-        "The white flag and daily distractions support Surrender’s interpretation; the closing question supports Grown Ups; memory and absence support She. No particular bereavement, diagnosis or personal experience is inferred."
+        "Checked selected images and wording against the Bugs and Genie song pages and the prior research for the 23 tracks. Credits and original song titles were preserved.",
+        "The release note and the artist interview are separate sources for Choi Yu Ree. The current CJ Cultural Foundation profile supports the award and debut.",
+        "The adaptations and the song credits agree with the preceding catalogue. The artist, songwriter and person speaking in a song can be different people."
       ],
       "corrections": [
-        "Used the current Oh, Life Apple Music edition.",
-        "Removed the redundant manufactured Korean display title for the English-language She.",
-        "Replaced brighter self with the lyric’s wish to be fully oneself."
+        "Distinguished the speaker’s own clasped hands from the beloved in “Eternal love”.",
+        "Left the reason for the absence in “Breath” and “She” open. Removed the suggestion of an actual argument in “Don’t run away”.",
+        "Kept an imagined scene separate from a biographical claim in “The Wave” and “Flicker”."
       ],
-      "scope": "Twenty prior notes/adaptation byte-identical to approved revision ba5c780b95269935ed46e6bd9478a540f13ea9afc001200378105d212f0104fa. New three notes reviewed in full with headings, themes, prose and sources."
+      "scope": "The 23 tracks listed here. This pass covers 22 English commentaries and confirms the supplied adaptation of “Amor” is unchanged. The separate expansion ledger covers the other catalogue tracks."
     },
     {
       "kind": "editorial",
-      "checked": "2026-11-09",
+      "checked": "2026-12-17",
       "reviewer": "Separate pass by the same assistant",
-      "revision": "2579ac32043b7e8f6e209f2faaeb61124c0737d615c9e8508c6e47802d25f17e",
+      "revision": "ec5bfac971a78a49810a48f885943e678b17cff81f018a0fd78ce0ff8f222570",
       "approved": true,
       "findings": [
-        "Each introduction identifies the recording and a specific image or collaboration.",
-        "Three short lyric paragraphs are selective interpretations, not verse-by-verse translations. The artist account stays attributed to Newsis.",
-        "Compared against existing catalogue introductions and the relevant reference technique; no borrowed metaphor, personal listening claim or prescriptive emotional response."
+        "Read headings and notes with their artist introductions, release context and shorter home copy. Each interpretation follows a specific scene, choice of words or change in perspective.",
+        "The notes vary in length. Short images such as the departure in “The Wave” do not need a second account of the same moment.",
+        "No new excerpts, translations, listening memories or attributions were added to the lyric notes."
       ],
       "corrections": [
-        "Reduced enjoy being alive to some peace and a little fun to preserve the scale of Surrender."
+        "Cut repeated summaries and conclusions that simply declared an ending unresolved.",
+        "Kept the Korean title of “Flower” in view and the English title of “Amor” alongside its Korean meaning."
       ],
-      "scope": "Twenty prior notes/adaptation byte-identical to approved revision ba5c780b95269935ed46e6bd9478a540f13ea9afc001200378105d212f0104fa. New three notes reviewed in full with headings, themes, prose and sources."
+      "scope": "The 23 tracks listed here. This pass covers 22 English commentaries and confirms the supplied adaptation of “Amor” is unchanged. The separate expansion ledger covers the other catalogue tracks."
     }
   ],
   "verification": {
+    "checked": "2026-12-17",
+    "automated": "Local build, exact note checks against the previous catalogue and song-page link validation.",
+    "manual": "Source and editorial passes by the assistant. No independent human review is recorded for this revision.",
+    "deployment": "Local preview only."
+  },
+  "previousApprovedRevision": "2579ac32043b7e8f6e209f2faaeb61124c0737d615c9e8508c6e47802d25f17e",
+  "previousVerification": {
     "checked": "2026-11-09",
     "automated": "See editorial/research/sondia-moneto-mrch.json for final build and checks.",
     "manual": "New recordings and responsive checks recorded in the same dossier.",
     "deployment": "Not performed."
   },
-  "previousApprovedRevision": "ba5c780b95269935ed46e6bd9478a540f13ea9afc001200378105d212f0104fa",
-  "previousVerification": {
-    "checked": "2026-10-27",
-    "automated": "Final build/check recorded in editorial/research/youra.json.",
-    "manual": "New recording playback and desktop/mobile checks recorded in editorial/research/youra.json.",
-    "deployment": "See deploy/README.md#확인과-복구"
+  "earlierReview": {
+    "revision": "ba5c780b95269935ed46e6bd9478a540f13ea9afc001200378105d212f0104fa",
+    "verification": {
+      "checked": "2026-10-27",
+      "automated": "Final build/check recorded in editorial/research/youra.json.",
+      "manual": "New recording playback and desktop/mobile checks recorded in editorial/research/youra.json.",
+      "deployment": "See deploy/README.md#확인과-복구"
+    }
   }
 }

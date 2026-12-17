@@ -6,7 +6,7 @@
       "pageKind": "artist",
       "pageId": "black-skirts",
       "path": "/artists/black-skirts/everything/",
-      "description": "“EVERYTHING” is a love song from TEAM BABY. It first came out as a single in 2016, a year before the album. Lyrics meaning in English, credits, background and release details.",
+      "description": "It’s raining outside. The two people sharing a room in “EVERYTHING” seem perfectly happy with very little to say.",
       "artistIds": [
         "black-skirts"
       ],
@@ -21,16 +21,16 @@
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-black-skirts-2.jpg",
-          "altText": "Slide 2 of 4. For a song called EVERYTHING, the scene is intimate: two people in a room on a rainy day, with little need to speak. The scale of the declaration comes from how completely that ordinary company fills the speaker’s attention.",
-          "text": "For a song called EVERYTHING, the scene is intimate: two people in a room on a rainy day, with little need to speak. The scale of the declaration comes from how completely that ordinary company fills the speaker’s attention.",
-          "sha256": "6f5ba938cc01fe986a1a31ab922ff9d371571b86d1e250a3c335070992714278"
+          "altText": "Slide 2 of 4. The speaker is fond of the other person even when they look a little dishevelled. Getting to see someone so at ease can be a pleasure in itself.",
+          "text": "The speaker is fond of the other person even when they look a little dishevelled. Getting to see someone so at ease can be a pleasure in itself.",
+          "sha256": "e3dfa8c440e380aa4c39cd514bf78fdf382ef686fb898aee11d4e38d96302d7f"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-black-skirts-3.jpg",
-          "altText": "Slide 3 of 4. Affection includes the other person’s less polished moments. There is a fondness for being close enough to see them without ceremony, which gives the repeated declaration its warmth. The lyric makes devotion feel domestic and familiar; very little has to happen for the time together to matter.",
-          "text": "Affection includes the other person’s less polished moments. There is a fondness for being close enough to see them without ceremony, which gives the repeated declaration its warmth. The lyric makes devotion feel domestic and familiar; very little has to happen for the time together to matter.",
-          "sha256": "6601addebf8c9dab3b045edfd6919d5f26fe9fd6198800d82495fedae3d4bbfd"
+          "altText": "Slide 3 of 4. “EVERYTHING” is a big word for such a small scene. Each time the title comes round, it seems to include the comfortable silences too.",
+          "text": "“EVERYTHING” is a big word for such a small scene. Each time the title comes round, it seems to include the comfortable silences too.",
+          "sha256": "e8c5306abf5cbabd6737d585ad4e226ddd45e3839facbc8e2d819776b521683e"
         },
         {
           "kind": "end",
@@ -44,7 +44,7 @@
       "pageKind": "artist",
       "pageId": "sunwoojunga",
       "path": "/artists/sunwoojunga/run-with-me/",
-      "description": "Here’s “Run with Me” at sunwoojunga’s SERENADE concert, shared on her own channel. The song comes from her 2019 album Serenade; this performance was recorded at Sogang University’s Mary Hall. Lyrics meaning in English, credits, background and release details.",
+      "description": "“Run with Me” sounds urgent. The offer leaves time to cry and walk slowly. This performance comes from sunwoojunga’s SERENADE concert at Sogang University’s Mary Hall.",
       "artistIds": [
         "sunwoojunga"
       ],
@@ -53,22 +53,22 @@
         {
           "kind": "cover",
           "image": "/assets/social/carousel/artists-sunwoojunga-1.jpg",
-          "altText": "Slide 1 of 4. indiek lyric notes: sunwoojunga — “Run with Me”. Someone who will go with you.",
-          "sha256": "4c1fca1a9a6017545feac35614a756caf935841806e9fc98708d4799ecb96217"
+          "altText": "Slide 1 of 4. indiek lyric notes: sunwoojunga — “Run with Me”. There’s time to walk.",
+          "sha256": "1ff0684b03d5f6f1ebe48bd6f7e4f81d46a9f7904676b370045ca64b9d9e8fd1"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-sunwoojunga-2.jpg",
-          "altText": "Slide 2 of 4. The invitation to escape comes with room for exhaustion. The person being addressed can cry, move slowly and take the time they need. The speaker offers to accompany them without requiring an explanation of everything that has gone wrong.",
-          "text": "The invitation to escape comes with room for exhaustion. The person being addressed can cry, move slowly and take the time they need. The speaker offers to accompany them without requiring an explanation of everything that has gone wrong.",
-          "sha256": "a8ba4a6ebca12b2829615e1d78aad3964a5415957bb08e2006becfe0af3e9c80"
+          "altText": "Slide 2 of 4. There’s time to cry, to walk slowly, even to leave some of what happened untold. On a day when talking feels like work, that last kindness might make it possible to say yes.",
+          "text": "There’s time to cry, to walk slowly, even to leave some of what happened untold. On a day when talking feels like work, that last kindness might make it possible to say yes.",
+          "sha256": "83096603e19f57fcd3e797ff0e3ebcb3c68a84dc1d782b1e4f723a59a4b71ef9"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-sunwoojunga-3.jpg",
-          "altText": "Slide 3 of 4. There is also a return in the lyric’s imagined journey. Leaving can be temporary, a pause made possible by someone willing to stay beside you. That gives the reassurance a patient quality: the companion remains present through the difficult part, before anything is fixed.",
-          "text": "There is also a return in the lyric’s imagined journey. Leaving can be temporary, a pause made possible by someone willing to stay beside you. That gives the reassurance a patient quality: the companion remains present through the difficult part, before anything is fixed.",
-          "sha256": "8459d68af3e0d34d4badc51960dbc3279163dfb9531f89845016122ce2412c90"
+          "altText": "Slide 3 of 4. And there’s a way back. The two can leave together without having to leave for good.",
+          "text": "And there’s a way back. The two can leave together without having to leave for good.",
+          "sha256": "0a35ad70d50891766d0aa9ffa34dcc3e1ca6f43a2678e815fad55f91dfa10ab2"
         },
         {
           "kind": "end",
@@ -82,7 +82,7 @@
       "pageKind": "artist",
       "pageId": "car-the-garden",
       "path": "/artists/car-the-garden/tree/",
-      "description": "Here’s Car, the garden singing “Tree” for Begin Again’s Open Mic series. The song first came out as a single in April 2019. Lyrics meaning in English, credits, background and release details.",
+      "description": "Car, the garden sings “Tree” for Begin Again’s Open Mic series. The tree in this love song can dance, and the person singing imagines being the music inside it.",
       "artistIds": [
         "car-the-garden"
       ],
@@ -91,22 +91,22 @@
         {
           "kind": "cover",
           "image": "/assets/social/carousel/artists-car-the-garden-1.jpg",
-          "altText": "Slide 1 of 4. indiek lyric notes: Car, the garden — “Tree”. Finding room for awkwardness.",
-          "sha256": "b2d393837cb87f3ac0d3e097357960bb15da6ae782ee957209172501cc7dfdab"
+          "altText": "Slide 1 of 4. indiek lyric notes: Car, the garden — “Tree”. A place for awkwardness.",
+          "sha256": "039b32a0f58b4f732db9a1372b52ba7e61b06cd0e355c6ec9b849fdddae97227"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-car-the-garden-2.jpg",
-          "altText": "Slide 2 of 4. The beloved becomes a dancing tree, and the speaker becomes the rough music within it. The pairing gives awkwardness somewhere to belong. The speaker imagines even their timid fears becoming part of an affectionate picture when they are beside this person.",
-          "text": "The beloved becomes a dancing tree, and the speaker becomes the rough music within it. The pairing gives awkwardness somewhere to belong. The speaker imagines even their timid fears becoming part of an affectionate picture when they are beside this person.",
-          "sha256": "ebce0258332c51190689bc65bc2728fb30bd0ac7d8ed01667e4ad3a38f037ee6"
+          "altText": "Slide 2 of 4. If the person you love is a dancing tree, what does that make you? The answer here is the music inside it, a little rough around the edges.",
+          "text": "If the person you love is a dancing tree, what does that make you? The answer here is the music inside it, a little rough around the edges.",
+          "sha256": "742fe2d73c4579db8d6bc4d2aa94d0007029a9c4b58092aa8ff49ea935b99639"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-car-the-garden-3.jpg",
-          "altText": "Slide 3 of 4. Asking for a smile suggests how much that acceptance matters. The lyric treats closeness as permission to bring an uncertain, unpolished self into a relationship. Its tenderness comes from the hope that someone can receive those parts with affection.",
-          "text": "Asking for a smile suggests how much that acceptance matters. The lyric treats closeness as permission to bring an uncertain, unpolished self into a relationship. Its tenderness comes from the hope that someone can receive those parts with affection.",
-          "sha256": "71b86eb597fb971fdd9f505b7d32a7be75f84e25104d41289451358ddef85b88"
+          "altText": "Slide 3 of 4. The shy, awkward moments belong to the speaker too. In asking for a smile, they seem to hope that someone else might find those moments endearing.",
+          "text": "The shy, awkward moments belong to the speaker too. In asking for a smile, they seem to hope that someone else might find those moments endearing.",
+          "sha256": "65d8552160b740fab37225e3a533f7e5e89a3ccfaa3c2636d5307552cbd95f5e"
         },
         {
           "kind": "end",
@@ -120,7 +120,7 @@
       "pageKind": "artist",
       "pageId": "choi-yu-ree",
       "path": "/artists/choi-yu-ree/forest/",
-      "description": "“Forest” is about feeling small among other people, and finding a place with them. Choi Yu Ree wrote it for her 2022 single release Stroll. This version is from a Bugs-ker live session. Lyrics meaning in English, credits, background and release details.",
+      "description": "In “Forest”, someone who feels small among other people wants to offer them shelter. Choi Yu Ree sings it live in this Bugs-ker session.",
       "artistIds": [
         "choi-yu-ree"
       ],
@@ -129,22 +129,22 @@
         {
           "kind": "cover",
           "image": "/assets/social/carousel/artists-choi-yu-ree-1.jpg",
-          "altText": "Slide 1 of 4. indiek lyric notes: Choi Yu Ree — “Forest”. Wanting to be a place for someone.",
-          "sha256": "04827b58884d3f5dd41e85fe896a030f8360e8185c4656196c85f39b13b1f50e"
+          "altText": "Slide 1 of 4. indiek lyric notes: Choi Yu Ree — “Forest”. A place for someone to stay.",
+          "sha256": "50c37dacdbca953f39ac0b0431f4d4398c369cec9ef124215bbd3945e1da1950"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-choi-yu-ree-2.jpg",
-          "altText": "Slide 2 of 4. The wish to become a forest carries a question about belonging. The speaker wants to offer someone a place to enter and stay, while remaining uneasy about their own place among the trees. A generous wish and a sense of inadequacy occupy the same image.",
-          "text": "The wish to become a forest carries a question about belonging. The speaker wants to offer someone a place to enter and stay, while remaining uneasy about their own place among the trees. A generous wish and a sense of inadequacy occupy the same image.",
-          "sha256": "00a0182a2a6a0337da2eb3e0ceec8cafa808ba79d8031d2ff8ae4f881e96d369"
+          "altText": "Slide 2 of 4. Among all those tall trees, it’s hard to imagine being noticed. Yet the person who feels so small wants to become a whole forest, somewhere another person could come and stay.",
+          "text": "Among all those tall trees, it’s hard to imagine being noticed. Yet the person who feels so small wants to become a whole forest, somewhere another person could come and stay.",
+          "sha256": "7a4dfefd1152a1e3066b377cdeb0c96892c466036c36b92fafb16294470e30c9"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-choi-yu-ree-3.jpg",
-          "altText": "Slide 3 of 4. The lyric keeps returning to uncertainty, including whether this place is a forest or a sea. That shifting landscape leaves the speaker’s own position unsettled. Offering shelter does not mean they feel secure themselves; the longing to be recognised remains part of the care they want to give.",
-          "text": "The lyric keeps returning to uncertainty, including whether this place is a forest or a sea. That shifting landscape leaves the speaker’s own position unsettled. Offering shelter does not mean they feel secure themselves; the longing to be recognised remains part of the care they want to give.",
-          "sha256": "fef28c0b5c50ca1272683bafeec565a86d7636eee84631cb699552f72ebca993"
+          "altText": "Slide 3 of 4. At times even the landscape is in doubt. Is this a forest or a sea? The wish to give someone a place to belong comes from a person still looking for one.",
+          "text": "At times even the landscape is in doubt. Is this a forest or a sea? The wish to give someone a place to belong comes from a person still looking for one.",
+          "sha256": "79f00ca281eb0d3c2ed677df5601d177944c732caea1fa96687dbf61e15ded0f"
         },
         {
           "kind": "end",
@@ -158,7 +158,7 @@
       "pageKind": "artist",
       "pageId": "bol4",
       "path": "/artists/bol4/eternal-love/",
-      "description": "Ahn Ji-young sings “Eternal love” (사랑할 수밖에) at BOL4’s 2024 Bloom concert in this clip from her own channel. The song is from the 2023 EP Merry Go Round. Lyrics meaning in English, credits, background and release details.",
+      "description": "In “Eternal love” (사랑할 수밖에), the person who wants so much to reach out takes a step back. Ahn Ji-young performed it at BOL4’s 2024 Bloom concert.",
       "artistIds": [
         "bol4"
       ],
@@ -167,22 +167,22 @@
         {
           "kind": "cover",
           "image": "/assets/social/carousel/artists-bol4-1.jpg",
-          "altText": "Slide 1 of 4. indiek lyric notes: BOL4 — “Eternal love”. When love asks for restraint.",
-          "sha256": "572bae3b207027f95bc2a6a6f5eed5134a4d5a67035422cc9961fad0798263c1"
+          "altText": "Slide 1 of 4. indiek lyric notes: BOL4 — “Eternal love”. Whose hands are clasped?.",
+          "sha256": "840c903b2b4ad5eb2193b4d091c50c868d3e907d85761664c64c24f988d3d8cd"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-bol4-2.jpg",
-          "altText": "Slide 2 of 4. The speaker can only clasp their own hands while watching someone they love from a distance. The gesture holds back a desire to give everything, alongside a fear that their own wants might hurt the person they hope to protect.",
-          "text": "The speaker can only clasp their own hands while watching someone they love from a distance. The gesture holds back a desire to give everything, alongside a fear that their own wants might hurt the person they hope to protect.",
-          "sha256": "9e6b825be3ffc1ce7646b9f387bfa51215d88f2e03845f7f0657123beb1413ee"
+          "altText": "Slide 2 of 4. The speaker clasps their own hands and watches from a distance. For someone ready to give everything, they’re surprisingly hesitant about reaching out.",
+          "text": "The speaker clasps their own hands and watches from a distance. For someone ready to give everything, they’re surprisingly hesitant about reaching out.",
+          "sha256": "092733a9acefd0518182abe56d0b12278dd973adc16384389f6f1036fe0a0973"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-bol4-3.jpg",
-          "altText": "Slide 3 of 4. The devotion in Eternal love includes taking a step back. Its repeated certainty of loving someone sits beside uncertainty about what that love should ask of them. Restraint makes the affection ache: the desire to draw closer persists through the effort to keep it from becoming a burden.",
-          "text": "The devotion in Eternal love includes taking a step back. Its repeated certainty of loving someone sits beside uncertainty about what that love should ask of them. Restraint makes the affection ache: the desire to draw closer persists through the effort to keep it from becoming a burden.",
-          "sha256": "5abe683503f65f95098bf2e8c646083c4b297a4b4e47ce735174477374ee1eab"
+          "altText": "Slide 3 of 4. What gives the speaker pause is the thought that acting on their own wishes might hurt the very person they want to protect.",
+          "text": "What gives the speaker pause is the thought that acting on their own wishes might hurt the very person they want to protect.",
+          "sha256": "632ab418a7f4a8ed3615d9e417fbc0a031a07060c999921862c7345fbcc2da61"
         },
         {
           "kind": "end",
@@ -196,7 +196,7 @@
       "pageKind": "artist",
       "pageId": "esegye",
       "path": "/artists/esegye/romance-youth-love/",
-      "description": "“RomanceYouthLove” was one of ESEGYE’s first releases. This recording is from their first BLIND concert at Veloso Hongdae, shared by the band themselves. Lyrics meaning in English, credits, background and release details.",
+      "description": "The title of “RomanceYouthLove” runs three words together. In the song, each becomes a boat that could carry two people away. ESEGYE played it at their first BLIND concert at Veloso Hongdae.",
       "artistIds": [
         "esegye"
       ],
@@ -205,28 +205,21 @@
         {
           "kind": "cover",
           "image": "/assets/social/carousel/artists-esegye-1.jpg",
-          "altText": "Slide 1 of 4. indiek lyric notes: ESEGYE — “RomanceYouthLove”. Setting off without a destination.",
-          "sha256": "38e4aeb5653fb42f9c30546a9b709602509ec68716535cb3bb86e7f9b5b20806"
+          "altText": "Slide 1 of 3. indiek lyric notes: ESEGYE — “RomanceYouthLove”. Setting off together.",
+          "sha256": "7bba6ab13c96e999af84dbb90cdd3d370ccf917dce9e74db805aef88e3c4e763"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-esegye-2.jpg",
-          "altText": "Slide 2 of 4. Romance, youth and love become boats in this song’s central image: things that can carry two people somewhere together. Their destination stays unknown. The repeated reassurance draws its confidence from companionship, even as the lyric admits how little they know.",
-          "text": "Romance, youth and love become boats in this song’s central image: things that can carry two people somewhere together. Their destination stays unknown. The repeated reassurance draws its confidence from companionship, even as the lyric admits how little they know.",
-          "sha256": "2453c569782122ba6007d4e1dd08a688f25c5f120ad9bc7d80f8ce4c18910ba2"
-        },
-        {
-          "kind": "text",
-          "image": "/assets/social/carousel/artists-esegye-3.jpg",
-          "altText": "Slide 3 of 4. That admission keeps the optimism a little reckless. Youth appears as a willingness to depart before having an answer, with another person close enough to share the uncertainty. The promise depends on their togetherness; the world ahead has offered no guarantees.",
-          "text": "That admission keeps the optimism a little reckless. Youth appears as a willingness to depart before having an answer, with another person close enough to share the uncertainty. The promise depends on their togetherness; the world ahead has offered no guarantees.",
-          "sha256": "7881a6de2d552a4a1ff49e32a092301d5aa7e24018ed4cd260b58bad8e4b68e8"
+          "altText": "Slide 2 of 3. First romance can carry them, then youth, then love. The song keeps finding new ways to put two people in the same boat. Where they’re going is anybody’s guess. What they keep promising each other is company along the way.",
+          "text": "First romance can carry them, then youth, then love. The song keeps finding new ways to put two people in the same boat. Where they’re going is anybody’s guess. What they keep promising each other is company along the way.",
+          "sha256": "00c83f1b15a5be3eea8551cb884354726eb248d142bb127b1baa47614a368304"
         },
         {
           "kind": "end",
-          "image": "/assets/social/carousel/artists-esegye-4.jpg",
-          "altText": "Slide 4 of 4. Read the full notes and play the official recording at indiek.com/artists/esegye/romance-youth-love/",
-          "sha256": "526e402dd6b6f3d1f8c8c8d7426a256eb6d3e119eaad8061328981eea3bb97d3"
+          "image": "/assets/social/carousel/artists-esegye-3.jpg",
+          "altText": "Slide 3 of 3. Read the full notes and play the official recording at indiek.com/artists/esegye/romance-youth-love/",
+          "sha256": "93de162c37f7c6209f890bb7dbfffa1340d477cb3b893b3ed853e5a958362ca2"
         }
       ]
     },
@@ -234,7 +227,7 @@
       "pageKind": "artist",
       "pageId": "se-so-neon",
       "path": "/artists/se-so-neon/the-wave/",
-      "description": "“The Wave” keeps going after the last vocal line, with an extended instrumental ending. This version comes from the 2020/NEON concert, filmed at YES24 Live Hall on December 7, 2019. Lyrics meaning in English, credits, background and release details.",
+      "description": "Hwang Soyoon finishes singing long before the band finishes playing. The long instrumental ending to “The Wave” comes from SE SO NEON’s 2020/NEON concert, filmed at YES24 Live Hall in December 2019.",
       "artistIds": [
         "se-so-neon"
       ],
@@ -243,28 +236,21 @@
         {
           "kind": "cover",
           "image": "/assets/social/carousel/artists-se-so-neon-1.jpg",
-          "altText": "Slide 1 of 4. indiek lyric notes: SE SO NEON — “The Wave”. A departure with no explanation.",
-          "sha256": "e59a0a95cb76d1b686e5570827834b585af664bfaabca0ccabd12d327c940668"
+          "altText": "Slide 1 of 3. indiek lyric notes: SE SO NEON — “The Wave”. A figure and the moon.",
+          "sha256": "39e685b34d2e71d6bfe53db88d36da0036c4d2b100d4715e219fce46f9569644"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-se-so-neon-2.jpg",
-          "altText": "Slide 2 of 4. The Wave gives its brief parting scene a dreamlike strangeness: the departing figure is associated with the moon. There is no explanation of who this person is or what has happened between them and the speaker.",
-          "text": "The Wave gives its brief parting scene a dreamlike strangeness: the departing figure is associated with the moon. There is no explanation of who this person is or what has happened between them and the speaker.",
-          "sha256": "709b8696f3d3429febb85f929b51e62fd52a5013a5b5538519c4beed9a34fe27"
-        },
-        {
-          "kind": "text",
-          "image": "/assets/social/carousel/artists-se-so-neon-3.jpg",
-          "altText": "Slide 3 of 4. That missing context leaves space around the farewell. The lyric holds an image in view without turning it into a complete relationship story, so its emotional distance remains hard to settle. A reading of loss is possible, but the words keep the circumstances open.",
-          "text": "That missing context leaves space around the farewell. The lyric holds an image in view without turning it into a complete relationship story, so its emotional distance remains hard to settle. A reading of loss is possible, but the words keep the circumstances open.",
-          "sha256": "d62382bb3104b20a8be16a567151d744c2ecc475f0df2c065fb3209033775cbe"
+          "altText": "Slide 2 of 3. A figure seems almost to belong to the moon. When they leave, they go without a word. It could be a goodbye, though the scene is as fleeting and hard to place as a dream.",
+          "text": "A figure seems almost to belong to the moon. When they leave, they go without a word. It could be a goodbye, though the scene is as fleeting and hard to place as a dream.",
+          "sha256": "090d657aac7e96ff0cdde1dc213c94158f30a619fcc5500c311084a1cf131606"
         },
         {
           "kind": "end",
-          "image": "/assets/social/carousel/artists-se-so-neon-4.jpg",
-          "altText": "Slide 4 of 4. Read the full notes and play the official recording at indiek.com/artists/se-so-neon/the-wave/",
-          "sha256": "437f71d9168830c1feb0dd46f6f9f394da0c7f54a5c311a653d94c1e4795d09b"
+          "image": "/assets/social/carousel/artists-se-so-neon-3.jpg",
+          "altText": "Slide 3 of 3. Read the full notes and play the official recording at indiek.com/artists/se-so-neon/the-wave/",
+          "sha256": "b03f128d7cd60e8c001851402a0923889473b4a34574e1ac20226583de0b375e"
         }
       ]
     },
@@ -272,7 +258,7 @@
       "pageKind": "artist",
       "pageId": "ydbb",
       "path": "/artists/ydbb/once/",
-      "description": "“ONCE” is about letting someone go while hoping they’ll remember you kindly. Yu Dabin describes that farewell in the band’s release interview for the October 2023 single. Lyrics meaning in English, credits, background and release details.",
+      "description": "A goodbye comes with a small request in “ONCE”. As the two people drift apart, one hopes the other will remember them kindly.",
       "artistIds": [
         "ydbb"
       ],
@@ -281,22 +267,22 @@
         {
           "kind": "cover",
           "image": "/assets/social/carousel/artists-ydbb-1.jpg",
-          "altText": "Slide 1 of 4. indiek lyric notes: YdBB — “ONCE”. Hoping to be remembered kindly.",
-          "sha256": "708d471b1df078418e5cc119ccedd0c2521697bd27d84ac17e0b5b7680a8dbfe"
+          "altText": "Slide 1 of 4. indiek lyric notes: YdBB — “ONCE”. The start of a goodbye.",
+          "sha256": "6bdf77705ded2550dbb74ef9d40db4998fcd8f95c55c9dfbf3e2185014a27651"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-ydbb-2.jpg",
-          "altText": "Slide 2 of 4. ONCE looks back at the moment affection began while speaking from the edge of a goodbye. The speaker wants a place in the other person’s memory, even as distance grows between them.",
-          "text": "ONCE looks back at the moment affection began while speaking from the edge of a goodbye. The speaker wants a place in the other person’s memory, even as distance grows between them.",
-          "sha256": "6f757315081e094aeea225860173de6de2b1b9cee67a8e7a94d578a2a992e612"
+          "altText": "Slide 2 of 4. Just as it’s time to say goodbye, the song goes back to the moment one person first felt drawn to the other.",
+          "text": "Just as it’s time to say goodbye, the song goes back to the moment one person first felt drawn to the other.",
+          "sha256": "92dc4540451414d3a01c647a0e449d32b795c3b2a5b89bb721a978c57e4ccf95"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-ydbb-3.jpg",
-          "altText": "Slide 3 of 4. That wish gives the farewell its tenderness and its uncertainty: nobody can choose how they will be remembered. Regret remains, alongside a hope that distance need not erase their bond. The song makes room for an attachment that continues as two people grow apart, without promising that affection will bring them back together.",
-          "text": "That wish gives the farewell its tenderness and its uncertainty: nobody can choose how they will be remembered. Regret remains, alongside a hope that distance need not erase their bond. The song makes room for an attachment that continues as two people grow apart, without promising that affection will bring them back together.",
-          "sha256": "09dfa4bbf017b09fef445605e58de86e0daad5d67b9d4f08b197d05e974492c2"
+          "altText": "Slide 3 of 4. There’s regret in the request to be remembered kindly. You can ask for a place in someone’s memory. The part you get to play in it is up to them.",
+          "text": "There’s regret in the request to be remembered kindly. You can ask for a place in someone’s memory. The part you get to play in it is up to them.",
+          "sha256": "7eaf8041bc4ace0f30f10594fe9a49511527bc0a9d8f00872671fa1ea23c0e3a"
         },
         {
           "kind": "end",
@@ -310,7 +296,7 @@
       "pageKind": "artist",
       "pageId": "whiteusedsocks",
       "path": "/artists/whiteusedsocks/",
-      "description": "WhiteUsedSocks (화이트유즈드삭스): what “Don’t feel sad” is about, in English. One of the band’s early songs. Official recording, release details and sources.",
+      "description": "WhiteUsedSocks are a Korean rock band. On “Don’t feel sad”, one of their earliest singles, a wish to cheer someone up comes with a twinge of regret.",
       "artistIds": [
         "whiteusedsocks"
       ],
@@ -319,28 +305,21 @@
         {
           "kind": "cover",
           "image": "/assets/social/carousel/artists-whiteusedsocks-1.jpg",
-          "altText": "Slide 1 of 4. indiek lyric notes: WhiteUsedSocks — “Don’t feel sad”. A wish made through regret.",
-          "sha256": "dabaeac40eea3618f3727818ef36420df3ae27d22e5f8c0e6b624143760ab981"
+          "altText": "Slide 1 of 3. indiek lyric notes: WhiteUsedSocks — “Don’t feel sad”. A wish tinged with regret.",
+          "sha256": "80330f224efd1fbf481c7397d999c1f47cb89e74ca761dd5bdf95f4d64b3c1f1"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-whiteusedsocks-2.jpg",
-          "altText": "Slide 2 of 4. Memories arrive before the speaker has chosen to revisit them. The lyric’s wish for the other person to feel less sad is complicated by an admission of having been absorbed in their own feelings. Looking back brings affection and responsibility together.",
-          "text": "Memories arrive before the speaker has chosen to revisit them. The lyric’s wish for the other person to feel less sad is complicated by an admission of having been absorbed in their own feelings. Looking back brings affection and responsibility together.",
-          "sha256": "7564777fb0c497e40a2908382ebee2bcc743272ae83d909846af74aa26c62704"
-        },
-        {
-          "kind": "text",
-          "image": "/assets/social/carousel/artists-whiteusedsocks-3.jpg",
-          "altText": "Slide 3 of 4. That regret changes the force of the title. The reassurance can be heard as a hope for someone’s happiness from someone conscious of their own past selfishness. The wish is modest: to let a memory bring a smile again, even with regret still attached to it.",
-          "text": "That regret changes the force of the title. The reassurance can be heard as a hope for someone’s happiness from someone conscious of their own past selfishness. The wish is modest: to let a memory bring a smile again, even with regret still attached to it.",
-          "sha256": "2720b00cfbd873b50f9b9d630d56f64baeb6a48afa83d19f338d9099f4ca2c03"
+          "altText": "Slide 2 of 3. The speaker remembers thinking only of themselves. That makes the wish for a smile sound tentative. Could the very moment that brings one person regret still bring the other a little happiness?",
+          "text": "The speaker remembers thinking only of themselves. That makes the wish for a smile sound tentative. Could the very moment that brings one person regret still bring the other a little happiness?",
+          "sha256": "633d0caf1f21bf979889cb86aaf4043d045a131e32ebeaf9c6bba5b35124876a"
         },
         {
           "kind": "end",
-          "image": "/assets/social/carousel/artists-whiteusedsocks-4.jpg",
-          "altText": "Slide 4 of 4. Read the full notes and play the official recording at indiek.com/artists/whiteusedsocks/",
-          "sha256": "d5c71eb637ca91945b906c24b08c261c472627ea2445c016a6e54b0eec9b458c"
+          "image": "/assets/social/carousel/artists-whiteusedsocks-3.jpg",
+          "altText": "Slide 3 of 3. Read the full notes and play the official recording at indiek.com/artists/whiteusedsocks/",
+          "sha256": "f7403a7af79b1a334f77f03acb33099e105a630a7c8adb8e8c94b935a38e8b9e"
         }
       ]
     },
@@ -348,7 +327,7 @@
       "pageKind": "artist",
       "pageId": "motte",
       "path": "/artists/motte/dont-run-away/",
-      "description": "“Don’t run away” was part of the September 2018 soundtrack to A-TEEN. It’s an easy place to meet Motte’s music, even if you’ve never seen the series. Lyrics meaning in English, credits, background and release details.",
+      "description": "Every attempt to get closer seems to put a little more distance between the two people in “Don’t run away”. Then one of them asks how the other’s day went.",
       "artistIds": [
         "motte"
       ],
@@ -357,22 +336,22 @@
         {
           "kind": "cover",
           "image": "/assets/social/carousel/artists-motte-1.jpg",
-          "altText": "Slide 1 of 4. indiek lyric notes: Motte — “Don’t run away”. Trust after words go wrong.",
-          "sha256": "d5a9939e0f5d035383d13ab3ddb2c05e8ea24d6f6a08951eb925803d146e2531"
+          "altText": "Slide 1 of 4. indiek lyric notes: Motte — “Don’t run away”. Asking about an ordinary day.",
+          "sha256": "b7afd609f7081483c59d541afe29d0ce4fb38a5ab45c4e2b2c0f098c1cfb0ea4"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-motte-2.jpg",
-          "altText": "Slide 2 of 4. Two people keep trying to get closer and somehow end up further apart. The speaker recognises that their clumsy words have hurt the other person, then asks for the trust that might let them speak more openly.",
-          "text": "Two people keep trying to get closer and somehow end up further apart. The speaker recognises that their clumsy words have hurt the other person, then asks for the trust that might let them speak more openly.",
-          "sha256": "775f9c26723724a4bc7dec439af17a5971ed8052cc0bf9ca1e8fa69994fa4085"
+          "altText": "Slide 2 of 4. The words came out wrong and someone got hurt. A plea for trust keeps coming back, along with the fear of being left alone.",
+          "text": "The words came out wrong and someone got hurt. A plea for trust keeps coming back, along with the fear of being left alone.",
+          "sha256": "65c0eb6e5181c8af42b4386fa08248fbf0b4fcc00d1e0f855892007689a85373"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-motte-3.jpg",
-          "altText": "Slide 3 of 4. There is worry beneath the repeated assurance of mutual belief: the speaker fears being left alone and keeps looking for an answer. Asking about the other person’s day brings the plea down to an ordinary conversation. Repair might begin with hearing what has been difficult, rather than finding a perfect declaration.",
-          "text": "There is worry beneath the repeated assurance of mutual belief: the speaker fears being left alone and keeps looking for an answer. Asking about the other person’s day brings the plea down to an ordinary conversation. Repair might begin with hearing what has been difficult, rather than finding a perfect declaration.",
-          "sha256": "babc52db5a535e0c834ebdf2811963754e34ff0a45dc46a00b5ea7e3fbda2ac3"
+          "altText": "Slide 3 of 4. Asking about the other person’s day gives them room to say what’s been hard. It’s a small opening after so many words have gone astray.",
+          "text": "Asking about the other person’s day gives them room to say what’s been hard. It’s a small opening after so many words have gone astray.",
+          "sha256": "5a51662c8f0699483f6b89124ff9eca2453520630c1940f42b99a7cdeb295b83"
         },
         {
           "kind": "end",
@@ -386,7 +365,7 @@
       "pageKind": "artist",
       "pageId": "hanroro",
       "path": "/artists/hanroro/even-if-you-leave/",
-      "description": "“Even if you leave” is about the things that are hard to let go of, and the habit of blaming yourself after they’re gone. HANRORO wrote both the words and music. Lyrics meaning in English, credits, background and release details.",
+      "description": "“Even if you leave” sounds like a farewell to a person. In her release note, HANRORO says the thing that’s hard to let go of could just as easily be a choice.",
       "artistIds": [
         "hanroro"
       ],
@@ -395,22 +374,22 @@
         {
           "kind": "cover",
           "image": "/assets/social/carousel/artists-hanroro-1.jpg",
-          "altText": "Slide 1 of 4. indiek lyric notes: HANRORO — “Even if you leave”. The pull of self-blame.",
-          "sha256": "638c3955df0a3ada413421701903fe8c95bc452d74c6d52e081636852c8fda02"
+          "altText": "Slide 1 of 4. indiek lyric notes: HANRORO — “Even if you leave”. What 자처 adds to the title.",
+          "sha256": "786179b4f34149a51a38355d70ae80796f612484f59a6a19fdd8976126c45e43"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-hanroro-2.jpg",
-          "altText": "Slide 2 of 4. The Korean title, 자처, carries the sense of bringing something upon oneself. Alongside the English title Even if you leave, it places separation next to responsibility. The speaker’s difficulty letting go becomes tangled with the thought that their pain is their own doing.",
-          "text": "The Korean title, 자처, carries the sense of bringing something upon oneself. Alongside the English title Even if you leave, it places separation next to responsibility. The speaker’s difficulty letting go becomes tangled with the thought that their pain is their own doing.",
-          "sha256": "ad4f90ecc42183581417572f1ebe2a58e620f29f99563481a412d7fbe42d27cb"
+          "altText": "Slide 2 of 4. The English title sounds like the start of a farewell. 자처, the Korean title, suggests bringing something on yourself. That little word raises the question of blame.",
+          "text": "The English title sounds like the start of a farewell. 자처, the Korean title, suggests bringing something on yourself. That little word raises the question of blame.",
+          "sha256": "6adecb59dbfc97087768f777defaf2bf85d783faad46ba225c5e8826789f8fdf"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-hanroro-3.jpg",
-          "altText": "Slide 3 of 4. In her release note, HANRORO leaves the addressee open: it could be a person, a past choice or something that traps the self. She describes writing the song to stop feeding self-blame. That context makes the lyric’s guilt a feeling under examination, rather than a verdict that the speaker deserves to suffer.",
-          "text": "In her release note, HANRORO leaves the addressee open: it could be a person, a past choice or something that traps the self. She describes writing the song to stop feeding self-blame. That context makes the lyric’s guilt a feeling under examination, rather than a verdict that the speaker deserves to suffer.",
-          "sha256": "d84190f80e9f84a86b45db5574e0ee06a28e44ffceb92f9f5d21eca3e83d995a"
+          "altText": "Slide 3 of 4. The speaker keeps turning the hurt back on themselves. The habit sounds almost as hard to give up as the attachment itself.",
+          "text": "The speaker keeps turning the hurt back on themselves. The habit sounds almost as hard to give up as the attachment itself.",
+          "sha256": "a625e156dea7404c339b694e5a78f0c29168b0e51dcdb93cf237151cfb9d32dc"
         },
         {
           "kind": "end",
@@ -424,7 +403,7 @@
       "pageKind": "artist",
       "pageId": "kim-sawol",
       "path": "/artists/kim-sawol/someone/",
-      "description": "“Someone” holds affection and doubt together. It’s from Kim Sawol’s second album, Romance, released in September 2018. Lyrics meaning in English, credits, background and release details.",
+      "description": "The person offering reassurance in “Someone” could use a little of it themselves.",
       "artistIds": [
         "kim-sawol"
       ],
@@ -433,28 +412,21 @@
         {
           "kind": "cover",
           "image": "/assets/social/carousel/artists-kim-sawol-1.jpg",
-          "altText": "Slide 1 of 4. indiek lyric notes: Kim Sawol — “Someone”. Reassurance with doubt underneath.",
-          "sha256": "918d45de9679a1911072c0ce980289129a2aa394fc6a6fbb1a3adb536e76b02b"
+          "altText": "Slide 1 of 3. indiek lyric notes: Kim Sawol — “Someone”. Who needs a kind word?.",
+          "sha256": "ba4c29e27ed9f12560c2b1e7c4a4295556df733db84a7fd2bfcbf2d6709f40f3"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-kim-sawol-2.jpg",
-          "altText": "Slide 2 of 4. Much of Someone addresses another person as precious and loved. Then the lyric turns towards the speaker’s own lonely night. The confidence of the reassurance becomes more complicated once the person offering it admits feeling unloved.",
-          "text": "Much of Someone addresses another person as precious and loved. Then the lyric turns towards the speaker’s own lonely night. The confidence of the reassurance becomes more complicated once the person offering it admits feeling unloved.",
-          "sha256": "25a6393d5f0b6c30f1cc15ebae60dfbf21b6eba3622a7067d148aad62fa3ab54"
-        },
-        {
-          "kind": "text",
-          "image": "/assets/social/carousel/artists-kim-sawol-3.jpg",
-          "altText": "Slide 3 of 4. That change of perspective leaves tenderness and doubt close together. Being able to recognise someone else’s worth does not make it easy to feel your own. The speaker can offer conviction to another person while still needing to hear something like it themselves.",
-          "text": "That change of perspective leaves tenderness and doubt close together. Being able to recognise someone else’s worth does not make it easy to feel your own. The speaker can offer conviction to another person while still needing to hear something like it themselves.",
-          "sha256": "ebf98b7a2bf10fae5123df78ac1e988598552767289ad4acbf6b1f2f3df32383"
+          "altText": "Slide 2 of 3. For much of the song, one person is telling another how much they’re worth. Then the voice switches to the first person. It’s night, and the one offering all that comfort feels unloved. Those earlier words might be just what they need to hear.",
+          "text": "For much of the song, one person is telling another how much they’re worth. Then the voice switches to the first person. It’s night, and the one offering all that comfort feels unloved. Those earlier words might be just what they need to hear.",
+          "sha256": "a4acce227b6cf7740509677656600dc834aca753b91bbf804a0c1fcee693f44a"
         },
         {
           "kind": "end",
-          "image": "/assets/social/carousel/artists-kim-sawol-4.jpg",
-          "altText": "Slide 4 of 4. Read the full notes and play the official recording at indiek.com/artists/kim-sawol/someone/",
-          "sha256": "97502778cd18694f4a1d90e77932eac60f8ef9e04fb4ad4d5b5530d26a61bdb8"
+          "image": "/assets/social/carousel/artists-kim-sawol-3.jpg",
+          "altText": "Slide 3 of 3. Read the full notes and play the official recording at indiek.com/artists/kim-sawol/someone/",
+          "sha256": "65d58da0929f536d76caa817b318bc44cb180a6bfc31c0d3a9fbd0dec8fd95a2"
         }
       ]
     },
@@ -462,7 +434,7 @@
       "pageKind": "artist",
       "pageId": "yerin-baek",
       "path": "/artists/yerin-baek/0310/",
-      "description": "“0310” is sung in English, with the words on screen in Baek’s own lyric video. It’s from her 2019 album Every letter I sent you. Lyrics meaning in English, credits, background and release details.",
+      "description": "In “0310”, someone is trying very hard to sound as though they’d be fine on their own. Yerin Baek sings in English, with the words on screen in her lyric video.",
       "artistIds": [
         "yerin-baek"
       ],
@@ -471,22 +443,22 @@
         {
           "kind": "cover",
           "image": "/assets/social/carousel/artists-yerin-baek-1.jpg",
-          "altText": "Slide 1 of 4. indiek lyric notes: Yerin Baek — “0310”. Trying to sound less attached.",
-          "sha256": "b5211ebd3dc6bba7e7015214ab4c770d6479afc42a6e022a789d49ad1580161d"
+          "altText": "Slide 1 of 4. indiek lyric notes: Yerin Baek — “0310”. Trying to sound casual.",
+          "sha256": "b9e06aa6b18dfcdbabfef05a641f1722d452ce114a6b2f643051cc18d1072fce"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-yerin-baek-2.jpg",
-          "altText": "Slide 2 of 4. 0310 is sung in English, and its hesitations are part of the story. The speaker tries to sound casual about someone leaving, then admits how much that possibility frightens them. What appears indifferent at first becomes a way of protecting a much stronger attachment.",
-          "text": "0310 is sung in English, and its hesitations are part of the story. The speaker tries to sound casual about someone leaving, then admits how much that possibility frightens them. What appears indifferent at first becomes a way of protecting a much stronger attachment.",
-          "sha256": "4ea23ffc41d0292f398a78f248a1edcbef6abf9334d139c9e313632592ba8cc6"
+          "altText": "Slide 2 of 4. At first, another goodbye sounds easy enough to shrug off. As the song goes on, the idea of being left again starts to sound frightening.",
+          "text": "At first, another goodbye sounds easy enough to shrug off. As the song goes on, the idea of being left again starts to sound frightening.",
+          "sha256": "a50b307cdc4204c93421a1d56de17274d5ce616f1b702044c01a45dc58c3a52b"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-yerin-baek-3.jpg",
-          "altText": "Slide 3 of 4. The lyric circles around things left unsaid and the wish to seem fine. Its vulnerability comes through the gap between the position the speaker wants to hold and the reassurance they keep asking for. The contradictions allow embarrassment, defensiveness and affection to remain audible in the words.",
-          "text": "The lyric circles around things left unsaid and the wish to seem fine. Its vulnerability comes through the gap between the position the speaker wants to hold and the reassurance they keep asking for. The contradictions allow embarrassment, defensiveness and affection to remain audible in the words.",
-          "sha256": "00a0a657cbe9657e5325ce8f011d81276fcbe3a56343a2c582989439d820ea0b"
+          "altText": "Slide 3 of 4. How do you ask someone to stay when you’ve gone to such trouble to sound fine? The hesitation over how much to admit gives away a good deal on its own.",
+          "text": "How do you ask someone to stay when you’ve gone to such trouble to sound fine? The hesitation over how much to admit gives away a good deal on its own.",
+          "sha256": "3d6f0744e56e6cdbac3e8e53b46d9ebd959323a05284ff7290151d092d678005"
         },
         {
           "kind": "end",
@@ -500,7 +472,7 @@
       "pageKind": "artist",
       "pageId": "gongwon",
       "path": "/artists/gongwon/flower/",
-      "description": "The speaker in “Flower” hoped to bloom, but compares themselves to mold in a damp room. The song pairs that harsh self-image with a wish to keep growing and be loved. This is the official recording from gongwon’s EP 0. Lyrics meaning in English, credits, background and release details.",
+      "description": "곰팡이, the Korean title of “Flower”, means “mold”. What grows in the damp room in this song takes the speaker by surprise.",
       "artistIds": [
         "gongwon"
       ],
@@ -515,16 +487,16 @@
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-gongwon-2.jpg",
-          "altText": "Slide 2 of 4. The official English title is Flower, while 곰팡이 means “mold.” The difference matters to a speaker who expected one kind of growth and sees another in themselves. A damp room gives that disappointment a physical setting: what grows there is shaped by its conditions.",
-          "text": "The official English title is Flower, while 곰팡이 means “mold.” The difference matters to a speaker who expected one kind of growth and sees another in themselves. A damp room gives that disappointment a physical setting: what grows there is shaped by its conditions.",
-          "sha256": "149a2357267701117006088028e32f45a03053f4deefbee1eb863225535feb37"
+          "altText": "Slide 2 of 4. A flower was supposed to bloom here. What thrives in the damp is mold. It’s a cruel comparison to make about yourself.",
+          "text": "A flower was supposed to bloom here. What thrives in the damp is mold. It’s a cruel comparison to make about yourself.",
+          "sha256": "87f378779e774b049ec042449a679030f91968cf9c8a5f6cce5e344f52e5f66b"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-gongwon-3.jpg",
-          "altText": "Slide 3 of 4. The harsh self-description is part of the speaker’s struggle with worth. Continuing to grow has not brought an easy sense of pride, yet the wish to be loved persists. The lyric holds that wish beside the feelings the speaker finds difficult to accept, leaving self-acceptance unfinished.",
-          "text": "The harsh self-description is part of the speaker’s struggle with worth. Continuing to grow has not brought an easy sense of pride, yet the wish to be loved persists. The lyric holds that wish beside the feelings the speaker finds difficult to accept, leaving self-acceptance unfinished.",
-          "sha256": "cbeb23837a2280938037e68227294a4d1e07076e77d7cb3e60231b7790d6ec8d"
+          "altText": "Slide 3 of 4. Even after that discovery, the wish to keep growing survives. So does the hope that someone might love what grows here.",
+          "text": "Even after that discovery, the wish to keep growing survives. So does the hope that someone might love what grows here.",
+          "sha256": "f883e2f4d1204c51da7eb994398d23b5fc88c65f2b7e852215d484fee70e5d78"
         },
         {
           "kind": "end",
@@ -538,7 +510,7 @@
       "pageKind": "artist",
       "pageId": "yebit",
       "path": "/artists/yebit/only-you/",
-      "description": "In “Only You”, a walk through Seoul Forest brings a changed relationship into focus. The speaker still wants comfort from the person they struggle to face. Yebit sings it here at the Rolling 31st anniversary concert. Lyrics meaning in English, credits, background and release details.",
+      "description": "Seoul Forest is much as it was. What’s changed in “Only You” is who’s there for the walk.",
       "artistIds": [
         "yebit"
       ],
@@ -547,22 +519,22 @@
         {
           "kind": "cover",
           "image": "/assets/social/carousel/artists-yebit-1.jpg",
-          "altText": "Slide 1 of 4. indiek lyric notes: Yebit — “Only You”. When the place stays the same.",
-          "sha256": "31179e487dfe12c952631e312b7e5fb8fc575f8668772a7440174c9220cf423c"
+          "altText": "Slide 1 of 4. indiek lyric notes: Yebit — “Only You”. A familiar walk.",
+          "sha256": "ed8c5f11e97c890e4721551f31e93495fa307da766010abe2b250eea9a1a574a"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-yebit-2.jpg",
-          "altText": "Slide 2 of 4. Seoul Forest remains familiar while the relationship has changed. Walking there alone makes the difference harder to ignore: a shared place can keep reminding someone of a closeness that no longer feels secure.",
-          "text": "Seoul Forest remains familiar while the relationship has changed. Walking there alone makes the difference harder to ignore: a shared place can keep reminding someone of a closeness that no longer feels secure.",
-          "sha256": "6e967113e88b56296ba7073e064ad6d1b0de3fccef566b7c078de722f920d65c"
+          "altText": "Slide 2 of 4. Walking alone through Seoul Forest makes the distance between two people hard to ignore. A smile goes some way towards hiding the hurt.",
+          "text": "Walking alone through Seoul Forest makes the distance between two people hard to ignore. A smile goes some way towards hiding the hurt.",
+          "sha256": "ccc3d9fae9d36bdd971ef90a0424e28da1b0ca83b4c56594bf683401be586afa"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-yebit-3.jpg",
-          "altText": "Slide 3 of 4. The speaker tries to look all right, with a smile that conceals hurt. The person they find painful to face is also the person they want to lean on. That makes the request for comfort unresolved; affection and distress lead back to the same person, and outward composure gives little indication of what remains inside.",
-          "text": "The speaker tries to look all right, with a smile that conceals hurt. The person they find painful to face is also the person they want to lean on. That makes the request for comfort unresolved; affection and distress lead back to the same person, and outward composure gives little indication of what remains inside.",
-          "sha256": "c9201d935cd940f85a9063fa357cf98f28cf58f3c4cfcb83d6a2289f4cdc3044"
+          "altText": "Slide 3 of 4. The familiar path brings back a wish for company. The person it’s hardest to face is still the one whose comfort would mean the most.",
+          "text": "The familiar path brings back a wish for company. The person it’s hardest to face is still the one whose comfort would mean the most.",
+          "sha256": "e06f054c4650423bc6452b2b1805089f1acfa7bdd32532870fd0efa5a626a172"
         },
         {
           "kind": "end",
@@ -576,7 +548,7 @@
       "pageKind": "artist",
       "pageId": "youra",
       "path": "/artists/youra/mimi/",
-      "description": "“MIMI” calls to someone who has disappeared. youra wrote the lyrics and composed the song with Cosmic Boy for GAUSSIAN. The recording here is the ONSTAGE × D Museum live performance. Lyrics meaning in English, credits, background and release details.",
+      "description": "Where has Mimi gone? youra keeps calling the name in “MIMI”. She wrote the words and composed the song with Cosmic Boy.",
       "artistIds": [
         "youra"
       ],
@@ -585,15 +557,15 @@
         {
           "kind": "cover",
           "image": "/assets/social/carousel/artists-youra-1.jpg",
-          "altText": "Slide 1 of 3. indiek lyric notes: youra — “MIMI”. Calling to someone absent.",
-          "sha256": "ed2a5adad087ff2e72074de30e286468fbf7fe527442b3e8783777c48f0dcba0"
+          "altText": "Slide 1 of 3. indiek lyric notes: youra — “MIMI”. Who’s looking for whom?.",
+          "sha256": "c89233228fbde51f65171564cf976f4ab239a72bb7b5876f88f0464e043a1e03"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-youra-2.jpg",
-          "altText": "Slide 2 of 3. The refrain calls out to Mimi and asks why love disappears. A request for a friend to find the speaker gives the absence a second direction: someone missing also wants to be sought. The lyric leaves Mimi’s identity open.",
-          "text": "The refrain calls out to Mimi and asks why love disappears. A request for a friend to find the speaker gives the absence a second direction: someone missing also wants to be sought. The lyric leaves Mimi’s identity open.",
-          "sha256": "f35cc2cea72cb0adee5f15993c3d2adb1216c0c0e10d972fd44d529f131d1b1c"
+          "altText": "Slide 2 of 3. Mimi’s name keeps coming back in the refrain, along with a question about why love disappears. Then a few words to a friend turn the longing around. The person doing the calling would like to be found too.",
+          "text": "Mimi’s name keeps coming back in the refrain, along with a question about why love disappears. Then a few words to a friend turn the longing around. The person doing the calling would like to be found too.",
+          "sha256": "bb968f69e8a57fed74b90d63b08ce2da94974d9c17d1b04a2b34e121e52c2568"
         },
         {
           "kind": "end",
@@ -607,7 +579,7 @@
       "pageKind": "artist",
       "pageId": "sondia",
       "path": "/artists/sondia/grown-ups/",
-      "description": "“Grown Ups” follows someone worn down by the day, wondering whether their small world will ever smile back. Sondia recorded it for the 2018 drama My Mister. This official OST music video uses scenes from the series. Lyrics meaning in English, credits, background and release details.",
+      "description": "In “Grown Ups”, everyone else seems to find it easy to smile. Sondia recorded the song for the 2018 drama My Mister.",
       "artistIds": [
         "sondia"
       ],
@@ -616,21 +588,28 @@
         {
           "kind": "cover",
           "image": "/assets/social/carousel/artists-sondia-1.jpg",
-          "altText": "Slide 1 of 3. indiek lyric notes: Sondia — “Grown Ups”. A question at the end of a long day.",
-          "sha256": "cf0cb7f85bd5705475c44ca7b7bbd312e7aaac48f39c086260835ae15b118013"
+          "altText": "Slide 1 of 4. indiek lyric notes: Sondia — “Grown Ups”. Who smiles back?.",
+          "sha256": "43f3050625ba62ad823596260097748478bf12d1b285dfed4b6d2b36e32f46bd"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-sondia-2.jpg",
-          "altText": "Slide 2 of 3. Among smiling people, the speaker feels like a stranger. Dreams once pursued now seem far away, and the dream of being fully themselves gives way to disappointment on waking. The final question asks whether this small world might someday smile back. It leaves that possibility open, without pretending the sadness has already passed.",
-          "text": "Among smiling people, the speaker feels like a stranger. Dreams once pursued now seem far away, and the dream of being fully themselves gives way to disappointment on waking. The final question asks whether this small world might someday smile back. It leaves that possibility open, without pretending the sadness has already passed.",
-          "sha256": "593ed8694a4171d32abdf2594899d201fe1e6d26ab0b0ae8ea82535af1584383"
+          "altText": "Slide 2 of 4. Surrounded by smiling faces, one person feels like a stranger. Even a dream of being fully themselves ends in disappointment on waking.",
+          "text": "Surrounded by smiling faces, one person feels like a stranger. Even a dream of being fully themselves ends in disappointment on waking.",
+          "sha256": "9414e364e5bf01e0b68f4b69e60a52513b2a8576d41cdc7d5fcaa212ce722023"
+        },
+        {
+          "kind": "text",
+          "image": "/assets/social/carousel/artists-sondia-3.jpg",
+          "altText": "Slide 3 of 4. The question near the end gives the smiles a different meaning. Might this small corner of the world ever smile back?",
+          "text": "The question near the end gives the smiles a different meaning. Might this small corner of the world ever smile back?",
+          "sha256": "ad492c25316a5412e66d4e7db566eeaf3269c3850f803d695e210b5b1b5e2d22"
         },
         {
           "kind": "end",
-          "image": "/assets/social/carousel/artists-sondia-3.jpg",
-          "altText": "Slide 3 of 3. Read the full notes and play the official recording at indiek.com/artists/sondia/grown-ups/",
-          "sha256": "ec46e3cb67a97c2beacd0b7f00284c5bbc0213a3e14282a9fa9ed27cc213714a"
+          "image": "/assets/social/carousel/artists-sondia-4.jpg",
+          "altText": "Slide 4 of 4. Read the full notes and play the official recording at indiek.com/artists/sondia/grown-ups/",
+          "sha256": "a9b5605ff64681fecdd9480960931c47b32ccd700813aacf9a0a100994ecd422"
         }
       ]
     },
@@ -638,7 +617,7 @@
       "pageKind": "artist",
       "pageId": "moneto",
       "path": "/artists/moneto/",
-      "description": "moneto (모네토): what “She” is about, in English. A wish for memories to remain, like a melody. Official recording, release details and sources.",
+      "description": "moneto plays guitar, synth and bass on “She”. He wrote the English lyrics and composed the song with MRCH, who sings it.",
       "artistIds": [
         "moneto"
       ],
@@ -647,15 +626,15 @@
         {
           "kind": "cover",
           "image": "/assets/social/carousel/artists-moneto-1.jpg",
-          "altText": "Slide 1 of 3. indiek lyric notes: moneto — “She (Feat. MRCH)”. Keeping someone’s memories close.",
-          "sha256": "26afd0e0a347849f492a0eaefb84ccb076e2dc04a06ba3873f0258963ba951b4"
+          "altText": "Slide 1 of 3. indiek lyric notes: moneto — “She (Feat. MRCH)”. What a melody can bring back.",
+          "sha256": "cd26f3f69cd6d69f6d803d6316d1caf9afb9ccc1e3b6534362f50351e0e572ed"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-moneto-2.jpg",
-          "altText": "Slide 2 of 3. The woman in the song feels alone even in a crowd. The refrain imagines sleep as a place where she can find the company she misses, then looks ahead to old age and asks that her memories remain. Comparing them to a melody gives that wish a form: something that can return, even when the person is absent. The lyric does not explain exactly why they are apart.",
-          "text": "The woman in the song feels alone even in a crowd. The refrain imagines sleep as a place where she can find the company she misses, then looks ahead to old age and asks that her memories remain. Comparing them to a melody gives that wish a form: something that can return, even when the person is absent. The lyric does not explain exactly why they are apart.",
-          "sha256": "17b823e9ce4ca9221e411470a2c9e38946e1c696499b050745776fcf86a0f61a"
+          "altText": "Slide 2 of 3. The refrain looks ahead to old age with a wish that the woman will still have her memories. A melody is a lovely comparison. A tune can come back to you after years away, even when the person you associate with it can’t be there.",
+          "text": "The refrain looks ahead to old age with a wish that the woman will still have her memories. A melody is a lovely comparison. A tune can come back to you after years away, even when the person you associate with it can’t be there.",
+          "sha256": "002c0d8dcdf66df1fee23fd6f6ec24d299ad64d1455839245844cac1a807c785"
         },
         {
           "kind": "end",
@@ -669,7 +648,7 @@
       "pageKind": "artist",
       "pageId": "mrch",
       "path": "/artists/mrch/surrender/",
-      "description": "An alarm clock, afternoon dessert and a phone before bed become everyday opponents in “Surrender”. MRCH’s song from Oh, Life lets go of the wish to be invincible. This live clip was shared on her own channel before the EP’s release. Lyrics meaning in English, credits, background and release details.",
+      "description": "In “Surrender”, even a phone alert can feel like an opponent. MRCH sings about making it to bedtime without having to win every battle.",
       "artistIds": [
         "mrch"
       ],
@@ -678,21 +657,28 @@
         {
           "kind": "cover",
           "image": "/assets/social/carousel/artists-mrch-1.jpg",
-          "altText": "Slide 1 of 3. indiek lyric notes: MRCH — “Surrender”. Putting down the need to win.",
-          "sha256": "866c09c608ad0069da480446d08169e6f0c8e62b6c83876212d15389aa9cc230"
+          "altText": "Slide 1 of 4. indiek lyric notes: MRCH — “Surrender”. Picking your battles.",
+          "sha256": "1c1790a751d06aac94afaae19633984be9af1fdde264a78b7f390f1210812867"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-mrch-2.jpg",
-          "altText": "Slide 2 of 3. Battle language gives ordinary distractions an outsized role: an alarm calls, a screen keeps the speaker awake, and a message unsettles them. Waving a white flag means giving up the demand to defeat every one of these small pressures. The wish is modest: some peace and a little fun.",
-          "text": "Battle language gives ordinary distractions an outsized role: an alarm calls, a screen keeps the speaker awake, and a message unsettles them. Waving a white flag means giving up the demand to defeat every one of these small pressures. The wish is modest: some peace and a little fun.",
-          "sha256": "77cacbbfc44130d5f2426f9a7e3bbbf3056bdf1426d4fed81f5d3ced8e36000b"
+          "altText": "Slide 2 of 4. The day is full of little battles. Even dessert can be an opponent. By bedtime there’s still a screen keeping someone awake and a message that leaves them uneasy.",
+          "text": "The day is full of little battles. Even dessert can be an opponent. By bedtime there’s still a screen keeping someone awake and a message that leaves them uneasy.",
+          "sha256": "fadad1e5b69fec387d8c4c80a42b7524a0839987b739d29f47848aa79e64b76b"
+        },
+        {
+          "kind": "text",
+          "image": "/assets/social/carousel/artists-mrch-3.jpg",
+          "altText": "Slide 3 of 4. Trying to be invincible sounds exhausting. Waving a white flag might mean a little peace and some time for fun.",
+          "text": "Trying to be invincible sounds exhausting. Waving a white flag might mean a little peace and some time for fun.",
+          "sha256": "b89cb57a1dbfe12c11e15a89483fc2bb63fec4a85b2a9adb7af585a62905de05"
         },
         {
           "kind": "end",
-          "image": "/assets/social/carousel/artists-mrch-3.jpg",
-          "altText": "Slide 3 of 3. Read the full notes and play the official recording at indiek.com/artists/mrch/surrender/",
-          "sha256": "457fb98d2097bf159f2de689a6688fd22b3a38ce54210d31d23f6f3bff970be2"
+          "image": "/assets/social/carousel/artists-mrch-4.jpg",
+          "altText": "Slide 4 of 4. Read the full notes and play the official recording at indiek.com/artists/mrch/surrender/",
+          "sha256": "9ace45c67fe197986a5429706631510bab20e30828478eb7f3abb0abd4a93321"
         }
       ]
     },
@@ -700,7 +686,7 @@
       "pageKind": "artist",
       "pageId": "say-sue-me",
       "path": "/artists/say-sue-me/old-town/",
-      "description": "In “Old Town”, friends have moved away while the speaker remains. Wanting to leave and wanting to stay keep trading places. Lyrics meaning in English, credits, background and release details.",
+      "description": "What news can you send to a friend who’s left town? In Say Sue Me’s “Old Town”, the street and the beach are much the same as ever.",
       "artistIds": [
         "say-sue-me"
       ],
@@ -709,22 +695,22 @@
         {
           "kind": "cover",
           "image": "/assets/social/carousel/artists-say-sue-me-1.jpg",
-          "altText": "Slide 1 of 4. indiek lyric notes: Say Sue Me — “Old Town”. The places remain, the friends have gone.",
-          "sha256": "139a7691ac37c92c077cbd7ccbc6a54d01e00b125cb3bb71db2c7f12f5134085"
+          "altText": "Slide 1 of 4. indiek lyric notes: Say Sue Me — “Old Town”. Who’s left in town?.",
+          "sha256": "5fbb579a5fc4deebda9274c36975abfe8c5d5e8ba152c8e1678f6eb09bd58516"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-say-sue-me-2.jpg",
-          "altText": "Slide 2 of 4. The speaker feels left behind as friends leave town. Each wish to go meets a wish to stay, and the order keeps reversing. Neither choice becomes a settled answer: leaving might change their situation, but attachment to the town remains.",
-          "text": "The speaker feels left behind as friends leave town. Each wish to go meets a wish to stay, and the order keeps reversing. Neither choice becomes a settled answer: leaving might change their situation, but attachment to the town remains.",
-          "sha256": "822b9f9718852c043ee2f9cbae681e87b8ba26eedc2a9fb96bc783207da21364"
+          "altText": "Slide 2 of 4. At first, the person left behind wants to go too. Then staying starts to sound good. The next time those wishes come around, they come in the opposite order.",
+          "text": "At first, the person left behind wants to go too. Then staying starts to sound good. The next time those wishes come around, they come in the opposite order.",
+          "sha256": "94e336b66702366f353787ef6a98b0bdf6625b98839ea9bd91af978740ec00ec"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-say-sue-me-3.jpg",
-          "altText": "Slide 3 of 4. Later, the speaker addresses someone absent, reporting that their familiar street and beach are still there. These ordinary updates make the separation clearer: the places remain available, but spending time there together is no longer possible in the same way. The town still has crowds, yet the speaker feels empty. What is missing is particular company, rather than people in general.",
-          "text": "Later, the speaker addresses someone absent, reporting that their familiar street and beach are still there. These ordinary updates make the separation clearer: the places remain available, but spending time there together is no longer possible in the same way. The town still has crowds, yet the speaker feels empty. What is missing is particular company, rather than people in general.",
-          "sha256": "0cbc1f2e14cd1638cf53eba5687775a3a3054819701c3bf4835b26c10c91794d"
+          "altText": "Slide 3 of 4. There are still plenty of people in town. It’s easy to hear how empty it feels, though, in the little updates about a street and a beach that used to be familiar to both friends.",
+          "text": "There are still plenty of people in town. It’s easy to hear how empty it feels, though, in the little updates about a street and a beach that used to be familiar to both friends.",
+          "sha256": "bd0d8bec82e57ed55274cb86b425e115c84553e9782ef998124b99600497c700"
         },
         {
           "kind": "end",
@@ -738,7 +724,7 @@
       "pageKind": "artist",
       "pageId": "silica-gel",
       "path": "/artists/silica-gel/no-pain/",
-      "description": "“NO PAIN” invites people who have felt excluded into a house where everyone can sing together. The speaker also admits to having thought of leaving and asks not to be hated, keeping that welcome unsettled. Lyrics meaning in English, credits, background and release details.",
+      "description": "The door is open to anyone who’s ever felt left out. In “NO PAIN”, the person inviting everyone in has been thinking of leaving.",
       "artistIds": [
         "silica-gel"
       ],
@@ -747,22 +733,22 @@
         {
           "kind": "cover",
           "image": "/assets/social/carousel/artists-silica-gel-1.jpg",
-          "altText": "Slide 1 of 4. indiek lyric notes: Silica Gel — “NO PAIN”. An invitation with room for uncertainty.",
-          "sha256": "81c071ef177e152ce3ca6f2b4722656ab9b732c16e617bdb4ba69caf89888793"
+          "altText": "Slide 1 of 4. indiek lyric notes: Silica Gel — “NO PAIN”. A place by the fire.",
+          "sha256": "67bed227a2311ab49488efcde578ad66e58fe939d9a3cf48476c52ba3fbdadb1"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-silica-gel-2.jpg",
-          "altText": "Slide 2 of 4. The house the speaker has made offers a concrete place for people who have been excluded. Singing together is the invitation: belonging begins with something they can share. The warmth of a communal fire extends that welcome, giving the gathering a small, tangible centre.",
-          "text": "The house the speaker has made offers a concrete place for people who have been excluded. Singing together is the invitation: belonging begins with something they can share. The warmth of a communal fire extends that welcome, giving the gathering a small, tangible centre.",
-          "sha256": "782fcf480cdcfbf47c468e7ef09755a1640751bf4ba90a9c84cea3860d52c050"
+          "altText": "Slide 2 of 4. The welcome comes with a house, a fire and a chance to sing together. Then the host admits they’d thought about leaving that very day and asks the others not to hate them.",
+          "text": "The welcome comes with a house, a fire and a chance to sing together. Then the host admits they’d thought about leaving that very day and asks the others not to hate them.",
+          "sha256": "90daefe8e10dbcb0e5e385e4330d3534a552cf499c4fdf87657e340526d90544"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-silica-gel-3.jpg",
-          "altText": "Slide 3 of 4. Yet the speaker also says they had thought of leaving that day, and asks not to be hated. Wanting others close does not settle whether the speaker will stay. Later lines set the love of family and others, left in the sun’s keeping, beside vigilantes who gather once the night fog thickens, intending to steal. That threat stands next to the opening welcome, and the lyric does not say how it ends.",
-          "text": "Yet the speaker also says they had thought of leaving that day, and asks not to be hated. Wanting others close does not settle whether the speaker will stay. Later lines set the love of family and others, left in the sun’s keeping, beside vigilantes who gather once the night fog thickens, intending to steal. That threat stands next to the opening welcome, and the lyric does not say how it ends.",
-          "sha256": "43336ea5447157b41ec907d77f5843e82f3f043c90559d417d49f58bda09ec4a"
+          "altText": "Slide 3 of 4. After the night fog has thickened, a band of vigilantes gathers to steal. It’s an uneasy echo of the invitation that opened the song.",
+          "text": "After the night fog has thickened, a band of vigilantes gathers to steal. It’s an uneasy echo of the invitation that opened the song.",
+          "sha256": "293a40a1c974df5678b4215fe9a5a49c0147286b6b9a6ed88c2cb1211f0d9684"
         },
         {
           "kind": "end",
@@ -776,7 +762,7 @@
       "pageKind": "artist",
       "pageId": "meaningful-stone",
       "path": "/artists/meaningful-stone/beep-boop-beep-boop/",
-      "description": "A falling construction crane makes the possibility of sudden death concrete in “Beep-Boop, Beep-Boop”. The speaker asks why attention should arrive only after someone disappears. Lyrics meaning in English, credits, background and release details.",
+      "description": "A construction crane could fall on an ordinary walk. That thought prompts an urgent question in “Beep-Boop, Beep-Boop”. Why wait to call until it’s too late?",
       "artistIds": [
         "meaningful-stone"
       ],
@@ -785,22 +771,22 @@
         {
           "kind": "cover",
           "image": "/assets/social/carousel/artists-meaningful-stone-1.jpg",
-          "altText": "Slide 1 of 4. indiek lyric notes: Meaningful Stone — “Beep-Boop, Beep-Boop”. Being heard before disappearing.",
-          "sha256": "7cf556f10819d5cf557d7a2005358f4f7d6bf87ebd9af2d861625ab1219c1b86"
+          "altText": "Slide 1 of 4. indiek lyric notes: Meaningful Stone — “Beep-Boop, Beep-Boop”. While there’s time to call.",
+          "sha256": "fa8f64afbf80df80ce9952f6dc44519f5b7a7146b2ac0d018d4b0efa8c5c8bce"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-meaningful-stone-2.jpg",
-          "altText": "Slide 2 of 4. The imagined crane accident places danger on an ordinary walk. Alongside it, the request against belated phone calls suggests a hurt that already exists: the speaker wants attention while they are still here. People shutting their ears while news grows louder makes public noise feel distant from the person asking to be heard.",
-          "text": "The imagined crane accident places danger on an ordinary walk. Alongside it, the request against belated phone calls suggests a hurt that already exists: the speaker wants attention while they are still here. People shutting their ears while news grows louder makes public noise feel distant from the person asking to be heard.",
-          "sha256": "9e52f8bc03366362a40d74b3707a29ddabcec467331c79876f07a66825ac7184"
+          "altText": "Slide 2 of 4. The falling crane is an imagined accident. The speaker asks people not to wait until they’ve disappeared to call. There’s hurt in that warning. People who might come looking then have already stopped listening.",
+          "text": "The falling crane is an imagined accident. The speaker asks people not to wait until they’ve disappeared to call. There’s hurt in that warning. People who might come looking then have already stopped listening.",
+          "sha256": "e73597b4f4369eb0d35fb7359f4f39be0aa3e4f6c2f9ae7aad77ffdbee9b92d3"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-meaningful-stone-3.jpg",
-          "altText": "Slide 3 of 4. The ending changes the focus from when death might happen to what it should mean for others. Its repeated wishes resist having a death exchanged for another person’s sacrifice, grief, money or reputation. The circumstances remain open, but the repetition gives the speaker a clear boundary within that uncertainty.",
-          "text": "The ending changes the focus from when death might happen to what it should mean for others. Its repeated wishes resist having a death exchanged for another person’s sacrifice, grief, money or reputation. The circumstances remain open, but the repetition gives the speaker a clear boundary within that uncertainty.",
-          "sha256": "2a5990340a2d3dd4e5d801e9937ed9e0ad948ed3da078a0f9015e551b5fd1d78"
+          "altText": "Slide 3 of 4. Towards the end, the question changes. What might people do with a death? The speaker wants no part of a bargain involving someone else’s sacrifice, grief, money or reputation.",
+          "text": "Towards the end, the question changes. What might people do with a death? The speaker wants no part of a bargain involving someone else’s sacrifice, grief, money or reputation.",
+          "sha256": "f3cb4181ae689893c1a744792eafa6cc62f59c59f9db46cd2b6bc3521c0878a3"
         },
         {
           "kind": "end",
@@ -814,7 +800,7 @@
       "pageKind": "artist",
       "pageId": "lang-lee",
       "path": "/artists/lang-lee/there-is-a-wolf/",
-      "description": "People seeking food are called witches, rioters and wolves in “There is A Wolf” (늑대가 나타났다). The lyric gives those accused a reply: they are the workers who make the food others enjoy. Lyrics meaning in English, credits, background and release details.",
+      "description": "The hungry people outside the gates in “There is A Wolf” know exactly how the bread and wine were made. They made them.",
       "artistIds": [
         "lang-lee"
       ],
@@ -823,22 +809,22 @@
         {
           "kind": "cover",
           "image": "/assets/social/carousel/artists-lang-lee-1.jpg",
-          "altText": "Slide 1 of 4. indiek lyric notes: Lang Lee — “There is A Wolf”. Who gets called a wolf.",
-          "sha256": "142d17014445e63da0c160586f5ae445a2670f0f77675cdd25ff98b1176482b3"
+          "altText": "Slide 1 of 4. indiek lyric notes: Lang Lee — “There is A Wolf”. Who gets called a wolf?.",
+          "sha256": "151e1814940ce0748116db06b33f85ddce1e9c46234ebd37001442583e31ba29"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-lang-lee-2.jpg",
-          "altText": "Slide 2 of 4. The closed city gates separate hungry people from the food kept within. As people grieve, demand bread or take grain, threatening labels follow them. The wolf of the title can be read as a name imposed on people whose hunger is treated as a danger, while the conditions behind their actions go unanswered.",
-          "text": "The closed city gates separate hungry people from the food kept within. As people grieve, demand bread or take grain, threatening labels follow them. The wolf of the title can be read as a name imposed on people whose hunger is treated as a danger, while the conditions behind their actions go unanswered.",
-          "sha256": "d6234941f6d9514c10513c75439a5d41223091143e5a3a254beeb9863b54757e"
+          "altText": "Slide 2 of 4. A mother carrying her child who died of hunger is called a witch. The rich have bought up the good bread, and the people demanding to be let in are called rioters. When hungry people raid a grain store, the cry goes up that a wolf has appeared.",
+          "text": "A mother carrying her child who died of hunger is called a witch. The rich have bought up the good bread, and the people demanding to be let in are called rioters. When hungry people raid a grain store, the cry goes up that a wolf has appeared.",
+          "sha256": "b12b3026c7c06a316155009ee0e36b13e25f68a7e5606dc462f714c73f080f89"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-lang-lee-3.jpg",
-          "altText": "Slide 3 of 4. Later, the people being described speak for themselves. They identify themselves as the makers of bread and wine, insisting on their work and their need to feed their children. The speaker’s reference to poor friends also brings the story closer to everyday life. Poverty becomes something the addressee is asked to consider as a possible part of their own future.",
-          "text": "Later, the people being described speak for themselves. They identify themselves as the makers of bread and wine, insisting on their work and their need to feed their children. The speaker’s reference to poor friends also brings the story closer to everyday life. Poverty becomes something the addressee is asked to consider as a possible part of their own future.",
-          "sha256": "e5a45647a201c1c492656f0d3abe6369cfe99f06ad0825429b4177e7cf5ed3a1"
+          "altText": "Slide 3 of 4. The speaker warns that the poverty facing their friends will soon be the listener’s concern too. Then the workers speak for themselves. They make the bread and wine and have children of their own to feed.",
+          "text": "The speaker warns that the poverty facing their friends will soon be the listener’s concern too. Then the workers speak for themselves. They make the bread and wine and have children of their own to feed.",
+          "sha256": "0f676dd129284949a40518331a885ae90e02826dd630189551a7f162cc0d6a3e"
         },
         {
           "kind": "end",
@@ -852,7 +838,7 @@
       "pageKind": "artist",
       "pageId": "jeongmilla",
       "path": "/artists/jeongmilla/departing-from-seoul-station/",
-      "description": "A conversation with her mother turns Seoul Station into a way of looking back at the speaker’s life: arriving for a university entrance exam, expecting to become a painter and finding a living in music. JEONGMILLA wrote the words and music. Lyrics meaning in English, credits, background and release details.",
+      "description": "A mother worries about the trip home after a show. There’s good news for her in “Departing from Seoul Station”. Since the move, it’s only a walk from the station to the front door.",
       "artistIds": [
         "jeongmilla"
       ],
@@ -861,35 +847,28 @@
         {
           "kind": "cover",
           "image": "/assets/social/carousel/artists-jeongmilla-1.jpg",
-          "altText": "Slide 1 of 5. indiek lyric notes: JEONGMILLA — “Departing from Seoul Station”. The station stays as life changes.",
-          "sha256": "39487e35c544a1fdc4deb64e4d066245b4b0d9fbbc64085c55ab518d2e02bb65"
+          "altText": "Slide 1 of 4. indiek lyric notes: JEONGMILLA — “Departing from Seoul Station”. A different way home.",
+          "sha256": "0c972062e42588f6dd1fab6448f1a7b971799844bc8ae93abfe6b7abb9365154"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-jeongmilla-2.jpg",
-          "altText": "Slide 2 of 5. The song begins with a mother’s practical worries about a late journey home after a performance. The speaker answers with a small reassurance: since moving, she can walk home from the station. That ordinary detail gives the conversation its closeness; there is no grand announcement, just news that might ease a parent’s concern.",
-          "text": "The song begins with a mother’s practical worries about a late journey home after a performance. The speaker answers with a small reassurance: since moving, she can walk home from the station. That ordinary detail gives the conversation its closeness; there is no grand announcement, just news that might ease a parent’s concern.",
-          "sha256": "f5e952048405544901f95a1b9884f37fb34bbb562002ba6dcc8ab147108a0b73"
+          "altText": "Slide 2 of 4. The voice reassuring a mother about the trip home once arrived at Seoul Station for a university entrance exam. Back then the plan was to become a painter. Now it’s singing that pays the bills.",
+          "text": "The voice reassuring a mother about the trip home once arrived at Seoul Station for a university entrance exam. Back then the plan was to become a painter. Now it’s singing that pays the bills.",
+          "sha256": "7128a87e8bdae6cd43dd21785cc7be2c1adcfd9f92bf6cd837407d9c0bc5bab5"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-jeongmilla-3.jpg",
-          "altText": "Slide 3 of 5. Seoul Station then connects the present to an earlier arrival for a university entrance exam. The speaker once expected to become a painter and now makes a living singing. She acknowledges how often life has changed since she was twenty without deciding whether those changes amount to success or failure.",
-          "text": "Seoul Station then connects the present to an earlier arrival for a university entrance exam. The speaker once expected to become a painter and now makes a living singing. She acknowledges how often life has changed since she was twenty without deciding whether those changes amount to success or failure.",
-          "sha256": "7239adf02d3673156452b5a793bc254b02e3d1f8be9e3a68e03f05014875d5d3"
-        },
-        {
-          "kind": "text",
-          "image": "/assets/social/carousel/artists-jeongmilla-4.jpg",
-          "altText": "Slide 4 of 5. The station also offers routes to her hometown and a school friend’s house. It belongs to her relationships as much as her memories. The closing wish to take a train to the sea before summer keeps the future modest and open: another possible departure from a familiar place.",
-          "text": "The station also offers routes to her hometown and a school friend’s house. It belongs to her relationships as much as her memories. The closing wish to take a train to the sea before summer keeps the future modest and open: another possible departure from a familiar place.",
-          "sha256": "3dd244c1df06a0632aad2828f90c77300cb16671c335e5600613bc217ae7e6d7"
+          "altText": "Slide 3 of 4. The same station offers a way back to a hometown or a visit to a school friend. There’s one more journey the speaker would like to make before summer, a train ride to the sea.",
+          "text": "The same station offers a way back to a hometown or a visit to a school friend. There’s one more journey the speaker would like to make before summer, a train ride to the sea.",
+          "sha256": "d5079737d3bf198cd728250116d10ba4e109b1921a605fdceafa584fa16401b5"
         },
         {
           "kind": "end",
-          "image": "/assets/social/carousel/artists-jeongmilla-5.jpg",
-          "altText": "Slide 5 of 5. Read the full notes and play the official recording at indiek.com/artists/jeongmilla/departing-from-seoul-station/",
-          "sha256": "741a711604f25846da9573f45e09e46befeab5fdc71ff0712274d4dd9d95d9c1"
+          "image": "/assets/social/carousel/artists-jeongmilla-4.jpg",
+          "altText": "Slide 4 of 4. Read the full notes and play the official recording at indiek.com/artists/jeongmilla/departing-from-seoul-station/",
+          "sha256": "1c1b58ea3d5e3e96c0ee2ecb6baaf6b11c886556c12d7b821c39c93c058cced3"
         }
       ]
     },
@@ -897,7 +876,7 @@
       "pageKind": "artist",
       "pageId": "lacuna",
       "path": "/artists/lacuna/dancing-in-the-rain/",
-      "description": "“Dancing in the Rain” asks for a hand to hold as the ground collapses. Its Korean title, 춤을 춰요, is an invitation to dance, placing an ordinary gesture of companionship amid destruction. Lyrics meaning in English, credits, background and release details.",
+      "description": "At first, it hardly matters if everything falls out of a pocket in the middle of the dance. Then the ground itself gives way.",
       "artistIds": [
         "lacuna"
       ],
@@ -906,22 +885,22 @@
         {
           "kind": "cover",
           "image": "/assets/social/carousel/artists-lacuna-1.jpg",
-          "altText": "Slide 1 of 4. indiek lyric notes: Lacuna — “Dancing in the Rain”. Holding on as the ground gives way.",
-          "sha256": "4628b8b4ed936dfce5eafd51b41b7a9b5bcead9fa6b83c209fd5889b41c2e516"
+          "altText": "Slide 1 of 4. indiek lyric notes: Lacuna — “Dancing in the Rain”. A hand in the middle of a dance.",
+          "sha256": "a42a54b583bc282af1b2095309adc6a6eb0eae0c76fe8b88df490ecaab50c425"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-lacuna-2.jpg",
-          "altText": "Slide 2 of 4. The speaker finds people difficult to trust but remains willing to love. That willingness first appears in an awkward, ordinary scene: drunken dancing and belongings falling from pockets. The request to take a hand makes closeness possible within that clumsiness.",
-          "text": "The speaker finds people difficult to trust but remains willing to love. That willingness first appears in an awkward, ordinary scene: drunken dancing and belongings falling from pockets. The request to take a hand makes closeness possible within that clumsiness.",
-          "sha256": "09318e3c27a44e2096759c084cba2cc2c00451671f79328b42e0f7a6fb984afb"
+          "altText": "Slide 2 of 4. The Korean title, 춤을 춰요, invites someone to dance. The two are drunk and dancing awkwardly. A hand to hold would help.",
+          "text": "The Korean title, 춤을 춰요, invites someone to dance. The two are drunk and dancing awkwardly. A hand to hold would help.",
+          "sha256": "f46292c5141384ee53c1dabdc0eb9a0af7d21626b03ad32625a30c5e1558f68f"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-lacuna-3.jpg",
-          "altText": "Slide 3 of 4. As the images turn to collapsing ground, cuts and blood, the invitation to dance persists. The speaker’s assurances of being all right sit beside a request for companionship in the present; the danger remains. The closing embrace and movement into a dream can be read as a shared retreat from destruction, though the lyric leaves the pair’s fate unresolved.",
-          "text": "As the images turn to collapsing ground, cuts and blood, the invitation to dance persists. The speaker’s assurances of being all right sit beside a request for companionship in the present; the danger remains. The closing embrace and movement into a dream can be read as a shared retreat from destruction, though the lyric leaves the pair’s fate unresolved.",
-          "sha256": "7ee89b045e5c403540c1d80863f268cd15e114551bcaf7ddd429965def65f43f"
+          "altText": "Slide 3 of 4. Even as the ground collapses, the invitation stays the same. Taking that hand now seems to mean staying with someone for as long as the moment lasts.",
+          "text": "Even as the ground collapses, the invitation stays the same. Taking that hand now seems to mean staying with someone for as long as the moment lasts.",
+          "sha256": "f19931598eace4c7807215507b77780e9d4966c1f3ae85e6215baee50b486dd7"
         },
         {
           "kind": "end",
@@ -935,7 +914,7 @@
       "pageKind": "artist",
       "pageId": "ohchill",
       "path": "/artists/ohchill/somethings-wrong/",
-      "description": "In “Something’s Wrong”, running between buildings brings the speaker back to the same place. OHCHILL’s album notes say it follows people living day by day in a busy city, including depressed and lost people and young people driven to think about death while pursuing a normal life. Lyrics meaning in English, credits, background and release details.",
+      "description": "A brightly lit city, an empty room. In “Something’s Wrong”, the person who goes running between the buildings winds up right back where they started.",
       "artistIds": [
         "ohchill"
       ],
@@ -944,22 +923,22 @@
         {
           "kind": "cover",
           "image": "/assets/social/carousel/artists-ohchill-1.jpg",
-          "altText": "Slide 1 of 4. indiek lyric notes: OHCHILL — “Something's Wrong”. Moving without getting anywhere.",
-          "sha256": "f2e7bd80f4057be12174510506d57707195782971cb0026a7552963fcea796af"
+          "altText": "Slide 1 of 4. indiek lyric notes: OHCHILL — “Something's Wrong”. Back at the starting point.",
+          "sha256": "b236ef234ab8451abeedc5f2c3b7f07d008dfbcc1ae317db9097844bbcd4a7d7"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-ohchill-2.jpg",
-          "altText": "Slide 2 of 4. The brightly lit city sits beside an empty room where the speaker is alone. Outside, running through enclosing buildings ends back at the starting point. These images make the frustration concrete: neither staying inside nor moving through the city offers much relief.",
-          "text": "The brightly lit city sits beside an empty room where the speaker is alone. Outside, running through enclosing buildings ends back at the starting point. These images make the frustration concrete: neither staying inside nor moving through the city offers much relief.",
-          "sha256": "ec1aa1b30ac4bcf7248ad471ecf9aba40eed475a5c7841c1e53a616fa0661576"
+          "altText": "Slide 2 of 4. Even in a city lit up at night, it’s possible to feel completely alone. The room is empty. Outside, the buildings crowd in on either side of the person running.",
+          "text": "Even in a city lit up at night, it’s possible to feel completely alone. The room is empty. Outside, the buildings crowd in on either side of the person running.",
+          "sha256": "3c736471981dfb27e64907e3000fa781e27a25431c445384553e08f002393cbe"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-ohchill-3.jpg",
-          "altText": "Slide 3 of 4. A string of English words keeps recasting the speaker: liar, runner, loser and, foolishly, only half a fighter. None settles into a secure identity. Against those shifts, the refrain repeatedly objects to a world that allows no difference. By the end, the accusation also includes the world’s dishonesty, but there is no clear escape or resolution. The lyric leaves the speaker’s anger and difficulty speaking side by side.",
-          "text": "A string of English words keeps recasting the speaker: liar, runner, loser and, foolishly, only half a fighter. None settles into a secure identity. Against those shifts, the refrain repeatedly objects to a world that allows no difference. By the end, the accusation also includes the world’s dishonesty, but there is no clear escape or resolution. The lyric leaves the speaker’s anger and difficulty speaking side by side.",
-          "sha256": "4aeee78a69a48bbedda48e1a2e7c614c06c45d273481291303aeba2fc4fb5532"
+          "altText": "Slide 3 of 4. The English words for the person running keep changing, from liar to runner to loser. Gradually the complaint turns outwards, towards a world with little room for anyone to be different.",
+          "text": "The English words for the person running keep changing, from liar to runner to loser. Gradually the complaint turns outwards, towards a world with little room for anyone to be different.",
+          "sha256": "faa18a7a9e775c026f15444297e11a68793ae6a3f9555049d639fca990107419"
         },
         {
           "kind": "end",
@@ -973,7 +952,7 @@
       "pageKind": "artist",
       "pageId": "kang-asol",
       "path": "/artists/kang-asol/island/",
-      "description": "In “Island” (섬), an island exposed to wind and waves becomes a place for feelings the speaker cannot soothe. The song asks whether living with oneself must keep hurting, leaving the question open. Lyrics meaning in English, credits, background and release details.",
+      "description": "How do you live with someone you can’t stand, when that someone is yourself? Kang Asol takes the question out to sea in “Island”.",
       "artistIds": [
         "kang-asol"
       ],
@@ -982,35 +961,28 @@
         {
           "kind": "cover",
           "image": "/assets/social/carousel/artists-kang-asol-1.jpg",
-          "altText": "Slide 1 of 5. indiek lyric notes: Kang Asol — “Island”. An island without shelter.",
-          "sha256": "95a17b05d30c170a150ba06c43b85689482d82ae9874d0bf7e3255e4c0345d2e"
+          "altText": "Slide 1 of 4. indiek lyric notes: Kang Asol — “Island”. Alone with yourself.",
+          "sha256": "b4cd1471d9da0d88d1bfa03680055bd556747f8da6af6283a97d9d0ff5207340"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-kang-asol-2.jpg",
-          "altText": "Slide 2 of 5. The island offers no refuge: others cannot find or reach it, yet the speaker has nowhere to hide from the cold wind. Waves have swept them there. These details make being alone feel exposed and involuntary, rather than a peaceful retreat.",
-          "text": "The island offers no refuge: others cannot find or reach it, yet the speaker has nowhere to hide from the cold wind. Waves have swept them there. These details make being alone feel exposed and involuntary, rather than a peaceful retreat.",
-          "sha256": "d76b769e681a52e2a15df4fb2db14c7b800cc22169a8b62e0f64aa57ce8af022"
+          "altText": "Slide 2 of 4. Nobody can find this island, yet there’s nowhere on it to hide from the cold wind. Even the solitude came unasked for. The waves brought the speaker here.",
+          "text": "Nobody can find this island, yet there’s nowhere on it to hide from the cold wind. Even the solitude came unasked for. The waves brought the speaker here.",
+          "sha256": "3edf838796d644142eb6775d300e566b92eb6c184f163be2db26e6332a81c3a7"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-kang-asol-3.jpg",
-          "altText": "Slide 3 of 5. The lyric then turns from the landscape toward the parts of a person that remain difficult to care for. Looking inward only deepens the speaker’s loneliness, and everything seems to accuse them of being at fault. That sense of blame becomes another part of their loneliness.",
-          "text": "The lyric then turns from the landscape toward the parts of a person that remain difficult to care for. Looking inward only deepens the speaker’s loneliness, and everything seems to accuse them of being at fault. That sense of blame becomes another part of their loneliness.",
-          "sha256": "2ce3228ec41c0132f952e2ef125cf0515974aaa86bba4a119c06a3091c9bd705"
-        },
-        {
-          "kind": "text",
-          "image": "/assets/social/carousel/artists-kang-asol-4.jpg",
-          "altText": "Slide 4 of 5. The repeated question is whether they must go on living with a self that feels like an affliction. It receives no answer. In her Genie interview, Kang Asol describes wanting to ask whether others shared this feeling. The question reaches outward even while the island remains unreachable.",
-          "text": "The repeated question is whether they must go on living with a self that feels like an affliction. It receives no answer. In her Genie interview, Kang Asol describes wanting to ask whether others shared this feeling. The question reaches outward even while the island remains unreachable.",
-          "sha256": "c2237452e18c6640f4626e199fbd6d7a71df5e1639fc3ee4af261a6bb365d284"
+          "altText": "Slide 3 of 4. Looking inward makes things lonelier still. The speaker wonders whether living with themselves will always hurt this way. For a moment, the question makes it possible to imagine someone on another shore feeling just the same.",
+          "text": "Looking inward makes things lonelier still. The speaker wonders whether living with themselves will always hurt this way. For a moment, the question makes it possible to imagine someone on another shore feeling just the same.",
+          "sha256": "8168ba8f3adb676957f5b276454ac1bf376e8ea06a5436757f93848fbd506f7d"
         },
         {
           "kind": "end",
-          "image": "/assets/social/carousel/artists-kang-asol-5.jpg",
-          "altText": "Slide 5 of 5. Read the full notes and play the official recording at indiek.com/artists/kang-asol/island/",
-          "sha256": "8d8588ab6318217905171e85b5ecfd7a2a7c1439e068fd4e49ce613b4e1e7da0"
+          "image": "/assets/social/carousel/artists-kang-asol-4.jpg",
+          "altText": "Slide 4 of 4. Read the full notes and play the official recording at indiek.com/artists/kang-asol/island/",
+          "sha256": "ec6ad4997611347d09aa62f515ba5a8de65405b25f30aa6cc35f3e4eb268d1eb"
         }
       ]
     },
@@ -1018,7 +990,7 @@
       "pageKind": "artist",
       "pageId": "danpyunsun-and-the-moments-ensemble",
       "path": "/artists/danpyunsun-and-the-moments-ensemble/you-me-and-namyangju/",
-      "description": "“You, Me and Namyangju” places an uncertain encounter in the snow beside a fox’s account of its present life. The speaker watches someone move away, while the ending leaves room for both contentment and thoughts of someone absent. Lyrics meaning in English, credits, background and release details.",
+      "description": "Footsteps recede in the snow. By the end of “You, Me and Namyangju”, a fox is talking about looking for insects in winter.",
       "artistIds": [
         "danpyunsun-and-the-moments-ensemble"
       ],
@@ -1027,22 +999,22 @@
         {
           "kind": "cover",
           "image": "/assets/social/carousel/artists-danpyunsun-and-the-moments-ensemble-1.jpg",
-          "altText": "Slide 1 of 4. indiek lyric notes: Danpyunsun and the Moments Ensemble — “You, Me and Namyangju”. A present life with room for memory.",
-          "sha256": "185961200baee6db31f747d4b874fbbba2d27500e85906940f7782bc9039fd31"
+          "altText": "Slide 1 of 4. indiek lyric notes: Danpyunsun and the Moments Ensemble — “You, Me and Namyangju”. The fox in the snow.",
+          "sha256": "00d7e59e1ba14f6d96c9e7bb0112d3eef1c21756f9659e496a96f2c53eae1880"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-danpyunsun-and-the-moments-ensemble-2.jpg",
-          "altText": "Slide 2 of 4. Snow and visible breath give the encounter physical details, yet the speaker questions whether their being together is real. Repeated attention to the other person’s appearance and footsteps keeps returning to the same movement: someone is getting farther away. The lyric offers no settled explanation of what happened between them.",
-          "text": "Snow and visible breath give the encounter physical details, yet the speaker questions whether their being together is real. Repeated attention to the other person’s appearance and footsteps keeps returning to the same movement: someone is getting farther away. The lyric offers no settled explanation of what happened between them.",
-          "sha256": "680b9bc2d7301ca25e715990bda372318eadbc9c4000872042b98a06fb05f65c"
+          "altText": "Slide 2 of 4. It’s cold enough to see breath in the air. The speaker can make out footsteps and watch the other person grow more distant, yet can’t quite believe they’re together at all.",
+          "text": "It’s cold enough to see breath in the air. The speaker can make out footsteps and watch the other person grow more distant, yet can’t quite believe they’re together at all.",
+          "sha256": "cfd89b9f98faf69960fb8f9a728d7459fa8b0795671dfecdb2af0c94affb5f27"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-danpyunsun-and-the-moments-ensemble-3.jpg",
-          "altText": "Slide 3 of 4. The spoken ending shifts to a figure who says they have become a fox. Cold weather and searching the snow for insects make this new life concrete, even within its strange premise. The figure expresses satisfaction with the present, then repeatedly admits to thinking of the other person sometimes. Remembering them does not cancel that satisfaction; both feelings remain.",
-          "text": "The spoken ending shifts to a figure who says they have become a fox. Cold weather and searching the snow for insects make this new life concrete, even within its strange premise. The figure expresses satisfaction with the present, then repeatedly admits to thinking of the other person sometimes. Remembering them does not cancel that satisfaction; both feelings remain.",
-          "sha256": "7aa1c3cd5bfcd7ab7a5a601c68e747fe5b9a1416ea1af638ce0575c3ac78d034"
+          "altText": "Slide 3 of 4. The voice in the spoken ending says they’ve become a fox. Life now involves looking for insects in the snow. For all the fox’s contentment, one admission keeps slipping out. The other person still comes to mind sometimes.",
+          "text": "The voice in the spoken ending says they’ve become a fox. Life now involves looking for insects in the snow. For all the fox’s contentment, one admission keeps slipping out. The other person still comes to mind sometimes.",
+          "sha256": "3ea57dd6eb526b5ea1261d4719b042d80641aa8994901695327f15585e55244b"
         },
         {
           "kind": "end",
@@ -1056,7 +1028,7 @@
       "pageKind": "artist",
       "pageId": "black-string",
       "path": "/artists/black-string/mask-dance/",
-      "description": "“Mask Dance” takes its inspiration from Cheoyongmu, a Korean dance performed wearing Cheoyong’s mask to drive away evil spirits. Genie’s release notes describe the composition as a musical expression of the story’s strange and mysterious imagery. Music notes in English, credits, background and release details.",
+      "description": "For “Mask Dance”, Black String drew on Cheoyongmu, a Korean dance in which performers wear the mask of Cheoyong to drive away evil spirits.",
       "artistIds": [
         "black-string"
       ],
@@ -1065,22 +1037,22 @@
         {
           "kind": "cover",
           "image": "/assets/social/carousel/artists-black-string-1.jpg",
-          "altText": "Slide 1 of 4. indiek music notes: Black String — “Mask Dance”. A masked dance, amplified.",
-          "sha256": "3bf21cdfe27b684109ffef6dd953340fee81d2bbacf59561ba2d0571fd6bc18a"
+          "altText": "Slide 1 of 4. indiek music notes: Black String — “Mask Dance”. What happens when the players answer one another.",
+          "sha256": "c3d665d8530eed4544942b4fd35500bc978c07895ce4884602e103ffece25703"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-black-string-2.jpg",
-          "altText": "Slide 2 of 4. Genie’s release notes connect “Mask Dance” to Cheoyongmu and its purpose of driving away evil spirits. They also say the band combined amplifiers and effects with Korean traditional instruments to create an intense atmosphere.",
-          "text": "Genie’s release notes connect “Mask Dance” to Cheoyongmu and its purpose of driving away evil spirits. They also say the band combined amplifiers and effects with Korean traditional instruments to create an intense atmosphere.",
-          "sha256": "b80509f91f827731e302d3afad8e639832405c0d6c3871056a2b91c4d2fc6d04"
+          "altText": "Slide 2 of 4. The album notes on Genie describe the band running traditional Korean instruments through amplifiers and effects. Their label ACT hears something close to rock in the force of the title piece.",
+          "text": "The album notes on Genie describe the band running traditional Korean instruments through amplifiers and effects. Their label ACT hears something close to rock in the force of the title piece.",
+          "sha256": "6edc2e3c3be9fba23ccd61a71dc076f30ed7a99808728e6beb34e05c6b863a60"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-black-string-3.jpg",
-          "altText": "Slide 3 of 4. ACT’s notes describe the title track as an experiment with powerful, almost rock-like sounds, and place the band within Korean music’s long tradition of improvisation. Heo says “Mask Dance” goes furthest in that direction: the musicians create contrasts and follow one another’s accents and pitches, and beneath that interplay something emerges very close to traditional Korean forms and scales.",
-          "text": "ACT’s notes describe the title track as an experiment with powerful, almost rock-like sounds, and place the band within Korean music’s long tradition of improvisation. Heo says “Mask Dance” goes furthest in that direction: the musicians create contrasts and follow one another’s accents and pitches, and beneath that interplay something emerges very close to traditional Korean forms and scales.",
-          "sha256": "cf38bd7067eb212de174592ba276750a03375c3bd979b0b8e93a571337e34016"
+          "altText": "Slide 3 of 4. Geomungo player Yoon Jeong Heo singles out “Mask Dance” for the freedom it gives the players. As they pick up on one another’s accents and pitches, she says, the music comes close to traditional Korean forms and scales.",
+          "text": "Geomungo player Yoon Jeong Heo singles out “Mask Dance” for the freedom it gives the players. As they pick up on one another’s accents and pitches, she says, the music comes close to traditional Korean forms and scales.",
+          "sha256": "2bc28ce55b107aa5ac3affe05e1b2c14316ff58843bba069e0891da5f1ad137f"
         },
         {
           "kind": "end",
@@ -1094,7 +1066,7 @@
       "pageKind": "artist",
       "pageId": "soombee",
       "path": "/artists/soombee/eighteen-winter/",
-      "description": "In “eighteen winter”, someone’s coffee is still warm while the speaker describes winter arriving in their feelings toward them. Soombee wrote both the words and music. Lyrics meaning in English, credits, background and release details.",
+      "description": "In “eighteen winter”, one person’s coffee is still warm and the other can already feel winter coming.",
       "artistIds": [
         "soombee"
       ],
@@ -1103,35 +1075,28 @@
         {
           "kind": "cover",
           "image": "/assets/social/carousel/artists-soombee-1.jpg",
-          "altText": "Slide 1 of 5. indiek lyric notes: Soombee — “eighteen winter”. Where the cold comes from.",
-          "sha256": "3b25399c9a4631adcb97db089aa3977e371fcc52a333a0006a47878b66ea4f45"
+          "altText": "Slide 1 of 4. indiek lyric notes: Soombee — “eighteen winter”. Where the cold comes from.",
+          "sha256": "9417eb6b79cf0b2c513229f59f0e8464c3018e94df6151b7843345997a4e32b3"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-soombee-2.jpg",
-          "altText": "Slide 2 of 5. The other person’s coffee has not cooled, but the speaker describes winter arriving in their feelings toward them. The contrast gives an ordinary object a role in expressing affection growing cold, without explaining what happened between the two people.",
-          "text": "The other person’s coffee has not cooled, but the speaker describes winter arriving in their feelings toward them. The contrast gives an ordinary object a role in expressing affection growing cold, without explaining what happened between the two people.",
-          "sha256": "a5c7d7346995760031616b7c2db06210fde252c2bf19d28b94dafd1a820842ce"
+          "altText": "Slide 2 of 4. The speaker can feel winter coming on in a relationship. Their hands and feet are already cold. The other person’s coffee hasn’t even had time to cool.",
+          "text": "The speaker can feel winter coming on in a relationship. Their hands and feet are already cold. The other person’s coffee hasn’t even had time to cool.",
+          "sha256": "e7087652d4d4cf3c866ae59643951ab68cb343f57c87d71cf435c63317829a30"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-soombee-3.jpg",
-          "altText": "Slide 3 of 5. A round moon and cold hands and feet keep the scene close to the body. The speaker’s question about where the autumn of being eighteen has gone connects the changing season with a sense of time slipping away.",
-          "text": "A round moon and cold hands and feet keep the scene close to the body. The speaker’s question about where the autumn of being eighteen has gone connects the changing season with a sense of time slipping away.",
-          "sha256": "8d7ca1299299420b65ad1118815f5043f913f18c4cc860c20144b01ee8a8a26e"
-        },
-        {
-          "kind": "text",
-          "image": "/assets/social/carousel/artists-soombee-4.jpg",
-          "altText": "Slide 4 of 5. The speaker also questions whether the cold comes from their own heart or the wind. That uncertainty complicates the earlier declaration: they can describe the feeling without settling its cause. The repeated return to the still-warm coffee leaves the contrast unresolved.",
-          "text": "The speaker also questions whether the cold comes from their own heart or the wind. That uncertainty complicates the earlier declaration: they can describe the feeling without settling its cause. The repeated return to the still-warm coffee leaves the contrast unresolved.",
-          "sha256": "013278b0420a61516ee2200749265746fedb40e3fde97c75a57a515506167e37"
+          "altText": "Slide 3 of 4. Then a doubt creeps in. Is the chill coming from the heart, or could it just be the wind? Under a round moon, the speaker wonders where the autumn of being eighteen went.",
+          "text": "Then a doubt creeps in. Is the chill coming from the heart, or could it just be the wind? Under a round moon, the speaker wonders where the autumn of being eighteen went.",
+          "sha256": "364451da9057d221a12349cd6c8b08fdd0d45bd1275e69a9e2e64327da57b835"
         },
         {
           "kind": "end",
-          "image": "/assets/social/carousel/artists-soombee-5.jpg",
-          "altText": "Slide 5 of 5. Read the full notes and play the official recording at indiek.com/artists/soombee/eighteen-winter/",
-          "sha256": "a85ae9f9e61887623cfd6b1ae88a0387cf73b19e8fcc3d0ab8ef06b5efe1adfa"
+          "image": "/assets/social/carousel/artists-soombee-4.jpg",
+          "altText": "Slide 4 of 4. Read the full notes and play the official recording at indiek.com/artists/soombee/eighteen-winter/",
+          "sha256": "13ec116839bd5990049cf9505aeb597097aff328a7775a2ec2577fb92fe91ddd"
         }
       ]
     },
@@ -1139,7 +1104,7 @@
       "pageKind": "artist",
       "pageId": "nell",
       "path": "/artists/nell/the-time-of-walking-on-remembrance/",
-      "description": "In “The Time of Walking On Remembrance”, a stranger, a drinking glass and a mirror all bring someone back to mind. The speaker wonders whether that person remembers them too. Lyrics meaning in English, credits, background and release details.",
+      "description": "A stranger passing by can bring back someone who’s gone. So can the evening air, a drinking glass or a glance in the mirror.",
       "artistIds": [
         "nell"
       ],
@@ -1148,22 +1113,22 @@
         {
           "kind": "cover",
           "image": "/assets/social/carousel/artists-nell-1.jpg",
-          "altText": "Slide 1 of 4. indiek lyric notes: NELL — “The Time of Walking On Remembrance”. Reminders that arrive without asking.",
-          "sha256": "8afbd4ed8aeca1034823de7e1f7ed537b2267584b09ca32d866cfe7174377072"
+          "altText": "Slide 1 of 4. indiek lyric notes: NELL — “The Time of Walking On Remembrance”. Do you remember too?.",
+          "sha256": "7a34c40965b3ec8592c6b795c1aab0e3b4fb36139c1d65c888bc01294ee215b0"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-nell-2.jpg",
-          "altText": "Slide 2 of 4. A passing stranger, fallen leaves and evening air all remind the speaker of someone absent. Remembering needs no special occasion: it happens through ordinary seeing, hearing and touch. Later, a drinking glass and a mirror bring that presence into everyday habits and even the act of looking at oneself.",
-          "text": "A passing stranger, fallen leaves and evening air all remind the speaker of someone absent. Remembering needs no special occasion: it happens through ordinary seeing, hearing and touch. Later, a drinking glass and a mirror bring that presence into everyday habits and even the act of looking at oneself.",
-          "sha256": "753412271efc1d73879b75dcb4f2a1d67d84e1867a3b352a80f1053b84acf5a9"
+          "altText": "Slide 2 of 4. At first, the person in the song wants to know if this happens to the other person too. There are reminders everywhere, even among the fallen leaves.",
+          "text": "At first, the person in the song wants to know if this happens to the other person too. There are reminders everywhere, even among the fallen leaves.",
+          "sha256": "67e60ba799de0570006dbb501801ebf11a77798c6506a420ef826ab7eb125442"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-nell-3.jpg",
-          "altText": "Slide 3 of 4. The speaker initially asks whether the other person feels the same. Later, that question becomes a worry that the other has already forgotten. The memories remain vivid, while the possibility that they are no longer shared adds to the speaker’s distress. The ending returns to memories arriving and causing pain, without resolving how the speaker might let them go.",
-          "text": "The speaker initially asks whether the other person feels the same. Later, that question becomes a worry that the other has already forgotten. The memories remain vivid, while the possibility that they are no longer shared adds to the speaker’s distress. The ending returns to memories arriving and causing pain, without resolving how the speaker might let them go.",
-          "sha256": "9908305d7380721e7a0d02d096e444c8386b88a9e85aad9fac0774fa8030f916"
+          "altText": "Slide 3 of 4. A drinking glass and a glance in the mirror bring the memories closer to home. The question grows more anxious. What if the other person has already forgotten?",
+          "text": "A drinking glass and a glance in the mirror bring the memories closer to home. The question grows more anxious. What if the other person has already forgotten?",
+          "sha256": "af863cc0933f5923a1a4cc5cdb3e7af2cac14d1b970cd6d5addbaae3b9f51920"
         },
         {
           "kind": "end",
@@ -1177,7 +1142,7 @@
       "pageKind": "artist",
       "pageId": "huiwon",
       "path": "/artists/huiwon/light/",
-      "description": "In “light”, the speaker asks a flash to illuminate their darkness and stay with them. Requests for care turn into requests for destruction, before returning to the wish to be held. Lyrics meaning in English, credits, background and release details.",
+      "description": "The voice in Huiwon’s “light” asks to be held, then to be broken. Both requests are addressed to a flash of light.",
       "artistIds": [
         "huiwon"
       ],
@@ -1186,22 +1151,22 @@
         {
           "kind": "cover",
           "image": "/assets/social/carousel/artists-huiwon-1.jpg",
-          "altText": "Slide 1 of 4. indiek lyric notes: Huiwon — “light”. Asking the light to stay.",
-          "sha256": "606d15abf5fbb08f5366340a0ddf0b9bb73580681bd6ef20067259b23bb11a0f"
+          "altText": "Slide 1 of 4. indiek lyric notes: Huiwon — “light”. A flash asked to stay.",
+          "sha256": "7582bc0e904107e17ddbaa15e19de848e057d82221d222b15aff30babdffe678"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-huiwon-2.jpg",
-          "altText": "Slide 2 of 4. The speaker addresses a flash of light as something that could open their eyes and teach them love. A flash is brief, yet they repeatedly ask it not to disappear. That tension makes the appeal feel precarious: they want something fleeting to remain.",
-          "text": "The speaker addresses a flash of light as something that could open their eyes and teach them love. A flash is brief, yet they repeatedly ask it not to disappear. That tension makes the appeal feel precarious: they want something fleeting to remain.",
-          "sha256": "8e4aa52dfdd9ed5005fdacde1f15fac79ee2d8c0a668dcd0e87cf9ac8649b59d"
+          "altText": "Slide 2 of 4. A flash lasts an instant. The person calling out to it wants it to stay long enough to open their eyes and teach them how to love.",
+          "text": "A flash lasts an instant. The person calling out to it wants it to stay long enough to open their eyes and teach them how to love.",
+          "sha256": "c6ce2507cf3a2fa36134fd77c37d32599d0118aa4c08599b1259dfbf7d040c69"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-huiwon-3.jpg",
-          "altText": "Slide 3 of 4. The requests change sharply. Being held becomes being broken; having a heartbeat heard becomes having it stopped. Later, cold breath brings forth the image of a white flower, alongside wishes for disappearance and sunset. The final appeals return to being held, letting the flower bloom and receiving a smile. These small gestures of care remain beside the earlier destructive wishes, without resolving them.",
-          "text": "The requests change sharply. Being held becomes being broken; having a heartbeat heard becomes having it stopped. Later, cold breath brings forth the image of a white flower, alongside wishes for disappearance and sunset. The final appeals return to being held, letting the flower bloom and receiving a smile. These small gestures of care remain beside the earlier destructive wishes, without resolving them.",
-          "sha256": "f88a863991bd053a9a458ebe09ec8e10006677b195817d4f13ad19dc57d801fe"
+          "altText": "Slide 3 of 4. Even the request to listen to a heartbeat can turn into a plea to stop it. Then a white flower appears in a cold breath. By the end the voice is asking for the flower to bloom, for a smile and for someone to hold them again.",
+          "text": "Even the request to listen to a heartbeat can turn into a plea to stop it. Then a white flower appears in a cold breath. By the end the voice is asking for the flower to bloom, for a smile and for someone to hold them again.",
+          "sha256": "270534e942c684c3f995b858abc759d03e5668f7b0818d016301afcfc76e9d85"
         },
         {
           "kind": "end",
@@ -1215,7 +1180,7 @@
       "pageKind": "artist",
       "pageId": "leenalchi",
       "path": "/artists/leenalchi/bird/",
-      "description": "The lyrics of “Bird” picture swallows arriving and spring streams crashing against rock. LEENALCHI’s song draws on the Korean folk song “Saetaryeong” (새타령). Lyrics meaning in English, credits, background and release details.",
+      "description": "Swallows arrive and water rushes down the valley in LEENALCHI’s “Bird”. The song draws on “Saetaryeong” (새타령), a Korean folk song.",
       "artistIds": [
         "leenalchi"
       ],
@@ -1230,16 +1195,16 @@
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-leenalchi-2.jpg",
-          "altText": "Slide 2 of 4. After the opening cuckoo-like call, the lyrics picture spring in small details, with butterflies in flight and new leaves on the trees. The view widens as streams from separate gullies meet. The Korean words imitate water rushing and then striking the rock face, giving the valley a sound of its own.",
-          "text": "After the opening cuckoo-like call, the lyrics picture spring in small details, with butterflies in flight and new leaves on the trees. The view widens as streams from separate gullies meet. The Korean words imitate water rushing and then striking the rock face, giving the valley a sound of its own.",
-          "sha256": "bd686dfab04e8a7d95ac74149d3e395d44bd2325bb2a30cfc5fc59f8205bceeb"
+          "altText": "Slide 2 of 4. After a call that sounds like a cuckoo, spring comes into view. Butterflies are in flight and the trees have new leaves. Streams from separate gullies meet, and the Korean words mimic the rush of water striking rock.",
+          "text": "After a call that sounds like a cuckoo, spring comes into view. Butterflies are in flight and the trees have new leaves. Streams from separate gullies meet, and the Korean words mimic the rush of water striking rock.",
+          "sha256": "045cc1e9c05fc6424f71fb38504c7e9628852e6c2e9ba694a3369bc67c8edd42"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-leenalchi-3.jpg",
-          "altText": "Slide 3 of 4. A long list of birds, from magpies to owls, briefly takes over the lyric. The spring scene and the rushing water then return before the final cuckoo-like call. Coming back to the same valley gives all those birds a place to gather.",
-          "text": "A long list of birds, from magpies to owls, briefly takes over the lyric. The spring scene and the rushing water then return before the final cuckoo-like call. Coming back to the same valley gives all those birds a place to gather.",
-          "sha256": "75525fd7f9d47147f607dfdf1c8ae8cf8efb3d49b7bb5801b6eb7ed1f6252c16"
+          "altText": "Slide 3 of 4. For a while the words are almost a roll call of birds, from magpies to owls. The water and the valley return just before that last cuckoo-like call.",
+          "text": "For a while the words are almost a roll call of birds, from magpies to owls. The water and the valley return just before that last cuckoo-like call.",
+          "sha256": "7fd9e37a3399566de93d31f2ab6e6447bc8c0afe255fd26fde0d8d2e38d19eb0"
         },
         {
           "kind": "end",
@@ -1253,7 +1218,7 @@
       "pageKind": "artist",
       "pageId": "shin-in-ryu",
       "path": "/artists/shin-in-ryu/fairy-castor/",
-      "description": "In “Fairy Castor,” the speaker keeps bringing up the weather with someone they hope will come by. Each time the subject comes around, the speaker is a little more open about wanting to see them. Lyrics meaning in English, credits, background and release details.",
+      "description": "A conversation about the weather keeps coming back to the same wish in “Fairy Castor”. Could the other person come by a little more often?",
       "artistIds": [
         "shin-in-ryu"
       ],
@@ -1268,16 +1233,16 @@
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-shin-in-ryu-2.jpg",
-          "altText": "Slide 2 of 4. The speaker asks to keep talking about the weather and likens the person they’re speaking to to sunshine. At first, a visit now and then would be enough. As the refrain returns, the speaker hopes the visits will continue, and by the end they ask to see the person often. The same bit of small talk gives them room to say a little more each time.",
-          "text": "The speaker asks to keep talking about the weather and likens the person they’re speaking to to sunshine. At first, a visit now and then would be enough. As the refrain returns, the speaker hopes the visits will continue, and by the end they ask to see the person often. The same bit of small talk gives them room to say a little more each time.",
-          "sha256": "110f3c146e1de74ff669f7477d43035c71ab1a2ca0dd48275b83b31647133ffa"
+          "altText": "Slide 2 of 4. At first, a visit now and then would do. Each time the conversation comes back to the weather, it gets a little easier to ask for another visit.",
+          "text": "At first, a visit now and then would do. Each time the conversation comes back to the weather, it gets a little easier to ask for another visit.",
+          "sha256": "3a803e56b12f0fbcdabe113ef3bbf7b98848a3df7df9b5b6a657f3deefa5c61a"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-shin-in-ryu-3.jpg",
-          "altText": "Slide 3 of 4. Near the end, the lyric puts rain and a rainbow side by side. The speaker says that even when the weather gets complicated, being with this person makes them happy. The wish for another visit has room for rainy days, too.",
-          "text": "Near the end, the lyric puts rain and a rainbow side by side. The speaker says that even when the weather gets complicated, being with this person makes them happy. The wish for another visit has room for rainy days, too.",
-          "sha256": "595130d3c9729c5cc1aabf5da3b10a216ca8bf056b5350836faaa61ba82e17f4"
+          "altText": "Slide 3 of 4. The person being asked has already been compared to sunshine. By the time rain and a rainbow appear together, even a rainy day in their company sounds good.",
+          "text": "The person being asked has already been compared to sunshine. By the time rain and a rainbow appear together, even a rainy day in their company sounds good.",
+          "sha256": "5caa273377a14994c4b148c62ffd91780b03705104aaf76495cc0f20a61255fc"
         },
         {
           "kind": "end",
@@ -1291,7 +1256,7 @@
       "pageKind": "artist",
       "pageId": "adoy",
       "path": "/artists/adoy/simply/",
-      "description": "In “Simply,” being loved makes the speaker imagine feeling like a boy again. That feeling takes the shape of a summer house where someone opens the windows in answer to a wave. Lyrics meaning in English, credits, background and release details.",
+      "description": "A wave from outside a summer house gets a lovely answer in “Simply”. Someone throws the windows open.",
       "artistIds": [
         "adoy"
       ],
@@ -1300,22 +1265,22 @@
         {
           "kind": "cover",
           "image": "/assets/social/carousel/artists-adoy-1.jpg",
-          "altText": "Slide 1 of 4. indiek lyric notes: ADOY — “Simply”. The house the speaker keeps returning to.",
-          "sha256": "0c9177326db15efef5c06cbfe836d5804831a589b0badd6430953994c34f6d35"
+          "altText": "Slide 1 of 4. indiek lyric notes: ADOY — “Simply”. A summer house, windows wide open.",
+          "sha256": "e891a2957a1fbb63f1394e60097a448fd729016fd11a6c44223e1cd586f986ca"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-adoy-2.jpg",
-          "altText": "Slide 2 of 4. On the way home, the speaker describes himself as sinking. The image follows a comparison between the other person’s eyes and the ocean, so sinking can also suggest how completely he’s caught up in being loved. Beside this person, he imagines feeling like a boy again.",
-          "text": "On the way home, the speaker describes himself as sinking. The image follows a comparison between the other person’s eyes and the ocean, so sinking can also suggest how completely he’s caught up in being loved. Beside this person, he imagines feeling like a boy again.",
-          "sha256": "3ba6112b737d330c8dc9838d692dc68b8f32cc029feda2a22eb7d020073374cf"
+          "altText": "Slide 2 of 4. On the way home, the speaker feels himself sinking. He’s just compared the other person’s eyes to the ocean. It’s possible to hear that sinking as a measure of how deeply he’s fallen.",
+          "text": "On the way home, the speaker feels himself sinking. He’s just compared the other person’s eyes to the ocean. It’s possible to hear that sinking as a measure of how deeply he’s fallen.",
+          "sha256": "bd859da32131adb9d472a37ab80a607197fd63dbbb78f02cbe72934fb754215a"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-adoy-3.jpg",
-          "altText": "Slide 3 of 4. The summer house exists in the speaker’s mind, but the exchange there is ordinary and precise. He waves to someone inside, and they open the windows wide. After he asks to stay in paradise, the lyric keeps coming back to that same gesture. The grand wish for paradise comes down to a small moment of being welcomed.",
-          "text": "The summer house exists in the speaker’s mind, but the exchange there is ordinary and precise. He waves to someone inside, and they open the windows wide. After he asks to stay in paradise, the lyric keeps coming back to that same gesture. The grand wish for paradise comes down to a small moment of being welcomed.",
-          "sha256": "be9445578e9021cc9e13444f0a04fdc6a1126a14d5a562bfce5f78fcdbce8fab"
+          "altText": "Slide 3 of 4. The summer house is in his imagination. He waves and someone opens the windows wide. For all the talk of paradise, it’s that simple welcome he keeps coming back to.",
+          "text": "The summer house is in his imagination. He waves and someone opens the windows wide. For all the talk of paradise, it’s that simple welcome he keeps coming back to.",
+          "sha256": "7444df9017f94cbefce68b2d4c8bfadb741d9ee192fd6e397d3d73d0a34bbeee"
         },
         {
           "kind": "end",
@@ -1329,7 +1294,7 @@
       "pageKind": "artist",
       "pageId": "chudahye-chagis",
       "path": "/artists/chudahye-chagis/heosse/",
-      "description": "In “Heosse!”, a speaker asks the spirits who they were in life. Later, the speaker names bodily complaints. The song closes with an invitation to go along. Lyrics meaning in English, credits, background and release details.",
+      "description": "The spirits in “Heosse!” are asked about their lives. By the end of the chant, they’re being invited to come along.",
       "artistIds": [
         "chudahye-chagis"
       ],
@@ -1344,16 +1309,16 @@
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-chudahye-chagis-2.jpg",
-          "altText": "Slide 2 of 4. The speaker names spirits of the sky and earth, then asks more personal questions. Were they men or women when they died? Were they old or young? The questions give the spirits possible lives and ages, even as their identities remain open.",
-          "text": "The speaker names spirits of the sky and earth, then asks more personal questions. Were they men or women when they died? Were they old or young? The questions give the spirits possible lives and ages, even as their identities remain open.",
-          "sha256": "ba78846dbea92f78f62c5cf0545edf435bfcb70db7d3f4548d74337719a9b475"
+          "altText": "Slide 2 of 4. Spirits of the sky and earth sound distant until the questions get personal. Were they men or women? How old were they when they died?",
+          "text": "Spirits of the sky and earth sound distant until the questions get personal. Were they men or women? How old were they when they died?",
+          "sha256": "93b9b869f8302cdf12e5d20c6db5ba9972c2ee7e7ff07d895d16aec384c70a1f"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-chudahye-chagis-3.jpg",
-          "altText": "Slide 3 of 4. When the words turn to the body, fever in the chest and pain in the head are each named several times. At the end, the opening chant returns with an invitation to go with the speaker. It sounds like coaxing in the words themselves, as if the speaker could persuade the spirits to leave by asking them to come along.",
-          "text": "When the words turn to the body, fever in the chest and pain in the head are each named several times. At the end, the opening chant returns with an invitation to go with the speaker. It sounds like coaxing in the words themselves, as if the speaker could persuade the spirits to leave by asking them to come along.",
-          "sha256": "bd3620becfd49fb9e31bae07326abf80dd24ffdcb19058f4c5a8c592cb59b27c"
+          "altText": "Slide 3 of 4. A fever in the chest and a pain in the head come up again and again. When the opening chant returns, there’s an invitation to go along. It sounds almost like coaxing the spirits away.",
+          "text": "A fever in the chest and a pain in the head come up again and again. When the opening chant returns, there’s an invitation to go along. It sounds almost like coaxing the spirits away.",
+          "sha256": "5d7c776e8114ecb3175ece6e3d11c5375ef4a0c56bac09a2b62c716cbfac2091"
         },
         {
           "kind": "end",
@@ -1367,7 +1332,7 @@
       "pageKind": "artist",
       "pageId": "parannoul",
       "path": "/artists/parannoul/we-shine-at-night/",
-      "description": "An old photo album holds memories of the days the group spent together, even as the details begin to fade. In “We Shine at Night,” the speaker wonders whether they’ll remember one another once those days are behind them. Lyrics meaning in English, credits, background and release details.",
+      "description": "An old photo album brings back a summer night in “We Shine at Night”. The speaker remembers making a promise, but can’t remember what it was.",
       "artistIds": [
         "parannoul"
       ],
@@ -1376,22 +1341,22 @@
         {
           "kind": "cover",
           "image": "/assets/social/carousel/artists-parannoul-1.jpg",
-          "altText": "Slide 1 of 4. indiek lyric notes: Parannoul — “We Shine at Night”. What the photo album can hold.",
-          "sha256": "1f6829bc582285c0c1e316234cbd892200cfad1b4c0d78a0d1214b0b1d7cced9"
+          "altText": "Slide 1 of 4. indiek lyric notes: Parannoul — “We Shine at Night”. What the photo album kept.",
+          "sha256": "6add58a791015977f4939553d6fea0e90d94652cfc002099ccb34e06fc0adbf6"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-parannoul-2.jpg",
-          "altText": "Slide 2 of 4. The old photo album preserves the days they spent together, but the speaker can no longer remember what they promised. What lingers is the feeling of taking unfamiliar hands on a summer night. The fireworks keep going after the group has lost its own brightness, and the speaker wonders how much of that closeness will stay with them.",
-          "text": "The old photo album preserves the days they spent together, but the speaker can no longer remember what they promised. What lingers is the feeling of taking unfamiliar hands on a summer night. The fireworks keep going after the group has lost its own brightness, and the speaker wonders how much of that closeness will stay with them.",
-          "sha256": "a70691984eebf5691ee06459fd25b0156cc608b942145d8426998454c120a79b"
+          "altText": "Slide 2 of 4. The feeling of holding unfamiliar hands on a summer night has survived. The words of a promise have slipped away. As the fireworks outlast the group’s own glow, there’s a worry that the friends might forget each other too.",
+          "text": "The feeling of holding unfamiliar hands on a summer night has survived. The words of a promise have slipped away. As the fireworks outlast the group’s own glow, there’s a worry that the friends might forget each other too.",
+          "sha256": "5e26460546bfdda1a2733428d451ba6b08a0d65fe34b60e1a219fbe043daf101"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-parannoul-3.jpg",
-          "altText": "Slide 3 of 4. The speaker then asks the others to put some colour into their ordinary days. The repeated invitation to go home leaves room for two wishes at once: to return to a place they know, or to feel close again as they did that night.",
-          "text": "The speaker then asks the others to put some colour into their ordinary days. The repeated invitation to go home leaves room for two wishes at once: to return to a place they know, or to feel close again as they did that night.",
-          "sha256": "333b78c4cd8d96ea983ee5edfb032d222f792b6616b1e2fec47e9ddac5775275"
+          "altText": "Slide 3 of 4. The invitation to go home comes up again and again. Perhaps what the speaker wants to get back to is the closeness they felt that night.",
+          "text": "The invitation to go home comes up again and again. Perhaps what the speaker wants to get back to is the closeness they felt that night.",
+          "sha256": "fb3b03097e42b34f7490a3ac508438fc799dabb5099462158d5599b2108ad395"
         },
         {
           "kind": "end",
@@ -1405,7 +1370,7 @@
       "pageKind": "artist",
       "pageId": "10cm",
       "path": "/artists/10cm/spring-snow/",
-      "description": "In “Spring Snow,” falling for someone happens slowly, even though the two have already shared a past. The speaker remembers how happy they were together and wonders if they might meet again. Lyrics meaning in English, credits, background and release details.",
+      "description": "In “Spring Snow”, falling in love takes time. Only later does it become clear how much of a past these two people already share.",
       "artistIds": [
         "10cm"
       ],
@@ -1414,22 +1379,22 @@
         {
           "kind": "cover",
           "image": "/assets/social/carousel/artists-10cm-1.jpg",
-          "altText": "Slide 1 of 4. indiek lyric notes: 10CM — “Spring Snow”. Falling in love again.",
-          "sha256": "793d779a6928eb76e86ad648ddf9457f2b94d3341df17aa4864a7819ab7b3cab"
+          "altText": "Slide 1 of 4. indiek lyric notes: 10CM — “Spring Snow”. A spring they’ve known before.",
+          "sha256": "dcb661584fe6363bd2047186455a65e0a9c0107743bf2c4088f7f94a027eea1e"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-10cm-2.jpg",
-          "altText": "Slide 2 of 4. The speaker calls the person they’ve waited for spring. The feeling comes on slowly, even though the song already hints at time they’ve spent together. Falling in love feels new to the speaker even as the past comes back into view.",
-          "text": "The speaker calls the person they’ve waited for spring. The feeling comes on slowly, even though the song already hints at time they’ve spent together. Falling in love feels new to the speaker even as the past comes back into view.",
-          "sha256": "8275d9aa93ab71712ac2aa8ef644fce71c5aeac7ae2a9366ee8bd542d73613f1"
+          "altText": "Slide 2 of 4. The person who’s been so long in coming has a name in this song. They’re spring. At first, all the talk of slowly falling in love sounds like the beginning of a romance.",
+          "text": "The person who’s been so long in coming has a name in this song. They’re spring. At first, all the talk of slowly falling in love sounds like the beginning of a romance.",
+          "sha256": "6fd7fc06f127713258547fa3f9eef5f62be50a65cc116fd0e52ba85a1c099a15"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-10cm-3.jpg",
-          "altText": "Slide 3 of 4. Late in the song, the speaker remembers the two of them happy together on a white path where petals drifted. The speaker is sure they’ll go looking for the other person, but the memory ends in a wish to meet again. The refrain leaves open what might be erased a second time.",
-          "text": "Late in the song, the speaker remembers the two of them happy together on a white path where petals drifted. The speaker is sure they’ll go looking for the other person, but the memory ends in a wish to meet again. The refrain leaves open what might be erased a second time.",
-          "sha256": "9aaec67148d32e6988e14e27fc0f5e1d6c31c38a8993b2b9de30fe49986652a2"
+          "altText": "Slide 3 of 4. Then there’s a memory of being happy together on a white path, with petals drifting down. By the time the wish to meet again comes round, it’s possible to hear that beginning as a second chance.",
+          "text": "Then there’s a memory of being happy together on a white path, with petals drifting down. By the time the wish to meet again comes round, it’s possible to hear that beginning as a second chance.",
+          "sha256": "35b1fc563cfe9bf638abd14a34a0b6650842385a66c125f5e5064b1d914a724e"
         },
         {
           "kind": "end",
@@ -1443,7 +1408,7 @@
       "pageKind": "artist",
       "pageId": "jane",
       "path": "/artists/jane/a-door-of-light/",
-      "description": "In “A Door of Light,” a few reassuring words help someone who feels lost. By the end, the person who asked for help is offering it in return. Lyrics meaning in English, credits, background and release details.",
+      "description": "As the sun comes up in “A Door of Light”, someone feels as though they’re sinking. A few words from another person make it possible to reach out.",
       "artistIds": [
         "jane"
       ],
@@ -1458,16 +1423,16 @@
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-jane-2.jpg",
-          "altText": "Slide 2 of 4. The sun is already rising beyond the horizon while the speaker feels themselves sinking. The image lets daybreak and that feeling happen at the same time. When someone reaches out a hand and offers reassurance, the speaker pictures light slipping into a stretch of time that had seemed to stop.",
-          "text": "The sun is already rising beyond the horizon while the speaker feels themselves sinking. The image lets daybreak and that feeling happen at the same time. When someone reaches out a hand and offers reassurance, the speaker pictures light slipping into a stretch of time that had seemed to stop.",
-          "sha256": "418d3c56f0aaf2080b749d78cd78c4bc517f89fe4d6f0656cead924c815c0a53"
+          "altText": "Slide 2 of 4. Time seems to have stopped for the person asking for help. When a hand reaches out, they imagine light slipping into that stillness.",
+          "text": "Time seems to have stopped for the person asking for help. When a hand reaches out, they imagine light slipping into that stillness.",
+          "sha256": "65c4fc09c07236ad58f2ec61f32a986ed2b1826447a84bb620663238cf9ed090"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-jane-3.jpg",
-          "altText": "Slide 3 of 4. Late in the song, the speaker turns a plea to be found and held into a promise to find and hold the other person. The closing lines return to the words that still steady the speaker. They can offer care while still drawing on the care they received.",
-          "text": "Late in the song, the speaker turns a plea to be found and held into a promise to find and hold the other person. The closing lines return to the words that still steady the speaker. They can offer care while still drawing on the care they received.",
-          "sha256": "704b566cb70a734b7483ab1a0bcf43c2a2c98d1437eaedff4699a1e0eecc9075"
+          "altText": "Slide 3 of 4. Later, the one who asked to be found and held promises to do the same for the other person. The words that steadied them in the first place are still there at the close.",
+          "text": "Later, the one who asked to be found and held promises to do the same for the other person. The words that steadied them in the first place are still there at the close.",
+          "sha256": "7adef75f97bd1031ac2e4c29e57def026678b3b36a183c10deadc77f8063c576"
         },
         {
           "kind": "end",
@@ -1481,7 +1446,7 @@
       "pageKind": "artist",
       "pageId": "lee-gayeon",
       "path": "/artists/lee-gayeon/i-still/",
-      "description": "The speaker of “I Still” (아직, 너를) pictures running into the person while out for a walk and imagines how much it would hurt. GaYeon Lee’s song follows a woman who wants to get on with her life and keep the memory of the person she loved. Lyrics meaning in English, credits, background and release details.",
+      "description": "The speaker of “I Still” (아직, 너를) pictures running into the person while out for a walk and imagines how much it would hurt. GaYeon Lee’s song follows a woman who wants to get on with her life and keep the memory of the person she loved.",
       "artistIds": [
         "lee-gayeon"
       ],
@@ -1519,7 +1484,7 @@
       "pageKind": "artist",
       "pageId": "broccoli-you-too",
       "path": "/artists/broccoli-you-too/song-is-universal/",
-      "description": "A song can slip by as easily as two strangers passing in the street. What if just a little of the feeling came back with it? Lyrics meaning in English, credits, background and release details.",
+      "description": "A song can slip by as easily as two strangers passing in the street. What if just a little of the feeling came back with it?",
       "artistIds": [
         "broccoli-you-too"
       ],
@@ -1557,7 +1522,7 @@
       "pageKind": "artist",
       "pageId": "yel",
       "path": "/artists/yel/love-fig/",
-      "description": "Even the breeze from passing cars seems meant for the two of them. They’re still sorting out how they feel, and already there’s an invitation to leave the city together. Lyrics meaning in English, credits, background and release details.",
+      "description": "Even the breeze from passing cars seems meant for the two of them. They’re still sorting out how they feel, and already there’s an invitation to leave the city together.",
       "artistIds": [
         "yel"
       ],
@@ -1595,7 +1560,7 @@
       "pageKind": "artist",
       "pageId": "yoon-mirae",
       "path": "/artists/yoon-mirae/breath/",
-      "description": "In “Breath”, guitar leaves plenty of space around Yoon Mirae’s voice. The song is about the ordinary things that keep bringing back someone who is no longer there. Lyrics meaning in English, credits, background and release details.",
+      "description": "On a cold day in “Breath”, an old scarf brings back a winter spent with someone who’s no longer there.",
       "artistIds": [
         "yoon-mirae"
       ],
@@ -1604,22 +1569,22 @@
         {
           "kind": "cover",
           "image": "/assets/social/carousel/artists-yoon-mirae-1.jpg",
-          "altText": "Slide 1 of 4. indiek lyric notes: Yoon Mirae — “Breath”. Warmth that outlasts a goodbye.",
-          "sha256": "cff7556c046b5fae587514f963fed94f4782a49c22a52aa88d6d0c8790a48198"
+          "altText": "Slide 1 of 4. indiek lyric notes: Yoon Mirae — “Breath”. The warmth in a faded scarf.",
+          "sha256": "2995bfc3f54cf132e98e75f25792d9bfd2371b209563d8f072f4dd3c91062de7"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-yoon-mirae-2.jpg",
-          "altText": "Slide 2 of 4. A scarf carries the absent person into an ordinary winter day. Its colour has faded, but the warmth remains useful. The object makes memory tangible: something given in the past can still offer comfort after the relationship has changed.",
-          "text": "A scarf carries the absent person into an ordinary winter day. Its colour has faded, but the warmth remains useful. The object makes memory tangible: something given in the past can still offer comfort after the relationship has changed.",
-          "sha256": "0d90a3bda0443b918c5b7b4ef2571c887e9567ff773ead501aa8ff8f4dfc6a1e"
+          "altText": "Slide 2 of 4. The faded colour of the scarf gives some idea of how much time has passed. Its warmth brings back a winter the two spent together.",
+          "text": "The faded colour of the scarf gives some idea of how much time has passed. Its warmth brings back a winter the two spent together.",
+          "sha256": "d7404af43294d83ab7702e424136961272272e0bd00757466a95056a6ae6d951"
         },
         {
           "kind": "text",
           "image": "/assets/social/carousel/artists-yoon-mirae-3.jpg",
-          "altText": "Slide 3 of 4. The speaker’s small, private smile can coexist with pain. Winter keeps bringing the other person to mind, without settling what happens next. The tenderness lies in that continued presence in daily life, where missing someone and feeling grateful for their warmth have become difficult to separate.",
-          "text": "The speaker’s small, private smile can coexist with pain. Winter keeps bringing the other person to mind, without settling what happens next. The tenderness lies in that continued presence in daily life, where missing someone and feeling grateful for their warmth have become difficult to separate.",
-          "sha256": "746b9be6c22431cdd2c35c6571d1cd56c49f18196b4a77386d57835c68b3da68"
+          "altText": "Slide 3 of 4. A private smile slips into a song about missing someone. Whatever has kept the two apart, there’s still pleasure in remembering that winter.",
+          "text": "A private smile slips into a song about missing someone. Whatever has kept the two apart, there’s still pleasure in remembering that winter.",
+          "sha256": "9e6f74d41c82eb60fcbf0d965fd1b914e531d8d441c00cb586f15d2e0f1e9e2d"
         },
         {
           "kind": "end",

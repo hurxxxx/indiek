@@ -9,6 +9,42 @@
     "published": "2026-12-16"
   },
   {
+    "id": "yel",
+    "status": "published",
+    "kind": "artist",
+    "path": "/artists/yel/",
+    "title": "Yel — Love, Fig",
+    "description": "Passing cars stir up a breeze that feels meant for two.",
+    "published": "2026-12-16"
+  },
+  {
+    "id": "broccoli-you-too",
+    "status": "published",
+    "kind": "artist",
+    "path": "/artists/broccoli-you-too/",
+    "title": "Broccoli, you too? — Song Is Universal",
+    "description": "What if someone hears a song you gave them years ago?",
+    "published": "2026-12-15"
+  },
+  {
+    "id": "rescene-kara-pretty-girl",
+    "status": "published",
+    "kind": "story",
+    "path": "/stories/rescene-kara-pretty-girl/",
+    "title": "RESCENE, KARA and those pink gloves",
+    "description": "KPOP STUDENT on hearing “Pretty Girl” again.",
+    "published": "2026-12-15"
+  },
+  {
+    "id": "lee-gayeon",
+    "status": "published",
+    "kind": "artist",
+    "path": "/artists/lee-gayeon/",
+    "title": "GaYeon Lee — I Still",
+    "description": "A woman pictures running into someone she still loves on an ordinary walk.",
+    "published": "2026-12-13"
+  },
+  {
     "id": "listeners-picks-2026",
     "status": "published",
     "kind": "poll",
@@ -23,7 +59,7 @@
     "kind": "artist",
     "path": "/artists/sondia/",
     "title": "Sondia — Grown Ups",
-    "description": "The official My Mister OST video, with English lyric notes.",
+    "description": "Two episodes into My Mister, viewers were asking who sang this song.",
     "published": "2026-11-09"
   },
   {
@@ -32,7 +68,7 @@
     "kind": "artist",
     "path": "/artists/moneto/",
     "title": "moneto — She (Feat. MRCH)",
-    "description": "MRCH’s official live clip of She, with both collaborators introduced.",
+    "description": "moneto and MRCH wrote “She” together. MRCH sings it live.",
     "published": "2026-11-09"
   },
   {
@@ -41,7 +77,7 @@
     "kind": "artist",
     "path": "/artists/mrch/",
     "title": "MRCH — Surrender",
-    "description": "An official Surrender live clip, the story behind its chorus and She with moneto.",
+    "description": "How a friend’s reaction helped MRCH find a simpler chorus.",
     "published": "2026-11-09"
   },
   {
@@ -60,7 +96,7 @@
     "kind": "artist",
     "path": "/artists/baek-a/",
     "title": "Baek A — Amor",
-    "description": "A MONTBEST live performance of First Love, with a poetic English adaptation.",
+    "description": "Baek A sings about first love at eighteen, live for MONTBEST. An English adaptation follows.",
     "published": "2026-10-22"
   },
   {
@@ -69,7 +105,7 @@
     "kind": "artist",
     "path": "/artists/gongwon/",
     "title": "gongwon — Flower",
-    "description": "The official audio for Flower, English lyric notes and a five-song live session from 0.",
+    "description": "A song about what grows in the damp, plus five songs live from the album 0.",
     "published": "2026-10-21"
   },
   {
@@ -78,7 +114,7 @@
     "kind": "artist",
     "path": "/artists/yebit/",
     "title": "Yebit — Only You",
-    "description": "A live performance from Rolling, with English notes on the song’s lyrics and a relationship that has changed.",
+    "description": "Seoul Forest is much the same. The walk through it has changed.",
     "published": "2026-10-21"
   },
   {
@@ -86,8 +122,8 @@
     "status": "published",
     "kind": "lyrics",
     "path": "/notes/korean-indie-where-to-start/",
-    "title": "Inside the lyrics, across the listening room",
-    "description": "English notes on the meaning and mood of every song introduced here, with links from the listening guide.",
+    "title": "Inside the lyrics",
+    "description": "From the rain in “EVERYTHING” to the trees in “Forest”, the guide now links to notes on the lyrics.",
     "published": "2026-10-21"
   },
   {
