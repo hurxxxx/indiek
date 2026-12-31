@@ -359,6 +359,102 @@
       }
     ]
   },
+  "beklynn-finland-noise.webp": {
+    "width": 1919,
+    "height": 820,
+    "variants": [
+      {
+        "src": "/assets/optimized/beklynn-finland-noise-320.webp",
+        "width": 320,
+        "height": 137,
+        "bytes": 11838
+      },
+      {
+        "src": "/assets/optimized/beklynn-finland-noise-640.webp",
+        "width": 640,
+        "height": 273,
+        "bytes": 47018
+      },
+      {
+        "src": "/assets/optimized/beklynn-finland-noise-1000.webp",
+        "width": 1000,
+        "height": 427,
+        "bytes": 116826
+      }
+    ]
+  },
+  "beklynn-inspissate.jpg": {
+    "width": 1200,
+    "height": 1200,
+    "variants": [
+      {
+        "src": "/assets/optimized/beklynn-inspissate-320.webp",
+        "width": 320,
+        "height": 320,
+        "bytes": 52094
+      },
+      {
+        "src": "/assets/optimized/beklynn-inspissate-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 175998
+      },
+      {
+        "src": "/assets/optimized/beklynn-inspissate-1000.webp",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 370932
+      }
+    ]
+  },
+  "beklynn-kyo-kak-noise.webp": {
+    "width": 1920,
+    "height": 819,
+    "variants": [
+      {
+        "src": "/assets/optimized/beklynn-kyo-kak-noise-320.webp",
+        "width": 320,
+        "height": 136,
+        "bytes": 6610
+      },
+      {
+        "src": "/assets/optimized/beklynn-kyo-kak-noise-640.webp",
+        "width": 640,
+        "height": 273,
+        "bytes": 27648
+      },
+      {
+        "src": "/assets/optimized/beklynn-kyo-kak-noise-1000.webp",
+        "width": 1000,
+        "height": 427,
+        "bytes": 72728
+      }
+    ]
+  },
+  "beklynn-night.jpg": {
+    "width": 1200,
+    "height": 1200,
+    "variants": [
+      {
+        "src": "/assets/optimized/beklynn-night-320.webp",
+        "width": 320,
+        "height": 320,
+        "bytes": 13710
+      },
+      {
+        "src": "/assets/optimized/beklynn-night-640.webp",
+        "width": 640,
+        "height": 640,
+        "bytes": 74174
+      },
+      {
+        "src": "/assets/optimized/beklynn-night-1000.webp",
+        "width": 1000,
+        "height": 1000,
+        "bytes": 228328
+      }
+    ]
+  },
   "black-skirts.jpg": {
     "width": 1200,
     "height": 1200,

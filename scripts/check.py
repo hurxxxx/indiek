@@ -30,7 +30,11 @@ errors = []
 today = datetime.now(timezone(timedelta(hours=9))).date().isoformat()
 polls = json.loads((root/'content/polls.json').read_text())['polls']
 public_polls = [poll for poll in polls if poll['status']!='draft']
-page_stories = sorted([s for file in (root/'content/stories').glob('*.json') for s in [json.loads(file.read_text())] if s['status']=='published' and s['published']<=today], key=lambda s: (-int(s['published'].replace('-','')),s['id']))
+all_stories = [json.loads(file.read_text()) for file in (root/'content/stories').glob('*.json')]
+page_stories = sorted([s for s in all_stories if s['status']=='published' and s['published']<=today], key=lambda s: (-int(s['published'].replace('-','')),s['id']))
+for s in all_stories:
+    if s['status']=='draft' and (dist/'stories'/s['slug']/'index.html').exists():
+        errors.append(f"dist/stories/{s['slug']}/ is a draft preview; run npm run build before checking or deploying")
 
 stories = [s for s in page_stories if not s.get('unlisted')]
 unlisted_paths = {f"/stories/{s['slug']}/" for s in page_stories if s.get('unlisted')}
@@ -341,6 +345,8 @@ for source,target in [(f'site/{name}',f'dist/{name}') for name in ['app.js','ana
     expected=(root/source).read_bytes()
     if source=='site/styles.css' and any(s.get('edition',{}).get('type')=='album' for s in page_stories):
         expected+=b'\n'+(root/'site/album-feature.css').read_bytes()
+    if source=='site/styles.css' and any(b.get('listeningTitle') or b['type']=='quote' for s in page_stories for b in s['blocks']):
+        expected+=b'\n'+(root/'site/record-story.css').read_bytes()
     if expected!=(root/target).read_bytes(): errors.append('Stale build: '+target)
 runtime=json.loads((dist/'catalogue.js').read_text().removeprefix('export default ').strip().removesuffix(';'))
 story_index=[{**{k:s[k] for k in ['id','slug','title','description','category','published','artistIds','keywords']},'path':f"/stories/{s['slug']}/"} for s in stories]

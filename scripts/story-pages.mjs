@@ -6,11 +6,17 @@ import {storyDigest,storyListeningRecords} from './editorial/content.mjs';
 import {albumArticle} from './album-feature.mjs';
 
 export function storyViews({stories,authors,media,tracks,pick,images=[]}) {
-  const picture=(p,priority=false,className='story-cover',refs='')=>`<figure class="${className}">${imageHTML(media,p.file,p.alt,{priority,sizes:'(max-width: 760px) 90vw, 560px'})}<figcaption>${e(p.caption)} <a href="/about/#image-${p.file.replace(/\.[^.]+$/,'')}">Image credit</a>${refs? ` <span class="story-source-refs">${refs}</span>`: ''}</figcaption></figure>`;
+  function picture(p,{priority=false,className='story-cover',refs='',illustration}={}) {
+    const sizes=illustration ? '(max-width: 706px) calc(100vw - 36px), (max-width: 980px) 670px, min(920px, 100vw - 116px)' : '(max-width: 760px) 90vw, 560px';
+    const credit=`<a href="/about/#image-${p.file.replace(/\.[^.]+$/,'')}">${illustration?e(illustration.credit):'Image credit'}</a>`;
+    const notes=refs?` <span class="story-source-refs">${refs}</span>`:'';
+    const caption=illustration?`<span>${e(p.caption)}${notes}</span> ${credit}`:`${e(p.caption)} ${credit}${notes}`;
+    return `<figure class="${className}">${imageHTML(media,p.file,p.alt,{priority,sizes})}<figcaption>${caption}</figcaption></figure>`;
+  }
   function cover(story, priority=false) {
     if (!story.cover) return '';
     const artwork = images.find(image => image.file === story.cover.file && image.status === 'original');
-    return picture(artwork ? {...story.cover, caption:artwork.credit} : story.cover, priority);
+    return picture(artwork ? {...story.cover, caption:artwork.credit} : story.cover, {priority});
   }
   const meta=s=>`<span class="mono">${e(s.category.toUpperCase())} / ${storyMinutes(s)} MIN READ</span>`;
   const card=s=>`<article class="story-card">${meta(s)}<h2><a href="${storyPath(s)}">${e(s.title)}</a></h2><p>${e(s.description)}</p><time class="mono" datetime="${s.published}">${s.published}</time></article>`;
@@ -30,15 +36,30 @@ export function storyViews({stories,authors,media,tracks,pick,images=[]}) {
     const sourceRefs=b=>(b.sources||[]).map(ref=>{const source=s.sources.find(x=>x.id===ref);return `<a class="story-source-ref" href="#source-${ref}" aria-label="Source: ${e(source.label)}">[${s.sources.indexOf(source)+1}]</a>`;}).join(' ');
     const listening=storyListeningRecords(s,tracks);
     if(s.edition?.type==='album')return albumArticle(s,{media,byline,sourceRefs,listening,images});
-    const recordingRow = r => `<li><div><strong>${e(r.track)}</strong><small>${videoLabel(r)}</small></div>
+    // An in-body sleeve keeps the track list next to the record and out of the opening paragraphs.
+    const sleeve = s.blocks.find(b=>b.type==='image' && b.listeningTitle);
+    const commonFormat = sleeve && listening.every(r=>videoLabel(r)===videoLabel(listening[0])) ? videoLabel(listening[0]) : '';
+    const recordingRow = r => {
+      const url = `https://www.youtube.com/watch?v=${r.videoId}`;
+      const title = sleeve ? externalLink(url,r.track,'recording-link') : e(r.track);
+      return `<li><div><strong>${title}</strong>${commonFormat?'':`<small>${e(videoLabel(r))}</small>`}</div>
       <div class="story-recording-actions"><button class="video-load" data-load-player="${r.id}" data-js-only hidden>Agree &amp; play</button>
-      ${!r.storyPath&&r!==pick?saveButton(r,true):''}${externalLink(`https://www.youtube.com/watch?v=${r.videoId}`,'YouTube','underlink')}</div></li>`;
-    const playlist=listening.length?`<section class="story-listening" id="story-listening" aria-labelledby="story-listening-title">
+      ${!r.storyPath&&r!==pick?saveButton(r,true):''}${sleeve?'':externalLink(url,'YouTube','underlink')}</div></li>`;
+    };
+    const playlist=!sleeve && listening.length?`<section class="story-listening" id="story-listening" aria-labelledby="story-listening-title">
       <h2 id="story-listening-title">Listen to ${e(listening[0].artist)}</h2>
       <ul>${listening.map(recordingRow).join('')}</ul>${youtubeConsentHTML()}</section>`:'';
     const body=s.blocks.map(b=>{
       if(b.type==='heading')return `<h2>${e(b.text)}</h2>`;
-      if(b.type==='image')return picture(b,false,'story-cover story-artwork',sourceRefs(b));
+      if(b.type==='quote')return `<blockquote class="story-quote"><p>“${e(b.text)}”</p><p lang="ko">${e(b.original)}</p><cite>${e(b.by)}</cite>${sourceRefs(b)}</blockquote>`;
+      if(b===sleeve)return `<section class="story-record story-listening" id="story-listening" aria-labelledby="story-listening-title">
+        ${picture(b,{refs:sourceRefs(b)})}
+        <div class="story-tracks"><h2 id="story-listening-title">${e(b.listeningTitle)}</h2><span class="mono">${commonFormat?e(commonFormat)+' · ':''}YouTube</span>
+        <ol>${listening.map(recordingRow).join('')}</ol></div>${youtubeConsentHTML()}</section>`;
+      if(b.type==='image'){
+        const illustration=sleeve && images.find(i=>i.file===b.file && i.status==='original');
+        return picture(b,{className:illustration?'story-cover story-illustration':'story-cover story-artwork',refs:sourceRefs(b),illustration});
+      }
       if(b.type==='links')return `<section class="story-links" aria-label="${e(b.heading)}"><h2>${e(b.heading)}</h2><ul>${b.items.map(item=>`<li><a href="${e(item.url)}"${item.url.startsWith('/')?'>'+e(item.label):' target="_blank" rel="noopener noreferrer">'+e(item.label)+' <span aria-hidden="true">↗</span>'}</a>${item.note?`<span>${e(item.note)}</span>`:''}</li>`).join('')}</ul></section>`;
       if(b.type==='listen'){
         const r=tracks.find(t=>t.id===b.trackId);
@@ -48,7 +69,11 @@ export function storyViews({stories,authors,media,tracks,pick,images=[]}) {
       return `<p>${e(b.text)}${b.sources.length?` <span class="story-source-refs">${sourceRefs(b)}</span>`:''}</p>`;
     }).join('\n');
     const related=stories.filter(x=>x.id!==s.id).sort((a,b)=>Number(b.artistIds.some(id=>s.artistIds.includes(id)))-Number(a.artistIds.some(id=>s.artistIds.includes(id)))).slice(0,2);
-    return `<main id="main" class="wrap story-page" data-story-id="${s.id}" data-story-revision="${storyDigest(s)}"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">indiek</a><span aria-hidden="true">/</span><a href="/stories/">Stories</a></nav><article><header class="story-heading">${meta(s)}<h1>${e(s.title)}</h1><p class="story-deck">${e(s.description)}</p><p class="editorial-byline mono">BY ${byline} / <time datetime="${s.published}">${s.published}</time>${s.updated!==s.published?` / UPDATED ${s.updated}`:''}</p>${bio}<div class="share-tools" data-js-only hidden><button class="underlink" data-share-page data-js-only hidden>Share this story ↗</button></div>${listening.length?'<a class="underlink story-listening-link" href="#story-listening">Hear the recordings ↓</a>':''}</header>${cover(s,true)}<div class="story-body">${playlist}${body}${invitation}<section class="story-sources" aria-labelledby="story-sources-title"><h2 id="story-sources-title">Sources &amp; further reading</h2><ol>${s.sources.map(source=>`<li id="source-${source.id}"><a href="${e(source.url)}" target="_blank" rel="noopener noreferrer">${e(source.label)}</a><span>${e(source.publisher)}${source.language?` · ${e(source.language)}`:''}</span></li>`).join('')}</ol><p class="story-process"><a href="/about/#editorial">How we research and edit</a> · Corrections welcome at <a href="mailto:hello@indiek.com">hello@indiek.com</a>.</p></section></div></article>${related.length?`<section class="recent-stories"><h2>Keep reading.</h2><div class="story-grid">${related.map(card).join('')}</div></section>`:''}<nav class="story-index-footer"><a class="underlink" href="/stories/">All stories ↗</a><a class="underlink" href="/notes/first-listens/">Find another song ↗</a></nav></main>`;
+    const date = s.status==='draft' ? '' : ` / <time datetime="${s.published}">${s.published}</time>${s.updated!==s.published?` / UPDATED ${s.updated}`:''}`;
+    const share = s.status==='draft' ? '' : '<div class="share-tools" data-js-only hidden><button class="underlink" data-share-page data-js-only hidden>Share this story ↗</button></div>';
+    const jump = listening.length ? `<a class="underlink story-listening-link" href="#story-listening">${sleeve?'Listen to '+e(sleeve.listeningTitle):'Hear the recordings'} ↓</a>` : '';
+    const heading = `<header class="story-heading">${meta(s)}<h1>${e(s.title)}</h1><p class="story-deck">${e(s.description)}</p><p class="editorial-byline mono">BY ${byline}${date}</p>${bio}${share}${jump}</header>${cover(s,true)}`;
+    return `<main id="main" class="wrap story-page${sleeve?' story-with-record':''}" data-story-id="${s.id}" data-story-revision="${storyDigest(s)}"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">indiek</a><span aria-hidden="true">/</span><a href="/stories/">Stories</a></nav><article>${sleeve?`<div class="story-lead">${heading}</div>`:heading}<div class="story-body">${playlist}${body}${invitation}<section class="story-sources" aria-labelledby="story-sources-title"><h2 id="story-sources-title">Sources &amp; further reading</h2><ol>${s.sources.map(source=>`<li id="source-${source.id}"><a href="${e(source.url)}" target="_blank" rel="noopener noreferrer">${e(source.label)}</a><span>${e(source.publisher)}${source.language?` · ${e(source.language)}`:''}</span></li>`).join('')}</ol><p class="story-process"><a href="/about/#editorial">How we research and edit</a> · Corrections welcome at <a href="mailto:hello@indiek.com">hello@indiek.com</a>.</p></section></div></article>${related.length?`<section class="recent-stories"><h2>Keep reading.</h2><div class="story-grid">${related.map(card).join('')}</div></section>`:''}<nav class="story-index-footer"><a class="underlink" href="/stories/">All stories ↗</a><a class="underlink" href="/notes/first-listens/">Find another song ↗</a></nav></main>`;
   }
   return {home,index,article};
 }

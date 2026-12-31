@@ -1,0 +1,300 @@
+{
+  "checked": "2026-12-31",
+  "status": "published",
+  "storyId": "beklynn-inspissate",
+  "version": "a33059c6246296643d57661ef14b2f509c4014d56f46cd689ee0d8f5cff15465",
+  "readerQuestion": "How did BEKLYNN bring shoegaze guitars, trap drums and a voice together, and what did the musician want to leave unresolved?",
+  "approach": "The hazy source of a shoegaze voice was part of its appeal. Arranging a recording still calls for a decision about where that voice goes. Gordon faced a related choice about the words that would sit over a particular beat. This comparison is indiek’s. BEKLYNN named the album, without singling out “BYE BYE.” The artist’s account of the abrupt ending of a piece about Finland offers a way into the kinds of songs BEKLYNN finds comforting. The juxtaposition is editorial.",
+  "outline": [
+    "Start with the night “교각” took shape and a drawing of the river. Let BEKLYNN explain the title and the apparently contradictory sensations behind the EP.",
+    "Follow the earlier collaboration and the decision to start recording. Place the sleeve, credits and seven recordings at the end of this account.",
+    "Ask where to put a voice in a mix. Connect the practical decisions about the recording to BEKLYNN’s influences and description of the singing.",
+    "Keep the bilingual statement and the stories of the third and fourth tracks. Pair the snowy winter with the second illustration. Move from the unfinished story about Finland to BEKLYNN’s words about comfort in music.",
+    "Close with the hope of making another record, meeting people with a similar ear and thanking listeners."
+  ],
+  "correspondence": [
+    {
+      "date": "2026-12-26",
+      "from": "BEKLYNN",
+      "kind": "Submission in English",
+      "claims": "South Korean base, decision to make the desired sound, influences across genres, title and metaphor, conflicting sensations, album themes, repeated and layered sounds, vocal description and lasting tension. BEKLYNN explicitly states that all tracks were written and performed by the artist. Official listening links."
+    },
+    {
+      "date": "2026-12-29",
+      "from": "BEKLYNN",
+      "kind": "Written account supplied in Korean and English for the story",
+      "claims": "Earlier collaboration and reaction, lack of prior training, arranging challenges, influences, creation of three tracks, and the value of leaving feelings unexplained and imperfections audible. Next-record and connection hopes, thanks to listeners. The Korean quotation and the English text come from the artist. Kyo kak and Finland are the musician’s spellings."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "pier",
+      "label": "교각 · bridge pier",
+      "url": "https://krdict.korean.go.kr/eng/dicSearch/SearchView?ParaWordNo=30886",
+      "publisher": "National Institute of Korean Language",
+      "language": "Korean and English",
+      "checked": "2026-12-31",
+      "claims": "교각 means bridge pier. The dictionary establishes the noun. The place and circumstances are BEKLYNN’s recollection."
+    },
+    {
+      "id": "title",
+      "label": "Inspissate",
+      "url": "https://www.dictionary.com/browse/inspissate",
+      "publisher": "Dictionary.com",
+      "language": "English",
+      "checked": "2026-12-31",
+      "claims": "The verb inspissate means to thicken. BEKLYNN separately explained why the unfamiliar word appealed."
+    },
+    {
+      "id": "release",
+      "label": "BEKLYNN · Inspissate, track list and credits",
+      "url": "https://beklynn.bandcamp.com/album/inspissate",
+      "publisher": "Bandcamp",
+      "published": "2026-03-07",
+      "checked": "2026-12-31",
+      "claims": "Seven tracks in the listed order. Bandcamp gives March 7, 2026. BEKLYNN wrote, recorded and produced the record. Kim Seong Mo mixed and mastered it."
+    },
+    {
+      "id": "collective",
+      "label": "Kim Gordon · The Collective",
+      "url": "https://music.apple.com/us/album/the-collective/1719712035",
+      "publisher": "Apple Music",
+      "published": "2024-03-08",
+      "checked": "2026-12-31",
+      "claims": "Apple Music dates The Collective to March 8, 2024. This dates the record, without assigning BEKLYNN a listening date or a session date."
+    },
+    {
+      "id": "gordon",
+      "label": "Nina Corcoran in conversation with Kim Gordon",
+      "url": "https://stereogum.com/2254662/kim-gordon-the-collective-sonic-youth-career-spanning/interviews",
+      "publisher": "Stereogum",
+      "published": "2024-03-07",
+      "checked": "2026-12-31",
+      "claims": "Gordon describes Justin Raisen supplying beats and her choice of ordinary words for “BYE BYE.” The packing list is from her own account. No lyrics are quoted."
+    }
+  ],
+  "music": {
+    "links": [
+      {
+        "label": "Inspissate on Bandcamp",
+        "url": "https://beklynn.bandcamp.com/album/inspissate"
+      },
+      {
+        "label": "Inspissate on Spotify",
+        "url": "https://open.spotify.com/album/1jhoB8Bas2o3CP1xsVGl7q"
+      },
+      {
+        "label": "BEKLYNN on Instagram",
+        "url": "https://www.instagram.com/nnylkeb/"
+      }
+    ],
+    "observations": "Bandcamp and Spotify agree on the sequence. The distributor metadata on YouTube lists March 21, 2026. The sleeve caption specifies the Bandcamp date. No verified Apple Music page for Inspissate was found. Song names use official spellings with the artist’s own parenthetical forms where supplied.",
+    "recordings": [
+      {
+        "track": "교각 (Kyo kak)",
+        "watchURL": "https://www.youtube.com/watch?v=YEyEkyB26yA",
+        "channel": "백린 - Topic",
+        "title": "교각",
+        "embedAllowed": true,
+        "cueVerified": "2026-12-31"
+      },
+      {
+        "track": "brainsemenstrawberryjam",
+        "watchURL": "https://www.youtube.com/watch?v=iWVG2ubtYPs",
+        "channel": "백린 - Topic",
+        "title": "brainsemenstrawberryjam",
+        "embedAllowed": true,
+        "cueVerified": "2026-12-31"
+      },
+      {
+        "track": "Not Milk, Not a Dream",
+        "watchURL": "https://www.youtube.com/watch?v=5UxEnzf-UQg",
+        "channel": "백린 - Topic",
+        "title": "Not Milk, Not a Dream",
+        "embedAllowed": true,
+        "cueVerified": "2026-12-31"
+      },
+      {
+        "track": "핀란드 (Finland)",
+        "watchURL": "https://www.youtube.com/watch?v=c3t1DW-EXQk",
+        "channel": "백린 - Topic",
+        "title": "핀란드",
+        "embedAllowed": true,
+        "cueVerified": "2026-12-31"
+      },
+      {
+        "track": "Hypervigilance",
+        "watchURL": "https://www.youtube.com/watch?v=rwGkzdWxn24",
+        "channel": "백린 - Topic",
+        "title": "Hypervigilance",
+        "embedAllowed": true,
+        "cueVerified": "2026-12-31"
+      },
+      {
+        "track": "Triton",
+        "watchURL": "https://www.youtube.com/watch?v=C2uf0Kxfoto",
+        "channel": "백린 - Topic",
+        "title": "Triton",
+        "embedAllowed": true,
+        "cueVerified": "2026-12-31"
+      },
+      {
+        "track": "대체할것들",
+        "watchURL": "https://www.youtube.com/watch?v=Fnh-uTw9e58",
+        "channel": "백린 - Topic",
+        "title": "대체할것들",
+        "embedAllowed": true,
+        "cueVerified": "2026-12-31"
+      }
+    ],
+    "test": "All seven YouTube IDs reached the ready callback in a fresh official iframe, with the expected title, video ID and cued state. Media requests were disabled. The separate in-page test used a simulated player to check consent, switching, persistence and close. Actual streaming and audio are unverified."
+  },
+  "artwork": {
+    "ledger": "content/image-rights.json",
+    "files": [
+      "beklynn-night.jpg",
+      "beklynn-inspissate.jpg",
+      "beklynn-kyo-kak-noise.webp",
+      "beklynn-finland-noise.webp"
+    ],
+    "sources": "BEKLYNN’s public profile photograph and EP cover on Bandcamp identify the artist and record. Both have an unconfirmed reuse status. The two credited indiek illustrations interpret the artist’s recollections. The displaced reflections and fading snow are editorial choices. They do not identify actual locations."
+  },
+  "models": [
+    {
+      "id": "himang-korean-indie",
+      "url": "https://www.koreanindie.com/2026/06/09/interview-with-himang/",
+      "author": "Ashley J Chong",
+      "published": "2026-06-09",
+      "checked": "2026-12-31",
+      "reception": "craft-only",
+      "application": "Use the musician’s own example for how a song began. Preserve the specific place, rather than assigning a meaning to the song."
+    },
+    {
+      "id": "weatherday-stereogum",
+      "url": "https://stereogum.com/2294446/sputnik-speaks-weatherdays-mastermind-on-their-long-awaited-new-album-and-everything-else/interviews",
+      "author": "Eli Enis",
+      "published": "2025-01-29",
+      "checked": "2026-12-31",
+      "reception": "craft-only",
+      "application": "Keep the musician’s discussion of recording distinct from the secondary interview used for comparison. The two musicians did not collaborate on these records."
+    }
+  ],
+  "review": {
+    "version": "a33059c6246296643d57661ef14b2f509c4014d56f46cd689ee0d8f5cff15465",
+    "skillRevision": "60dcae0cc77e6521c064bbf1b30cf47fdec135ddce0369d632f609b53b6bfed8",
+    "facts": [
+      {
+        "passage": "The guitar collaboration and The Collective",
+        "reason": "The mail supplies a sequence without dating the collaboration or when BEKLYNN first heard Gordon.",
+        "change": "Removed the time gap and kept March 2024 attached to Gordon’s release."
+      },
+      {
+        "passage": "“Come to Finland”",
+        "reason": "The exact post, format and author are unverified.",
+        "change": "Describe what BEKLYNN remembers. Leave out any account attribution or connection to another artist."
+      },
+      {
+        "passage": "Inspissate credits and titles",
+        "reason": "Dates differ by service. Four tracks have no individual account from the writer.",
+        "change": "The caption specifies Bandcamp for the date. Writing, recording, production and mixing/mastering are in the public credits. Performance is supported separately by the original submission. No new stories for the four tracks without individual notes."
+      },
+      {
+        "passage": "Quotations",
+        "reason": "Keep the author’s voice and the supplied English wording.",
+        "change": "Matched 22 attributed passages in the deck and body, including the bilingual quotation, to the two submissions after normalizing quote marks and punctuation. Six are from the first note, sixteen from the bilingual reply. Titles and the dictionary definition are excluded. No addresses, private links or lyrics."
+      },
+      {
+        "passage": "Album subjects and future work",
+        "reason": "Themes are not personal diagnoses. No follow-up recording date or collaboration is confirmed.",
+        "change": "Kept the list attached to Inspissate and described future work and meeting others as the musician’s wishes."
+      },
+      {
+        "passage": "Public sources and quotations",
+        "reason": "A supplied account supports statements about intent. The cited sources must support public details independently.",
+        "change": "Checked five original sources against nine specific pieces of evidence using verifyClaims. Confirmed 22 quoted passages in their original order and case against the two substantive messages. Compared the track order with both Bandcamp and Spotify."
+      },
+      {
+        "passage": "The river and winter illustrations",
+        "reason": "BEKLYNN described an unfamiliar bridge and a snowy winter. No specific location or personal workspace was identified.",
+        "change": "Treat both scenes as drawings. Credit indiek in each caption and describe only visible elements in the alt text. Preserve the artist’s description of the writing as a recollection."
+      }
+    ],
+    "editorial": [
+      {
+        "passage": "Opening and deck",
+        "reason": "Center the musician’s own account at the top of the story and preserve the bridge scene for the opening.",
+        "change": "End the deck with the decision to make the music. Keep Gordon in the production section and retain Nirvana and My Bloody Valentine as the other named influences."
+      },
+      {
+        "passage": "Track list and credits",
+        "reason": "A long player list impeded the opening. A standalone credits paragraph interrupted the voice comparison.",
+        "change": "Place the listening list after the introduction and the credits directly below the sleeve. Keep one jump link near the title."
+      },
+      {
+        "passage": "Comparison with recent stories",
+        "reason": "The GaYeon Lee and Asian Voices formats already use multiple songs as separate entry points. Korean shoegaze coverage concerns a different set of collaborators.",
+        "change": "Use one production question to connect the seven-song EP to the two accounts, with no claims of a shared scene or firsthand listening."
+      },
+      {
+        "passage": "Closing paragraphs",
+        "reason": "The earlier ending left out the artist’s ideas about emotional expression, the next record and contact with listeners.",
+        "change": "Restore the artist’s English, including “dumped somewhere,” their interest in imperfection, the wish to connect and the closing thanks. The bilingual display quotation and seven listening choices are retained."
+      },
+      {
+        "passage": "“On the same list, hyperarousal and lethargy sit just a few words apart.”",
+        "reason": "The reader cannot see the list being discussed.",
+        "change": "Describe how BEKLYNN used the two words in one sentence. Keep the musician’s description of the tension verbatim."
+      },
+      {
+        "passage": "“For ‘BYE BYE,’ Gordon told Stereogum’s Nina Corcoran, she wanted…”",
+        "reason": "The opening aside separates the subject and the beat that prompted the decision.",
+        "change": "Lead with Gordon’s attribution and keep the explanation about Raisen’s beat and the packing list together."
+      },
+      {
+        "passage": "“Come to Finland”",
+        "reason": "The heading originally introduced an account of the preceding song.",
+        "change": "Move it to the start of the passage on the fourth track. Keep the creative process and the changing third song together above it."
+      },
+      {
+        "passage": "The first track, listening section and “Come to Finland”",
+        "reason": "Placing the lead photo, night drawing and sleeve in quick succession would crowd the opening. The question about the vocal belongs with the account of mixing.",
+        "change": "Place the two illustrations immediately after the accounts of the river and snowfall. Put the listening section after the first recording attempts and the question about the voice just before that discussion. Keep the lead shortcut, original paragraphs, quotations and seven-track order."
+      },
+      {
+        "passage": "Illustrations for “교각” and “핀란드”",
+        "reason": "The earlier prints conveyed the scenes but gave little sense of the tension between distortion and simplicity in BEKLYNN’s account.",
+        "change": "Preserve the fixed pier while breaking up its reflection. Let the roofline disappear into static and blank space as the writing comes to an abrupt end. Bring the two prints together with the turquoise and red of the EP sleeve. Update only the image filenames and alternative descriptions in the article."
+      }
+    ],
+    "status": "Publication revision checked against the two artist submissions and five cited public sources. Factual and editorial findings refer to the exact article hash.",
+    "preflight": {
+      "checked": "2026-12-31",
+      "previousVersion": "7433558436b901467cde831a84c380535fbb6ff4f51533e8ec2bae9f9cdeb982",
+      "words": 740,
+      "minutes": 4,
+      "factualEvidence": {
+        "sourceCount": 5,
+        "matchedClaims": 9,
+        "matchedArtistQuoteSegments": 22,
+        "unresolvedTextClaims": []
+      },
+      "editorialRead": "The subjects come from BEKLYNN’s accounts of writing tracks one and four. The broken reflection and the snow that becomes static are indiek’s interpretation of the artist’s comment about fragmenting and distorting beautiful things. The original prose, headings, all 22 attributed passages, credits and track order match the previous review. The first-person statements are the musician’s. Gordon’s account remains a separate comparison. No new biographical or listening claims were added.",
+      "layout": "Checked at 320, 390, 820, 1024, 1280, 1360, 1440 and 1920 pixels. All four images are uncropped. The bridge is 1920 × 819 and the snowy window is 1919 × 820. The two credit links match the new artwork entries. Checked all twelve WebP variants, seven controls, one simulated player, consent, navigation and close on desktop and mobile, including landscape.",
+      "discovery": "Listed in New on indiek, Stories, site search and the sitemap. The existing Asian Voices home feature stays in place.",
+      "playback": "All seven original Topic IDs reached ready and cued state in the official player. Tested switching on a simulated frame. Audio streaming was not tested.",
+      "credits": "The Bandcamp photographer and cover artist are unconfirmed. The image ledger records source attribution and the outstanding permissions separately.",
+      "editorialReferences": [
+        "himang-korean-indie",
+        "weatherday-stereogum"
+      ],
+      "recentFeaturesCompared": [
+        "asian-voices-anemoia",
+        "gayeon-lee-four-songs",
+        "rescene-kara-pretty-girl",
+        "korean-shoegaze",
+        "when-fromm-sings-to-you"
+      ]
+    },
+    "checkedAt": "2026-12-31T01:05:12.612Z"
+  }
+}

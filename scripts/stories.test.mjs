@@ -52,6 +52,47 @@ test('rendered articles escape text, attribute sources and keep one shared-playe
   assert.ok(html.includes('href="/about/#editorial"'));assert.ok(html.includes('id="source-a"'));
   assert.doesNotMatch(html,/AI-assisted research/);
 });
+test('a sleeve places one set of shared-player controls inside a story with a bilingual quotation',()=>{
+  const s=story(), ctx={authors,tracks};
+  const art={file:'sleeve.jpg',caption:'Cover',alt:'Blue sleeve'};
+  const sleeve={type:'image',...art,listeningTitle:'First & last',sources:['a']};
+  const drawing={type:'image',file:'river.webp',caption:'River & lights',alt:'A bridge at night',sources:[]};
+  const quote={type:'quote',text:'The <record>',original:'음반 & 노래',by:'Singer <A>',sources:[]};
+  const clip={id:'clip-one',artist:'Guest',track:'First',videoId:'abcdefghijk',videoType:'audio',channel:'Guest - Topic'};
+  s.cover={...art,file:'photo.jpg'};
+  s.blocks.push(drawing,sleeve,quote);
+  assert.throws(()=>validateStory(s,ctx),/placement/);
+  s.listening=[clip,{...clip,id:'clip-two',videoId:'ABCDEFGHIJK',track:'Last'}];
+  validateStory(s,ctx);
+  const image={width:320,height:320,variants:[{src:'/assets/optimized/art-320.webp',width:320}]};
+  const media={'sleeve.jpg':image,'photo.jpg':image,'river.webp':{...image,width:1920,height:819}};
+  const images=[{file:drawing.file,status:'original',credit:'Illustration by A & B'}];
+  const views=storyViews({...ctx,stories:[],media,images});
+  const html=views.article(s);
+  assert.equal(html.match(/story-illustration/g)?.length,1);
+  assert.match(html,/<span>River &amp; lights<\/span> <a href="\/about\/#image-river">Illustration by A &amp; B<\/a>/);
+  assert.match(html,/alt="A bridge at night" width="1920" height="819"/);
+  assert.equal(html.match(/>Image credit<\/a>/g)?.length,2);
+  assert.ok(html.indexOf('An attributed statement.')<html.indexOf('id="story-listening"'));
+  assert.equal(html.match(/id="story-listening"/g)?.length,1);
+  assert.equal(html.match(/Official audio/g)?.length,1);
+  assert.equal(html.match(/data-load-player=/g)?.length,2);
+  assert.equal(html.match(/data-youtube-consent/g)?.length,1);
+  assert.match(html,/Listen to First &amp; last/);
+  assert.match(html,/“The &lt;record&gt;”/);
+  assert.match(html,/<p lang="ko">음반 &amp; 노래<\/p><cite>Singer &lt;A&gt;<\/cite>/);
+  assert.doesNotMatch(html,/data-share-page|<time|<iframe|data-save=/);
+  for (const r of s.listening) {
+    assert.ok(html.includes('data-load-player="'+r.id+'"'));
+    assert.ok(html.includes('youtube.com/watch?v='+r.videoId));
+  }
+  assert.match(views.article({...s,status:'published'}),/data-share-page/);
+  assert.throws(()=>validateStory(s,{...ctx,approved:true}),/unreviewed/);
+  assert.throws(()=>validateStory({...s,blocks:[sleeve,sleeve]},ctx),/placement/);
+  for (const field of ['by','original','text']) {
+    assert.throws(()=>validateStory({...s,blocks:[{...quote,[field]:' '}]},ctx),/Missing|Empty/);
+  }
+});
 test('listener stories credit the contributor and lead to the song and the pitch guidelines',()=>{
   const author={id:'listener',type:'Person',name:'Guest Writer',bio:'One reader & a song.',url:'https://example.org/'};
   const s={...story(),category:'Listener Stories',authorId:author.id,artistIds:['band'],contributorNote:'The last section was added by <indiek>.'};

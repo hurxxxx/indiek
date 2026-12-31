@@ -977,6 +977,52 @@
       "status": "unconfirmed",
       "checked": "2026-12-16",
       "notes": "Release artwork used to identify the selected recording. No reuse licence established; source credit does not establish permission."
+    },
+    {
+      "file": "beklynn-night.jpg",
+      "label": "BEKLYNN (백린) · artist profile",
+      "credit": "BEKLYNN on Bandcamp · photographer uncredited",
+      "source": "https://beklynn.bandcamp.com/album/inspissate",
+      "original": "https://f4.bcbits.com/img/0043102563_10.jpg",
+      "status": "unconfirmed",
+      "checked": "2026-12-31",
+      "language": "English and Korean",
+      "notes": "Public profile photograph on BEKLYNN’s Bandcamp release page. The photographer was not named. Reuse permission and preferred credit remain unconfirmed.",
+      "sha256": "82754f3f760a78c914819fed8c8d9dabca4a190397ce9c8a4b92a7d8e0d49f87"
+    },
+    {
+      "file": "beklynn-inspissate.jpg",
+      "label": "BEKLYNN · Inspissate cover",
+      "credit": "Inspissate · BEKLYNN on Bandcamp",
+      "source": "https://beklynn.bandcamp.com/album/inspissate",
+      "original": "https://f4.bcbits.com/img/a3427938991_10.jpg",
+      "status": "unconfirmed",
+      "checked": "2026-12-31",
+      "language": "English and Korean",
+      "notes": "Inspissate release artwork on BEKLYNN’s Bandcamp page. The image identifies the EP and is shown in full. The release is marked all rights reserved. Separate artwork credit and reuse permission remain unconfirmed.",
+      "sha256": "0db22b66bac45d2615d84050ee75c2ed6260030b641d660b969c9c383b94b0b4"
+    },
+    {
+      "file": "beklynn-kyo-kak-noise.webp",
+      "label": "Under the bridge",
+      "source": "https://indiek.com/about/#editorial",
+      "credit": "Illustration by indiek",
+      "language": "English",
+      "status": "original",
+      "checked": "2026-12-31",
+      "notes": "Original indiek illustration generated and revised with OpenAI image generation. BEKLYNN recalls a cold night beneath a bridge. The pier’s broken reflection and offset red and turquoise layers are an editorial interpretation of “교각” (Kyo kak). The location is unspecified.",
+      "sha256": "eac7523a53142cc4c5ac69b822413b9216821306920f66abda0408572c283312"
+    },
+    {
+      "file": "beklynn-finland-noise.webp",
+      "label": "A page of snow",
+      "source": "https://indiek.com/about/#editorial",
+      "credit": "Illustration by indiek",
+      "language": "English",
+      "status": "original",
+      "checked": "2026-12-31",
+      "notes": "Original indiek illustration generated and revised with OpenAI image generation. BEKLYNN recalls an unfinished piece of writing and a snowy winter while making “핀란드” (Finland). The pencil, window and rooftops disappearing into grain are imagined.",
+      "sha256": "f7fe591f41f354ca10a57620d4a3bd048470c89407c14317db6f02d6c9158fd6"
     }
   ]
 }

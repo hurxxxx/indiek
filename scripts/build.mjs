@@ -33,9 +33,16 @@ const version = '20261110-participation';
 const authors=JSON.parse(read('content/authors.json'));
 const allStories=loadStories(root);
 const pageStories=publishedStories(allStories);
-const stories=pageStories.filter(story => !story.unlisted);
+// A proof is addressable only by its own path. Never add it to public discovery.
+const proofId = process.argv.find(arg=>arg.startsWith('--story='))?.slice('--story='.length);
+if (proofId !== undefined) {
+  const draft = allStories.find(s=>s.id===proofId && s.status==='draft');
+  if (!preview || !draft) throw new Error('A story proof requires --preview and a draft story ID');
+  pageStories.push(draft);
+}
+const stories=pageStories.filter(story => story.status==='published' && !story.unlisted);
 for(const s of pageStories) {
-  validateStory(s,{authors,tracks:all,approved:true});
+  validateStory(s,{authors,tracks:all,approved:s.status==='published'});
   const pictures = [s.cover, ...s.blocks.filter(block => block.type === 'image')].filter(Boolean);
   for (const picture of pictures) {
     if (!media[picture.file] || !rights.images.some(image => image.file === picture.file)) throw new Error(`Uncredited story image: ${s.id}/${picture.file}`);
@@ -408,6 +415,10 @@ page('/',homeConfig.title,homeConfig.description,home,'home-page',null,{structur
 page('/stories/','Stories | indiek','Stories about Korean music, the musicians who make it and the listeners who pass it on.',storyView.index);
 for(const s of pageStories){
   const author=authors.find(a=>a.id===s.authorId);
+  if (s.status==='draft') {
+    page(storyPath(s),`${s.title} | indiek`,s.description,storyView.article(s),'story-detail',null,{noindex:true});
+    continue;
+  }
   page(storyPath(s),`${s.title} | indiek`,s.description,storyView.article(s),'story-detail',{author:author.name,authorType:author.type,authorURL:author.url,published:s.published,updated:s.updated},{noindex:s.unlisted,shareLabel:s.category==='Listener Stories'?s.category:undefined});
   if(!s.unlisted) promotionItems.push(storyPromotion(s));
 }
@@ -507,7 +518,8 @@ copyFileSync(path.join(root,'site/player.mjs'),path.join(root,'dist/player.mjs')
 copyFileSync(path.join(root,'site/participation.mjs'),path.join(root,'dist/participation.mjs'));
 // The persistent player permits navigation into a feature without reloading the head.
 const featureCSS=pageStories.some(story=>story.edition?.type==='album') ? '\n'+read('site/album-feature.css') : '';
-writeFileSync(path.join(root,'dist/styles.css'),read('site/styles.css')+featureCSS);
+const recordCSS=pageStories.some(s=>s.blocks.some(b=>b.listeningTitle || b.type==='quote')) ? '\n'+read('site/record-story.css') : '';
+writeFileSync(path.join(root,'dist/styles.css'),read('site/styles.css')+featureCSS+recordCSS);
 writeFileSync(path.join(root,'dist/robots.txt'),`User-agent: *\nAllow: /\n\nSitemap: ${site.url}/sitemap.xml\n`);
 // IndexNow ownership: the root file <key>.txt holds exactly the key (scripts/search-console/run.mjs submits with it).
 if(site.indexNowKey!==undefined){

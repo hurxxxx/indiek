@@ -3,6 +3,18 @@
   "origin": "https://indiek.com",
   "items": [
     {
+      "id": "beklynn-inspissate",
+      "kind": "story",
+      "title": "How BEKLYNN made Inspissate",
+      "path": "/stories/beklynn-inspissate/",
+      "description": "At home in South Korea, BEKLYNN rarely heard shoegaze guitars and trap drums together quite the way they wanted to. “I figured I’d just make it myself.”",
+      "artistIds": [],
+      "image": "/assets/social/stories-beklynn-inspissate.jpg",
+      "altText": "How BEKLYNN made Inspissate — indiek. Original typographic article card.",
+      "revision": "a33059c6246296643d57661ef14b2f509c4014d56f46cd689ee0d8f5cff15465",
+      "published": "2026-12-31"
+    },
+    {
       "id": "asian-voices-anemoia",
       "kind": "story",
       "title": "Asian Voices: ANEMOIA",

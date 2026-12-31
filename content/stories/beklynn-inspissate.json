@@ -1,0 +1,284 @@
+{
+  "id": "beklynn-inspissate",
+  "slug": "beklynn-inspissate",
+  "status": "published",
+  "category": "Scenes & people",
+  "title": "How BEKLYNN made Inspissate",
+  "description": "At home in South Korea, BEKLYNN rarely heard shoegaze guitars and trap drums together quite the way they wanted to. “I figured I’d just make it myself.”",
+  "authorId": "indiek",
+  "published": "2026-12-31",
+  "updated": "2026-12-31",
+  "artistIds": [],
+  "keywords": [
+    "백린", "BEKLYNN", "Inspissate", "Korean shoegaze", "trap drums",
+    "noise", "교각", "Kyo kak", "brainsemenstrawberryjam", "Not Milk, Not a Dream",
+    "핀란드", "Finland", "Hypervigilance", "Triton", "대체할것들",
+    "Nirvana", "My Bloody Valentine", "Loveless", "Kim Gordon", "The Collective",
+    "experimental hip-hop", "emo rap", "dream pop"
+  ],
+  "cover": {
+    "file": "beklynn-night.jpg",
+    "alt": "A figure in a pale jacket, blurred against deep blue light and a row of buildings at night.",
+    "caption": "BEKLYNN (백린), via Bandcamp."
+  },
+  "listening": [
+    {"id": "beklynn-kyo-kak", "artist": "BEKLYNN", "track": "교각 (Kyo kak)", "videoId": "YEyEkyB26yA", "channel": "백린 - Topic", "videoType": "audio"},
+    {"id": "beklynn-brainsemenstrawberryjam", "artist": "BEKLYNN", "track": "brainsemenstrawberryjam", "videoId": "iWVG2ubtYPs", "channel": "백린 - Topic", "videoType": "audio"},
+    {"id": "beklynn-not-milk-not-a-dream", "artist": "BEKLYNN", "track": "Not Milk, Not a Dream", "videoId": "5UxEnzf-UQg", "channel": "백린 - Topic", "videoType": "audio"},
+    {"id": "beklynn-finland", "artist": "BEKLYNN", "track": "핀란드 (Finland)", "videoId": "c3t1DW-EXQk", "channel": "백린 - Topic", "videoType": "audio"},
+    {"id": "beklynn-hypervigilance", "artist": "BEKLYNN", "track": "Hypervigilance", "videoId": "rwGkzdWxn24", "channel": "백린 - Topic", "videoType": "audio"},
+    {"id": "beklynn-triton", "artist": "BEKLYNN", "track": "Triton", "videoId": "C2uf0Kxfoto", "channel": "백린 - Topic", "videoType": "audio"},
+    {"id": "beklynn-daechehalgeotdeul", "artist": "BEKLYNN", "track": "대체할것들", "videoId": "Fnh-uTw9e58", "channel": "백린 - Topic", "videoType": "audio"}
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "It was a cold night and BEKLYNN (백린) was sitting under a bridge somewhere unfamiliar, staring at the dark water of the river below. That’s when the opening song on Inspissate came to mind. Its title, “교각” (Kyo kak), is Korean for a bridge pier.",
+      "sources": [
+        "pier"
+      ]
+    },
+    {
+      "type": "image",
+      "file": "beklynn-kyo-kak-noise.webp",
+      "alt": "A concrete pier stands in a dark river. Its reflection breaks into grainy streaks of turquoise and red.",
+      "caption": "Under the bridge",
+      "sources": []
+    },
+    {
+      "type": "paragraph",
+      "text": "“When I first started planning the album, what I wanted to make was dog food, a mishmash of all sorts of things,” BEKLYNN wrote to indiek. “Preferably, dog food made from a mess of things I liked and felt familiar with.”",
+      "sources": []
+    },
+    {
+      "type": "paragraph",
+      "text": "Inspissate, a verb meaning “to thicken,” seemed a good name for the mixture. BEKLYNN liked how seldom the word came up in conversation.",
+      "sources": [
+        "title"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "In describing an EP about addiction, insomnia and loneliness, BEKLYNN mentions hyperarousal and lethargy in the same sentence. “I’m deeply drawn to things that are repulsive yet beautiful, chaotic yet still, ambiguous yet clear, and distorted yet whole.”",
+      "sources": []
+    },
+    {
+      "type": "paragraph",
+      "text": "Nirvana first made BEKLYNN want to build songs around the guitar. A one-off album with a beatmaker seemed like a chance to do that. “I felt more dissatisfied than relieved,” BEKLYNN recalled. The finished record was still some way from the sound the musician had in mind.",
+      "sources": []
+    },
+    {
+      "type": "paragraph",
+      "text": "BEKLYNN also draws on experimental hip-hop, emo rap and dream pop. For Inspissate, the idea was to keep the simple song structures of shoegaze, pile noise and reverb onto the guitar riffs and put trap drums underneath.",
+      "sources": []
+    },
+    {
+      "type": "paragraph",
+      "text": "“I had never learned to play the guitar, and I knew next to nothing about beatmaking, composition, or arrangement,” BEKLYNN wrote of starting work on Inspissate. In hindsight, knowing so little made it easier to “switch my brain off and just get started.”",
+      "sources": []
+    },
+    {
+      "type": "image",
+      "file": "beklynn-inspissate.jpg",
+      "alt": "The cover of Inspissate shows a turquoise animal against a rough surface flecked with black and red.",
+      "caption": "Released on Bandcamp on March 7, 2026. BEKLYNN wrote, performed, recorded and produced all seven songs. Kim Seong Mo mixed and mastered the EP.",
+      "listeningTitle": "Inspissate",
+      "sources": [
+        "release"
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Where does the voice go?",
+      "sources": []
+    },
+    {
+      "type": "paragraph",
+      "text": "One of the things BEKLYNN loved about shoegaze was how hard it could be to tell where a voice was coming from. Making a song like that meant deciding exactly where to put the voice.",
+      "sources": []
+    },
+    {
+      "type": "paragraph",
+      "text": "The guitars competed with other instruments for the same frequencies. The tempo could be at odds with the mood of a song. Getting the bass, drums and guitars to work together took far longer than planned.",
+      "sources": []
+    },
+    {
+      "type": "paragraph",
+      "text": "My Bloody Valentine’s Loveless was “an inevitable and fundamental influence.” In March 2024, while BEKLYNN was working on the EP, Kim Gordon released The Collective. “Beyond simply enjoying it, I felt that its sound was remarkably close to the direction I had been searching for,” BEKLYNN wrote.",
+      "sources": [
+        "collective"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Gordon told Stereogum’s Nina Corcoran that the beat Justin Raisen sent her for “BYE BYE” was so intense she wanted something ordinary to say over it. She settled on a packing list.",
+      "sources": [
+        "gordon"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "BEKLYNN calls the singing on Inspissate “vocals pretending to be refined.” The aim, through repetition and dense layers of sound, was to hold on to the “lingering tension and residue that would never dissipate.”",
+      "sources": []
+    },
+    {
+      "type": "quote",
+      "text": "I pursue music that takes the things I find beautiful, fragments and distorts them, yet expresses them in a simple way.",
+      "original": "저는 제가 아름답다고 느끼는 것들을 파편화하고 일그러뜨리되, 단순하게 표현하는 음악을 추구합니다.",
+      "by": "BEKLYNN",
+      "sources": []
+    },
+    {
+      "type": "paragraph",
+      "text": "Sometimes a song started with a melody, sometimes with what BEKLYNN calls “old emotions I had left to rot.” The third track, “Not Milk, Not a Dream,” grew out of the musician’s insomnia and aversion to shallow sleep. It changed the most between the first version and the finished recording.",
+      "sources": []
+    },
+    {
+      "type": "heading",
+      "text": "Come to Finland",
+      "sources": []
+    },
+    {
+      "type": "paragraph",
+      "text": "The next song, “핀란드” (Finland), began with a piece of writing called “오세요 핀란드” (Come to Finland). As BEKLYNN remembers it, a Korean writer living in Finland described the weather and the routines of daily life there.",
+      "sources": []
+    },
+    {
+      "type": "paragraph",
+      "text": "“It was also a particularly snowy winter when I was making ‘Finland,’” BEKLYNN wrote, “which I think helped me immerse myself more deeply in the track.”",
+      "sources": []
+    },
+    {
+      "type": "image",
+      "file": "beklynn-finland-noise.webp",
+      "alt": "A red pencil lies on a blank page by the window. Outside, rooftops dissolve into a blizzard of blue and white static.",
+      "caption": "A page of snow",
+      "sources": []
+    },
+    {
+      "type": "paragraph",
+      "text": "At first the writer was funny, often at their own expense. By the end, the tone had grown so bleak that BEKLYNN wondered if the same person could have written it all. Then the piece broke off, leaving something unresolved. “I remember that feeling lingering for quite some time.”",
+      "sources": []
+    },
+    {
+      "type": "paragraph",
+      "text": "In a song, too, BEKLYNN likes it when a narrator leaves their feelings unexplained. “I find comfort and appeal in music that feels as though those emotions have simply been dumped somewhere.”",
+      "sources": []
+    },
+    {
+      "type": "paragraph",
+      "text": "For the next record, BEKLYNN wants to take the sounds on Inspissate further, keeping the “unpolished imperfection and awkwardness” alive. “If possible, I would also love to connect with people who share a similar musical sensibility.”",
+      "sources": []
+    },
+    {
+      "type": "paragraph",
+      "text": "“I don’t know how many people will listen to my music,” BEKLYNN wrote, “but to everyone who does, I offer my heartfelt thanks.”",
+      "sources": []
+    },
+    {
+      "type": "links",
+      "heading": "Listen and follow",
+      "items": [
+        {
+          "label": "Inspissate on Bandcamp",
+          "url": "https://beklynn.bandcamp.com/album/inspissate"
+        },
+        {
+          "label": "Inspissate on Spotify",
+          "url": "https://open.spotify.com/album/1jhoB8Bas2o3CP1xsVGl7q"
+        },
+        {
+          "label": "BEKLYNN on Instagram",
+          "url": "https://www.instagram.com/nnylkeb/"
+        }
+      ],
+      "sources": []
+    }
+  ],
+  "sources": [
+    {"id": "pier", "label": "교각 · bridge pier", "url": "https://krdict.korean.go.kr/eng/dicSearch/SearchView?ParaWordNo=30886", "publisher": "National Institute of Korean Language", "language": "Korean and English", "checked": "2026-12-31"},
+    {"id": "title", "label": "Inspissate", "url": "https://www.dictionary.com/browse/inspissate", "publisher": "Dictionary.com", "language": "English", "checked": "2026-12-31"},
+    {"id": "release", "label": "BEKLYNN · Inspissate, track list and credits", "url": "https://beklynn.bandcamp.com/album/inspissate", "publisher": "Bandcamp", "published": "2026-03-07", "checked": "2026-12-31"},
+    {"id": "collective", "label": "Kim Gordon · The Collective", "url": "https://music.apple.com/us/album/the-collective/1719712035", "publisher": "Apple Music", "published": "2024-03-08", "checked": "2026-12-31"},
+    {"id": "gordon", "label": "Nina Corcoran in conversation with Kim Gordon", "url": "https://stereogum.com/2254662/kim-gordon-the-collective-sonic-youth-career-spanning/interviews", "publisher": "Stereogum", "published": "2024-03-07", "checked": "2026-12-31"}
+  ],
+  "review": {
+    "contentHash": "a33059c6246296643d57661ef14b2f509c4014d56f46cd689ee0d8f5cff15465",
+    "skillRevision": "60dcae0cc77e6521c064bbf1b30cf47fdec135ddce0369d632f609b53b6bfed8",
+    "checkedAt": "2026-12-31T01:05:12.612Z",
+    "facts": {
+      "approved": true,
+      "issues": [],
+      "reason": "For this revision the artist’s original submission and bilingual follow-up support the 22 attributed passages, the performance credit, the production details and the personal accounts behind tracks one, three and four. The seven titles are in Bandcamp order. The date is explicitly Bandcamp’s. The two dictionaries establish the title meanings. The separate account of Gordon’s work with Raisen is attributed to her interview. BEKLYNN identified the album as an influence. The illustrations are identified as editorial artwork.",
+      "checkedURLs": [
+        "https://krdict.korean.go.kr/eng/dicSearch/SearchView?ParaWordNo=30886",
+        "https://www.dictionary.com/browse/inspissate",
+        "https://beklynn.bandcamp.com/album/inspissate",
+        "https://music.apple.com/us/album/the-collective/1719712035",
+        "https://stereogum.com/2254662/kim-gordon-the-collective-sonic-youth-career-spanning/interviews"
+      ],
+      "supportedClaims": [
+        {
+          "sourceURL": "https://krdict.korean.go.kr/eng/dicSearch/SearchView?ParaWordNo=30886",
+          "claim": "The title 교각 names a support for a bridge.",
+          "evidence": "bridge pier"
+        },
+        {
+          "sourceURL": "https://www.dictionary.com/browse/inspissate",
+          "claim": "The verb inspissate means to thicken.",
+          "evidence": "to thicken"
+        },
+        {
+          "sourceURL": "https://beklynn.bandcamp.com/album/inspissate",
+          "claim": "The caption is specifically dated to the Bandcamp release.",
+          "evidence": "released March 7, 2026"
+        },
+        {
+          "sourceURL": "https://beklynn.bandcamp.com/album/inspissate",
+          "claim": "BEKLYNN has the recording, writing and production credit.",
+          "evidence": "written, recorded, and produced by 백린(Beklynn)"
+        },
+        {
+          "sourceURL": "https://beklynn.bandcamp.com/album/inspissate",
+          "claim": "Mixing and mastering are credited to Kim Seong Mo.",
+          "evidence": "mixed and mastered by Kim Seong Mo"
+        },
+        {
+          "sourceURL": "https://music.apple.com/us/album/the-collective/1719712035",
+          "claim": "The Collective came out in March 2024.",
+          "evidence": "March 8, 2024"
+        },
+        {
+          "sourceURL": "https://stereogum.com/2254662/kim-gordon-the-collective-sonic-youth-career-spanning/interviews",
+          "claim": "Nina Corcoran interviewed Gordon.",
+          "evidence": "Nina Corcoran"
+        },
+        {
+          "sourceURL": "https://stereogum.com/2254662/kim-gordon-the-collective-sonic-youth-career-spanning/interviews",
+          "claim": "Gordon identifies Raisen as a collaborator and producer.",
+          "evidence": "Justin Raisen as my collaborator and producer"
+        },
+        {
+          "sourceURL": "https://stereogum.com/2254662/kim-gordon-the-collective-sonic-youth-career-spanning/interviews",
+          "claim": "Gordon chose the packing list for an everyday subject.",
+          "evidence": "something really mundane, like a packing list"
+        }
+      ]
+    },
+    "editorial": {
+      "approved": true,
+      "reason": "The full feature follows BEKLYNN from the river to the recording decisions and the unfinished text behind “Finland.” The supplied English preserves the artist’s own account. The Korean quotation is paired with the artist’s English. The passage about “BYE BYE” identifies the interviewer and lets Gordon describe a separate writing choice. The bridge and snow illustrations are credited to indiek. The ending belongs to the artist.",
+      "issues": [],
+      "contribution": "BEKLYNN valued the difficulty of locating a shoegaze voice. Building a track still meant finding a precise place for that voice. The piece connects this practical puzzle to the wish to leave feelings unexplained and the abrupt ending of a piece of writing.",
+      "referenceIds": [
+        "himang-korean-indie",
+        "weatherday-stereogum"
+      ],
+      "comparisons": [
+        "The Himang interview illustrates the value of a specific account of how a piece began. The river scene comes from BEKLYNN’s submission and describes one song.",
+        "The Weatherday profile keeps different speakers identifiable. Gordon’s reported explanation here is from a separate interview and is never presented as BEKLYNN’s own account.",
+        "Compared with the features on GaYeon Lee, Asian Voices, Fromm and the Korean shoegaze compilation, this piece starts with an unfamiliar river, turns to arranging and closes with the musician addressing listeners. It makes no claim of a shared scene or firsthand listening."
+      ]
+    }
+  }
+}

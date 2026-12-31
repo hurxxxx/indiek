@@ -57,8 +57,16 @@ export function validateStory(s,{authors,tracks,approved=false}={}) {
   }
   storyListeningRecords(s,tracks);
   if(!Array.isArray(s.blocks)||!s.blocks.length)throw new Error('Empty article');
+  let hasSleeve=false;
   for(const b of s.blocks) {
-    if(!['paragraph','heading','listen','image','links'].includes(b.type))throw new Error('Unsupported article block');
+    if(!['paragraph','heading','listen','image','links','quote'].includes(b.type))throw new Error('Unsupported article block');
+    if(b.listeningTitle!==undefined) {
+      if(hasSleeve || b.type!=='image' || typeof b.listeningTitle!=='string' || !b.listeningTitle.trim() ||
+          !s.listening?.length || s.edition?.type==='album')throw new Error('Invalid placement of story recordings');
+      hasSleeve=true;
+    }
+    if(b.type==='quote' && (typeof b.by!=='string'||!b.by.trim()||typeof b.original!=='string'||!b.original.trim()))
+      throw new Error('Missing Korean original or speaker');
     if(b.type==='listen') {
       if(!tracks.some(t=>t.id===b.trackId&&!t.externalOnly))throw new Error('Unverified story track');
     }else if(b.type==='links'){

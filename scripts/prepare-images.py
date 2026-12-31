@@ -19,8 +19,8 @@ portraits |= {f['image'] for f in home_features if f.get('kind')=='portrait'}
 story_covers = set()
 for file in (ROOT / 'content/stories').glob('*.json'):
     story = json.loads(file.read_text())
-    # Draft album artwork is held outside public assets until the sleeve is cleared.
-    if story.get('status') == 'draft' and story.get('edition', {}).get('type') == 'album':
+    # Private proof artwork is held outside public assets.
+    if story.get('status') == 'draft':
         continue
     if story.get('cover'):
         story_covers.add(story['cover']['file'])
