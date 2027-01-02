@@ -1,0 +1,58 @@
+/* Side-by-side stories share a row in the magazine. */
+.paired-copy>time {display:block;margin-bottom:8px;text-transform:uppercase;font:11px var(--mono)}
+.paired-stories {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.7vw,28px)}
+.paired-story {
+  --accent:#ffe581;
+  --inset:clamp(20px,2.2vw,36px);
+  display:flex;flex-direction:column;
+  min-width:0;background:#101725;color:var(--paper);
+  padding:var(--inset);
+}
+.paired-live {--accent:#ffba27;background:#171815}
+.paired-story .story-cover {display:grid;justify-items:center}
+.paired-story .story-cover>a {display:block;max-width:100%}
+.paired-story .story-cover img {height:clamp(230px,28vw,428px);width:auto;max-width:100%;background:transparent;object-fit:contain}
+.paired-live .story-cover img {box-shadow:5px 5px var(--accent)}
+.paired-story figcaption {text-align:center;padding-top:12px}
+.paired-story figcaption a {color:#cecec6;margin:0}
+.paired-copy {margin:22px 0 16px}
+.paired-copy>.mono {display:block;font-size:11px;text-transform:uppercase;color:var(--accent);letter-spacing:.09em}
+.paired-story h3 {font:600 clamp(36px,3.9vw,60px)/1.02 var(--display);letter-spacing:-.02em;text-wrap:balance;margin:12px 0 16px}
+.paired-story h3 a {display:block}
+.paired-story h3 span {display:block;color:var(--accent)}
+.paired-story .cover-deck {line-height:1.52;font-size:clamp(15px,1.2vw,18px);margin:0;max-width:56ch;word-break:keep-all;text-wrap:pretty}
+.paired-actions,.paired-actions .lf-actions {display:flex;flex-wrap:wrap;align-items:center;gap:0 20px}
+.paired-actions {margin-top:auto;border-top:1px solid #ffffff45;padding-top:8px;justify-content:space-between}
+.paired-actions .lf-actions {width:100%;justify-content:space-between}
+.paired-actions .sf-nav {gap:0 15px}
+.paired-actions .underlink,.paired-actions .sf-nav a {font-size:13px;gap:6px;min-height:44px;padding:10px 0;border:0}
+.paired-actions .sf-nav span,.paired-actions .lf-actions a:last-child {color:var(--accent)}
+.paired-story a:focus-visible {outline-color:var(--accent)}
+@media(hover:hover){
+  .paired-story a:hover {color:var(--accent)}
+  .paired-story .lf-actions a:last-child:hover {color:var(--paper)}
+  .paired-story .story-cover>a:hover {outline:2px solid var(--paper);outline-offset:4px}
+}
+@media(max-width:1050px){
+  .paired-actions {align-items:flex-start;flex-direction:column}
+  .paired-actions .lf-actions {align-items:flex-start;flex-direction:column}
+  .paired-actions .sf-nav {gap:0 12px}
+  .paired-actions .underlink,.paired-actions .sf-nav a {font-size:12px}
+}
+@media(max-width:760px){
+  .paired-stories {grid-template-columns:minmax(0,1fr);gap:20px}
+  .paired-story {--inset:clamp(16px,5vw,28px);padding-bottom:12px}
+  .paired-story .story-cover img {height:auto;max-height:360px;width:100%}
+  .paired-live .story-cover>a {width:min(92%,340px)}
+  .paired-story h3 {font-size:clamp(36px,9.8vw,50px);margin-block:12px}
+  .paired-copy {margin:16px 0}
+  .paired-actions .lf-actions {flex-direction:row;align-items:center}
+  .paired-actions .sf-nav {width:100%;gap:0 10px;justify-content:space-between}
+}
+@media(max-width:360px){
+  .paired-story h3 {font-size:10vw}
+  .paired-actions .lf-actions {gap:0 10px}
+  .paired-actions .sf-nav a {gap:3px}
+  .paired-actions .sf-nav span {display:none}
+  .paired-copy>.mono {letter-spacing:.04em;font-size:10px}
+}

@@ -16,7 +16,7 @@
 
       <div class="discovery-sidebar{{SIDEBAR_CLASS}}">
       {{SPOTLIGHTS}}
-      <aside class="rotation" aria-labelledby="rotation-title" data-room-count="{{ROOM_COUNT}}">
+      <aside class="rotation" id="listening-room" aria-labelledby="rotation-title" data-room-count="{{ROOM_COUNT}}">
         <div class="section-kicker mono"><span class="red-dot"></span> {{ROOM_EYEBROW}} <span>{{ROOM_COUNT}} TRACKS</span></div>
         <h2 id="rotation-title">{{ROOM_TITLE}}</h2>
         <p class="rotation-intro">{{ROOM_INTRO}}</p>
@@ -25,4 +25,5 @@
         <a class="room-button" href="/artists/">{{ROOM_LINK}} <span aria-hidden="true">↗</span></a>
       </aside>
       </div>
+      {{MORE_SPOTLIGHTS}}
     </section>

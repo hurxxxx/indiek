@@ -1,0 +1,248 @@
+.live-cover,.live-feature {
+  --gold:#ffba27;
+  --stage:#171815;
+}
+/* The magazine slot links to the record and to the earlier concert films. */
+.live-cover {
+  margin-block:clamp(24px,3.6vw,48px) 24px;
+  grid-template-columns:minmax(0,1.14fr) minmax(0,1fr);
+  padding:clamp(26px,3.3vw,52px);
+  gap:clamp(24px,4.2vw,64px);
+  color:var(--paper);background:var(--stage);
+}
+.live-cover .eyebrow {color:var(--gold);margin-bottom:22px}
+.live-cover .lf-kicker {text-transform:uppercase;font-size:12px;letter-spacing:.08em;color:#deddd5}
+/* Leave the release line and artwork in view on a #cover-title link. */
+.live-cover #cover-title {scroll-margin-top:clamp(106px,15vw,230px)}
+.live-cover .cover-copy h2 {max-width:none;text-wrap:balance;font-size:clamp(46px,5.3vw,84px);line-height:.98}
+.live-cover h2 a {display:block}
+.live-cover h2 span {display:block;color:var(--gold)}
+.live-cover .cover-copy h2 a:hover,.live-cover a:hover {color:var(--gold)}
+.live-cover .cover-deck {word-break:keep-all;overflow-wrap:anywhere;text-wrap:pretty;margin-bottom:18px}
+.live-cover .lf-actions {display:flex;align-items:center;flex-wrap:wrap;gap:4px 28px}
+.live-cover .underlink {min-height:44px;gap:10px;font-size:14px;padding-block:8px}
+.live-cover .underlink:last-child {color:var(--gold)}
+.live-cover .underlink:last-child:hover {color:var(--paper)}
+.live-cover .story-cover {width:100%;max-width:510px;justify-self:center}
+.live-cover .story-cover>a {display:block;box-shadow:6px 6px 0 var(--gold)}
+.live-cover .story-cover img {background:var(--stage)}
+.live-cover .story-cover figcaption {padding-top:15px;color:#cecec6}
+.live-cover .story-cover figcaption a {margin:0}
+.live-cover a:focus-visible {outline-color:var(--gold)}
+@media(max-width:1024px) {
+  .live-cover .cover-deck {font-size:16px}
+  .live-cover .lf-actions {column-gap:18px}
+  .live-cover .underlink {font-size:13px;gap:7px}
+}
+@media(max-width:760px) {
+  .live-cover {grid-template-columns:1fr;padding:24px clamp(16px,5vw,32px) 16px}
+  .live-cover #cover-title {scroll-margin-top:68px}
+  .live-cover .eyebrow {margin-bottom:10px}
+  .live-cover .lf-kicker {font-size:11px}
+  .live-cover .cover-copy h2 {margin:14px 0;font-size:clamp(32px,10.6vw,66px)}
+  .live-cover .cover-deck {margin-bottom:8px;line-height:1.5}
+  .live-cover .story-cover {max-width:420px;padding-right:6px}
+  .live-cover .lf-actions {column-gap:14px}
+}
+@media(hover:none) {
+  .live-cover .cover-copy h2 a:hover {color:inherit}
+}
+@media(max-width:365px) {
+  .live-cover .lf-kicker {font-size:10px;letter-spacing:.045em}
+  .live-cover .underlink {font-size:12px;gap:5px}
+  .live-cover .lf-actions {column-gap:12px}
+}
+
+/* Keep the stage footage and the EP's track notes visually distinct. */
+.live-feature {
+  --gutter:clamp(22px,4.3vw,64px);
+  --space:clamp(46px,6vw,86px);
+  max-width:1300px;
+  padding-bottom:20px;
+}
+.live-feature .breadcrumb {margin:24px 0}
+.live-feature figure,.live-feature ul {margin:0;padding:0;min-width:0}
+.live-feature :where(header,div,section) {min-width:0}
+.live-feature h1,.live-feature h2 {font-family:var(--display);font-weight:600;letter-spacing:-.022em;line-height:.99;text-wrap:balance}
+.live-feature h2 {font-size:clamp(44px,5.4vw,78px)}
+.live-feature figcaption {display:flex;flex-wrap:wrap;gap:5px 12px;justify-content:space-between;align-items:baseline;margin-top:10px;color:var(--muted);font-size:12px;line-height:1.5}
+.live-feature figcaption a {text-decoration:underline;text-underline-offset:3px;font-size:11px}
+.live-feature figcaption .lf-watch {font:inherit;text-decoration:none}
+.live-feature .lf-watch:hover {text-decoration:underline}
+.live-feature figcaption b {font:500 11px var(--mono);padding-right:8px;color:var(--ink)}
+.live-feature figcaption a:hover,.lf-foot a:hover,.lf-cue a:hover {color:var(--red)}
+.live-feature .lf-kicker {text-transform:uppercase;letter-spacing:.09em;font-size:12px;font-weight:500}
+.lf-notes {font-size:clamp(16px,1.35vw,18px);line-height:1.72;text-wrap:pretty}
+.lf-notes p+p {margin-top:14px}
+.lf-refs {font:10px/1.3 var(--mono);color:#a53621;vertical-align:super;white-space:nowrap}
+.lf-refs a {padding-block:4px}
+.lf-refs a:hover {text-decoration:underline}
+.lf-lead,.lf-live {background:var(--stage);color:var(--paper)}
+.lf-lead {display:grid;grid-template-columns:44fr 56fr;align-items:center}
+.lf-lead-copy {padding:clamp(30px,3.35vw,54px)}
+.lf-lead-copy>.mono:first-child {font-size:11px;letter-spacing:.12em}
+.lf-lead h1 {margin:24px 0 22px;font-size:clamp(56px,6.25vw,89px);line-height:.95;text-wrap:pretty}
+.lf-lead h1 span {display:block;color:var(--gold)}
+.lf-deck {max-width:39ch;font-size:clamp(16px,1.42vw,21px);line-height:1.52;text-wrap:pretty;word-break:keep-all;overflow-wrap:anywhere}
+.lf-lead .lf-byline {font-size:11px;margin-top:18px;color:#cac9be}
+.lf-lead .lf-byline a {text-decoration:underline;text-underline-offset:3px}
+.lf-lead nav {display:flex;gap:8px 24px;flex-wrap:wrap;margin-top:20px}
+.lf-lead nav a {display:inline-flex;align-items:center;min-height:42px;font-size:14px;font-weight:600;border-bottom:1px solid;margin:0;padding:0}
+.lf-lead nav a:hover,.lf-lead .story-listening-link {color:var(--gold)}
+.lf-lead .story-listening-link:hover {color:white}
+.lf-lead figure {position:relative}
+.lf-photo {display:block;cursor:zoom-in}
+.lf-lead figcaption {position:absolute;right:0;bottom:0;margin:0;background:var(--stage);padding:5px 10px;color:#deded4}
+.lf-lead figcaption a {font-size:10px}
+.lf-lead figcaption a:hover {color:var(--gold)}
+.lf-lead a:focus-visible,.lf-live a:focus-visible {outline-color:var(--gold)}
+
+/* Keep the sleeve alongside the complete track notes when it fits. */
+.lf-record {display:grid;grid-template-columns:minmax(0, .92fr) minmax(0,1.09fr);gap:var(--gutter);max-width:1120px;margin:var(--space) auto 0;align-items:start}
+.lf-record figure {padding:0 10px 12px 0}
+@media screen and (min-width:761px) and (min-height:620px) {
+  html:not(.has-mobile-player) .lf-record figure {position:sticky;top:28px}
+}
+.lf-record figure img {box-shadow:9px 9px 0 var(--gold)}
+.lf-record figcaption {margin-top:17px}
+.lf-record .lf-kicker {color:#98331e}
+.lf-liner h2 {display:flex;align-items:baseline;gap:16px;margin:8px 0 14px;font-size:clamp(52px,6vw,86px)}
+.lf-liner h2 span {font:700 .43em/1.1 var(--body);letter-spacing:-.05em}
+.lf-tracks {border-top:2px solid var(--ink);margin-top:24px}
+.lf-song {padding:18px 0 20px;border-bottom:1px solid var(--line)}
+.lf-song:last-child {border-color:var(--ink)}
+.lf-song h3 {display:flex;gap:12px;align-items:baseline;margin-bottom:9px;font:600 clamp(24px,2vw,30px)/1.13 var(--display)}
+.lf-song .lf-number {font-size:13px;line-height:1.2;padding:4px 6px;background:var(--gold)}
+.lf-song .lf-subtitle {font-size:.77em}
+.lf-song small {display:inline-block;white-space:nowrap;font-size:10px;vertical-align:middle;padding:3px 6px;margin-left:6px;border:1px solid var(--ink)}
+.lf-song .lf-notes {margin-left:42px;font-size:16px;line-height:1.7}
+.lf-song .underlink {font-size:13px;margin-top:14px}
+.lf-credits,.lf-history {display:grid;grid-template-columns:2fr 3fr;gap:26px var(--gutter);max-width:1120px;margin:clamp(36px,5vw,64px) auto var(--space)}
+.lf-credits h2 {font-size:clamp(44px,4.7vw,64px)}
+.lf-credits h3,.lf-history h2 {font:600 clamp(34px,3.4vw,48px)/1.05 var(--display);letter-spacing:-.02em;text-wrap:balance}
+.lf-credits ul {list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-column:1/-1;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);padding-block:20px}
+.lf-credits li {padding-inline:clamp(12px,1.55vw,22px)}
+.lf-credits li:first-child {padding-left:0}
+.lf-credits li+li {border-left:1px solid var(--line)}
+.lf-credits li strong {font:600 clamp(23px,2.2vw,34px)/1.14 var(--display)}
+.lf-credits li span {font:500 12px var(--body);display:block;color:var(--muted);margin-top:4px}
+.lf-credits li p {font-size:14px;line-height:1.45;margin:12px 0 0;text-wrap:pretty}
+
+.lf-live {padding:0 clamp(22px,3vw,45px) 26px}
+.lf-index {display:flex;align-items:center;column-gap:clamp(14px,2vw,42px);border-bottom:1px solid #65665c;min-height:86px;margin-bottom:34px}
+.lf-index strong {font:600 clamp(26px,2.45vw,40px)/1 var(--display);margin-right:auto}
+.lf-index strong span,.lf-index a:hover,.lf-index a span,.lf-live .lf-kicker,.lf-live .lf-cue a,.lf-live .lf-refs {color:var(--gold)}
+.lf-index a {font-size:14px;min-height:42px;display:inline-flex;align-items:center;gap:8px}
+.lf-index a span {font-size:11px}
+.lf-feature {display:grid;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);gap:clamp(24px,3vw,54px);align-items:center}
+.lf-feature h2 {font-size:clamp(48px,4.4vw,68px);margin-block:16px}
+.lf-live figcaption,.lf-live .player-consent {color:#cdcdc4}
+.lf-live figcaption b,.lf-live .lf-cue a:hover,.lf-live figcaption a:hover {color:white}
+.lf-live .player-consent {font-size:12px;line-height:1.6;margin:24px 0 0;max-width:100%;border-top:1px solid #565650;padding-top:15px}
+.lf-cue a {font-weight:600;display:inline-block;font-size:14px;line-height:1.6;text-decoration:underline;text-underline-offset:4px;padding:6px 0}
+.lf-cue a span {white-space:nowrap}
+.lf-still {position:relative;isolation:isolate;display:grid}
+.lf-still img,.lf-still .video-load {grid-area:1 / 1}
+.lf-still .video-load {position:static;place-self:end start;margin:14px;z-index:1;display:inline-flex;align-items:center;gap:10px;background:var(--gold);color:var(--stage);border:0;font-size:14px;font-weight:700;min-height:44px;padding:12px 18px}
+.lf-still .video-load:after {content:'';position:absolute;inset:0}
+.lf-still .video-load:before {content:'';border-block:6px solid transparent;border-left:10px solid currentColor}
+.lf-still:has(.video-load:hover) .video-load {background:var(--paper);color:var(--ink)}
+.lf-still .video-load:focus-visible {outline-color:white;box-shadow:0 0 0 5px var(--stage)}
+.lf-duration {position:absolute;bottom:14px;right:14px;line-height:1.2;background:var(--stage);color:white;padding:6px 8px;font-size:12px;pointer-events:none}
+.lf-pair {margin-block:var(--space)}
+.lf-scene-text .lf-kicker span {margin-inline:4px}
+.lf-pair .lf-scene-text {display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:var(--gutter);align-items:start;margin:0 auto 26px;max-width:1120px}
+.lf-pair h2 {margin-top:16px}
+.lf-pair .lf-kicker {color:#97311d}
+.lf-frames {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,1.4vw,22px)}
+.lf-frames figure {align-self:start}
+.lf-panoramic {grid-template-columns:1.218fr 1fr}
+.lf-frames figure figcaption {padding-bottom:12px;border-bottom:1px solid var(--line)}
+.lf-film figcaption b {color:#a03721}
+.lf-live .lf-film figcaption b {color:var(--gold)}
+.lf-foot {max-width:1120px;margin:0 auto}
+.lf-links {display:flex;gap:20px;align-items:center;flex-wrap:wrap;border-block:1px solid var(--ink);padding:16px 0}
+.lf-links strong {font:600 clamp(24px,3vw,38px)/1.1 var(--display);margin-right:auto}
+.lf-links a {font-size:14px;text-decoration:underline;text-underline-offset:4px}
+.lf-foot .story-sources {margin:0 0 22px;border-top:1px solid var(--ink)}
+.lf-foot .story-sources h2 {font-size:32px;margin-bottom:14px}
+.lf-foot .story-sources ol {columns:2;column-gap:64px;padding-left:28px}
+.lf-foot .story-sources li {break-inside:avoid;padding-inline-start:5px}
+.lf-foot .story-sources li::marker {color:var(--red);font:12px var(--mono)}
+
+@media(max-width:1100px) {
+  .lf-lead {grid-template-columns:46fr 54fr}
+  .lf-lead-copy {padding:24px}
+  .lf-lead h1 {font-size:6.7vw;margin-block:16px}
+  .lf-lead .lf-byline,.lf-lead nav {margin-top:12px}
+  .lf-feature {grid-template-columns:1.35fr 1fr}
+  .lf-feature h2 {font-size:44px}
+  .lf-index {column-gap:16px;flex-wrap:wrap;padding-block:13px}
+  .lf-index strong {flex-basis:100%;margin-bottom:6px}
+  .lf-index a {margin-right:auto}
+  .lf-frames figcaption {font-size:11px}
+  .lf-credits li p {font-size:13px}
+}
+@media(max-width:900px) {
+  .lf-lead h1 {font-size:6.45vw}
+  .lf-deck {font-size:15px}
+  .lf-lead figcaption {position:static;padding:6px 10px;margin-top:0;text-align:right;display:block}
+  .lf-song .lf-notes {margin-left:0}
+  .lf-record {grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+  .lf-record .lf-kicker {font-size:11px}
+  .lf-feature {grid-template-columns:1fr}
+  .lf-feature .lf-scene-text {display:grid;grid-template-columns:2fr 3fr;gap:24px}
+}
+@media(max-width:760px), (max-width:1024px) and (max-height:540px) {
+  .live-feature {--space:42px}
+  .live-feature .breadcrumb {margin-block:16px 20px}
+  .lf-lead {display:flex;flex-direction:column;align-items:stretch}
+  .lf-lead-copy {padding:24px clamp(16px,5vw,40px) 20px}
+  .lf-lead h1 {font-size:clamp(46px,12.8vw,76px);max-width:15ch;margin:17px 0 14px}
+  .lf-deck {font-size:16px;line-height:1.49;max-width:52ch}
+  .lf-lead figure {order:-1}
+  .lf-lead .lf-byline {margin-top:12px}
+  .lf-lead nav {gap:6px 23px;margin-top:6px}
+  .lf-lead nav a {font-size:13px}
+  .lf-lead figcaption {text-align:left;padding:8px 16px}
+  .lf-record {grid-template-columns:1fr;gap:24px}
+  .lf-record figure {max-width:min(420px,87%);margin:auto;padding-bottom:0}
+  .lf-record figure img {box-shadow:7px 7px 0 var(--gold)}
+  .lf-liner h2 {font-size:clamp(50px,13.5vw,70px)}
+  .lf-tracks {margin-top:18px}
+  .lf-song small {margin-left:2px;font-size:9px;padding-inline:4px}
+  .lf-credits,.lf-history {grid-template-columns:1fr;gap:18px}
+  .lf-credits ul {display:block;padding:0}
+  .lf-credits li {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:1px 18px;align-items:center;padding:13px 0}
+  .lf-credits li+li {border-left:none;border-top:1px solid var(--line)}
+  .lf-credits li p {margin:0;grid-column:2;grid-row:1/3;font-size:14px}
+  .lf-credits li span {margin:0}
+  .lf-live {padding:0 clamp(14px,3vw,20px) 20px}
+  .lf-index {display:grid;grid-template-columns:1fr 1fr;column-gap:12px;padding:20px 0 12px;margin-bottom:18px}
+  .lf-index strong {grid-column:1/-1;margin:0 0 10px;font-size:32px}
+  .lf-index a {font-size:12px;gap:6px;min-height:38px}
+  .lf-index a span {font-size:10px}
+  .lf-feature {gap:24px}
+  .lf-feature .lf-scene-text {display:block}
+  .lf-pair {display:grid;grid-template-columns:minmax(0,1fr);row-gap:18px}
+  .lf-pair .lf-scene-text,.lf-pair .lf-frames {display:contents}
+  .lf-pair header {grid-row:1}
+  .lf-pair .lf-film {grid-row:2}
+  .lf-pair .lf-notes {grid-row:3}
+  .lf-pair .lf-then {grid-row:4}
+  .lf-show h2 {margin:10px 0 16px;font-size:clamp(36px,10vw,54px);text-wrap:pretty}
+  .lf-pair h2 {margin-bottom:0}
+  .lf-still .video-load {font-size:13px;padding:10px 12px;margin:10px}
+  .lf-duration {bottom:10px;right:10px}
+  .lf-live .player-consent {font-size:11px;margin-top:16px}
+  .lf-frames figure figcaption {padding-bottom:0;border-bottom:0}
+  .lf-links {gap:12px 18px}
+  .lf-links strong {flex-basis:100%}
+  .lf-foot .story-sources ol {columns:auto}
+}
+@media(max-width:380px) {
+  .lf-index {grid-template-columns:1fr 1.15fr;gap:0 8px}
+  .lf-index a {margin-right:0;font-size:11px}
+  .lf-index a span {display:none}
+  .lf-lead h1 {font-size:12vw}
+}

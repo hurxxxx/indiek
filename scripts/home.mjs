@@ -1,4 +1,5 @@
 import {escapeHTML as e, artistId, artistPath, trackPath, trackAnchor, guidePath, getArtistRecords, getFeaturedArtists, getListeningGuides, formatPosition, imageHTML, coverHTML, saveButton, youtubeConsentHTML, videoLabel} from '../site/shared.mjs';
+import {homeDate} from './home-magazine.mjs';
 import {lyricsPath} from './song-pages.mjs';
 import {homeUpdates} from '../site/editorial.mjs';
 import {publicStories, storyPath} from '../site/stories.mjs';
@@ -48,7 +49,7 @@ function featureList(section, context) {
 
 function spotlightList(section, context) {
   const ids = section.spotlightArtistIds === undefined ? [] : section.spotlightArtistIds;
-  if (!Array.isArray(ids) || ids.length > 2 || new Set(ids).size !== ids.length) fail('spotlightArtistIds needs up to two distinct artists');
+  if (!Array.isArray(ids) || new Set(ids).size !== ids.length) fail('spotlightArtistIds needs distinct artists');
   const artists = getArtistRecords(context.catalogue);
   return ids.map(id => {
     const record = artists.find(record => artistId(record) === id);
@@ -73,8 +74,9 @@ const sectionTypes = {
   masthead: {copy:['label','topLeft','topRight','eyebrow','title','link','bottomLeft','bottomRight'], render:templateSection('masthead')},
   updates: {copy:['eyebrow','title','intro'], render:renderUpdates},
   special: {
-    fields:['artistId','storyId','trackIds','image','alt','position'], copy:['eyebrow','title','deck','link','artistLink'],
+    fields:['artistId','storyId','trackIds','image','alt','position','layout'], copy:['eyebrow','title','deck','link','artistLink'],
     resolve(section, context) {
+      if (!['full','compact'].includes(section.layout ?? 'full')) fail('unknown special layout');
       for (const key of ['artistId','storyId','image','alt','position']) text(section[key], `special.${key}`);
       const record = getArtistRecords(context.catalogue).find(record => artistId(record) === section.artistId);
       if (!record) fail(`unknown special artist: ${section.artistId}`);
@@ -95,20 +97,18 @@ const sectionTypes = {
     render:renderSpecial,
   },
   story: {
-    fields:['storyId'], copy:['eyebrow','link','allLink'],
+    fields:['storyId'], copy:['eyebrow','link','allLink'], optionalCopy:['musicLink'],
     resolve(section, context) {
       if (section.storyId !== null) text(section.storyId, 'storyId (or use null for latest)');
-      // Keep listener submissions in New on indiek unless the editor pins one as the cover.
+      // A pin controls the full-size treatment. It never removes another public story.
       const story = section.storyId === null
         ? context.stories.find(story => story.category !== 'Listener Stories' && !context.specialStoryIds.includes(story.id))
         : context.stories.find(story => story.id === section.storyId);
       if (section.storyId && !story) fail(`unknown or unpublished story: ${section.storyId}`);
-      return {story};
+      const proofs=(context.coverProofs || []).map(story=>({story}));
+      return {story,proofs,issues:context.stories.map(story=>({story}))};
     },
-    render(section, context) {
-      if (!section.story) return '';
-      return context.storyHome(section.story, {copy:section.copy, showCover:section.showImage}).replace('<section ', `<section data-home-section="${e(section.id)}" `);
-    },
+    render:renderMagazine,
   },
   discover: {
     fields:['features','trackOrder','spotlightArtistIds'], copy:['eyebrow','roomEyebrow','roomTitle','roomIntro','roomLink'],
@@ -119,7 +119,8 @@ const sectionTypes = {
         FEATURE_COUNT:formatPosition(section.features.length), HERO:section.features.map((f,i)=>hero(f,i,section.features.length,context)).join(''),
         TRACKS:section.tracks.map(trackLink).join(''), ROOM_COUNT:count,
         SIDEBAR_CLASS:section.spotlights.length?' has-spotlights':'',
-        SPOTLIGHTS:section.spotlights.length?`<div class="artist-spotlights" aria-label="More artists to explore">${section.spotlights.map(spotlight).join('')}</div>`:'',
+        SPOTLIGHTS:section.spotlights.length?`<div class="artist-spotlights" aria-label="More artists to explore">${section.spotlights.slice(0,2).map(spotlight).join('')}</div>`:'',
+        MORE_SPOTLIGHTS:section.spotlights.length>2?`<div class="more-spotlights">${section.spotlights.slice(2).map((item,i)=>spotlight(item,i+2)).join('')}</div>`:'',
         ROOM_HINT:count>6?`<p class="room-list-hint" id="room-list-hint">Scroll to explore all ${count} tracks <span aria-hidden="true">↓</span></p>`:'',
       });
     },
@@ -154,12 +155,21 @@ const sectionTypes = {
 };
 
 export function resolveHome(source, context) {
-  object(source,['schemaVersion','title','description','sections'],'document');
+  object(source,['schemaVersion','title','description','sections','excludedStoryIds'],'document');
   if (source.schemaVersion !== 1) fail('expected schemaVersion 1');
   text(source.title,'title'); text(source.description,'description');
   if (!Array.isArray(source.sections) || !source.sections.length) fail('sections must be a nonempty array');
   const catalogue = context.catalogue;
-  context = {...context, allStories:context.stories || [], stories:publicStories(context.stories || []), tracks:[...catalogue.records,catalogue.editorPick], guides:getListeningGuides(catalogue),
+  const allStories=context.stories || [];
+  const excluded=source.excludedStoryIds ?? [];
+  if (!Array.isArray(excluded) || excluded.length!==new Set(excluded).size) fail('excludedStoryIds needs distinct story IDs');
+  const excludedStoryPaths=excluded.map(id=>{
+    const story=allStories.find(item=>item.id===id);
+    if (!story) fail(`unknown excluded story: ${id}`);
+    if (context.coverProofs?.some(item=>item.id===id)) fail(`home preview conflicts with excluded story: ${id}`);
+    return storyPath(story);
+  });
+  context = {...context, allStories, stories:publicStories(allStories).filter(s=>!excluded.includes(s.id)), tracks:[...catalogue.records,catalogue.editorPick], guides:getListeningGuides(catalogue),
     specialStoryIds:source.sections.filter(section => section?.type === 'special' && section.enabled === true).map(section => section.storyId)};
   const ids = new Set(), types = new Set();
   const configured = source.sections.map(section => {
@@ -198,6 +208,11 @@ export function resolveHome(source, context) {
   const claim = file => { if (!file || images.has(file)) return false; images.add(file); return true; };
   const story = sections.find(s=>s.type==='story');
   if (story) story.showImage = claim(story.story?.cover?.file);
+  for (const proof of story?.proofs || []) proof.showCover=claim(proof.story.cover?.file);
+  for (const item of story?.issues || []) {
+    if (item.story.id===special?.story.id) continue;
+    item.showCover=item.story===story.story ? story.showImage : claim(item.story.cover?.file);
+  }
   const pick = sections.find(s=>s.type==='pick');
   if (pick) pick.showImage = claim(pick.track.image);
   const guides = sections.find(s=>s.type==='guides');
@@ -215,7 +230,7 @@ export function resolveHome(source, context) {
       return {...guide,cardArtwork:artwork};
     });
   }
-  return {title:source.title,description:source.description,sections,heldArtistPath:heldSpecial && artistPath(heldSpecial.record)};
+  return {title:source.title,description:source.description,sections,excludedStoryPaths,heldArtistPath:heldSpecial && artistPath(heldSpecial.record)};
 }
 
 function templateSection(name) {
@@ -231,15 +246,36 @@ function templateSection(name) {
 
 export function renderHome(home, context) {
   context = {...context,artists:getArtistRecords(context.catalogue)};
-  const lead = home.sections.find(section=>section.type==='story')?.story;
-  const special = home.sections.find(section=>section.type==='special')?.story;
-  context = {...context,excludePaths:[lead,special].filter(Boolean).map(storyPath)};
-  if (home.heldArtistPath) {
-    context.entries = context.entries.filter(entry => !entry.path.startsWith(home.heldArtistPath));
-    context.updates = context.updates.filter(update => !update.path?.startsWith(home.heldArtistPath));
-  }
-  const html = home.sections.map(section=>sectionTypes[section.type].render(section,context));
+  const magazine = home.sections.find(section=>section.type==='story');
+  const special = home.sections.find(section=>section.type==='special');
   const has = type => home.sections.some(section=>section.type===type);
+  const visible=({path})=>!home.excludedStoryPaths.includes(path?.split('#')[0]) &&
+    !(home.heldArtistPath && path?.startsWith(home.heldArtistPath));
+  context.entries=context.entries.filter(visible);
+  context.updates=context.updates.filter(visible);
+  const featured=(magazine?.issues || []).filter(({story})=>isMusicFeature(story) || story.edition?.type==='album').map(item=>item.story);
+  const excludePaths=[magazine?.story,special?.story,...featured].filter(Boolean).map(storyPath);
+  if (special) excludePaths.push(artistPath(special.record));
+  const options={preview:context.preview,excludePaths};
+  context.recent=has('updates') ? homeUpdates(context.entries,context.updates,options) : [];
+  // The four news summaries are a shortcut. Keep announcements that have no
+  // other home destination (for example a past poll) with the dated stories.
+  const destinations=new Set([
+    ...context.recent.map(item=>item.path),
+    ...(magazine?.issues || []).map(item=>storyPath(item.story)),
+    ...(has('discover') ? context.artists.map(artistPath) : []),
+    ...(home.sections.find(section=>section.type==='guides')?.guides || []).map(guidePath),
+  ]);
+  context.notices=magazine && has('updates')
+    ? homeUpdates(context.entries,context.updates,{preview:context.preview,limit:Infinity,retainAnchors:true})
+        .filter(item=>item.explicit && !destinations.has(item.path))
+    : [];
+  // Adjacent artist features keep their own layout and controls at the story's
+  // publication date. A deliberately separate feature stays in its configured slot.
+  context.special=special;
+  context.inlineSpecial=magazine && special && home.sections.indexOf(special)===home.sections.indexOf(magazine)+1;
+  context.withRoom=has('discover');
+  const html = home.sections.map(section=>context.inlineSpecial && section===special ? '' : sectionTypes[section.type].render(section,context));
   if (!has('masthead')) html.unshift('<h1 class="sr-only">indiek</h1>');
   // Old home URLs keep useful destinations even when their sections are hidden.
   const fallbacks = [
@@ -251,6 +287,29 @@ export function renderHome(home, context) {
   ].filter(([type])=>!has(type));
   if (fallbacks.length) html.push(`<nav class="home-fallback wrap" aria-label="More from indiek">${fallbacks.map(([,id,href,label])=>`<a class="underlink" id="${id}" href="${href}">${e(label)} ↗</a>`).join('')}</nav>`);
   return context.template('home.html').replace('{{SECTIONS}}',html.filter(Boolean).join('\n\n'));
+}
+
+const isMusicFeature = story => ['singles','live-feature'].includes(story.edition?.type);
+
+function renderMagazine(section,context) {
+  const {copy,proofs}=section;
+  const items=[];
+  for (const item of section.issues) {
+    const {story}=item;
+    if (story.id===context.special?.story.id) {
+      if (context.inlineSpecial) items.push({story,special:renderSpecial(context.special,context)});
+      continue;
+    }
+    items.push({...item,large:story===section.story || story.edition?.type==='album',feature:isMusicFeature(story)});
+  }
+  // publicStories already breaks same-day ties by stable ID. A notice for
+  // that day follows its stories, and a preview never claims a public date.
+  const dated=[...items,...context.notices.map(notice=>({notice}))];
+  const date=item=>item.story?.published || item.notice?.date || '';
+  dated.sort((a,b)=>Number(!!b.notice?.preview)-Number(!!a.notice?.preview) || date(b).localeCompare(date(a)));
+  const lineup=[...proofs.map(item=>({...item,feature:true})),...dated];
+  if (!lineup.length) return '';
+  return context.storyHome(section.story,{copy,lineup,withRoom:context.withRoom,sectionId:section.id});
 }
 
 function hero(feature,i,count,context) {
@@ -273,7 +332,7 @@ function renderPick(section,context) {
   return `<section data-home-section="${e(section.id)}" class="editor-pick pick-preview wrap${section.showImage?'':' home-text-only'}" id="editors-pick" aria-labelledby="editors-pick-title">${section.showImage?`<figure class="pick-artwork"><a href="${trackPath(r)}" aria-label="Listen to ${e(r.track)} by ${e(r.artist)}">${coverHTML(context.media,r,{sizes:'(max-width: 760px) 90vw, 40vw'})}</a><figcaption>${e(release)} · Release artwork</figcaption></figure>`:''}<div class="pick-copy"><p class="eyebrow">${e(copy.eyebrow)} / ${e(r.genre.split(' / ')[0])}</p><h2 id="editors-pick-title"><a href="${artistPath(r)}">${e(r.artist)}</a><span>${e(r.track)}${r.koreanTitle?` <span lang="ko">(${e(r.koreanTitle)})</span>`:''}</span></h2>${date?`<p class="pick-date mono">${e(date)}</p>`:''}<div class="pick-reading"><p>${e(copy.description || r.description)}</p><div class="pick-actions"><button class="underlink" data-load-player="${r.id}" data-js-only hidden>Agree &amp; play</button>${r.id!==context.catalogue.editorPick.id?saveButton(r,true):''}<a class="underlink" href="${trackPath(r)}">${e(copy.link)} <span aria-hidden="true">↗</span></a></div>${youtubeConsentHTML()}</div></div></section>`;
 }
 function renderUpdates(section,context) {
-  const recent = homeUpdates(context.entries,context.updates,{preview:context.preview,excludePaths:context.excludePaths});
+  const recent = context.recent;
   if (!recent.length) return '';
   const {copy} = section;
   return `<section data-home-section="${e(section.id)}" class="latest-section wrap" id="latest" aria-labelledby="latest-title"><div class="section-heading"><div><p class="eyebrow">${e(copy.eyebrow)}</p><h2 id="latest-title">${e(copy.title)}</h2></div><p class="latest-intro">${e(copy.intro)}</p></div><div class="latest-list">${recent.map(item=>`<a href="${e(item.path)}" data-home-update="${e(item.id)}"><span class="latest-meta mono"><span>${e(item.label.toUpperCase())}</span>${item.date?`<time datetime="${item.date}">${item.date}</time>`:''}</span><h3>${e(item.title)}</h3><p>${e(item.description)}</p><span class="latest-arrow" aria-hidden="true">↗</span></a>`).join('')}</div></section>`;
@@ -281,5 +340,19 @@ function renderUpdates(section,context) {
 function renderSpecial(section,context) {
   const {record:r,story,tracks,copy} = section;
   const songs = tracks.map((t,i)=>`<li data-special-track="${t.id}"><span class="track-number mono" aria-hidden="true">${formatPosition(i+1)}</span><div class="special-track-title"><a href="${trackPath(t)}"><strong>${e(t.track)}</strong>${t.koreanTitle?` <span lang="ko">${e(t.koreanTitle)}</span>`:''}</a><small>${videoLabel(t)}</small></div><div class="special-track-actions"><button class="underlink" data-load-player="${t.id}" data-js-only hidden>Agree &amp; play</button>${t.id!==context.catalogue.editorPick.id?saveButton(t):''}</div></li>`).join('');
-  return `<section data-home-section="${e(section.id)}" class="special-feature wrap" id="special" aria-labelledby="special-title"><figure class="special-photo"><a href="${storyPath(story)}" aria-label="${e(copy.link)}: ${e(story.title)}">${imageHTML(context.media,section.image,section.alt,{sizes:'(max-width: 760px) calc(100vw - 36px), 44vw',style:`object-position:${section.position}`})}</a><figcaption><span class="mono">${e(r.artist)} / <span lang="ko">${e(r.korean)}</span></span>${context.photoCredit(section.image)}</figcaption></figure><div class="special-copy"><p class="eyebrow">${e(copy.eyebrow)}</p><h2 id="special-title"><a href="${storyPath(story)}">${e(copy.title)}</a></h2><p class="special-deck">${e(copy.deck)}</p><ol class="special-tracks" aria-label="Songs by ${e(r.artist)}">${songs}</ol>${youtubeConsentHTML()}<div class="special-links"><a class="underlink" href="${storyPath(story)}">${e(copy.link)} <span aria-hidden="true">↗</span></a><a class="underlink" href="${artistPath(r)}">${e(copy.artistLink)} <span aria-hidden="true">↗</span></a></div></div></section>`;
+  const compact=section.layout==='compact';
+  const sizes=compact?'(max-width: 600px) 30vw, (max-width: 1100px) 180px, 255px':'(max-width: 760px) calc(100vw - 36px), 44vw';
+  const photo=imageHTML(context.media,section.image,section.alt,{sizes,style:`object-position:${section.position}`});
+  const name=`<span class="mono">${e(r.artist)} / <span lang="ko">${e(r.korean)}</span></span>`;
+  const intro=`<header class="special-heading"><p class="eyebrow">${e(copy.eyebrow)} · ${homeDate(story.published)}</p>
+    <h2 id="special-title"><a href="${storyPath(story)}">${e(copy.title)}</a></h2></header>
+    <p class="special-deck">${e(copy.deck)}</p>`;
+  const list=`<ol class="special-tracks" aria-label="Songs by ${e(r.artist)}">${songs}</ol>${youtubeConsentHTML()}`;
+  const links=`<div class="special-links"><a class="underlink" href="${storyPath(story)}">${e(copy.link)} <span aria-hidden="true">↗</span></a>
+    <a class="underlink" href="${artistPath(r)}">${e(copy.artistLink)} <span aria-hidden="true">↗</span></a></div>`;
+  return `<section data-home-section="${e(section.id)}" class="special-feature wrap${compact?' special-compact':''}" data-home-story="${e(story.id)}" id="special" aria-labelledby="special-title">
+    <figure class="special-photo"><a href="${storyPath(story)}" aria-label="${e(copy.link)}: ${e(story.title)}">${photo}</a>
+      <figcaption>${name}${context.photoCredit(section.image)}</figcaption></figure>
+    <div class="special-copy">${intro}${compact?'':list}${links}</div>
+    ${compact?`<div class="special-list">${list}</div>`:''}</section>`;
 }

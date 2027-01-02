@@ -45,10 +45,14 @@ class Page(HTMLParser):
         self.guide_cards=[]; self.guide_tracks=[]; self.guide_more=[]; self.guide_id=None
         self.room_tracks=[]; self.room_count=None; self.directory_artists=[]; self.images=[]; self.nav=[]
         self.home_sections=[]; self.hero_artists=[]; self.song_id=None; self.similar=[]; self.loads=[]; self.saves=[]
+        self.home_stories=[]; self.spotlights=[]; self.home_updates=[]
         self.poll_id=None; self.poll_choices=[]; self.request_page=False; self.request_form=False
     def handle_starttag(self, tag, attrs):
         a=dict(attrs)
         if 'data-home-section' in a: self.home_sections.append(a['data-home-section'])
+        if 'data-home-story' in a: self.home_stories.append(a['data-home-story'])
+        if 'data-spotlight-artist' in a: self.spotlights.append(a['data-spotlight-artist'])
+        if 'data-home-update' in a: self.home_updates.append(a.get('href'))
         if 'data-hero-artist' in a: self.hero_artists.append(a['data-hero-artist'])
         if 'data-directory-artist' in a: self.directory_artists.append(a['data-directory-artist'])
         if 'data-nav-section' in a: self.nav.append((a['data-nav-section'],a.get('href'),a.get('aria-current')))
@@ -263,6 +267,35 @@ artist_ids=[r['artistId'] for r in artists]
 discover=home_sections.get('discover')
 expected_hero=list(dict.fromkeys([f['id'] for f in discover['features']]+[f['id'] for f in catalogue['featuredArtists']]+artist_ids)) if discover else []
 held_artists={s['artistId'] for s in home_source['sections'] if s['type']=='special' and not s['enabled'] and f"/stories/{s['storyId']}/" in unlisted_paths}
+expected_spotlights=[id for id in (discover or {}).get('spotlightArtistIds',[]) if id not in held_artists]
+if home.spotlights!=expected_spotlights: errors.append('Missing or reordered artist spotlights')
+excluded_ids=set(home_source.get('excludedStoryIds',[]))
+excluded_paths={f"/stories/{s['slug']}/" for s in all_stories if s['id'] in excluded_ids}
+if any(urlsplit(ref).path in excluded_paths for ref in home.refs):
+    errors.append('A story explicitly excluded from home still has a home link')
+if 'story' in home_sections:
+    expected_stories=[s['id'] for s in stories if s['id'] not in excluded_ids]
+    special=home_sections.get('special')
+    if special:
+        # A standalone special may be placed before or after the complete magazine.
+        position=section_ids.index(special['id'])-section_ids.index(home_sections['story']['id'])
+        if position!=1 and special['storyId'] in expected_stories:
+            expected_stories.remove(special['storyId'])
+            expected_stories.insert(0 if position<0 else len(expected_stories),special['storyId'])
+    if home.home_stories!=expected_stories:
+        errors.append('Home must show each eligible story once in first-publication order, newest first')
+    for story in stories:
+        if story['id'] in excluded_ids: continue
+        if f"/stories/{story['slug']}/" not in home.refs:
+            errors.append('Missing direct home link to '+story['slug'])
+    if 'updates' in home_sections:
+        if len(home.home_updates)>4 or len(home.home_updates)!=len(set(home.home_updates)):
+            errors.append('Invalid New on indiek summary list')
+        for update in json.loads((root/'content/updates.json').read_text()):
+            if update['status']!='published' or update['published']>today: continue
+            if urlsplit(update['path']).path in excluded_paths: continue
+            if any(update['path'].startswith(f'/artists/{id}/') for id in held_artists): continue
+            if update['path'] not in home.refs: errors.append('Former home destination missing: '+update['path'])
 expected_hero=[id for id in expected_hero if id not in held_artists]
 if any(urlsplit(ref).path.startswith(f'/artists/{id}/') for ref in home.refs for id in held_artists):
     errors.append('Home links to the artist of a paused, unlisted special')
@@ -347,6 +380,12 @@ for source,target in [(f'site/{name}',f'dist/{name}') for name in ['app.js','ana
         expected+=b'\n'+(root/'site/album-feature.css').read_bytes()
     if source=='site/styles.css' and any(b.get('listeningTitle') or b['type']=='quote' for s in page_stories for b in s['blocks']):
         expected+=b'\n'+(root/'site/record-story.css').read_bytes()
+    if source=='site/styles.css' and any(s.get('edition',{}).get('type')=='singles' for s in page_stories):
+        expected+=b'\n'+(root/'site/singles-feature.css').read_bytes()
+    if source=='site/styles.css' and any(s.get('edition',{}).get('type')=='live-feature' for s in page_stories):
+        expected+=b'\n'+(root/'site/live-feature.css').read_bytes()
+    if source=='site/styles.css' and any(s.get('edition',{}).get('type') in ('singles','live-feature') for s in page_stories):
+        expected+=b'\n'+(root/'site/paired-cover.css').read_bytes()
     if expected!=(root/target).read_bytes(): errors.append('Stale build: '+target)
 runtime=json.loads((dist/'catalogue.js').read_text().removeprefix('export default ').strip().removesuffix(';'))
 story_index=[{**{k:s[k] for k in ['id','slug','title','description','category','published','artistIds','keywords']},'path':f"/stories/{s['slug']}/"} for s in stories]

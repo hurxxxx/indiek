@@ -6,14 +6,16 @@ import {tmpdir} from 'node:os';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {loadCatalogue} from './catalogue.mjs';
-import {resolveHome} from './home.mjs';
+import {resolveHome,renderHome} from './home.mjs';
+import {storyViews} from './story-pages.mjs';
+import {publicStories,storyPath} from '../site/stories.mjs';
 import {getArtistRecords,getFeaturedArtists,getListeningGuides,readSaved} from '../site/shared.mjs';
 
 const root = fileURLToPath(new URL('../',import.meta.url));
 const read = name => JSON.parse(readFileSync(path.join(root,'content',name),'utf8'));
 // Unit fixtures use their own story list, independent of the production editorial pin.
 // The production special feature references a real story; unit fixtures add their own when needed.
-const source = () => { const data=read('home.json'); data.sections=data.sections.filter(s=>s.type!=='special'); data.sections.find(s=>s.type==='story').storyId=null; return data; };
+const source = () => { const data=read('home.json'); data.excludedStoryIds=[]; data.sections=data.sections.filter(s=>s.type!=='special'); data.sections.find(s=>s.type==='story').storyId=null; return data; };
 const catalogue = loadCatalogue(root);
 const context = {catalogue,media:read('media.json'),rights:read('image-rights.json'),stories:[
   {id:'older',slug:'older',status:'published',published:'2025-01-01'},
@@ -63,6 +65,68 @@ test('lead story defaults to latest public content, supports a pin and may be hi
   assert.equal(section(resolveHome(data,{...context,stories:[]}),'story').story,undefined);
 });
 
+test('a home-only exclusion applies to the magazine, announcements, and spotlights without unlisting',()=>{
+  const data=source();
+  data.excludedStoryIds=['latest'];
+  section(data,'discover').spotlightArtistIds=['gongwon'];
+  const stories=context.stories.map(s=>({...s,artistIds:s.id==='latest'?['gongwon']:[]}));
+  const visible=publicStories(stories);
+  const home=resolveHome(data,{...context,stories});
+  assert.deepEqual(section(home,'story').issues.map(s=>s.story.id),['older']);
+  assert.equal(section(home,'story').story.id,'older');
+  assert.ok(!section(home,'discover').spotlights[0].links.some(l=>l.href===storyPath(visible[0])));
+  const entries=visible.map(s=>({...s,path:storyPath(s),type:'Story'}));
+  const updates=[{id:'notice',kind:'story',title:'Special notice',description:'More music',status:'published',
+    path:'/stories/latest/#music',published:'2025-02-02',includeWithFeature:true}];
+  const html=renderHome({...home,sections:home.sections.filter(s=>s.type==='updates')},
+    {catalogue,entries,updates,template:()=>'{{SECTIONS}}'});
+  assert.doesNotMatch(html,/\/stories\/latest\//);
+  assert.ok(html.includes('href="/stories/older/"'));
+  assert.deepEqual(publicStories(stories).map(s=>s.id),['latest','older']);
+  assert.throws(()=>resolveHome(data,{...context,stories,coverProofs:[visible[0]]}),/conflicts with excluded/);
+  section(data,'story').storyId='latest';
+  assert.throws(()=>resolveHome(data,{...context,stories}),/unknown or unpublished story/);
+});
+
+test('a local cover proof uses the existing slot without repinning the public front page',()=>{
+  const data=source(), lead=section(data,'story');
+  lead.storyId='older';
+  const draft=context.stories.find(s=>s.status==='draft');
+  const pinned=section(resolveHome(data,{...context,coverProofs:[draft]}),'story');
+  assert.equal(pinned.story.id,'older');
+  assert.equal(pinned.proofs[0].story.id,draft.id);
+  const automatic=section(resolveHome(source(),{...context,coverProofs:[draft]}),'story');
+  assert.equal(automatic.story.id,'latest');
+  assert.equal(automatic.proofs[0].story.id,draft.id);
+  assert.equal(lead.storyId,'older');
+  assert.equal(section(resolveHome(data,context),'story').story.id,'older');
+  lead.storyId=draft.id;
+  assert.throws(()=>resolveHome(data,context),/unknown or unpublished story/);
+});
+
+test('a pair of local drafts shares one slot in the requested order without repeating artwork',()=>{
+  const data=source();
+  section(data,'story').storyId='older';
+  const first={id:'one',slug:'one',status:'draft',cover:{file:'one.jpg'}};
+  const second={id:'two',slug:'two',status:'draft',cover:{file:'two.jpg'}};
+  const preview=(...coverProofs)=>section(resolveHome(data,{...context,coverProofs}),'story');
+  const pair=preview(first,second);
+  assert.equal(pair.story.id,'older');
+  assert.deepEqual(pair.proofs.map(p=>p.story.id),['one','two']);
+  assert.ok(pair.proofs.every(p=>p.showCover));
+  assert.equal(preview(second,first).proofs[0].story.id,'two');
+  assert.equal(preview(first,{...second,cover:first.cover}).proofs[1].showCover,false);
+  const stories=context.stories.map(s=>s.id==='older'?{...s,cover:first.cover}:s);
+  const reused=section(resolveHome(data,{...context,stories,coverProofs:[first,second]}),'story');
+  assert.ok(reused.showImage);
+  assert.deepEqual(reused.proofs.map(p=>p.showCover),[false,true]);
+  assert.equal(section(resolveHome(data,context),'story').story.id,'older');
+  section(data,'story').storyId=null;
+  const automatic=preview(first,second);
+  assert.equal(automatic.story.id,'latest');
+  assert.equal(automatic.proofs.length,2);
+});
+
 test('a listener story can be pinned but leaves the automatic magazine cover in place',()=>{
   const data=source();
   const guest={id:'guest',slug:'guest',status:'published',published:'2025-03-15',category:'Listener Stories'};
@@ -70,6 +134,57 @@ test('a listener story can be pinned but leaves the automatic magazine cover in 
   assert.equal(section(resolveHome(data,withGuest),'story').story.id,'latest');
   section(data,'story').storyId=guest.id;
   assert.equal(section(resolveHome(data,withGuest),'story').story.id,guest.id);
+});
+
+test('new editions, a different lead and the four-news limit never remove older homepage links',()=>{
+  const data=source();
+  data.sections=data.sections.filter(s=>['story','updates'].includes(s.type));
+  const issue=(id,published,extra={})=>({
+    id,slug:id,title:id,description:'Story about music.',category:'Listening paths',blocks:[],
+    status:'published',published,...extra,
+  });
+  const first=issue('first','2025-01-01',{updated:'2025-11-27'});
+  const reader=issue('reader','2025-01-02',{category:'Listener Stories'});
+  const older=[first,reader,issue('review','2025-01-15',{unlisted:true}),
+    issue('hold','2025-02-15',{status:'draft'}),issue('future','2999-01-01')];
+  const additions=Array.from({length:8},(_,i)=>issue('more-'+i,'2025-03-0'+(i+1)));
+  const output=(all,pin)=>{
+    section(data,'story').storyId=pin;
+    const stories=publicStories(all);
+    const entries=stories.map(s=>({...s,path:storyPath(s),type:'Story'}));
+    entries.push({id:'past',type:'Poll',path:'/polls/past/'},{id:'music',type:'Artist',path:'/artists/music/'});
+    const notice=(id,kind,path)=>({id,kind,path,title:id,description:'A note.',published:'2025-01-25',status:'published'});
+    const updates=[notice('poll','poll','/polls/past/'),notice('notes','lyrics','/artists/music/#lyrics'),notice('live','live','/artists/music/#live')];
+    const home=resolveHome(data,{...context,stories:all});
+    const storyHome=storyViews({stories,authors:[],tracks:[],media:{}}).home;
+    return renderHome(home,{catalogue,entries,updates,storyHome,template:()=>'{{SECTIONS}}'});
+  };
+  const ids=html=>[...html.matchAll(/data-home-story="([^"]+)"/g)].map(match=>match[1]);
+  const updated=older.concat(additions);
+  const expected=[...additions].reverse().map(s=>s.id).concat('reader','first');
+  assert.deepEqual(ids(output(older,'first')),['reader','first']);
+  for (const pin of ['first','more-2',null]) {
+    const html=output(updated,pin);
+    assert.deepEqual(ids(html),expected);
+    assert.equal((html.match(/data-home-update=/g)||[]).length,4);
+    assert.deepEqual([...html.matchAll(/id="issue-(\d{4}-\d{2})"/g)].map(m=>m[1]),['2025-03','2025-01']);
+    assert.doesNotMatch(html,/\/stories\/(review|hold|future)\/|<details/);
+    for (const url of ['/polls/past/','/artists/music/#lyrics','/artists/music/#live'])
+      assert.ok(html.includes('href="'+url+'"'));
+  }
+});
+
+test('adding a third or fourth artist keeps the previous spotlight links and room controls',()=>{
+  const data=source();
+  data.sections=data.sections.filter(s=>s.type==='discover');
+  const ids=['moneto','mrch','gongwon','yerin-baek'];
+  section(data,'discover').spotlightArtistIds=ids;
+  const home=resolveHome(data,context);
+  const html=renderHome(home,{...context,entries:[],updates:[],photoCredit:()=>'',template:name=>readFileSync(path.join(root,'site/templates',name),'utf8')});
+  assert.deepEqual([...html.matchAll(/data-spotlight-artist="([^"]+)"/g)].map(m=>m[1]),ids);
+  assert.ok(html.includes('href="/artists/gongwon/#gongwon-live-0"'));
+  assert.ok(html.includes('href="/artists/yerin-baek/#more-listens-title"'));
+  assert.equal((html.match(/id="listening-room"/g)||[]).length,1);
 });
 
 test('image ownership is stable when sections move; a hidden hero frees a pick cover',()=>{
@@ -185,6 +300,7 @@ test('a hidden special can keep its draft without featuring it elsewhere on the 
 });
 for (const [name,edit,pattern] of [
   ['an unknown special artist',d=>section(d,'special').artistId='missing',/unknown special artist/],
+  ['an invalid special layout',d=>section(d,'special').layout='missing',/unknown special layout/],
   ['an unpublished special story',d=>section(d,'special').storyId='draft',/unknown or unpublished special story/],
   ['a special story about someone else',d=>section(d,'special').storyId='latest',/does not feature/],
   ['another artist’s song',d=>section(d,'special').trackIds=['black-skirts'],/is not a song by/],
@@ -198,6 +314,8 @@ for (const [name,edit,pattern] of [
 
 for (const [name,edit,pattern] of [
   ['unknown section',d=>d.sections[0].type='unknown',/unknown section type/],
+  ['duplicate home exclusions',d=>d.excludedStoryIds=['latest','latest'],/distinct story IDs/],
+  ['an unknown home exclusion',d=>d.excludedStoryIds=['missing'],/unknown excluded story/],
   ['misspelled field',d=>d.sections[0].enable=true,/unknown section field/],
   ['duplicate section IDs',d=>d.sections[1].id=d.sections[0].id,/duplicate section ID/],
   ['duplicate singleton designs',d=>d.sections.push({...d.sections[0],id:'second'}),/duplicate singleton/],
@@ -206,8 +324,7 @@ for (const [name,edit,pattern] of [
   ['broken track reference',d=>section(d,'pick').trackId='missing',/unknown pick track/],
   ['duplicate track order',d=>section(d,'discover').trackOrder=['gongwon','gongwon'],/unique IDs/],
   ['missing spotlight artist',d=>section(d,'discover').spotlightArtistIds=['missing'],/unknown spotlight artist/],
-  ['duplicate spotlight artists',d=>section(d,'discover').spotlightArtistIds=['gongwon','gongwon'],/two distinct artists/],
-  ['too many spotlights',d=>section(d,'discover').spotlightArtistIds=['gongwon','yerin-baek','motte'],/two distinct artists/],
+  ['duplicate spotlight artists',d=>section(d,'discover').spotlightArtistIds=['gongwon','gongwon'],/distinct artists/],
   ['unknown guide layout',d=>section(d,'guides').layout='missing',/unknown guides layout/],
   ['missing artist',d=>section(d,'discover').features=[{id:'missing'}],/unknown or unpublished featured artist/],
   ['draft guide',d=>section(d,'guides').guideOrder=[catalogue.listeningGuides.find(g=>g.status==='draft').id],/unknown or unpublished guideOrder/],

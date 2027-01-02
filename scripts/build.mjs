@@ -33,13 +33,18 @@ const version = '20261110-participation';
 const authors=JSON.parse(read('content/authors.json'));
 const allStories=loadStories(root);
 const pageStories=publishedStories(allStories);
-// A proof is addressable only by its own path. Never add it to public discovery.
-const proofId = process.argv.find(arg=>arg.startsWith('--story='))?.slice('--story='.length);
-if (proofId !== undefined) {
-  const draft = allStories.find(s=>s.id===proofId && s.status==='draft');
-  if (!preview || !draft) throw new Error('A story proof requires --preview and a draft story ID');
-  pageStories.push(draft);
+// An explicit local cover preview can show one or two drafts in the existing
+// magazine slot. Neither belongs in the public feed or the publication list.
+const proofIds = process.argv.filter(arg=>arg.startsWith('--story=')).map(arg=>arg.slice('--story='.length));
+const previewCover = process.argv.includes('--cover');
+const proofs=proofIds.map(id=>allStories.find(s=>s.id===id && s.status==='draft'));
+if (proofIds.length || previewCover) {
+  if (!preview || !proofs.length || proofs.some(s=>!s)) throw new Error('A story proof requires --preview and a draft story ID');
+  if (proofs.length>(previewCover?2:1) || new Set(proofs).size!==proofs.length)
+    throw new Error('Use one draft or two distinct drafts with --cover');
+  pageStories.push(...proofs);
 }
+const coverProofs=previewCover ? proofs : [];
 const stories=pageStories.filter(story => story.status==='published' && !story.unlisted);
 for(const s of pageStories) {
   validateStory(s,{authors,tracks:all,approved:s.status==='published'});
@@ -60,8 +65,11 @@ function albumLinks(r,section) {
     return song?.lyrics?link(song.heading.anchor+'-lyrics','Lyrics and translation'):'';
   }).join('');
 }
-const storyView=storyViews({stories,authors,media,tracks:all,pick,images:rights.images});
-const homeConfig=resolveHome(JSON.parse(read('content/home.json')),{catalogue,stories:allStories,media,rights});
+const magazine=[...coverProofs,...stories];
+const storyResults=storyIndex(magazine);
+for(const item of storyResults.slice(0,coverProofs.length))item.published='Draft';
+const storyView=storyViews({stories:magazine,authors,media,tracks:all,pick,images:rights.images});
+const homeConfig=resolveHome(JSON.parse(read('content/home.json')),{catalogue,stories:allStories,media,rights,coverProofs});
 const polls=validatePolls(JSON.parse(read('content/polls.json')),all);
 const pagePolls=polls.filter(poll=>poll.status!=='draft'||preview);
 const lastmod = lastmodTracker(root);
@@ -415,12 +423,12 @@ page('/',homeConfig.title,homeConfig.description,home,'home-page',null,{structur
 page('/stories/','Stories | indiek','Stories about Korean music, the musicians who make it and the listeners who pass it on.',storyView.index);
 for(const s of pageStories){
   const author=authors.find(a=>a.id===s.authorId);
-  if (s.status==='draft') {
+  if (s.status==='draft' || s.unlisted) {
     page(storyPath(s),`${s.title} | indiek`,s.description,storyView.article(s),'story-detail',null,{noindex:true});
     continue;
   }
-  page(storyPath(s),`${s.title} | indiek`,s.description,storyView.article(s),'story-detail',{author:author.name,authorType:author.type,authorURL:author.url,published:s.published,updated:s.updated},{noindex:s.unlisted,shareLabel:s.category==='Listener Stories'?s.category:undefined});
-  if(!s.unlisted) promotionItems.push(storyPromotion(s));
+  page(storyPath(s),`${s.title} | indiek`,s.description,storyView.article(s),'story-detail',{author:author.name,authorType:author.type,authorURL:author.url,published:s.published,updated:s.updated},{shareLabel:s.category==='Listener Stories'?s.category:undefined});
+  promotionItems.push(storyPromotion(s));
 }
 
 page('/artists/','Korean artists A–Z | indiek','Korean bands and solo artists from A to Z, with a song to get to know each one.',`<main id="main" class="wrap artist-directory" data-artist-directory>
@@ -506,7 +514,7 @@ page('/privacy-and-terms/','Privacy & terms | indiek','How indiek uses browser s
 <section><h2>Messages and corrections.</h2><p>If you email <a href="mailto:${site.email}">${site.email}</a>, your address and message are used to respond and handle your request. Messages may be retained as needed to resolve the request and keep a record of the correction or correspondence. You can ask about or request deletion of that correspondence using the same address; any limits on deletion will be explained in the reply.</p></section>
 <section><h2>Using this journal.</h2><p>These are independent listening notes, not official artist statements. Music, videos, artist photographs and release artwork remain the property of their respective rights holders. Links and credits do not grant a licence to copy or redistribute that material.</p><p>indiek does not host downloadable music or provide a licence to download it. Use the official players and services according to their terms. For corrections, credit changes or content removal requests, contact <a href="mailto:${site.email}">${site.email}</a>.</p><p>This notice will be updated if the site’s features or data practices change.</p></section>`));
 
-writeFileSync(path.join(root,'dist/catalogue.js'),`export default ${JSON.stringify({...catalogue,listeningGuides:catalogue.listeningGuides.filter(g=>g.status!=='draft'),stories:storyIndex(stories),storyRecordings,media,polls:pagePolls.map(poll=>({id:poll.id,path:pollPath(poll)}))})};\n`);
+writeFileSync(path.join(root,'dist/catalogue.js'),`export default ${JSON.stringify({...catalogue,listeningGuides:catalogue.listeningGuides.filter(g=>g.status!=='draft'),stories:storyResults,storyRecordings,media,polls:pagePolls.map(poll=>({id:poll.id,path:pollPath(poll)}))})};\n`);
 copyFileSync(path.join(root,'site/stories.mjs'),path.join(root,'dist/stories.mjs'));
 copyFileSync(path.join(root,'site/shared.mjs'),path.join(root,'dist/shared.mjs'));
 copyFileSync(path.join(root,'site/app.js'),path.join(root,'dist/app.js'));
@@ -519,7 +527,10 @@ copyFileSync(path.join(root,'site/participation.mjs'),path.join(root,'dist/parti
 // The persistent player permits navigation into a feature without reloading the head.
 const featureCSS=pageStories.some(story=>story.edition?.type==='album') ? '\n'+read('site/album-feature.css') : '';
 const recordCSS=pageStories.some(s=>s.blocks.some(b=>b.listeningTitle || b.type==='quote')) ? '\n'+read('site/record-story.css') : '';
-writeFileSync(path.join(root,'dist/styles.css'),read('site/styles.css')+featureCSS+recordCSS);
+const singlesCSS=pageStories.some(s=>s.edition?.type==='singles') ? '\n'+read('site/singles-feature.css') : '';
+const liveCSS=pageStories.some(s=>s.edition?.type==='live-feature') ? '\n'+read('site/live-feature.css') : '';
+const pairCSS=coverProofs.length===2 || singlesCSS || liveCSS ? '\n'+read('site/paired-cover.css') : '';
+writeFileSync(path.join(root,'dist/styles.css'),read('site/styles.css')+featureCSS+recordCSS+singlesCSS+liveCSS+pairCSS);
 writeFileSync(path.join(root,'dist/robots.txt'),`User-agent: *\nAllow: /\n\nSitemap: ${site.url}/sitemap.xml\n`);
 // IndexNow ownership: the root file <key>.txt holds exactly the key (scripts/search-console/run.mjs submits with it).
 if(site.indexNowKey!==undefined){

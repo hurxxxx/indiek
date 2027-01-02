@@ -33,7 +33,7 @@ export function storyListeningRecords(story,tracks) {
     if (!id(recordingId) || typeof artist !== 'string' || !artist.trim() || typeof track !== 'string' || !track.trim()
       || typeof channel !== 'string' || !channel.trim() || typeof videoId !== 'string' || !/^[\w-]{11}$/.test(videoId)
       || !['audio','live','music-video','lyric-video'].includes(videoType) || (label !== undefined && (typeof label !== 'string' || !label.trim()))) throw new Error('Invalid story recording');
-    if (item.anchor !== undefined && (story.edition?.type !== 'album' || !id(item.anchor))) throw new Error('Invalid album recording anchor');
+    if (item.anchor !== undefined && (!['album','singles','live-feature'].includes(story.edition?.type) || !id(item.anchor))) throw new Error('Invalid story recording anchor');
     return {id:recordingId, artistId, artist, track, videoId, channel, videoType, ...(label ? {videoLabel:label} : {}),
       storyPath:`${storyPath(story)}#${item.anchor ?? 'story-listening'}`};
   });
@@ -62,7 +62,7 @@ export function validateStory(s,{authors,tracks,approved=false}={}) {
     if(!['paragraph','heading','listen','image','links','quote'].includes(b.type))throw new Error('Unsupported article block');
     if(b.listeningTitle!==undefined) {
       if(hasSleeve || b.type!=='image' || typeof b.listeningTitle!=='string' || !b.listeningTitle.trim() ||
-          !s.listening?.length || s.edition?.type==='album')throw new Error('Invalid placement of story recordings');
+          !s.listening?.length || ['album','singles','live-feature'].includes(s.edition?.type))throw new Error('Invalid placement of story recordings');
       hasSleeve=true;
     }
     if(b.type==='quote' && (typeof b.by!=='string'||!b.by.trim()||typeof b.original!=='string'||!b.original.trim()))

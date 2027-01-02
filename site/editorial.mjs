@@ -14,7 +14,7 @@ export function publishedEntries(entries, now = new Date()) {
 }
 const updateLabels = {artist:'New artist',song:'New song',lyrics:'Lyric notes',live:'Live session',story:'New story',guide:'New guide',poll:'Listener poll',update:'Updated'};
 const validDate = value => typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value) && Number.isFinite(Date.parse(value)) && new Date(value).toISOString().slice(0,10) === value;
-export function homeUpdates(entries, updates, {now = new Date(), preview = false, limit = 4, excludePaths = []} = {}) {
+export function homeUpdates(entries, updates, {now = new Date(), preview = false, limit = 4, excludePaths = [], retainAnchors = false} = {}) {
   const pagePath = value => value.split('#')[0];
   const targets = new Map(entries.map(entry => [entry.path,entry]));
   const seenIds = new Set();
@@ -46,8 +46,9 @@ export function homeUpdates(entries, updates, {now = new Date(), preview = false
   return candidates.filter(item => {
     const path = pagePath(item.path);
     if (excludedPaths.has(path) && !(item.explicit && item.includeWithFeature)) return false;
-    if (seenPaths.has(path)) return false;
-    seenPaths.add(path);
+    const destination=retainAnchors ? item.path : path;
+    if (seenPaths.has(destination)) return false;
+    seenPaths.add(destination);
     return true;
   }).slice(0,limit);
 }
