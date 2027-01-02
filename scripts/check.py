@@ -273,8 +273,15 @@ excluded_ids=set(home_source.get('excludedStoryIds',[]))
 excluded_paths={f"/stories/{s['slug']}/" for s in all_stories if s['id'] in excluded_ids}
 if any(urlsplit(ref).path in excluded_paths for ref in home.refs):
     errors.append('A story explicitly excluded from home still has a home link')
+updates_only_ids=set(home_source.get('updatesOnlyStoryIds',[]))
+updates_only_paths={f"/stories/{s['slug']}/" for s in all_stories if s['id'] in updates_only_ids}
+def update_only_links(refs):
+    return [ref for ref in refs if urlsplit(ref).path in updates_only_paths]
+if update_only_links(home.refs)!=update_only_links(home.home_updates):
+    errors.append('An updates-only story has a link outside New on indiek')
 if 'story' in home_sections:
-    expected_stories=[s['id'] for s in stories if s['id'] not in excluded_ids]
+    omitted_ids=excluded_ids | updates_only_ids
+    expected_stories=[s['id'] for s in stories if s['id'] not in omitted_ids]
     special=home_sections.get('special')
     if special:
         # A standalone special may be placed before or after the complete magazine.
@@ -285,7 +292,7 @@ if 'story' in home_sections:
     if home.home_stories!=expected_stories:
         errors.append('Home must show each eligible story once in first-publication order, newest first')
     for story in stories:
-        if story['id'] in excluded_ids: continue
+        if story['id'] in omitted_ids: continue
         if f"/stories/{story['slug']}/" not in home.refs:
             errors.append('Missing direct home link to '+story['slug'])
     if 'updates' in home_sections:
@@ -293,7 +300,7 @@ if 'story' in home_sections:
             errors.append('Invalid New on indiek summary list')
         for update in json.loads((root/'content/updates.json').read_text()):
             if update['status']!='published' or update['published']>today: continue
-            if urlsplit(update['path']).path in excluded_paths: continue
+            if urlsplit(update['path']).path in excluded_paths | updates_only_paths: continue
             if any(update['path'].startswith(f'/artists/{id}/') for id in held_artists): continue
             if update['path'] not in home.refs: errors.append('Former home destination missing: '+update['path'])
 expected_hero=[id for id in expected_hero if id not in held_artists]

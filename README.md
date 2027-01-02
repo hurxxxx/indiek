@@ -101,7 +101,7 @@ Grade A songs meet the song-page index rule; grade B songs (credits, sourced bac
 | `guides` | `guideOrder` puts selected public guides first; the rest append. `layout: "links"` shows the compact home list; `"cards"` restores illustrated cards. Copy and membership remain with each guide. |
 | `closing` | Home closing text and About link label. |
 
-For an explicit home-only removal, add the story ID to the top-level `excludedStoryIds` array in `content/home.json`. This filters the home magazine, announcements and artist spotlight links. The article remains published at its usual address, in Stories, search and the sitemap. Clear any conflicting cover or special selection. Remove the ID to restore the story at its original publication date.
+To take a story out of the magazine while keeping it eligible for New on indiek, add its ID to `updatesOnlyStoryIds` in `content/home.json`. The original date and four-item limit still apply. An older announcement for this story stays out of the magazine. Use `excludedStoryIds` only when the story should also disappear from New on indiek. Both lists omit the story from artist spotlights and preserve its page, Stories listing, search and sitemap entry. Use one list per story and clear any conflicting cover or special selection.
 
 Each current type appears at most once because its design has singleton controls and anchors. Sections may be omitted or disabled; legacy `/#discover`, `/#records`, `/#editors-pick`, `/#notes` and `/#about` then retain useful directory/guide/About links. Hiding the masthead retains an accessible page heading. Hidden configurations are still validated; remove an obsolete reference when deleting its source content.
 

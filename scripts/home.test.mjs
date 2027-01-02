@@ -15,7 +15,14 @@ const root = fileURLToPath(new URL('../',import.meta.url));
 const read = name => JSON.parse(readFileSync(path.join(root,'content',name),'utf8'));
 // Unit fixtures use their own story list, independent of the production editorial pin.
 // The production special feature references a real story; unit fixtures add their own when needed.
-const source = () => { const data=read('home.json'); data.excludedStoryIds=[]; data.sections=data.sections.filter(s=>s.type!=='special'); data.sections.find(s=>s.type==='story').storyId=null; return data; };
+const source = () => {
+  const data=read('home.json');
+  data.excludedStoryIds=[];
+  data.updatesOnlyStoryIds=[];
+  data.sections=data.sections.filter(s=>s.type!=='special');
+  data.sections.find(s=>s.type==='story').storyId=null;
+  return data;
+};
 const catalogue = loadCatalogue(root);
 const context = {catalogue,media:read('media.json'),rights:read('image-rights.json'),stories:[
   {id:'older',slug:'older',status:'published',published:'2025-01-01'},
@@ -86,6 +93,32 @@ test('a home-only exclusion applies to the magazine, announcements, and spotligh
   assert.throws(()=>resolveHome(data,{...context,stories,coverProofs:[visible[0]]}),/conflicts with excluded/);
   section(data,'story').storyId='latest';
   assert.throws(()=>resolveHome(data,{...context,stories}),/unknown or unpublished story/);
+});
+
+test('updates-only stories keep their original news slot without a magazine or spotlight link',()=>{
+  const data=source();
+  data.updatesOnlyStoryIds=['latest'];
+  section(data,'discover').spotlightArtistIds=['gongwon'];
+  const stories=context.stories.map(s=>({...s,title:s.id,category:'Listening paths',description:'A story.',blocks:[],
+    artistIds:s.id==='latest'?['gongwon']:[]}));
+  const home=resolveHome(data,{...context,stories});
+  assert.equal(section(home,'story').story.id,'older');
+  assert.deepEqual(section(home,'story').issues.map(item=>item.story.id),['older']);
+  assert.ok(!section(home,'discover').spotlights[0].links.some(l=>l.href==='/stories/latest/'));
+  home.sections=home.sections.filter(s=>['story','updates'].includes(s.type));
+  const entries=publicStories(stories).map(s=>({...s,path:storyPath(s),type:'Story'}));
+  const storyHome=storyViews({stories:publicStories(stories),authors:[],tracks:[],media:{}}).home;
+  const render=updates=>renderHome(home,{catalogue,entries,updates,storyHome,template:()=>'{{SECTIONS}}'});
+  const html=render([]);
+  assert.match(html,/href="\/stories\/latest\/" data-home-update="latest".*?datetime="2025-02-01"/);
+  assert.equal(html.split('/stories/latest/').length-1,1);
+  assert.doesNotMatch(html,/data-home-story="latest"/);
+  const update={id:'live',kind:'live',path:'/stories/latest/#live',status:'published',
+    title:'Live performance',description:'A performance.',published:'2025-02-02'};
+  assert.match(render([update]),/href="\/stories\/latest\/#live" data-home-update="live"/);
+  // After four newer entries, a dated notice must not bring the story back into the magazine.
+  for (let i=0;i<4;i++) entries.push({id:'a'+i,path:'/artists/a'+i+'/',title:'Artist',description:'Music',type:'Artist',published:'2025-03-01'});
+  assert.doesNotMatch(render([update]),/\/stories\/latest\//);
 });
 
 test('a local cover proof uses the existing slot without repinning the public front page',()=>{
@@ -316,6 +349,8 @@ for (const [name,edit,pattern] of [
   ['unknown section',d=>d.sections[0].type='unknown',/unknown section type/],
   ['duplicate home exclusions',d=>d.excludedStoryIds=['latest','latest'],/distinct story IDs/],
   ['an unknown home exclusion',d=>d.excludedStoryIds=['missing'],/unknown excluded story/],
+  ['conflicting story visibility',d=>{d.excludedStoryIds=['latest'];d.updatesOnlyStoryIds=['latest'];},/conflicting home visibility/],
+  ['an unknown updates-only story',d=>d.updatesOnlyStoryIds=['missing'],/unknown excluded story/],
   ['misspelled field',d=>d.sections[0].enable=true,/unknown section field/],
   ['duplicate section IDs',d=>d.sections[1].id=d.sections[0].id,/duplicate section ID/],
   ['duplicate singleton designs',d=>d.sections.push({...d.sections[0],id:'second'}),/duplicate singleton/],

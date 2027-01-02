@@ -155,21 +155,29 @@ const sectionTypes = {
 };
 
 export function resolveHome(source, context) {
-  object(source,['schemaVersion','title','description','sections','excludedStoryIds'],'document');
+  object(source,['schemaVersion','title','description','sections','excludedStoryIds','updatesOnlyStoryIds'],'document');
   if (source.schemaVersion !== 1) fail('expected schemaVersion 1');
   text(source.title,'title'); text(source.description,'description');
   if (!Array.isArray(source.sections) || !source.sections.length) fail('sections must be a nonempty array');
   const catalogue = context.catalogue;
   const allStories=context.stories || [];
-  const excluded=source.excludedStoryIds ?? [];
-  if (!Array.isArray(excluded) || excluded.length!==new Set(excluded).size) fail('excludedStoryIds needs distinct story IDs');
-  const excludedStoryPaths=excluded.map(id=>{
-    const story=allStories.find(item=>item.id===id);
-    if (!story) fail(`unknown excluded story: ${id}`);
-    if (context.coverProofs?.some(item=>item.id===id)) fail(`home preview conflicts with excluded story: ${id}`);
-    return storyPath(story);
-  });
-  context = {...context, allStories, stories:publicStories(allStories).filter(s=>!excluded.includes(s.id)), tracks:[...catalogue.records,catalogue.editorPick], guides:getListeningGuides(catalogue),
+  // Both settings remove the feature. Only a full exclusion removes the news item.
+  const omittedFeatures=new Set();
+  function storyPathsFor(field) {
+    const ids=source[field] ?? [];
+    if (!Array.isArray(ids) || ids.length!==new Set(ids).size) fail(`${field} needs distinct story IDs`);
+    return ids.map(id=>{
+      const story=allStories.find(item=>item.id===id);
+      if (!story) fail(`unknown excluded story: ${id}`);
+      if (omittedFeatures.has(id)) fail(`conflicting home visibility for story: ${id}`);
+      if (context.coverProofs?.some(item=>item.id===id)) fail(`home preview conflicts with excluded story: ${id}`);
+      omittedFeatures.add(id);
+      return storyPath(story);
+    });
+  }
+  const excludedStoryPaths=storyPathsFor('excludedStoryIds');
+  const updatesOnlyStoryPaths=storyPathsFor('updatesOnlyStoryIds');
+  context = {...context, allStories, stories:publicStories(allStories).filter(s=>!omittedFeatures.has(s.id)), tracks:[...catalogue.records,catalogue.editorPick], guides:getListeningGuides(catalogue),
     specialStoryIds:source.sections.filter(section => section?.type === 'special' && section.enabled === true).map(section => section.storyId)};
   const ids = new Set(), types = new Set();
   const configured = source.sections.map(section => {
@@ -230,7 +238,7 @@ export function resolveHome(source, context) {
       return {...guide,cardArtwork:artwork};
     });
   }
-  return {title:source.title,description:source.description,sections,excludedStoryPaths,heldArtistPath:heldSpecial && artistPath(heldSpecial.record)};
+  return {title:source.title,description:source.description,sections,excludedStoryPaths,updatesOnlyStoryPaths,heldArtistPath:heldSpecial && artistPath(heldSpecial.record)};
 }
 
 function templateSection(name) {
@@ -268,7 +276,7 @@ export function renderHome(home, context) {
   ]);
   context.notices=magazine && has('updates')
     ? homeUpdates(context.entries,context.updates,{preview:context.preview,limit:Infinity,retainAnchors:true})
-        .filter(item=>item.explicit && !destinations.has(item.path))
+        .filter(item=>item.explicit && !destinations.has(item.path) && !home.updatesOnlyStoryPaths.includes(item.path.split('#')[0]))
     : [];
   // Adjacent artist features keep their own layout and controls at the story's
   // publication date. A deliberately separate feature stays in its configured slot.

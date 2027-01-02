@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "excludedStoryIds": ["beklynn-inspissate"],
+  "updatesOnlyStoryIds": ["beklynn-inspissate"],
   "title": "indiek — Korean indie music, bands and solo artists",
   "description": "Korean indie music in English. Live sessions, the stories behind the songs and a closer look at the words, from folk and rock to R&B.",
   "sections": [
